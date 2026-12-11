@@ -1,0 +1,154 @@
+@import "../../styles/index";
+.dnn-dropdown {
+    position: relative;
+    display: inline-block;
+    cursor: pointer;
+    &.disabled {
+        background: var(--dnn-color-neutral, @mercury);
+        color: var(--dnn-color-neutral-dark, @mountainMist);
+        svg {
+            fill: var(--dnn-color-neutral-dark, @mountainMist);
+        }
+        cursor: not-allowed;
+        .collapsible-label {
+            cursor: not-allowed;
+        }
+    }
+    &.open {
+        .collapsible-content {
+            background: var(--dnn-color-background, @white);
+            border: 1px solid var(--dnn-color-foreground-light, @alto);
+            margin-top: 3px;
+        }
+        &.with-border {
+            border: 1px solid var(--dnn-color-primary-light, @curiousBlue);
+        }
+    }
+    &.with-border {
+        border: 1px solid var(--dnn-color-foreground-light, @mountainMist);
+        border-radius: var(--dnn-controls-radius, 0);
+        .collapsible-content {
+            box-shadow: none;
+            margin-top: 0;
+            &.open {
+                border: 1px solid var(--dnn-color-foreground-light, @alto);
+                border-top: none;
+            }
+        }
+        &.disabled {
+            border: 1px solid var(--dnn-color-neutral, @mercury);
+        }
+    }
+    &.large {
+        padding: 12px 40px 12px 15px;
+        .dropdown-icon {
+            top: 15px;
+        }
+        .collapsible-label {
+            font-size: 14px;
+        }
+        .collapsible-content {
+            top: 43px;
+            ul {
+                li {
+                    padding: 11px 15px;
+                }
+            }
+        }
+    }
+    .dropdown-icon {
+        position: absolute;
+        width: 13px;
+        height: 13px;
+        right: 10px;
+        top: 9px;
+        svg {
+            fill: var(--dnn-color-foreground, @rollingStone);
+        }
+    }
+    .collapsible-label {
+        cursor: pointer;
+        font-family: inherit;
+        position: relative;
+        width: 100%;
+        font-size: 13px;
+        border: none;
+        color: var(--dnn-color-foreground, @bulgarianRose);
+        overflow: hidden;
+        text-overflow: ellipsis;
+        padding: 8px 40px 8px 15px;
+        &.no-wrap {
+            white-space: nowrap;
+        }
+        .dropdown-prepend {
+            > strong {
+                margin-right: 5px;
+            }
+        }
+    }
+    .collapsible-content {
+        position: absolute;
+        padding: 0;
+        left: -1px;
+        top: 102%;
+        width: 100%;
+        box-sizing: content-box;
+        background-color: var(--dnn-color-background, @white);
+        z-index: 1000;
+        box-shadow: 0px 0px 20px 0px rgba(0, 0, 0, 0.2);
+        .dnn-dropdown-search {
+            padding: 10px 15px 0 15px;
+            input {
+                width: 100%;
+                box-sizing: border-box;
+                padding: 6px 10px;
+                font-family: inherit;
+                font-size: 13px;
+                color: var(--dnn-color-foreground, @bulgarianRose);
+                background: var(--dnn-color-background, @white);
+                border: 1px solid var(--dnn-color-foreground-light, @alto);
+                border-radius: var(--dnn-controls-radius, 0);
+                outline: none;
+                cursor: text;
+                &:focus {
+                    border-color: var(--dnn-color-primary-light, @curiousBlue);
+                }
+            }
+        }
+        ul {
+            padding: 15px 0 15px 0;
+            li {
+                padding: 6px 15px 6px 15px;
+                text-indent: 0px;
+                cursor: pointer;
+                font-size: 13px;
+                color: @rollingStone;
+                white-space:nowrap;
+                text-overflow: ellipsis;
+                overflow: hidden;
+                /*
+                 * Chrome hack
+                 */
+                display: inline-block;
+                width: 100%;
+                box-sizing: border-box;
+                &.selected {
+                    color: var(--dnn-color-primary, @curiousBlue);
+                    font-weight: bold;
+                }
+                &:hover {
+                    background-color: var(--dnn-color-neutral-light, @gallery);
+                    color: var(--dnn-color-primary, @curiousBlue);
+                }
+                &.dnn-dropdown-no-results {
+                    cursor: default;
+                    font-style: italic;
+                    &:hover {
+                        background-color: transparent;
+                        color: @rollingStone;
+                    }
+                }
+            }
+        }
+    }
+}
