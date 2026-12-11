@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>文件夹：</value></data><data name="plFolder.Help" xml:space="preserve"><value>选择将保存模板的导出文件夹。</value></data><data name="plFile.Text" xml:space="preserve"><value>产品名称:</value></data><data name="plFile.Help" xml:space="preserve"><value>输入页面模板的名称。</value></data><data name="cmdExport.Text" xml:space="preserve"><value>出口</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>导出页面</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;导出页面&lt;/h1&gt;&lt;p&gt;管理员可以导出指定页面的内容。&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>导出过程中发生错误。</value></data><data name="Validation.Text" xml:space="preserve"><value>您必须指定文件夹和导出模板的名称。</value></data><data name="Root.Text" xml:space="preserve"><value>根</value></data><data name="plDescription.Help" xml:space="preserve"><value>输入此模板的描述。</value></data><data name="plDescription.Text" xml:space="preserve"><value>说明：</value></data><data name="plContent.Help" xml:space="preserve"><value>选中此复选框以包括模块内容。</value></data><data name="plContent.Text" xml:space="preserve"><value>包括内容:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>页面模板已创建 &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>您需要提供模板的描述。</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>您必须为模板提供文件名。</value></data></root>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>资源管理器设置</value></data><data name="lblHomeFolder.Help" xml:space="preserve"><value>选择模块的根文件夹</value></data><data name="lblHomeFolder.Text" xml:space="preserve"><value>主文件夹</value></data><data name="lblMode.Help" xml:space="preserve"><value>模块应该运行的模式,正常、组或用户(组模式将模块实例与组文件夹关联,用户模式将模块实例与用户文件夹关联)</value></data><data name="lblMode.Text" xml:space="preserve"><value>模式</value></data></root>

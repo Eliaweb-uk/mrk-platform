@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>&amp; Pob un</value></data><data name="Deleted.Text" xml:space="preserve"><value>Dileuwyd</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Defnyddwyr</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Defnyddwyr wedi Cofrestru</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Superusers</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Heb ei awdurdodi</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Chwilio Defnyddwyr</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Gosodiadau Cyfrif</value></data><data name="Add.Text" xml:space="preserve"><value>&amp; Ychwanegu</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Dechrau teipio i ychwanegu rôl i'r defnyddiwr hwn.</value></data><data name="Approved.Help" xml:space="preserve"><value>Dangos a yw' r defnyddiwr yma wedi ei awdurdodi ar gyfer y safle.</value></data><data name="Approved.Text" xml:space="preserve"><value>Awdurdodwyd:</value></data><data name="Authorized.Header" xml:space="preserve"><value>&amp; Cyflwr</value></data><data name="Authorized.Text" xml:space="preserve"><value>Awdurdodwyd</value></data><data name="btnApply.Text" xml:space="preserve"><value>&amp; Gweithredu</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Diddymu</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Creu</value></data><data name="btnSave.Text" xml:space="preserve"><value>Cadw</value></data><data name="Cancel.Text" xml:space="preserve"><value>Diddymu</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Mae' r safle yma wedi ei ffurfweddu i ofyn i ddefnyddwyr roi cwestiwn ac ateb er mwyn derbyn atgofion cyfrinair.  Nid yw' r ffurfweddiad yma yn cydweddu â gweinyddion yn ychwanegu defnyddwyr, felly analluogwyd ar gyfer y safle yma.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Mae' ch ffurfweddiad yn gofyn i' r defnyddiwr fewnosod Cwestiwn ac Ateb ar gyfer yr atgof Cyfrinair.  Pan weithredir y gosodiad yma, ni all gweinyddwyr newid cyfrinair defnyddiwr, felly analluogwyd y nodwedd ar gyfer y safle yma.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Newid Cyfrinair</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Newidwyd Cyfrinair yn Ddilys</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Awdurdodi Defnyddiwr</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Gorfodi Newid Cyfrinair</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Defnyddiwr Di- Awdurdodi</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Cyfrif</value></data><data name="Created.Header" xml:space="preserve"><value>Cydnabuwyd</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>Y dyddiad y crëwyd y cyfrif defnyddiwr hwn.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Dyddiad Creu:</value></data><data name="Delete.Text" xml:space="preserve"><value>&amp; Dileu</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Ydych chi' n siŵr eich bod am ddileu' r '{0}'role from'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Ydych chi'n siŵr eich bod am ddileu'r defnyddiwr hwn?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Dileu Defnyddiwr</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Gwneud Defnyddiwr Rheolaidd</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Rhowch enw dangosydd.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Enw' r dangosydd:</value></data><data name="Email.Header" xml:space="preserve"><value>Ebost</value></data><data name="Email.Help" xml:space="preserve"><value>Rhowch gyfeiriad ebost dilys.</value></data><data name="Email.Text" xml:space="preserve"><value>Cyfeiriad Ebost:</value></data><data name="Expires.Header" xml:space="preserve"><value>Darfod</value></data><data name="FirstName.Help" xml:space="preserve"><value>Rhowch enw cyntaf.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Enw cyntaf:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Gorfodi Newid Cyfrinair</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Mae'n dangos a yw'r defnyddiwr hwn wedi ei ddileu.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Dileuwyd:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Dangos a yw'r defnyddiwr ar-lein ar hyn o bryd.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>Mae' r Defnyddiwr Ar- lein:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>Perchennog</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>Y dyddiad y bu'r defnyddiwr hwn yn weithredol ar y safle ddiwethaf.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Dyddiad Gweithrediad Diwethaf:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>Y dyddiad diwethaf cloi'r defnyddiwr hwn allan o'r safle oherwydd methu mewngofnodi yn aml.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Dyddiad Cloi Allan Diweddar:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>Y dyddiad y mewngofnododd y defnyddiwr yma i'r safle diwethaf.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Dyddiad Mewngofnodi Diweddar:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>Y dyddiad y newidiodd y defnyddiwr hwn ei gyfrinair diwethaf.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Newid Cyfrinair Diweddar:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Dangos a yw'r defnyddiwr wedi ei gloi allan o'r safle oherwydd methiant mewngofnodi.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Cloi allan:</value></data><data name="UserId.Text" xml:space="preserve"><value>Dynodiad Defnyddiwr:</value></data><data name="UserId.Help" xml:space="preserve"><value>Dynodydd unigryw' r defnyddiwr.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Gosodiadau Proffil</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Rolau Defnyddwyr</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Gosodiadau Cyfrif</value></data><data name="Name.Header" xml:space="preserve"><value>Name=Gosodiadau' r Cynllun</value></data><data name="Never.Text" xml:space="preserve"><value>Byth</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Ni chanfuwyd unrhyw rolau.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Nid yw'r opsiwn Ailosod Cyfrinair ar gael ar hyn o bryd.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Rhaid i chi roi cyfrinair dilys.  Os nad ydych yn gwybod y gofynion cyfrinair, gwiriwch gyda gweinyddwr y safle.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Rheoli Cyfrinair</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Ni dderbyniwyd eich cyfrinair newydd am resymau diogelwch.  Rhowch gyfrinair nad ydych wedi ei ddefnyddio o'r blaen, ac sy'n ddigon hir a chymhleth i fodloni gofynion cymhlethder cyfrinair y safle.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Ni dderbyniwyd eich cyfrinair newydd am resymau diogelwch. Dewiswch gyfrinair nad yw wedi ei ddefnyddio o'r blaen.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Os oedd yr enw defnyddiwr a roddwyd yn gywir, dylech dderbyn ebost newydd yn fuan gyda dolen i ailosod eich cyfrinair.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Rhaid i'r Cyfrinair Newydd a'r Cyfrinair Cadarnhau gydweddu.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Rhowch eich cyfrinair newydd eto i gadarnhau.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Cadarnhau Cyfrinair:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Rhowch eich cyfrinair newydd.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Cyfrinair Newydd:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Gwneud yn Rheolwr</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Ydych chi'n siŵr eich bod am waredu'r defnyddiwr hwn yn barhaol?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Gwaredu Defnyddiwr yn Ddi- Amser</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Anfon Cyswllt Ailosod Cyfrinair</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Adfer Defnyddiwr</value></data><data name="Role.Header" xml:space="preserve"><value>Role</value></data><data name="Roles.Title" xml:space="preserve"><value>Rolau</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Tudalen {0} o {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Dangos {0}-{1} o {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>Anfon Ebost</value></data><data name="Start.Header" xml:space="preserve"><value>Cychwyn</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>A ddylid gorfodi'r defnyddiwr hwn i ddiweddaru ei gyfrinair.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Diweddaru cyfrinair:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Dilyswyd y defnyddiwr yn llwyddiannus.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Dileuwyd y defnyddiwr yn llwyddiannus.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>Y blygell sy'n storio ffeiliau'r defnyddiwr hwn.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Plygell Defnyddiwr:</value></data><data name="Username.Help" xml:space="preserve"><value>Rhowch enw defnyddiwr. Rhaid iddo fod o leiaf yr hyd lleiaf ffurfweddedig a rhaid iddo fod yn werth alffanumegol.</value></data><data name="Username.Text" xml:space="preserve"><value>Enw Defnyddiwr:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>Rhaid i' r defnyddiwr ddiweddaru' r cyfrinair ar y mewngofnod nesaf.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Defnyddiwr wedi' i adfer yn llwyddiannus</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} defnyddwyr y dudalen</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Dangos {0}-{1} o {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Diddymuwyd awdurdodiad y defnyddiwr yn llwyddiannus.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Diweddarwyd y defnyddiwr yn llwyddiannus.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Gweld Proffil</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Ychwanegu Defnyddiwr</value></data><data name="Confirm.Help" xml:space="preserve"><value>Rhowch y cyfrinair eto i gadarnhau.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Cadarnhau Cyfrinair:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Rhaid i' r Cyfrinair a' r Cyfrinair Cadarnhau gydweddu.</value></data><data name="LastName.Help" xml:space="preserve"><value>Rhowch enw:</value></data><data name="LastName.Text" xml:space="preserve"><value>Enw' r ffeil:</value></data><data name="Notify.Text" xml:space="preserve"><value>Anfon Ebost at Ddefnyddiwr Newydd</value></data><data name="Password.Help" xml:space="preserve"><value>Rhowch gyfrinair ar gyfer y defnyddiwr yma.</value></data><data name="Password.Text" xml:space="preserve"><value>Cyfrinair:</value></data><data name="Random.Help" xml:space="preserve"><value>Brithwch y blwch yma i greu cyfrinair ar hap.</value></data><data name="Random.Text" xml:space="preserve"><value>Cyfrinair ar Hap</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Creuwyd y defnyddiwr yn llwyddiannus.</value></data><data name="Confirm.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cadarnhad cyfrinair.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Mae' r enw dangos yn annilys.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Mae angen enw dangosol.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Rhaid i chi roi cyfeiriad ebost dilys.</value></data><data name="Email.Required" xml:space="preserve"><value>Mae angen e-bost.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Enw cyntaf annilys.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Mae angen enw cyntaf.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Mae' r enw teulu yn annilys.</value></data><data name="LastName.Required" xml:space="preserve"><value>Mae angen enw' r teulu.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cadarnhad cyfrinair.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cyfrinair.</value></data><data name="Password.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cyfrinair.</value></data><data name="Username.RegExError" xml:space="preserve"><value>Mae' r enw defnyddiwr a roddwyd yn annilys.</value></data><data name="Username.Required" xml:space="preserve"><value>Mae angen enw defnyddiwr.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Ni chanfuwyd defnyddwyr.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Dangos: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Gwneud Defnyddiwr Rheolaidd</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>Nid oes gennych ddigon o ganiatadau i gyflawni' r weithred hon.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Mae' r ateb cyfrinair yn annilys.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>Methodd y cofrestru. Ceisiwch eto yn ddiweddarach.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Methwyd dileu'r defnyddiwr.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Rhaid i' r enw defnyddiwr fod yn unigryw.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Defnyddiwr heb ei ganfod.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Methu gwaredu'r defnyddiwr.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Methu adfer y defnyddiwr.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Methu neilltuo rôl nad yw wedi' i chymeradwyo.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Methwyd datgloi'r defnyddiwr.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Datgloi Defnyddiwr</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Mae'r defnyddiwr wedi ei ddatgloi'n llwyddiannus.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Data Cyfrif</value></data><data name="False.Text" xml:space="preserve"><value>Ffug</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>&amp; Dad- osod</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>Ar</value></data><data name="True.Text" xml:space="preserve"><value>Gwir</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Methu gwaredu defnyddiwr nad yw wedi ei ddileu yn gyntaf. Ceisio delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Methu gramadegu'r {0} Dyddiad{1}'. Ceisiwch ddefnyddio' r fformat BBYY- MM- DD.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Anfonwyd ebost at y defnyddiwr.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Os ydych yn penodi --{0} Mae'r faner yn wag, rhaid ei osod i Gwir neu Ffug.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Bandiau annilys '--'{0}'. A wnewch chi feddwl --{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Dim byd i' w ddiweddaru. Rhowch un neu fwy o faneroedd gyda gwerthoedd i'w diweddaru ar y defnyddiwr neu teipiwch 'help' set-user'for more help</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Ni roddwyd ID Defnyddiwr. Dim byd i' w wneud.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Rhaid i chi benodi un a dim ond un baneri: --{0}, --{1}, neu --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Mae' r cyfrinair defnyddiwr wedi ei ailosod.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Ni ddileuwyd y defnyddiwr hwn. Dim byd i' w adfer.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>Ni all --roles fod yn wag.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>I chwilio am ddefnyddiwr, rhaid penodi naill ai --id (ID Defnyddiwr), --email (Ebost Defnyddiwr), neu --name (Enw Defnyddiwr).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Ni all Dyddiad Dechrau fod yn llai na Dyddiad Gorffen.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>Mae'r defnyddiwr wedi ei ddileu eisoes. Dileu'n barhaol? Defnyddio "purge-user"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>Canfuwyd y defnyddiwr ond ni all y system ei ddileu.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>Rhaid i chi benodi ID Defnyddiwr dilys fel yr ymresymiad cyntaf neu drwy ddefnyddio'r faner --id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>Mae' r Defnyddiwr wedi ei waredu' n barhaol o' r safle.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Ychwanegu rôl i ddefnyddiwr&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Ychwanegu rôl aml-air i ddefnyddiwr&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Ychwanegu Rôl Aml i Ddefnyddiwr&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Ychwanegu un neu fwy o rolau diogelwch DNN i ddefnyddiwr.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Dyddiad gorffen y rôl.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Dynodiad Defnyddiwr y defnyddiwr y bydd y rolau yn cael eu hychwanegu ato. Os rhoddir rhif fel yr ymresymiad cyntaf, nid oes angen
+            to use the &lt;span class="mono"&gt;--id&lt;/span&gt; flag explicitly</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Llinyn o enwau rolau DNN wedi'u gwahanu gan gymaint i'w gymhwyso i'r defnyddiwr.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Dyddiad gweithredu'r rôl.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Methu canfod rôl{0} '{1}Mae' r paramedr '. -- roles' yn derbyn rolau sy' n bodoli yn unig.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Dileu' r defnyddiwr penodedig o' r porth. Wedi dileu, gall y defnyddiwr gael ei adfer eto. I ddileu'r defnyddiwr yn barhaol, dilynwch y gorchymyn hwn gyda'r &lt;code&gt;purge-user&lt;/code&gt; gorchymyn.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>Dynodiad Defnyddiwr y defnyddiwr. Os na ddefnyddir y faner, rhaid i ID y defnyddiwr fod yn yr ymresymiad cyntaf.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Os yn wir, y &amp;quot;Dadgofrestru Defnyddiwr&amp;quot; anfonir ebost hysbysu (i' r Gweinyddwr safwe yn aml)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Dileu Defnyddiwr&lt;/h4&gt;
+    &lt;p&gt;Mae'r defnyddiwr gydag ID Defnyddiwr 345 yn cael ei ddileu. Nid yw'r defnyddiwr wedi ei ddileu'n barhaol ar y pwynt hwn. Mae'n rhyw fath o faes sbwriel. Gallwch ddefnyddio &lt;code&gt;get-user 345&lt;/code&gt; i weld manylion y defnyddiwr a byddwch yn gweld bod y &lt;code&gt;IsDeleted&lt;/code&gt; Mae' r briodwedd yn Gwir nawr.  Felly, gallwch ddefnyddio'r &lt;code&gt;restore-user&lt;/code&gt; gorchymyn i adfer y cofnod defnyddiwr neu gallwch adfer y defnyddiwr gan ddefnyddio rhyngwyneb defnyddiwr DNN. Os ydych am ddileu'r defnyddiwr yn barhaol, bydd angen i chi weithredu gorchymyn arall: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Dyma' r ffurf fwy eglur o' r cod uchod.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Dileu Defnyddiwr a Hanfon Hysbysiad&lt;/h4&gt;
+    &lt;p&gt;Mae'r defnyddiwr gydag ID Defnyddiwr 345 yn cael ei ddileu gan hyn ac mae hysbysiad e-bost yn cael ei anfon. Fel uchod, ni ddileuir y defnyddiwr yn barhaol ar y pwynt yma. Os ydych am ddileu'r defnyddiwr yn barhaol, bydd angen i chi weithredu gorchymyn arall: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Dyma' r ffurf fwy eglur o' r cod uchod.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>Y cyfeiriad ebost ar gyfer y defnyddiwr sy'n cael ei adfer. Gallwch ddefnyddio' r seren (&lt;span class="mono"&gt; * &lt;/span&gt;) fel nod gwyllt
+          i olygu 0 neu fwy o nodau.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Penodi' n glir ID Defnyddiwr y defnyddiwr sy' n cael ei adfer.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Enw defnyddiwr y defnyddiwr sy'n cael ei adfer. Gallwch ddefnyddio' r seren (&lt;span class="mono"&gt; * &lt;/span&gt;) fel nod gwyllt
+          i olygu 0 neu fwy o nodau.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Nôl y Defnyddiwr Cyfredol&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Nôl Defnyddiwr yn ôl ID Defnyddiwr&lt;/h4&gt;
+
+    &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--id&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Pan benodir gwerth sengl ar ôl enw'r gorchymyn, os yw'n gyfanrif, bydd Prompt yn dychmygu ei fod yn DDI Defnyddiwr&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Defnyddio'r ddelwedd yn glir &lt;span class="mono"&gt;--id&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Gallwch ddefnyddio'r &lt;span class="mono"&gt;--id&lt;/span&gt; baneri i osgoi unrhyw amheuaeth&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ebost&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dangos&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw cyntaf&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw' r ffeil:&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Awdurdodwyd&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;gwir&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Cyrchu Defnyddiwr drwy Ebost&lt;/h4&gt;
+
+    &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os mae' n cynnwys yr arwydd at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Bydd y cwestiwn yn rhagdybio ei fod yn Ebost&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Defnyddio' r Defnyddydd &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Gallwch ddefnyddio'r &lt;span class="mono"&gt;--email&lt;/span&gt; baneri i osgoi unrhyw amheuaeth&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ebost&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dangos&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw cyntaf&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw' r ffeil:&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Awdurdodwyd&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;gwir&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Chwilio am Ddefnyddiwr gan Ebost gan ddefnyddio Bylchau&lt;/h4&gt;
+    &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;
+      Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os mae' n cynnwys yr arwydd at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Bydd y cwestiwn yn rhagdybio ei fod yn Ebost. Dychwelir dim ond y cofnod defnyddiwr cydweddol cyntaf. Ceisiwch ddefnyddio &lt;span class="mono"&gt;list-users&lt;/span&gt;      os ydych am ddod o hyd i bob defnyddiwr sy'n cydweddu.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Defnyddio' r Defnyddydd &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ebost&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dangos&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw cyntaf&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw' r ffeil:&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Awdurdodwyd&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;gwir&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Nôl Defnyddiwr yn ôl Enw Defnyddiwr&lt;/h4&gt;
+    &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os nad yw' n rhif ac nid yw' n cynnwys yr arwydd at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Bydd y cwestiwn yn meddwl ei fod yn Enw Defnyddiwr&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Defnyddio' r Defnyddydd &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Gallwch ddefnyddio'r &lt;span class="mono"&gt;--username&lt;/span&gt; baneri i osgoi unrhyw amheuaeth&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ebost&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dangos&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw cyntaf&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw' r ffeil:&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Awdurdodwyd&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;gwir&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Chwilio am Ddefnyddiwr gan Enw Defnyddiwr gan ddefnyddio Bylchau&lt;/h4&gt;
+    &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os nad yw' n rhif ac nid yw' n cynnwys yr arwydd at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Bydd y cwestiwn yn meddwl ei fod yn Enw Defnyddiwr&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Defnyddio' r Defnyddydd &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (ni all gwerth fod â symbol @ neu gael ei ddehongli fel cyfanrif am hyn i
+    gwaith)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw Defnyddiwr&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ebost&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Dangos&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw cyntaf&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Enw' r ffeil:&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Awdurdodwyd&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;gwir&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Canfod defnyddwyr yn seiliedig ar ebost neu enw defnyddiwr. Cynhelir cydweddiad rhannol ar Ebost neu Enw Defnyddiwr. Gallwch chwilio yn ôl un faner yn unig ar yr un pryd. Ni cheir cyfuno baneri.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Patrwm chwilio i'w chwilio am yn cyfeiriad ebost y defnyddiwr. Gallwch ddefnyddio' r seren (&lt;span class="mono"&gt; * &lt;/span&gt;) fel wildcard i olygu 0 neu fwy o nodau</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Maint y dudalen. Uchafswm yw 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Rhif tudalen i ddangos cofnodion.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Enw'r rôl ddiogelwch DNN y dymunwch chi restru ei aelodau. Pwysig: NID yw chwilio am ddolenni yn galluogi ar gyfer y faner yma ar hyn o bryd. Nid yw enwau rolau yn sensitif i llythrennau bach/ mawr ond rhaid i'r bylchau gydweddu.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Patrwm chwilio i'w chwilio am yn yr enw defnyddiwr. Gallwch ddefnyddio' r seren (&lt;span class="mono"&gt; * &lt;/span&gt;) fel wildcard i olygu 0 neu fwy o nodau</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Rhestrwch bob defnyddiwr yn y porth cyfredol&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Chwilio am ddefnyddwyr gan Ebost&lt;/h4&gt;
+        &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os mae' n cynnwys yr arwydd at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Bydd y cwestiwn yn meddwl ei fod yn Ebost&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Defnyddio'r ddelwedd yn glir &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Enw Defnyddiwr&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ebost&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Dangos&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Enw cyntaf&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Enw' r ffeil:&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Chwilio am ddefnyddwyr gan Ebost gan ddefnyddio Bylchau&lt;/h4&gt;
+        &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os mae' n cynnwys yr arwydd at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Bydd y cwestiwn yn meddwl ei fod yn Ebost&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Defnyddio'r ddelwedd yn glir &lt;span class="mono"&gt;--email&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Dynodiad Defnyddiwr&lt;/th&gt;
+                    &lt;th&gt;Enw Defnyddiwr&lt;/th&gt;
+                    &lt;th&gt;Ebost&lt;/th&gt;
+                    &lt;th&gt;Dangos&lt;/th&gt;
+                    &lt;th&gt;Enw cyntaf&lt;/th&gt;
+                    &lt;th&gt;Enw' r ffeil:&lt;/th&gt;
+                    &lt;th&gt;Mewngofnod Diweddar&lt;/th&gt;
+                    &lt;th&gt;Awdurdodwyd&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;John Smith&lt;/td&gt;
+                    &lt;td&gt;John&lt;/td&gt;
+                    &lt;td&gt;Smith&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;Jerry Smithson&lt;/td&gt;
+                    &lt;td&gt;Jerry&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Chwilio am ddefnyddwyr gan enw defnyddiwr&lt;/h4&gt;
+        &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os nad yw' n rhif ac nid yw' n cynnwys yr arwydd at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Bydd y cwestiwn yn meddwl ei fod yn Enw Defnyddiwr&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Defnyddio' r Defnyddydd &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Dynodiad Defnyddiwr&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Enw Defnyddiwr&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ebost&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Dangos&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Enw cyntaf&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Enw' r ffeil:&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Mewngofnod Diweddar&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Awdurdodwyd&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;gwir&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Creuwyd&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Dileuwyd&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ffug&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Chwilio am Ddefnyddiwr gan Enw Defnyddiwr gan ddefnyddio Bylchau&lt;/h4&gt;
+        &lt;h5&gt;Defnydd Annisgwyl o &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;p&gt;Pan benodir gwerth sengl ar ôl enw' r gorchymyn, os nad yw' n rhif ac nid yw' n cynnwys yr arwydd at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Bydd y cwestiwn yn meddwl ei fod yn Enw Defnyddiwr&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Defnyddio' r Defnyddydd &lt;span class="mono"&gt;--username&lt;/span&gt; baneri&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Dynodiad Defnyddiwr&lt;/th&gt;
+                    &lt;th&gt;Enw Defnyddiwr&lt;/th&gt;
+                    &lt;th&gt;Ebost&lt;/th&gt;
+                    &lt;th&gt;Mewngofnod Diweddar&lt;/th&gt;
+                    &lt;th&gt;Dileuwyd&lt;/th&gt;
+                    &lt;th&gt;Awdurdodwyd&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;ffug&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;ffug&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Rhestr Defnyddwyr mewn Role Diogelwch DNN&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Dynodiad Defnyddiwr&lt;/th&gt;
+                    &lt;th&gt;Enw Defnyddiwr&lt;/th&gt;
+                    &lt;th&gt;Ebost&lt;/th&gt;
+                    &lt;th&gt;Mewngofnod Diweddar&lt;/th&gt;
+                    &lt;th&gt;Dileuwyd&lt;/th&gt;
+                    &lt;th&gt;Awdurdodwyd&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;Rheolwr&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;ffug&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;Dydd Iau&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;ffug&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;ffug&lt;/td&gt;
+                    &lt;td&gt;gwir&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Creu cofnod defnyddiwr newydd yn y porth</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>A yw'r cyfrif defnyddiwr wedi ei awdurdodi. Rhagosodiadau i wir os nad yw wedi ei benodi.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Cyfeiriad Ebost y defnyddiwr</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>Enw cyntaf y defnyddiwr</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>Enw' r defnyddiwr</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Os yn wir, anfonir e-bost y system at y defnyddiwr yn ei gyfeiriad e-bost. Mae'r math o e-bost wedi ei bennu
+            gan y math cofrestru. Os na ddarperir hyn, gwelir y gosodiadau porth rhagosodedig. Os yw'r safle yn
+            os yw'r modd cofrestru wedi ei osod i Dim, ni anfonir e-bost waeth beth fo gwerth &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>Y cyfrinair ar gyfer y cyfrif defnyddiwr. Os na phenodir, creuir cyfrinair ar hap. Noder nad yw'n bosibl
+            os ydych yn gorfodi'r defnyddiwr i ailosod ei gyfrinair, dylech sicrhau &lt;em&gt;rhywun&lt;/em&gt; Mae' r cyfrinair wedi ei hysbysu.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>Enw Defnyddiwr y defnyddiwr</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Creu Defnyddiwr Newydd gyda'r Gwerthoedd Angenrheidiol yn Unig&lt;/h4&gt;
+    &lt;p&gt;Mae hyn yn creu cyfrinair ar hap ac yn ei neilltuo i' r defnyddiwr newydd ei greu. Creir enw'r dangosydd gan gyfuno
+      yr enw cyntaf a' r enw olaf. Noder fod gan "van Doorne" bwlch, felly mae angen ei osod o fewn dyfyniadau dwbl. Y
+      Bydd yr enw dangos canlynol yn "Erik van Doorne".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Gosod y tocyn ailosod cyfrinair ar gyfer y defnyddiwr. &lt;em&gt;Nid yw'n ailosod cyfrinair y defnyddiwr yn awtomatig&lt;/em&gt;. Yn rhagosodedig,
+    Bydd y gorchymyn yma yn anfon ebost ailosod cyfrinair i' r defnyddiwr. Gallwch drosysgrifo'r ymddygiad hwn drwy benodi &lt;code&gt;--notify&lt;/code&gt;    baneri gyda gwerth o &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Dynodiad Defnyddiwr y defnyddiwr i anfon y cyswllt Ailosod Cyfrinair ato.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Os yn wir, anfonir e-bost y system at y defnyddiwr yn ei gyfeiriad e-bost.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Galluoga i chi osod gwahanol werthoedd sy' n gysylltiedig â' r defnyddiwr penodol.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Cyflwr cymeradwyo'r defnyddiwr.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>Y enw i'w ddangos ar gyfer y defnyddiwr.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>Y cyfeiriad ebost i'w osod ar gyfer y defnyddiwr.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>Enw cyntaf y defnyddiwr.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>Y defnyddiwrID ar gyfer y defnyddiwr yn cael ei ddiweddaru. Mae' r gwerth yma yn ofynnol, ond os ydych yn pasio' r gwerth fel yr ymresymiad cyntaf ar ôl y
+                    enw' r gorchymyn, nid oes angen i chi ddefnyddio' r &lt;span class="mono"&gt;--id&lt;/span&gt; baneri. (gweler y enghreifftiau isod)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>Enw olaf y defnyddiwr.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>Y cyfrinair newydd i'w neilltuo i'r defnyddiwr. Rhaid i'r cyfrinair fod yn ddilys yn ôl rheolau cyfrinair y safle.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>Y defnyddiwr i'w osod ar gyfer y defnyddiwr.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Cymeradwyo/Diddymu Defnyddiwr&lt;/h4&gt;
+        &lt;p&gt;
+            Caniatáu/Di-Ganael Caniatáu'r defnyddiwr gydag ID Defnyddiwr o 345. Yn yr enghraifft hon, mae gwir yn cael ei drosglwyddo ar gyfer y &lt;span class="mono"&gt;--approve&lt;/span&gt;            baneri
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;Newid Enw Defnyddiwr&lt;/h4&gt;
+        &lt;p&gt;Newid enw defnyddiwr y defnyddiwr â ID Defnyddiwr 345 i &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;Newid Priodweddau Enw Defnyddiwr&lt;/h4&gt;
+        &lt;p&gt;
+            Gosod yr enw cyntaf, olaf a dangosol ar gyfer y defnyddiwr sydd â ID o 345. Noder &lt;em&gt;John&lt;/em&gt; a &lt;em&gt;Smith&lt;/em&gt;            ni ddylid eu hamgylchynu gan dyfynnodau ond &lt;em&gt;Johnny Smith&lt;/em&gt; Nid yw'n gweithio gan ei fod yn fwy na gair.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Galluoga i chi ddangos gwybodaeth y defnyddiwr cyfredol, neu adfer defnyddiwr gan eu Dynodiad Defnyddiwr, Enw Defnyddiwr neu Gyfeiriad Ebost.
+    Cynhelir chwilio rhannol. Dychwelyd y defnyddiwr cyntaf a ganfuwyd.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Gorchmynion Defnyddiwr</value></data><data name="Answer.Help" xml:space="preserve"><value>Rhowch ateb i' r cwestiwn cyfrinair.</value></data><data name="Answer.Required" xml:space="preserve"><value>Rhaid i chi ddarparu ateb cyfrinair.</value></data><data name="Answer.Text" xml:space="preserve"><value>Ateb Cyfrinair:</value></data><data name="Question.Help" xml:space="preserve"><value>Rhowch gwestiwn cyfrinair i' w ddefnyddio wrth adfer y cyfrinair.</value></data><data name="Question.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cwestiwn cyfrinair.</value></data><data name="Question.Text" xml:space="preserve"><value>Cwestiynau Cyfrinair</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Derbyniwyd y telerau</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Heb gytuno i'r telerau</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Caiswyd am Dileu</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Mae'r defnyddiwr wedi cytuno i delerau defnyddio</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Nid yw'r defnyddiwr wedi cytuno i delerau'r defnydd</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Mae'r defnyddiwr wedi gofyn am ei waredu o'r safle</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Mae' r defnyddiwr wedi cytuno i delerau defnyddio a datganiad preifatrwydd y safle hwn drwy' r mecanwaith caniatâd data</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Y tro diwethaf i' r defnyddiwr gytuno i delerau' r safle hwn. Os newidiwyd y telerau ers hynny, gallai'r defnyddiwr gael ei farcio fel un nad yw wedi cytuno</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Derbyniwyd ddiwethaf ar</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Gwaredu Defnyddwyr Dileuedig</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Ydych chi am ddileu'r defnyddwyr a ddileuwyd yn barhaol? Ni allwch ddiddymu'r weithred hon.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Mae pob defnyddiwr wedi ei ddileu wedi ei dynnu</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Methu gwaredu pob defnyddiwr</value></data></root>

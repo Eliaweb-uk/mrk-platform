@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>姓名</value></data><data name="Description.Header" xml:space="preserve"><value>说明</value></data><data name="Fee.Header" xml:space="preserve"><value>服务费</value></data><data name="Every.Header" xml:space="preserve"><value>每</value></data><data name="Period.Header" xml:space="preserve"><value>期间</value></data><data name="Trial.Header" xml:space="preserve"><value>审判费</value></data><data name="ExpiryDate.Header" xml:space="preserve"><value>到期日期</value></data><data name="Subscribe.Text" xml:space="preserve"><value>订阅</value></data><data name="Unsubscribe.Text" xml:space="preserve"><value>退订</value></data><data name="plRSVPCode.Text" xml:space="preserve"><value>验证码:</value></data><data name="plRSVPCode.Help" xml:space="preserve"><value>您可以通过输入RSVP代码订阅某些服务。  如果您已经收到代码,请输入代码并点击订阅。</value></data><data name="cmdRSVP.Text" xml:space="preserve"><value>订阅</value></data><data name="Expired.Text" xml:space="preserve"><value>过期</value></data><data name="Fee.Text" xml:space="preserve"><value>{0} 每 {1} {2}</value></data><data name="Frequency_D.Text" xml:space="preserve"><value>天数</value></data><data name="Frequency_M.Text" xml:space="preserve"><value>月份</value></data><data name="Frequency_W.Text" xml:space="preserve"><value>周数</value></data><data name="Frequency_Y.Text" xml:space="preserve"><value>年份</value></data><data name="NoFee.Text" xml:space="preserve"><value>免费</value></data><data name="Renew.Text" xml:space="preserve"><value>延长</value></data><data name="RSVPSuccess.Text" xml:space="preserve"><value>您已成功添加到与输入的RSVP代码相关联的角色。 为了获得新服务,您需要退出并再次登录网站。</value></data><data name="RSVPFailure.Text" xml:space="preserve"><value>您访问的页面不存在或已被删除 提示信息</value></data><data name="ServicesHelp.Text" xml:space="preserve"><value>此部分允许您管理您在网站上的订阅。  某些服务可能需要付费。  如果是这种情况,您将被重定向到一个支付网站。  当您返回到本网站时,您可以在此处查看您的订阅。</value></data><data name="TrialFee.Text" xml:space="preserve"><value>{0} 为 {1} {2}</value></data><data name="UseTrial.Text" xml:space="preserve"><value>使用试验</value></data><data name="RSVPHelp.Text" xml:space="preserve"><value>如果您已收到特殊的RSVP代码,您可以通过在下面的RSVP代码字段中输入代码并点击字段旁边的"订阅"按钮来订阅这些服务。</value></data></root>

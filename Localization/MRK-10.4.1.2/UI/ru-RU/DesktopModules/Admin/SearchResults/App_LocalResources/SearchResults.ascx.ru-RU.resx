@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Продвинутый уровень</value></data><data name="Date.Text" xml:space="preserve"><value>Дата</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Ограничить результаты поиска изменениями, произведенными в течение указанного времени.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Последнее изменение:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Ограничить результаты поиска по указанному источнику.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Фильтр:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Ограничить результаты поиска с помощью указанных тегов.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Фильтр по меткам:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Нет результатов.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Все</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 день</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 дней</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 дней</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 дней</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 год</value></data><data name="Relevance.Text" xml:space="preserve"><value>Актуальность</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Результаты на страницу:</value></data><data name="Source.Text" xml:space="preserve"><value>Источник:</value></data><data name="Tags.Text" xml:space="preserve"><value>Теги:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Очистить Дополнительно</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Поиск</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Результаты поиска должны точно соответствовать ключевым словам.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Точный поиск:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Дополнительные советы</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Тип&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Пример&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Примечания 10&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Неясный&lt;/td&gt;
+                    &lt;td&gt;чайник&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Содержать термины, близкие к слову &lt;i&gt;чайник&lt;/i&gt;, например &lt;i&gt;крупный рогатый скот&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Дикий&lt;/td&gt;
+                    &lt;td&gt;Кат*&lt;/td&gt;
+                    &lt;td&gt;Содержат термины, начинающиеся с &lt;i&gt;кот&lt;/i&gt;, например &lt;i&gt;категория&lt;/i&gt; и точный срок &lt;i&gt;кот&lt;/i&gt; самостоятельно&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Точное единичное число&lt;/td&gt;
+                    &lt;td&gt;оранжевый&lt;/td&gt;
+                    &lt;td&gt;Содержат термин &lt;i&gt;оранжевый&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Точное выражение&lt;/td&gt;
+                    &lt;td&gt;"ДНН - это удивительно"&lt;/td&gt;
+                    &lt;td&gt;Содержат точные фазы &lt;i&gt;ДНН это удивительно&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;оранжевый велосипед&lt;/td&gt;
+                    &lt;td&gt;Содержат термин &lt;i&gt;оранжевый&lt;/i&gt; или &lt;i&gt;велосипед&lt;/i&gt;, или и то, и другое. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, если используется, должно быть прописным&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;оранжевый &lt;b&gt;OR&lt;/b&gt; велосипед&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;оранжевый &lt;b&gt;AND&lt;/b&gt; велосипед&lt;/td&gt;
+                    &lt;td&gt;Содержат и то, и другое &lt;i&gt;оранжевый&lt;/i&gt; и &lt;i&gt;велосипед&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; должно быть в заглавной букве&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Комбинация&lt;/td&gt;
+                    &lt;td&gt;(гибкий &lt;b&gt;OR&lt;/b&gt; крайние) &lt;b&gt;AND&lt;/b&gt; методология&lt;/td&gt;
+                    &lt;td&gt;Содержание &lt;i&gt;методология&lt;/i&gt; и должен также содержать &lt;i&gt;гибкий&lt;/i&gt; и/или &lt;i&gt;крайняя&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Обновлено:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Добавить метку</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Все</value></data><data name="Author.Text" xml:space="preserve"><value>Автор:</value></data><data name="Comments.Text" xml:space="preserve"><value>Комментарии:</value></data><data name="Likes.Text" xml:space="preserve"><value>Любит:</value></data><data name="Views.Text" xml:space="preserve"><value>Мнения:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Стр.:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>О нас {0} Результаты</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Введите поисковый запрос</value></data></root>

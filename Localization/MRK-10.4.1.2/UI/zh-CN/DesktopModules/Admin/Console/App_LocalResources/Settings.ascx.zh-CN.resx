@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>控制台设置</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;控制台模块以图标和链接或类别的形式显示子页面,以协助导航。  控制台模块有4种不同的显示模式:
+&lt;ul&gt;&lt;li&gt;带有详细信息的小图标作为工具提示(小图标,简单视图)&lt;/li&gt;
+&lt;li&gt;工具提示中的大图标详细信息(大图标,简单视图)&lt;/li&gt;
+&lt;li&gt;带详细信息的小图标列表(小图标,详细视图)&lt;/li&gt;
+&lt;li&gt;带详细信息的大图标列表(大图标,详细视图)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;控制台模块的页面设置取决于:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;页面名称&lt;/td&gt;&lt;td&gt;页面名称显示为链接标题。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;页面说明&lt;/td&gt;&lt;td&gt;页面描述作为工具提示或详细信息显示。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;残疾人&lt;/td&gt;&lt;td&gt;如果页面有"禁用"选项,则会显示分类标题。 禁用页面的子页面将显示在标题下方。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;图标文件&lt;/td&gt;&lt;td&gt;此图标用于小图标视图。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;大图标文件&lt;/td&gt;&lt;td&gt;此图标用于大图标视图。&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;提示: 'Include in menu' 设置将从菜单中隐藏页面,但不会隐藏控制台。&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;控制台模块设置&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;显示儿童&lt;/td&gt;&lt;td&gt;选择一个页面将显示该页面的所有子页面。 将此字段留空以显示当前页面的所有子页面。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;默认图标大小&lt;/td&gt;&lt;td&gt;确定图标大小。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;允许图标调整大小&lt;/td&gt;&lt;td&gt;允许用户调整图标大小。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;默认视图&lt;/td&gt;&lt;td&gt;确定默认视图。 简单视图将显示带有页面描述的图标作为工具提示。 详细视图将显示每个项目的描述列表。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;允许视图更改&lt;/td&gt;&lt;td&gt;允许用户在详细和简单视图之间切换。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;显示工具提示&lt;/td&gt;&lt;td&gt;在简单视图中悬停在图标上时显示带详细描述的工具提示。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;宽度&lt;/td&gt;&lt;td&gt;将此字段留空以允许图标水平扩展,或输入像素值以最小化控制台宽度。  例如： 将此值设置为 400,以便显示两列图标。&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;提示: 您可以通过取消选中"允许图标调整大小"和"允许视图更改"来防止用户更改页面布局。&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>选中此复选框可允许用户调整图标大小。</value></data><data name="AllowResize.Text" xml:space="preserve"><value>允许图标调整大小</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>选中此复选框可允许用户在详细视图和简单视图之间切换。</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>允许视图更改</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>确定图标大小。</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>默认图标大小</value></data><data name="DefaultView.Help" xml:space="preserve"><value>确定默认视图。 简单视图将显示带有页面描述的图标作为工具提示。 详细视图将显示每个项目的描述列表。</value></data><data name="DefaultView.Text" xml:space="preserve"><value>默认视图</value></data><data name="ParentTab.Help" xml:space="preserve"><value>选择一个页面将显示该页面的所有子页面。 将此字段留空以显示当前页面的所有子页面。</value></data><data name="ParentTab.Text" xml:space="preserve"><value>儿童的生活</value></data><data name="Hide.Text" xml:space="preserve"><value>简单视图</value></data><data name="IconFile.Text" xml:space="preserve"><value>小图标(16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>大图标(32px)</value></data><data name="Show.Text" xml:space="preserve"><value>详细视图</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>选中此复选框,以在简单视图中悬停在图标上时显示详细描述。</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>显示工具提示</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>留空以允许图标水平扩展,或输入像素值以最小化控制台的宽度。  例如： Enter 将此值设置为 400,用于 2 列图标。</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>宽度</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>选中此框以包括父页面。</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>包括父母</value></data><data name="Group.Text" xml:space="preserve"><value>集团</value></data><data name="Normal.Text" xml:space="preserve"><value>正常</value></data><data name="Profile.Text" xml:space="preserve"><value>概况</value></data><data name="Mode.Help" xml:space="preserve"><value>选择模块的模式。</value></data><data name="Mode.Text" xml:space="preserve"><value>模式</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>您可以管理单个页面的可见性。</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>页面可见性设置:</value></data><data name="Friends.Text" xml:space="preserve"><value>朋友</value></data><data name="User.Text" xml:space="preserve"><value>用户</value></data><data name="IconNone.Text" xml:space="preserve"><value>无图标</value></data><data name="Members.Text" xml:space="preserve"><value>成员</value></data><data name="Owner.Text" xml:space="preserve"><value>所有人</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>选中此框可重新排列页面列表,以在列表末尾显示父页和子页。  这样父页和子页就可以显示在控制台的同一区域。  或者,取消选中此复选框以按字母顺序显示所有页面。</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>按层次排序项目</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>选中此框以包括隐藏在菜单中的页面。</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>隐藏页面</value></data></root>

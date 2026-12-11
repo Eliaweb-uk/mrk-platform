@@ -7,7 +7,7 @@ namespace DotNetNuke.Services.Localization
 
     public static class LocalizationExtensions
     {
-        public const string ResxFileLocaleRegex = "(?i)(.*)\\.((\\w\\w-)?\\w{2,3}-\\w{2,3})(\\.resx)$(?-i)";
+        public const string ResxFileLocaleRegex = "(?i)(.*)\\.((\\w{2,3}-)?\\w{2,4}-\\w{2,3})(\\.resx)$(?-i)";
         private static readonly Regex FileNameMatchRegex = new Regex(ResxFileLocaleRegex, RegexOptions.Compiled);
 
         /// <summary>

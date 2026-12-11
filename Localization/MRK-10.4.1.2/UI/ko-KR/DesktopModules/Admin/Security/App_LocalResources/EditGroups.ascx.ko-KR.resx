@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plRoleGroupName.Text" xml:space="preserve"><value>그룹 이름:</value></data><data name="plRoleGroupName.Help" xml:space="preserve"><value>역할 그룹의 이름을 입력합니다.</value></data><data name="plDescription.Text" xml:space="preserve"><value>설명:</value></data><data name="plDescription.Help" xml:space="preserve"><value>역할 그룹의 설명을 입력합니다.</value></data><data name="valRoleGroupName.Text" xml:space="preserve"><value>올바른 이름을 입력해야 합니다.</value></data><data name="ControlTitle_editgroup.Text" xml:space="preserve"><value>역할 그룹 편집</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;역할 그룹 편집 정보&lt;/h1&gt;&lt;p&gt;관리자는 웹 사이트에 대해 정의된 보안 역할 그룹을 관리할 수 있습니다. 이 모듈은 새로운 그룹을 추가하고, 기존 그룹을 수정하고, 그룹을 삭제할 수 있습니다.&lt;/p&gt;</value></data><data name="DuplicateRoleGroup.Text" xml:space="preserve"><value>동일한 이름의 역할 그룹이 이미 존재합니다. 새 그룹이 추가되지 않았습니다.</value></data></root>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="cmdRegister.Text" xml:space="preserve"><value>Registro</value></data><data name="RegisterWarning.Text" xml:space="preserve"><value> &lt;em&gt;(&lt;strong&gt;Nota:&lt;/strong&gt; - El registro puede tardar varios segundos.  Una vez que haga clic en el botón Registrarse, espere hasta que el sistema responda.)&lt;/em&gt;</value></data><data name="ControlTitle_register.Text" xml:space="preserve"><value>Registro</value></data><data name="captchaLabel.Help" xml:space="preserve"><value>Ingrese el código de seguridad.</value></data><data name="captchaLabel.Text" xml:space="preserve"><value>Código de seguridad:</value></data><data name="NoEmail.Text" xml:space="preserve"><value>El proveedor de autenticación utilizado para registrarse no proporcionó una dirección de correo electrónico.  Por favor, ingrese una dirección de correo electrónico válida y haga clic en el botón Registrarse para completar su registro.</value></data></root>

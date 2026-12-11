@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>Remplacer les jetons:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>Activer &lt;strong&gt;Remplacement amélioré&lt;/strong&gt; Pour remplacer des jetons comme "[object:property|format]" pour les objets Tab, Module, PortalSettings ou User avec les valeurs d'environnement appropriées.&lt;br /&gt;
+        Note: l'édition en ligne et le cache des modules seront désactivés si le remplacement de Token est utilisé.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>Gérer les workflows</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>Workflow</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>Sélectionner un workflow de publication de contenu</value></data><data name="chkReplace.Text" xml:space="preserve"><value>Remplacer les paramètres existants ?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>Aide aux paramètres</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>Paramètres du module HTML</value></data><data name="Module.Text" xml:space="preserve"><value>Module</value></data><data name="Page.Text" xml:space="preserve"><value>Page 10</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>Sélectionnez l’objet auquel ce flux de travail s’applique.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>Appliquer le flux de travail à:</value></data><data name="Site.Text" xml:space="preserve"><value>Site</value></data><data name="plDecorate.Help" xml:space="preserve"><value>Si décorer les contrôles html dans le contenu pour garder la même vue dans l'ensemble du site.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>Décoration: Décoration de forme d'utilisation</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>Définir la longueur maximale de Description utilisé dans la recherche principale.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>Description dans la recherche:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>Vous devez entrer un nombre de longueur maximale de description.</value></data></root>

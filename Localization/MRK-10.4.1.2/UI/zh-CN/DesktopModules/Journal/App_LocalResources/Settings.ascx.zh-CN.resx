@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>日志设置</value></data><data name="AllowFiles.Text" xml:space="preserve"><value>启用文件附件</value></data><data name="DefaultPageSize.Text" xml:space="preserve"><value>默认页面大小</value></data><data name="AllowPhotos.Text" xml:space="preserve"><value>启用照片附件</value></data><data name="AllowFiles.Help" xml:space="preserve"><value>选中此复选框以允许用户将文件附加到日志帖子。</value></data><data name="AllowPhotos.Help" xml:space="preserve"><value>选中此框允许用户将照片附加到日记帖子。</value></data><data name="DefaultPageSize.Help" xml:space="preserve"><value>选择每页显示的日志条目数。</value></data><data name="MaxMessageLength.Help" xml:space="preserve"><value>选择每个日志条目的最大字符数。</value></data><data name="MaxMessageLength.Text" xml:space="preserve"><value>每条消息最大字符数</value></data><data name="JournalFilters.Help" xml:space="preserve"><value>选择要在日志中显示的项目类型。</value></data><data name="JournalFilters.Text" xml:space="preserve"><value>期刊类型</value></data><data name="EnableEditor.Help" xml:space="preserve"><value>使用此选项启用或禁用使用日志编辑器的直接日志输入。</value></data><data name="EnableEditor.Text" xml:space="preserve"><value>启用日志编辑器</value></data><data name="MessageLength_Unlimited.Text" xml:space="preserve"><value>无限制</value></data><data name="AllowResize.Help" xml:space="preserve"><value>选中此框以调整至少有一个尺寸大于400px的照片的大小。</value></data><data name="AllowResize.Text" xml:space="preserve"><value>调整照片大小</value></data></root>

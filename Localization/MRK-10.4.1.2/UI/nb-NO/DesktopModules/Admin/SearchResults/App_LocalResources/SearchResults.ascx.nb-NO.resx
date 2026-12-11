@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Avansert</value></data><data name="Date.Text" xml:space="preserve"><value>Dato</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Begrens søkeresultatene som er endret i løpet av den angitte tiden.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Sist endret:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Begrens søkeresultatene fra den angitte kilden.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Filter:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Begrens søkeresultatene med de angitte kodene.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Filtrer etter tagger:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Ingen resultater funnet.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Alle</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 dag</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 dager</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 dager</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 dager</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 år</value></data><data name="Relevance.Text" xml:space="preserve"><value>Relevans</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Resultater per side:</value></data><data name="Source.Text" xml:space="preserve"><value>Kilde:</value></data><data name="Tags.Text" xml:space="preserve"><value>Merker:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Tøm avansert</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Søk</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Søkeresultatene må være et eksakt samsvar for søkeordene.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Eksakt søk:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Avanserte tips</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Type&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Eksempel&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Notater&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Uklar&lt;/td&gt;
+                    &lt;td&gt;vannkoker&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Inneholder ord som er nært beslektet med ordet &lt;i&gt;vannkoker&lt;/i&gt;, for eksempel &lt;i&gt;storfe&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Wild&lt;/td&gt;
+                    &lt;td&gt;kat*&lt;/td&gt;
+                    &lt;td&gt;Inneholder ord som begynner med &lt;i&gt;kat&lt;/i&gt;, for eksempel &lt;i&gt;kategori&lt;/i&gt; og den eksakte perioden &lt;i&gt;kat&lt;/i&gt; seg selv&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Nøyaktig- enkelt&lt;/td&gt;
+                    &lt;td&gt;oransjecolor&lt;/td&gt;
+                    &lt;td&gt;Inneholder begrepet &lt;i&gt;oransjecolor&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Nøyaktig setning&lt;/td&gt;
+                    &lt;td&gt;"Dnn er fantastisk"&lt;/td&gt;
+                    &lt;td&gt;Inneholder den eksakte fasen &lt;i&gt;DNN er fantastisk&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;oransje sykkel&lt;/td&gt;
+                    &lt;td&gt;Inneholder begrepet &lt;i&gt;oransjecolor&lt;/i&gt; eller &lt;i&gt;sykkel&lt;/i&gt;, eller begge deler. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, hvis brukt, må være i store bokstaver&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;oransjecolor &lt;b&gt;OR&lt;/b&gt; sykkel&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;oransjecolor &lt;b&gt;AND&lt;/b&gt; sykkel&lt;/td&gt;
+                    &lt;td&gt;Inneholder begge &lt;i&gt;oransjecolor&lt;/i&gt; og &lt;i&gt;sykkel&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; må være i store bokstaver&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Kombinasjon&lt;/td&gt;
+                    &lt;td&gt;(smidig &lt;b&gt;OR&lt;/b&gt; ekstrem) &lt;b&gt;AND&lt;/b&gt; metode&lt;/td&gt;
+                    &lt;td&gt;Inneholder &lt;i&gt;metode&lt;/i&gt; og må også inneholde &lt;i&gt;smidig&lt;/i&gt; og/eller &lt;i&gt;ekstrem&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Oppdatert:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Legg til en etikett</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Alle</value></data><data name="Author.Text" xml:space="preserve"><value>Forfatter:</value></data><data name="Comments.Text" xml:space="preserve"><value>Kommentarer:</value></data><data name="Likes.Text" xml:space="preserve"><value>Liker:</value></data><data name="Views.Text" xml:space="preserve"><value>Visninger:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Side:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Om {0} Resultater</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Skriv inn søkeord</value></data></root>

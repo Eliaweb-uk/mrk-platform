@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Journal Settings</value></data><data name="AllowFiles.Text" xml:space="preserve"><value>Enable File Attachments</value></data><data name="DefaultPageSize.Text" xml:space="preserve"><value>Default Page Size</value></data><data name="AllowPhotos.Text" xml:space="preserve"><value>Enable Photo Attachments</value></data><data name="AllowFiles.Help" xml:space="preserve"><value>Check this box to allow users to attach files to journal posts.</value></data><data name="AllowPhotos.Help" xml:space="preserve"><value>Check this box to allow users to attach photos to journal posts.</value></data><data name="DefaultPageSize.Help" xml:space="preserve"><value>Select the number of journal items displayed per page.</value></data><data name="MaxMessageLength.Help" xml:space="preserve"><value>Select the maximum number of characters per journal entry.</value></data><data name="MaxMessageLength.Text" xml:space="preserve"><value>Maximum Characters per Message</value></data><data name="JournalFilters.Help" xml:space="preserve"><value>Select the type of items to be displayed in the journal.</value></data><data name="JournalFilters.Text" xml:space="preserve"><value>Journal Types</value></data><data name="EnableEditor.Help" xml:space="preserve"><value>Use this option to enable or disable direct journal input using the journal editor.</value></data><data name="EnableEditor.Text" xml:space="preserve"><value>Enable Journal Editor</value></data><data name="MessageLength_Unlimited.Text" xml:space="preserve"><value>Unlimited</value></data><data name="AllowResize.Help" xml:space="preserve"><value>Check this box to resize photos that have least one size dimension bigger than 400px.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>Re-Size Photos</value></data></root>

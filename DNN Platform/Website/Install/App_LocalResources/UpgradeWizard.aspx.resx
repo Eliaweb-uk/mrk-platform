@@ -150,11 +150,7 @@
     <value>Updating Extensions</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;p&gt;Welcome to the DNN Upgrade Page.&lt;/p&gt;
-
-&lt;p&gt;The first step is to choose the language you want to use for the upgrade.&lt;/p&gt;
-
-</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Visit Eliaweb&lt;/a&gt;</value>
   </data>
   <data name="InvalidCredentials.Text" xml:space="preserve">
     <value>Username and Password not recognized.</value>
@@ -190,13 +186,13 @@
     <value>Minutes</value>
   </data>
   <data name="Title.Text" xml:space="preserve">
-    <value>Upgrade</value>
+    <value>Upgrade MRK Platform (DNN)</value>
   </data>
   <data name="Upgrade.Text" xml:space="preserve">
-    <value>Upgrade</value>
+    <value>Upgrade MRK Platform (DNN)</value>
   </data>
   <data name="UpgradeDone.Text" xml:space="preserve">
-    <value>Upgrade Complete</value>
+    <value>MRK Platform (DNN) installation completed successfully.</value>
   </data>
   <data name="UpgradingDatabase.Text" xml:space="preserve">
     <value>Upgrading Database</value>
@@ -214,7 +210,7 @@
     <value>View Website</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Visit Website</value>
+    <value>Visit website</value>
   </data>
   <data name="UpgradeStarted.Text" xml:space="preserve">
     <value>Upgrade Started at</value>
@@ -266,5 +262,11 @@
   </data>
   <data name="TelerikVersionNotKnownToBeVulnerableInfo.Text" xml:space="preserve">
     <value>Your installation appears to be using a version of the Telerik components which is newer than the known-vulnerable version previously distributed. An uninstall will not occur automatically, however please review the &lt;a href="https://docs.dnncommunity.org/content/getting-started/setup/telerik-removal/index.html" target="_blank"&gt;removal steps&lt;/a&gt; to ensure all vulnerable components are removed or replaced. In addition, review &lt;a href="https://www.telerik.com/products/aspnet-ajax/documentation/security/security-information#telerik-ajax-control-specific-security-guidelines"&gt;Telerik's security guidance&lt;a&gt; to ensure any usage is using a version without known vulnerabilities and is configured correctly.</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Which language would you like to start with?</value>
   </data>
 </root>

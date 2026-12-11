@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Все</value></data><data name="Deleted.Text" xml:space="preserve"><value>Исключено</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Пользователи</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Зарегистрированные пользователи</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Суперпользователи</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Несанкционированные</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Поиск пользователей</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Настройки аккаунта</value></data><data name="Add.Text" xml:space="preserve"><value>Добавить</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Начните ввод, чтобы добавить роль для данного пользователя.</value></data><data name="Approved.Help" xml:space="preserve"><value>Указывает, авторизован ли данный пользователь для сайта.</value></data><data name="Approved.Text" xml:space="preserve"><value>Утверждено:</value></data><data name="Authorized.Header" xml:space="preserve"><value>Статус</value></data><data name="Authorized.Text" xml:space="preserve"><value>Утвержденная численность</value></data><data name="btnApply.Text" xml:space="preserve"><value>Применить</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Отменить</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Создать</value></data><data name="btnSave.Text" xml:space="preserve"><value>Сохранить</value></data><data name="Cancel.Text" xml:space="preserve"><value>Отменить</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Этот сайт настроен так, что требует от пользователей ввести вопрос и ответ для получения напоминаний о паролях.  Эта конфигурация несовместима с добавлением пользователей Администраторами, поэтому была отключена для этого сайта.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Ваша конфигурация требует, чтобы пользователь ввел Вопрос и Ответ для Напоминания о Пароль.  При применении этого параметра администраторы не могут изменять пароль пользователя, поэтому эта функция отключена для этого сайта.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Изменить пароль</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Пароль успешно изменен</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Авторизация пользователя</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Принудительная смена пароля</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Отказать пользователю в авторизации</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Разблокировка аккаунта</value></data><data name="Created.Header" xml:space="preserve"><value>Вступил</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>Дата создания учетной записи пользователя.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Дата создания:</value></data><data name="Delete.Text" xml:space="preserve"><value>Исключить</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Вы действительно хотите удалить '{0}« роль от »{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Вы действительно хотите удалить этого пользователя?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Удалить пользователя</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Сделать обычным пользователем</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Введите отображаемое имя.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Имя:</value></data><data name="Email.Header" xml:space="preserve"><value>Электронная почта</value></data><data name="Email.Help" xml:space="preserve"><value>Введите адрес электронной почты.</value></data><data name="Email.Text" xml:space="preserve"><value>Адрес электронной почты:</value></data><data name="Expires.Header" xml:space="preserve"><value>истекает</value></data><data name="FirstName.Help" xml:space="preserve"><value>Введите имя.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Имя:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Принудительная смена пароля</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Указывает, удален ли данный пользователь.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Исключены:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Указывает, находится ли пользователь в данный момент в сети.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>Пользователь онлайн:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>Владелец</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>Дата последней активности пользователя на сайте.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Дата последней активности:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>Дата последнего заблокирования пользователя с сайта из-за повторяющихся неудачных попыток входа в систему.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Дата последней локатуры:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>Дата последнего входа пользователя на сайт.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Дата последнего входа:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>Дата последнего изменения пароля пользователем.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Последнее изменение пароля:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Указывает, заблокирован ли пользователь на сайте из-за повторяющихся неудачных попыток входа в систему.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Заблокировано:</value></data><data name="UserId.Text" xml:space="preserve"><value>Идентификатор пользователя:</value></data><data name="UserId.Help" xml:space="preserve"><value>Уникальный идентификатор пользователя.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Настройки профиля</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Роли пользователей</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Настройки аккаунта</value></data><data name="Name.Header" xml:space="preserve"><value>Имя</value></data><data name="Never.Text" xml:space="preserve"><value>Никогда</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Роли не найдены.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Опция Сброс пароля в настоящее время недоступна.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Вы должны ввести правильный пароль.  Пожалуйста, проверьте с Администратором Сайта, если вы не знаете требования к паролю.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Управление паролями</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Ваш новый пароль не был принят по причинам безопасности.  Пожалуйста, введите пароль, который вы не использовали раньше и достаточно длинный и сложный, чтобы соответствовать требованиям сайта к сложности паролей.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Ваш новый пароль не был принят по причинам безопасности. Пожалуйста, выберите пароль, который не использовался ранее.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Если имя пользователя введено правильно, вы должны получить новое письмо в ближайшее время со ссылкой для сброса пароля.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Пароль для Нового Парола и Пароль для Подтверждения должны совпадать.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Повторно введите новый пароль для подтверждения.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Подтвердите пароль:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Введите новый пароль.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Новый пароль:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Сделать суперпользователя</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Вы уверены, что хотите навсегда удалить этого пользователя?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Удаление пользователя навсегда</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Отправить ссылку для сброса пароля</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Восстановить пользователя</value></data><data name="Role.Header" xml:space="preserve"><value>Роль</value></data><data name="Roles.Title" xml:space="preserve"><value>Роли</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Стр. 10 {0} от {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Показ {0}-{1} от {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>Отправить электронную почту</value></data><data name="Start.Header" xml:space="preserve"><value>Начало</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Указывает, должен ли пользователь обновить свой пароль.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Обновить пароль:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Пользователь успешно авторизован.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Пользователь удален успешно.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>Папка, в которой хранятся файлы данного пользователя.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Папка пользователя:</value></data><data name="Username.Help" xml:space="preserve"><value>Введите имя пользователя. Он должен иметь по крайней мере минимальную настроенную длину и должен быть буквенно-цифровым значением.</value></data><data name="Username.Text" xml:space="preserve"><value>Имя пользователя:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>Пользователь должен обновить пароль при следующем входе.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Пользователь успешно восстановлен</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} пользователей на страницу</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Показ {0}-{1} от {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Пользователь успешно отрегистрирован.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Пользователь обновлен успешно.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Просмотреть профиль</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Добавить пользователя</value></data><data name="Confirm.Help" xml:space="preserve"><value>Повторно введите пароль для подтверждения.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Подтвердите пароль:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Пароль и Пароль для Подтверждения должны совпадать.</value></data><data name="LastName.Help" xml:space="preserve"><value>Введите фамилию.</value></data><data name="LastName.Text" xml:space="preserve"><value>Фамилия:</value></data><data name="Notify.Text" xml:space="preserve"><value>Отправить электронное письмо новому пользователю</value></data><data name="Password.Help" xml:space="preserve"><value>Введите пароль для этого пользователя.</value></data><data name="Password.Text" xml:space="preserve"><value>Пароль:</value></data><data name="Random.Help" xml:space="preserve"><value>Установите этот флажок, чтобы генерировать случайный пароль.</value></data><data name="Random.Text" xml:space="preserve"><value>Случайный пароль</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Пользователь успешно создан.</value></data><data name="Confirm.Required" xml:space="preserve"><value>Необходимо предоставить подтверждение пароля.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Отображаемое имя неверно.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Отображаемое имя обязательно.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Вы должны ввести действительный адрес электронной почты.</value></data><data name="Email.Required" xml:space="preserve"><value>Электронная почта требуется.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Имя неверно.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Имя необходимо.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Фамилия неверна.</value></data><data name="LastName.Required" xml:space="preserve"><value>Фамилия обязательна.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>Необходимо предоставить подтверждение пароля.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>Необходимо указать пароль.</value></data><data name="Password.Required" xml:space="preserve"><value>Необходимо указать пароль.</value></data><data name="Username.RegExError" xml:space="preserve"><value>Введенное имя пользователя неверно.</value></data><data name="Username.Required" xml:space="preserve"><value>Имя пользователя необходимо.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Нет пользователей найдено.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Показать: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Сделать обычным пользователем</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>У вас нет достаточных прав для выполнения этого действия.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Ответ пароля неверный.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>Регистрация не удалась. Пожалуйста, попробуйте позже.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Удаление пользователя не удалось.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Имя пользователя должно быть уникальным.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Пользователь не найден.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Не удалить пользователя.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Не удается восстановить пользователя.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Нельзя назначить роль, которая не утверждена.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Не удалось разблокировать пользователя.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Разблокировать пользователя</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Пользователь успешно разблокирован.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Данные счета</value></data><data name="False.Text" xml:space="preserve"><value>Ложные</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>Отключено</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>Он</value></data><data name="True.Text" xml:space="preserve"><value>Истинно</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Нельзя очистить пользователя, который не был удален. Попробуй delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Не удалось проанализировать {0} Дата{1}'. Попробуйте использовать формат YYYY-MM-DD.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Пользователю было отправлено электронное письмо.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Если вы указываете --{0} флажок, он должен быть установлен в True или False.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Неправильный флаг '--{0}'. Ты имел в виду...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Ничего не обновить. Пожалуйста, передайте один или несколько флагов со значениями для обновления на пользователе или введите 'help set-user' для дополнительной помощи</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Идентификатор пользователя не передан. Ничего не делаю.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Вы должны указать один и только один флаг: --{0}, --{1}, или --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Пароль пользователя был сброшен.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Этот пользователь не удален. Ничего не восстанавливается.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles не может быть пустым.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>Для поиска пользователя необходимо указать либо --id (UserId), --email (Email Пользователя), либо --name (Имя Пользователя).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Дата начала не может быть меньше даты окончания.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>Пользователь уже удален. Хотите удалить навсегда? Используйте \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>Пользователь был найден, но система не может удалить его.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>Должен быть указан действительный User ID либо в качестве первого аргумента, либо с помощью флага --id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>Пользователь был навсегда удален с сайта.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Добавление роли к пользователю&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Добавление роли многословного доступа к пользователю&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Добавление нескольких ролей к пользователю&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Добавление одной или нескольких ролей безопасности DNN для пользователя.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Дата окончания роли.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Идентификатор пользователя, к которому будут добавлены роли. Если в качестве первого аргумента передано число, то не нужно
+            использовать &lt;span class="mono"&gt;--id&lt;/span&gt; флаг явно</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Разделенная запятыми строка имен ролей DNN, применимых к пользователю.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Дата вступления роли в силу.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Не удалось найти роль{0} '{1}Параметр --roles принимает только существующие роли.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Удаляет указанного пользователя из портала. После удаления пользователь может быть восстановлен. Чтобы удалить пользователя навсегда, выполните эту команду с &lt;code&gt;purge-user&lt;/code&gt; команды.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>Идентификатор пользователя. Если флаг не используется, то первым аргументом должен быть идентификатор пользователя.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Если верно, то &amp;quot;Отменить регистрацию пользователя&amp;quot; уведомление по электронной почте будет отправлено (обычно Администратору сайта)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Удаление пользователя&lt;/h4&gt;
+    &lt;p&gt;Это удаление пользователя с User ID 345. Пользователь не удаляется навсегда. Это в своем роде корзины мусора. Вы можете использовать &lt;code&gt;get-user 345&lt;/code&gt; чтобы увидеть подробности пользователя, и вы увидите, что &lt;code&gt;IsDeleted&lt;/code&gt; свойство теперь True.  Таким образом, вы можете использовать &lt;code&gt;restore-user&lt;/code&gt; команду для восстановления записи пользователя или вы можете восстановить пользователя с помощью пользовательского интерфейса DNN. Если вы хотите навсегда удалить пользователя, то вам нужно будет выполнить вторую команду: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Это более явная форма вышеуказанного кода.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Удаление пользователя и отправка уведомления&lt;/h4&gt;
+    &lt;p&gt;Это удаляет пользователя с User ID 345 и отправляет уведомление по электронной почте. Как и выше, пользователь не удаляется навсегда в этот момент. Если вы хотите навсегда удалить пользователя, то вам нужно будет выполнить вторую команду: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Это более явная форма вышеуказанного кода.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>Адрес электронной почты получаемого пользователя. Вы можете использовать звездочку (&lt;span class="mono"&gt; * &lt;/span&gt;) в качестве подстановочного символа
+          для обозначения 0 или более символов.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Явно указывает UserId для извлекаемого пользователя.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Имя пользователя для извлекаемого пользователя. Вы можете использовать звездочку (&lt;span class="mono"&gt; * &lt;/span&gt;) в качестве подстановочного символа
+          для обозначения 0 или более символов.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Получить текущего пользователя&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Получить пользователя по ID пользователя&lt;/h4&gt;
+
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--id&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;При указании одного значения после имени команды, если оно является целым числом, Пром будет считать, что это User ID&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Недвусмысленное использование &lt;span class="mono"&gt;--id&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;Вы можете явно использовать &lt;span class="mono"&gt;--id&lt;/span&gt; флаг во избежание путаницы&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Идентификатор пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джей Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Электронная почта&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Дисплей&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит, Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Фамилия&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Последний вход&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ИсУполномочен&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Получить пользователя по электронной почте&lt;/h4&gt;
+
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;При указании одного значения после имени команды, если оно содержит символ at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Промо будет предполагать, что это электронная почта&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;Вы можете явно использовать &lt;span class="mono"&gt;--email&lt;/span&gt; флаг во избежание путаницы&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Идентификатор пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джей Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Электронная почта&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Дисплей&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит, Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Фамилия&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Последний вход&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ИсУполномочен&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Поиск пользователя по адресу электронной почты с использованием подстановочных символов&lt;/h4&gt;
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;
+      При указании одного значения после имени команды, если оно содержит символ at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Пром будет предполагать, что это электронная почта. Будет возвращена только первая соответствующая запись пользователя. Попробуйте использовать &lt;span class="mono"&gt;list-users&lt;/span&gt;      если вы хотите найти всех соответствующих пользователей.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Идентификатор пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джей Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Электронная почта&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Дисплей&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит, Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Фамилия&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Последний вход&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ИсУполномочен&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Получить пользователя по имени пользователя&lt;/h4&gt;
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;При указании одного значения после имени команды, если оно не является числом и не содержит символ at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Пром будет предполагать, что это имя пользователя&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;Вы можете явно использовать &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг во избежание путаницы&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Идентификатор пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джей Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Электронная почта&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Дисплей&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит, Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Фамилия&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Последний вход&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ИсУполномочен&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Поиск пользователя по имени пользователя с использованием подстановочных символов&lt;/h4&gt;
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;p&gt;При указании одного значения после имени команды, если оно не является числом и не содержит символ at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Пром будет предполагать, что это имя пользователя&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (значение не может иметь символ @ или быть интерпретировано как Целое число для этого
+    (включая работу)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Идентификатор пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя пользователя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джей Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Электронная почта&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Дисплей&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит, Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Джон&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Фамилия&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Смит&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Последний вход&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ИсУполномочен&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Найти пользователей на основе электронной почты или имя пользователя. Поддержка частичного соответствия по адресу электронной почты или имени пользователя. Вы можете искать только по флагу в то же время. Флаги не могут комбинироваться.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Шаблон поиска, по которому будет выполняться поиск в адресе электронной почты пользователя. Вы можете использовать звездочку (&lt;span class="mono"&gt; * &lt;/span&gt;) как подстановочный символ для обозначения 0 или более символов</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Размер страницы. Максимум 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Номер страницы для отображения записей.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Имя роли безопасности DNN, члены которой должны быть включены в список. ВАЖНО: поиск с использованием подстановочных символов для этого флага в настоящее время не разрешен. Имена ролей не зависят от регистра, но пробел должен совпадать.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Шаблон поиска для поиска в имени пользователя. Вы можете использовать звездочку (&lt;span class="mono"&gt; * &lt;/span&gt;) как подстановочный символ для обозначения 0 или более символов</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Список всех пользователей в текущем портале&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Поиск пользователей по адресу электронной почты&lt;/h4&gt;
+        &lt;h5&gt;Использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;p&gt;При указании одного значения после имени команды, если оно содержит символ at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Пром будет предполагать, что это электронная почта&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Недвусмысленное использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Идентификатор пользователя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Имя пользователя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Джей Смит&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Электронная почта&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Дисплей&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Смит, Джон&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Имя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Джон&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Фамилия&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Смит&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Последний вход&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Поиск пользователей по адресу электронной почты с использованием подстановочных символов&lt;/h4&gt;
+        &lt;h5&gt;Использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;p&gt;При указании одного значения после имени команды, если оно содержит символ at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Пром будет предполагать, что это электронная почта&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Недвусмысленное использование &lt;span class="mono"&gt;--email&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Идентификатор пользователя&lt;/th&gt;
+                    &lt;th&gt;Имя пользователя&lt;/th&gt;
+                    &lt;th&gt;Электронная почта&lt;/th&gt;
+                    &lt;th&gt;Дисплей&lt;/th&gt;
+                    &lt;th&gt;Имя&lt;/th&gt;
+                    &lt;th&gt;Фамилия&lt;/th&gt;
+                    &lt;th&gt;Последний вход&lt;/th&gt;
+                    &lt;th&gt;ИсУполномочен&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;Джей Смит&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;Смит, Джон&lt;/td&gt;
+                    &lt;td&gt;Джон&lt;/td&gt;
+                    &lt;td&gt;Смит&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;Джей Смитсон&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;Смитсон, Джерри&lt;/td&gt;
+                    &lt;td&gt;Джерри&lt;/td&gt;
+                    &lt;td&gt;Смитсон&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Поиск пользователей по имени&lt;/h4&gt;
+        &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;p&gt;При указании одного значения после имени команды, если оно не является числом и не содержит символ at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Пром будет предполагать, что это имя пользователя&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Идентификатор пользователя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Имя пользователя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Джей Смит&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Электронная почта&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Дисплей&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Смит, Джон&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Имя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Джон&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Фамилия&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Смит&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Последний вход&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ИсУполномочен&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;истинно&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Создан&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Исключён&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ложно&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Поиск пользователя по имени пользователя с использованием подстановочных символов&lt;/h4&gt;
+        &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;p&gt;При указании одного значения после имени команды, если оно не является числом и не содержит символ at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Пром будет предполагать, что это имя пользователя&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Использование &lt;span class="mono"&gt;--имя пользователя&lt;/span&gt; флаг&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Идентификатор пользователя&lt;/th&gt;
+                    &lt;th&gt;Имя пользователя&lt;/th&gt;
+                    &lt;th&gt;Электронная почта&lt;/th&gt;
+                    &lt;th&gt;Последний вход&lt;/th&gt;
+                    &lt;th&gt;Исключён&lt;/th&gt;
+                    &lt;th&gt;ИсУполномочен&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;Джей Смит&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;Джей Смитсон&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список пользователей в роли безопасности DNN&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Идентификатор пользователя&lt;/th&gt;
+                    &lt;th&gt;Имя пользователя&lt;/th&gt;
+                    &lt;th&gt;Электронная почта&lt;/th&gt;
+                    &lt;th&gt;Последний вход&lt;/th&gt;
+                    &lt;th&gt;Исключён&lt;/th&gt;
+                    &lt;th&gt;ИсУполномочен&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;администратор&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;тусер1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;Джей Смит&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Создает новую запись пользователя в портале</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>Авторизована ли учетная запись пользователя. По умолчанию true, если не указано.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Адрес электронной почты пользователя</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>Имя пользователя</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>Фамилия пользователя</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Если true, то системное сообщение будет отправлено пользователю на его адрес электронной почты. Определяется тип электронной почты
+            по типу регистрации. Если это не передано, то будут соблюдены параметры портала по умолчанию. Если сайт
+            режим регистрации установлен на Нет, никакая электронная почта не будет отправлена независимо от значения &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>Пароль для учетной записи пользователя. Если не указано, то будет сгенерирован случайный пароль. Обратите внимание, что если вы
+            заставляют пользователя сбросить пароль, вы должны убедиться, что &lt;em&gt;кто-то&lt;/em&gt; уведомляется о пароле.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>Имя пользователя</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Создание нового пользователя с требуемыми значениями&lt;/h4&gt;
+    &lt;p&gt;Это создает случайный пароль и присваивает его новому созданному пользователю. Отображаемое имя генерируется путем сцепления
+      имя и фамилию. Обратите внимание, что поскольку "van Doorne" содержит пробел, нам нужно заключить его в кавычки. Этот
+      Результирующая Отображаемое имя будет "Эрик ван Дорне".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Задает токен сброса пароля для пользователя. &lt;em&gt;Не сбросить пароль пользователя автоматически&lt;/em&gt;. По умолчанию,
+    эта команда отправит электронную почту с паролем для восстановления пользователю. Это поведение можно переопределить, указав &lt;code&gt;--notify&lt;/code&gt;    флаг со значением &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Идентификатор пользователя, которому будет отправлена ссылка на сброс пароля.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Если true, то системное сообщение будет отправлено пользователю на его адрес электронной почты.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Позволяет установить различные значения, относящиеся к указанному пользователю.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Статус утверждения пользователя.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>Имя, которое будет отображаться для пользователя.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>Адрес электронной почты, который будет задан для пользователя.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>Имя пользователя.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>UserId обновляемого пользователя. Это значение обязательно, но если вы передаете его в качестве первого аргумента после
+                    имя команды, вам не нужно явно использовать &lt;span class="mono"&gt;--id&lt;/span&gt; флаг. (см. примеры ниже)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>Фамилия пользователя.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>Новый пароль, который будет назначен пользователю. Пароль должен быть действительным в соответствии с правилами паролей сайта.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>Имя пользователя, которое будет задано для пользователя.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Утверждение/Отказ в утверждении пользователя&lt;/h4&gt;
+        &lt;p&gt;
+            Утверждает/Отказывает в утверждении пользователя с User ID 345. В этом примере true передаётся для &lt;span class="mono"&gt;--одобрить&lt;/span&gt;            флаг.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;Изменение имени пользователя&lt;/h4&gt;
+        &lt;p&gt;Изменяет имя пользователя с User ID 345 на &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;Свойства изменения имени пользователя&lt;/h4&gt;
+        &lt;p&gt;
+            Задает первое, последнее и отображаемое имя пользователя с идентификатором 345. Следует отметить, что &lt;em&gt;Джон&lt;/em&gt; и &lt;em&gt;Смит&lt;/em&gt;            не нужно окружать кавычки, но &lt;em&gt;Смит, Джонни&lt;/em&gt; делает, поскольку это больше чем одно слово.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Позволяет вам отобразить информацию о текущем пользователе, или получить пользователя по его User ID, Username или адрес электронной почты.
+    Поддержка частичного поиска. Возвращает первого найденного пользователя.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Команды пользователя</value></data><data name="Answer.Help" xml:space="preserve"><value>Введите ответ на вопрос о пароле.</value></data><data name="Answer.Required" xml:space="preserve"><value>Вы должны указать ответ пароля.</value></data><data name="Answer.Text" xml:space="preserve"><value>Ответ:</value></data><data name="Question.Help" xml:space="preserve"><value>Введите вопрос для пароля, который будет использоваться при восстановлении пароля.</value></data><data name="Question.Required" xml:space="preserve"><value>Вы должны указать вопрос для пароля.</value></data><data name="Question.Text" xml:space="preserve"><value>Вопрос:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Согласие на условия</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Не согласился с условиями</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Запрошенный удаление</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Пользователь согласился с условиями использования</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Пользователь не согласился с условиями использования</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Пользователь запросил удаление с сайта</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Пользователь согласился с условиями использования и заявлением о конфиденциальности этого сайта через механизм согласия на обработку данных</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Последний раз, когда пользователь согласился с условиями этого сайта. Если условия были изменены с тех пор, пользователь может быть помечен как не согласившийся</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Последнее согласие</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Удалить удаленных пользователей</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Хотите ли вы навсегда удалить удаленных пользователей? Эту операцию нельзя отменить.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Все удаленные пользователи удалены</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Не удалось удалить всех пользователей</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>إعدادات وحدة المجموعة</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>انقر على مجموعة الأدوار التي تحتوي على الأدوار التي تريد عرضها.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>مجموعة الأدوار الافتراضية</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>انقر على الصفحة التي سيذهب إليها المستخدمون لإنشاء مجموعات جديدة.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>حدد هذا المربع للسماح للمستخدمين بترشيح المجموعات.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>تمكين البحث عن المجموعة</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>يدرج عدد المجموعات التي تظهر في كل صفحة.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>حجم الصفحة</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>اختار اتجاه الترتيب لقائمة المجموعات.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>اتجاه الترتيب</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>اختار الحقل الذي سيستخدم لترتيب قائمة المجموعات.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>القائمة حسب</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>يمكنك تعديل النموذج الافتراضي من أجل تخصيص عرض قائمة المجموعة.  والرموز المشتركة هي: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>نموذج قائمة المجموعة</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>حدد هذا المربع لعرض المجموعات التي ينتمي إليها المستخدم الحالي فقط.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>عرض مجموعات المستخدمين فقط</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>حدد هذا المربع إذا كانت المجموعات الجديدة تتطلب موافقة من مدير المجموعة.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>إنشاء المجموعة يتطلب الموافقة</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>حدد الصفحة التي سيذهب إليها المستخدمون لرؤية مجموعة معينة.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>يمكنك تعديل النموذج الافتراضي من أجل تخصيص عرض قائمة المجموعة.  والرموز المشتركة هي: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>حجم الصفحة غير صحيح. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>انقر هنا لاختيار الوضع الذي يجب أن يظهر فيه الوحدة.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>طريقة عرض الوحدة</value></data></root>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Dossier:</value></data><data name="plFolder.Help" xml:space="preserve"><value>Sélectionnez le dossier d'exportation où le modèle sera enregistré.</value></data><data name="plFile.Text" xml:space="preserve"><value>Nom de l'entreprise:</value></data><data name="plFile.Help" xml:space="preserve"><value>Entrez un nom pour le modèle de page.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Exportation</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>Exporter la page</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Exporter la page&lt;/h1&gt;&lt;p&gt;Les administrateurs peuvent exporter le contenu de la page spécifiée.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Une erreur s'est produite lors de l'exportation.</value></data><data name="Validation.Text" xml:space="preserve"><value>Vous devez spécifier un dossier et le nom du modèle à exporter.</value></data><data name="Root.Text" xml:space="preserve"><value>Root</value></data><data name="plDescription.Help" xml:space="preserve"><value>Entrez une description de ce modèle.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Description:</value></data><data name="plContent.Help" xml:space="preserve"><value>Cochez cette case pour inclure le contenu du module.</value></data><data name="plContent.Text" xml:space="preserve"><value>Inclure le contenu:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Le modèle de page a été créé pour &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>Vous devez fournir une description du modèle.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>Vous devez fournir un nom de fichier pour le modèle.</value></data></root>

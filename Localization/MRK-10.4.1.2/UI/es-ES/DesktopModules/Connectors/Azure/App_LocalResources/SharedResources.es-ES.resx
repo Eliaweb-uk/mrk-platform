@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>Nombre de la cuenta de almacenamiento:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>Clave de cuenta de almacenamiento:</value></data><data name="Container.Text" xml:space="preserve"><value>Nombre del producto:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>Se ha producido un error de autenticación.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>El acceso fue denegado.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>La cuenta especificada no se encontró.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>El nombre de contenedor introducido no es válido.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>-Seleccionar un contenedor-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>Se requieren la clave de acceso al almacenamiento y el nombre de la cuenta de almacenamiento.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>El nombre de conexión ya existe.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>La entrada no es una clave de cuenta de almacenamiento válida.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>La entrada no es un nombre de cuenta de almacenamiento válido.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Nombre de cuenta de almacenamiento no puede estar vacío.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>La Clave de cuenta de almacenamiento no puede estar vacía.</value></data></root>

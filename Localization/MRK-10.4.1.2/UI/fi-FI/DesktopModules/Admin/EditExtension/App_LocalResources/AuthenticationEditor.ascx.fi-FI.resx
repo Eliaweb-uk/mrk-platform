@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>Todennustyyppi:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>Todennusjärjestelmän tyyppi (esim. LiveID, OpenID jne.)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>Valitse tämä, jos haluat ottaa käyttöön todennusjärjestelmän.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>- Onko se käytössä?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>Tämän todennusjärjestelmän kirjautumisen ohjauksen lähde</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>Kirjautumisen ohjaus Lähde:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>Tämän todennusjärjestelmän kirjautumisen ohjausobjektin lähde</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>Kirjautumisen ohjauslähde:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>Tämän todennusjärjestelmän asetustenhallinnan lähde</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>Asetukset Ohjauslähde:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>Todennusasetukset</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>Päivitä todennusasetukset</value></data><data name="HostHelp.Text" xml:space="preserve"><value>Tämän editorin avulla voit määrittää todennuspalvelun asetukset.  Voit määrittää lähdetiedostojen sijainnin ja voit ottaa palvelun käyttöön.  Käytössä olevat palvelut ovat verkkosivuston järjestelmänvalvojien käytettävissä, ja he voivat määrittää palvelun verkkosivustolleen.</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>Tämän editorin avulla voit määrittää todennuspalvelun asetukset. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>Tällä todennusjärjestelmällä ei ole määritettäviä asetuksia.</value></data></root>

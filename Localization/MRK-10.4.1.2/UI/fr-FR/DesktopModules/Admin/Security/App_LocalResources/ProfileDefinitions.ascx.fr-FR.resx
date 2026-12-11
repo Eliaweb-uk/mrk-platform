@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Edit.Header" xml:space="preserve"><value /></data><data name="Del.Header" xml:space="preserve"><value /></data><data name="Dn.Header" xml:space="preserve"><value /></data><data name="Up.Header" xml:space="preserve"><value /></data><data name="ControlTitle_manageprofile.Text" xml:space="preserve"><value>Gérer les propriétés du profil</value></data><data name="AddContent.Action" xml:space="preserve"><value>Ajouter un nouveau profil Propriété</value></data><data name="cmdRefresh.Text" xml:space="preserve"><value>Actualiser la grille</value></data><data name="Name.Header" xml:space="preserve"><value>Nom</value></data><data name="Category.Header" xml:space="preserve"><value>Catégorie</value></data><data name="DataType.Header" xml:space="preserve"><value>Type de données</value></data><data name="Length.Header" xml:space="preserve"><value>Longueur</value></data><data name="DefaultValue.Header" xml:space="preserve"><value>Valeur par défaut</value></data><data name="ValidationExpression.Header" xml:space="preserve"><value>Expression de validation</value></data><data name="Required.Header" xml:space="preserve"><value>Requis</value></data><data name="Visible.Header" xml:space="preserve"><value>Visible</value></data><data name="MoveDown.Text" xml:space="preserve"><value>Déplacer vers le bas</value></data><data name="MoveUp.Text" xml:space="preserve"><value>Déplacer vers le haut</value></data><data name="cmdApply.Text" xml:space="preserve"><value>Appliquer les changements</value></data><data name="ProfilePropertiesHelp.Text" xml:space="preserve"><value>Vous pouvez modifier l'ordre des champs de profil et déterminer s'ils sont obligatoires ou visibles sur cet écran.  Cliquez sur le bouton "Appliquer les modifications" pour enregistrer les modifications que vous avez apportées.  Pour modifier d'autres propriétés de chaque Propriété de profil, cliquez sur l'icône en forme de crayon dans la première colonne de la grille.</value></data><data name="DefaultVisibility.Header" xml:space="preserve"><value>Visibilité par défaut</value></data><data name="Delete.Text" xml:space="preserve"><value>Supprimer</value></data><data name="Edit.Text" xml:space="preserve"><value>Modifier</value></data></root>

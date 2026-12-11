@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="comment.Text" xml:space="preserve"><value>코멘트</value></data><data name="Comments.Text" xml:space="preserve"><value>메시지</value></data><data name="journal_status.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;
+</value></data><data name="{resx:like}.Text" xml:space="preserve"><value>마찬가지로</value></data><data name="{resx:unlike}.Text" xml:space="preserve"><value>다르게</value></data><data name="{resx:and}.Text" xml:space="preserve"><value>그리고</value></data><data name="{resx:likesthis}.Text" xml:space="preserve"><value>이것을 좋아합니다</value></data><data name="{resx:likethis}.Text" xml:space="preserve"><value>이렇게</value></data><data name="{resx:other}.Text" xml:space="preserve"><value>기타</value></data><data name="{resx:others}.Text" xml:space="preserve"><value>기타</value></data><data name="{resx:you}.Text" xml:space="preserve"><value>너</value></data><data name="{resx:youlikethis}.Text" xml:space="preserve"><value>이거 좋아하시나요?</value></data><data name="{resx:comment}.Text" xml:space="preserve"><value>코멘트</value></data><data name="{resx:leavecomment}.Text" xml:space="preserve"><value>댓글 남기기...</value></data><data name="journal_link.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jlink dnnClear"&gt;
+			&lt;a href="[journaldata:Url]" target="_blank"&gt;&lt;img src="[journaldata:ImageUrl]" /&gt;&lt;/a&gt;
+			&lt;div&gt;&lt;a href="[journaldata:Url]" target="_blank"&gt;[journaldata:Title]&lt;/a&gt;&lt;br /&gt;[journaldata:Description]&lt;/div&gt;
+			
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="journal_photo.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jphoto dnnClear"&gt;
+			&lt;a href="[journaldata:ImageUrl]" target="_blank"&gt;&lt;img src="[journaldata:ImageUrl]" style="width:250px;" /&gt;&lt;/a&gt;
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="UserFolderTitle.Text" xml:space="preserve"><value>내 파일</value></data><data name="journal_file.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jfile dnnClear"&gt;
+			&lt;img src="[journaldata:ImageUrl]" /&gt;
+			&lt;div&gt;&lt;a href="[journaldata:Url]" target="_blank"&gt;[journaldata:Title]&lt;/a&gt;&lt;br /&gt;[journaldata:Description]&lt;/div&gt;
+			
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="file.Text" xml:space="preserve"><value>파일</value></data><data name="link.Text" xml:space="preserve"><value>왼쪽</value></data><data name="photo.Text" xml:space="preserve"><value>사진</value></data><data name="status.Text" xml:space="preserve"><value>게시물</value></data><data name="forum_reply.Text" xml:space="preserve"><value>포럼 답변</value></data><data name="forum_topic.Text" xml:space="preserve"><value>포럼 주제</value></data><data name="journal_forum_reply.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;답변을 보내기 &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="journal_forum_topic.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;토픽을 만들었습니다: &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="blog.Text" xml:space="preserve"><value>블로그</value></data><data name="journal_blog.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;&lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="groupcreate.Text" xml:space="preserve"><value>생성된 그룹</value></data><data name="groupjoin.Text" xml:space="preserve"><value>참여한 그룹</value></data><data name="journal_groupcreate.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;그룹을 만들었습니다 &lt;a href="[journaldata:Url]"&gt;[JournalItem:Title]&lt;/a&gt;&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;</value></data><data name="journal_groupjoin.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;그룹에 가입했습니다 &lt;a href="[journaldata:Url]"&gt;[JournalItem:Title]&lt;/a&gt;&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;</value></data><data name="achievement.Action" xml:space="preserve"><value>이 성과를 획득했습니다.</value></data><data name="achievement.Text" xml:space="preserve"><value>획득한 성과</value></data><data name="answer.Action" xml:space="preserve"><value>질문에 대답</value></data><data name="answer.Text" xml:space="preserve"><value>답변</value></data><data name="articleadd.Action" xml:space="preserve"><value>글 추가</value></data><data name="articleadd.Text" xml:space="preserve"><value>글</value></data><data name="comment.Action" xml:space="preserve"><value>에 댓글을 달았습니다</value></data><data name="documentadd.Action" xml:space="preserve"><value>문서를 추가했습니다</value></data><data name="documentadd.Text" xml:space="preserve"><value>문서</value></data><data name="documentupdate.Action" xml:space="preserve"><value>문서를 업데이트했습니다</value></data><data name="documentupdate.Text" xml:space="preserve"><value>문서 업데이트됨</value></data><data name="eventattend.Action" xml:space="preserve"><value>이벤트에 참석 중입니다</value></data><data name="eventattend.Text" xml:space="preserve"><value>이벤트 참여</value></data><data name="eventcreate.Action" xml:space="preserve"><value>이벤트를 만들었습니다</value></data><data name="eventcreate.Text" xml:space="preserve"><value>이벤트</value></data><data name="friend.Text" xml:space="preserve"><value>친구</value></data><data name="ideaadd.Action" xml:space="preserve"><value>아이디어 추가</value></data><data name="ideaadd.Text" xml:space="preserve"><value>아이디어</value></data><data name="ideaupdate.Action" xml:space="preserve"><value>아이디어를 업데이트했습니다</value></data><data name="ideaupdate.Text" xml:space="preserve"><value>업데이트된 아이디어</value></data><data name="journal_generic.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="privilege.Action" xml:space="preserve"><value>독자들에게 특권을 주는</value></data><data name="privilege.Text" xml:space="preserve"><value>얻은 권한</value></data><data name="projectcreated.Action" xml:space="preserve"><value>새 프로젝트 만들기</value></data><data name="projectcreated.Text" xml:space="preserve"><value>생성된 프로젝트</value></data><data name="projectupdate.Action" xml:space="preserve"><value>프로젝트를 업데이트했습니다</value></data><data name="projectupdated.Text" xml:space="preserve"><value>업데이트된 프로젝트</value></data><data name="question.Action" xml:space="preserve"><value>질문을 던졌습니다</value></data><data name="question.Text" xml:space="preserve"><value>질문</value></data><data name="reviewadd.Action" xml:space="preserve"><value>에 대한 추가 리뷰</value></data><data name="reviewadd.Text" xml:space="preserve"><value>검토</value></data><data name="reviewupdate.Action" xml:space="preserve"><value>에 대한 업데이트된 리뷰</value></data><data name="reviewupdate.Text" xml:space="preserve"><value>업데이트된 리뷰</value></data><data name="survey.Action" xml:space="preserve"><value>완료된 설문조사</value></data><data name="survey.Text" xml:space="preserve"><value>설문조사 완료됨</value></data><data name="taskadd.Action" xml:space="preserve"><value>새 작업 생성됨</value></data><data name="taskadd.Text" xml:space="preserve"><value>작업</value></data><data name="taskupdate.Action" xml:space="preserve"><value>작업을 업데이트했습니다</value></data><data name="taskupdate.Text" xml:space="preserve"><value>업데이트된 작업</value></data><data name="videoadd.Action" xml:space="preserve"><value>에이스가 비디오를 추가했습니다</value></data><data name="videoadd.Text" xml:space="preserve"><value>비디오</value></data><data name="vote.Action" xml:space="preserve"><value>투표한 사람</value></data><data name="vote.Text" xml:space="preserve"><value>투표</value></data><data name="wikiadd.Action" xml:space="preserve"><value>위키 항목 추가</value></data><data name="wikiadd.Text" xml:space="preserve"><value>위키</value></data><data name="wikiupdate.Action" xml:space="preserve"><value>위키 항목을 업데이트했습니다</value></data><data name="wikiupdate.Text" xml:space="preserve"><value>업데이트된 위키</value></data><data name="badge.Action" xml:space="preserve"><value>배지를 받았습니다</value></data><data name="badge.Text" xml:space="preserve"><value>받은 배지</value></data><data name="journal_badge.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_comment.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_ideaadd.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_ideaupdate.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_vote.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;더 읽기&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="Notification_Mention.Body" xml:space="preserve"><value>{0}</value></data><data name="Notification_Mention.Subject" xml:space="preserve"><value>{0} 너를 언급한 {1}</value></data><data name="Notification_MentionType_Comment.Text" xml:space="preserve"><value>코멘트</value></data><data name="Notification_MentionType_Post.Text" xml:space="preserve"><value>메시지</value></data><data name="product.Text" xml:space="preserve"><value>제품</value></data><data name="challengeadded.Action" xml:space="preserve"><value>도전을 내렸습니다.</value></data><data name="challengeadded.Text" xml:space="preserve"><value>도전 추가됨</value></data><data name="challengecompleted.Action" xml:space="preserve"><value>도전을 완료했습니다</value></data><data name="challengecompleted.Text" xml:space="preserve"><value>완료된 도전</value></data></root>

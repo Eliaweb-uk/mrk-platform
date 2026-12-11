@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>متقدمة</value></data><data name="Date.Text" xml:space="preserve"><value>التاريخ</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>تقييد نتائج البحث المعدلة في غضون الوقت المحدد.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>آخر تعديل:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>تقييد نتائج البحث من المصدر المحدد.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>المرشح:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>تقييد نتائج البحث بالعلامات المحددة.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>العلامات:</value></data><data name="NoResults.Text" xml:space="preserve"><value>لم توجد نتائج.</value></data><data name="optionAll.Text" xml:space="preserve"><value>جميع</value></data><data name="optionDay.Text" xml:space="preserve"><value>يوم واحد</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 يوما</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 يوما</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 أيام</value></data><data name="optionYear.Text" xml:space="preserve"><value>سنة واحدة</value></data><data name="Relevance.Text" xml:space="preserve"><value>ألف - الأهمية</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>النتائج في كل صفحة:</value></data><data name="Source.Text" xml:space="preserve"><value>المصدر:</value></data><data name="Tags.Text" xml:space="preserve"><value>العلامات:</value></data><data name="btnClear.Text" xml:space="preserve"><value>متقدم</value></data><data name="btnSearch.Text" xml:space="preserve"><value>البحث</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>ويجب أن تكون نتائج البحث مطابقة تماما للكلمات الرئيسية.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>البحث الدقيق:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>نصائح متقدمة</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;النوع&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;مثال&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;حواشي&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;غير واضح&lt;/td&gt;
+                    &lt;td&gt;غلاية&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;تحتوي على مصطلحات قريبة من الكلمة &lt;i&gt;غلاية&lt;/i&gt;)٢( مثل &lt;i&gt;الماشية&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;البرية&lt;/td&gt;
+                    &lt;td&gt;النوع*&lt;/td&gt;
+                    &lt;td&gt;تحتوي على مصطلحات تبدأ بحرف &lt;i&gt;القط&lt;/i&gt;)٢( مثل &lt;i&gt;الفئة&lt;/i&gt; والمصطلح الدقيق &lt;i&gt;القط&lt;/i&gt; ذاتها&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;دقيق وحيد&lt;/td&gt;
+                    &lt;td&gt;برتقالي&lt;/td&gt;
+                    &lt;td&gt;تتضمن المصطلح &lt;i&gt;برتقالي&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;العبارة الدقيقة&lt;/td&gt;
+                    &lt;td&gt;"الد.ن.ن رائعة"&lt;/td&gt;
+                    &lt;td&gt;تحتوي على المرحلة بالضبط &lt;i&gt;د.ن.ن رائعة&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;دراجة برتقالية&lt;/td&gt;
+                    &lt;td&gt;تتضمن المصطلح &lt;i&gt;برتقالي&lt;/i&gt; أو &lt;i&gt;دراجة&lt;/i&gt;أو كليهما. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;يجب أن تكون الحروف الكبيرة، إن استخدمت&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;برتقالي &lt;b&gt;OR&lt;/b&gt; دراجة&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;برتقالي &lt;b&gt;AND&lt;/b&gt; دراجة&lt;/td&gt;
+                    &lt;td&gt;تحتوي على كلا النوعين &lt;i&gt;برتقالي&lt;/i&gt; و &lt;i&gt;دراجة&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; يجب أن تكون بالحروف الكبيرة&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;كومبو&lt;/td&gt;
+                    &lt;td&gt;(الشعبة) &lt;b&gt;OR&lt;/b&gt; (الطرفية) &lt;b&gt;AND&lt;/b&gt; المنهجية&lt;/td&gt;
+                    &lt;td&gt;تحتوي على &lt;i&gt;المنهجية&lt;/i&gt; ويجب أن يتضمن أيضا &lt;i&gt;سريع&lt;/i&gt; و/أو &lt;i&gt;شديد&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>آخر تحديث:</value></data><data name="AddTag.Text" xml:space="preserve"><value>أضف علامة</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>جميع</value></data><data name="Author.Text" xml:space="preserve"><value>المؤلف:</value></data><data name="Comments.Text" xml:space="preserve"><value>التعليقات:</value></data><data name="Likes.Text" xml:space="preserve"><value>المفضلة:</value></data><data name="Views.Text" xml:space="preserve"><value>الآراء:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>الصفحة:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>حول {0} النتائج</value></data><data name="DefaultText.Text" xml:space="preserve"><value>أدخل مصطلح البحث</value></data></root>

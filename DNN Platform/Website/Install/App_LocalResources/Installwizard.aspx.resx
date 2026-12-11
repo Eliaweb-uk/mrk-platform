@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -196,10 +196,10 @@
     <value>Installing Languages</value>
   </data>
   <data name="InstallTitle.Text" xml:space="preserve">
-    <value>Installation</value>
+    <value>Install MRK Platform (DNN)</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;a class="videoLink" href="https://dnncommunity.org/How-To/-Download-and-Install" target="new"&gt;Check DNN Comunity website&lt;/a&gt;</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Visit Eliaweb&lt;/a&gt;</value>
   </data>
   <data name="IsAbleToPerformDatabaseActionsCheck.Text" xml:space="preserve">
     <value>Checking database user has ability to perform necessary actions</value>
@@ -337,7 +337,7 @@
     <value>Super User Creation</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Visit Website</value>
+    <value>Visit website</value>
   </data>
   <data name="WebsiteCreation.Text" xml:space="preserve">
     <value>Website Creation</value>
@@ -355,7 +355,7 @@
     <value>Deleting Older Files for </value>
   </data>
   <data name="InstallationDone.Text" xml:space="preserve">
-    <value>Done</value>
+    <value>MRK Platform (DNN) installation completed successfully.</value>
   </data>
   <data name="InstallingDataBaseScriptStep.Text" xml:space="preserve">
     <value>Installing Database Script </value>
@@ -458,10 +458,10 @@ Standard Database setup option is unavailable</value>
     <value>Object Qualifier must start with a letter and be no more than 20 characters.</value>
   </data>
   <data name="InstallationComplete.Text" xml:space="preserve">
-    <value>Installation Complete!</value>
+    <value>MRK Platform (DNN) installation completed successfully.</value>
   </data>
   <data name="PageTitle.Text" xml:space="preserve">
-    <value>Installation</value>
+    <value>Install MRK Platform (DNN)</value>
   </data>
   <data name="TimerMinutes.Text" xml:space="preserve">
     <value>Minutes</value>
@@ -575,5 +575,11 @@ Using Windows Explorer, browse to the folders of your website ( {0} ). Right-cli
   </data>
   <data name="InstallingSslStepSiteNotFound.Text" xml:space="preserve">
     <value>Could not find site {0} to set HTTPS</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Which language would you like to start with?</value>
   </data>
 </root>

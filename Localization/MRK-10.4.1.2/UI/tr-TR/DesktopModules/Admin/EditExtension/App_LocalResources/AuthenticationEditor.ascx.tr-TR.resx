@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>Kimlik Doğrulama Tipi:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>Kimlik doğrulama sisteminin türü (örneğin LiveID, OpenID vs.)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>Bu kimlik doğrulama sistemini etkinleştirmek için işaretleyin.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>- Güçlendirilmiş mi?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>Bu kimlik doğrulama sistemi için giriş kontrolünün kaynağı</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>Giriş Kontrol Kaynağı:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>Bu kimlik doğrulama sistemi için çıkış kontrolünün kaynağı</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>Çıkış Kontrol Kaynağı:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>Bu Kimlik Doğrulama Sistemi için Ayar Kontrolü kaynağı</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>Ayarları Kontrol Kaynağı:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>Kimlik Doğrulama Ayarları</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>Kimlik Doğrulama Ayarlarını Güncelle</value></data><data name="HostHelp.Text" xml:space="preserve"><value>Bu düzenleyici, kimlik doğrulama sağlayıcısını ayarlamanızı sağlar.  Kaynak dosyalarının yerini ayarlayabilir ve sağlayıcıyı etkinleştirebilirsiniz.  Etkinleştirilmiş sağlayıcılar, web sitesi yöneticilerine erişilebilir ve sonra sağlayıcıyı kendi web siteleri için ayarlayabilirler.</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>Bu düzenleyici, kimlik doğrulama sağlayıcısını ayarlamanızı sağlar. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>Bu kimlik doğrulama sisteminin ayarlanacak bir özelliği yoktur.</value></data></root>

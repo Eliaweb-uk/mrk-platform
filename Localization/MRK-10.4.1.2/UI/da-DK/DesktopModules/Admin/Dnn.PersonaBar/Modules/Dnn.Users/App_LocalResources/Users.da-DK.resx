@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Alle</value></data><data name="Deleted.Text" xml:space="preserve"><value>Slettet</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Brugere</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Registrerede brugere</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Superbrugere</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Uautoriseret</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Søg i brugere</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Kontoindstillinger for brugere</value></data><data name="Add.Text" xml:space="preserve"><value>Tilføj</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Begynd at skrive for at føje en rolle til denne bruger.</value></data><data name="Approved.Help" xml:space="preserve"><value>Angiver, om denne bruger er autoriseret til webstedet.</value></data><data name="Approved.Text" xml:space="preserve"><value>Godkendt:</value></data><data name="Authorized.Header" xml:space="preserve"><value>Status</value></data><data name="Authorized.Text" xml:space="preserve"><value>Godkendt</value></data><data name="btnApply.Text" xml:space="preserve"><value>Anvend</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Annuller</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Opret</value></data><data name="btnSave.Text" xml:space="preserve"><value>Gem</value></data><data name="Cancel.Text" xml:space="preserve"><value>Annuller</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Dette websted er konfigureret til at kræve, at brugere indtaster et spørgsmål og svar modtager adgangskodepåmindelser.  Denne konfiguration er uforenelig med administratorer, der tilføjer brugere, så den er blevet deaktiveret for dette websted.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Din konfiguration kræver, at brugeren indtaster et spørgsmål og svar til påmindelsen om adgangskode.  Når denne indstilling anvendes, kan administratorer ikke ændre en brugers adgangskode, så funktionen er deaktiveret for dette websted.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Skift adgangskode</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Adgangskode ændret med succes</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Autoriser bruger</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Tving ændring af adgangskode</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Afvis godkendelse af bruger</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Lås din konto op</value></data><data name="Created.Header" xml:space="preserve"><value>Tilsluttet</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>Datoen for oprettelse af denne brugerkonto.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Oprettelsesdato:</value></data><data name="Delete.Text" xml:space="preserve"><value>Slet</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Er du sikker på, at du vil fjerne '{0}'rolle fra'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Er du sikker på, at du vil slette denne bruger?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Slet bruger</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Gør almindelig bruger</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Indtast et visningsnavn.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Dit fulde navn:</value></data><data name="Email.Header" xml:space="preserve"><value>E- mail</value></data><data name="Email.Help" xml:space="preserve"><value>Indtast en gyldig e-mailadresse.</value></data><data name="Email.Text" xml:space="preserve"><value>Indtast din e-mailadresse</value></data><data name="Expires.Header" xml:space="preserve"><value>Udløber</value></data><data name="FirstName.Help" xml:space="preserve"><value>Indtast et fornavn.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Dit fornavn: *</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Tving ændring af adgangskode</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Angiver, om denne bruger er slettet.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Slettet:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Angiver, om brugeren er online i øjeblikket.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>Bruger er online:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>Er ejer af</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>Datoen for sidst denne bruger var aktiv på webstedet.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Sidste aktivitetsdato:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>Datoen for sidst denne bruger blev låst ude af webstedet på grund af gentagne mislykkede logins.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Sidste lockout dato:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>Datoen for brugerens seneste login på webstedet.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Sidste login dato:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>Datoen for, hvornår brugeren sidst ændrede sin adgangskode.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Sidste ændring af adgangskode:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Angiver, om brugeren i øjeblikket er låst ude af webstedet på grund af gentagne mislykkede logins.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Låst ude:</value></data><data name="UserId.Text" xml:space="preserve"><value>Bruger ID:</value></data><data name="UserId.Help" xml:space="preserve"><value>Brugerens unikke identifikator.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Profilindstillinger</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Brugerroller</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Kontoindstillinger for brugere</value></data><data name="Name.Header" xml:space="preserve"><value>Navn</value></data><data name="Never.Text" xml:space="preserve"><value>Aldrig</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Ingen roller fundet.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Denne side er i øjeblikket utilgængelig.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Du skal indtaste en gyldig adgangskode.  Kontakt venligst webstedets administrator, hvis du ikke kender adgangskodekravene.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Administration af adgangskoder</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Din nye adgangskode blev ikke accepteret af sikkerhedsmæssige årsager.  Indtast en adgangskode, som du ikke har brugt før, og som er lang og kompleks nok til at opfylde webstedets krav til adgangskoder.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Din nye adgangskode blev ikke accepteret af sikkerhedsmæssige årsager. Vælg venligst en adgangskode, der ikke er blevet brugt før.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Hvis brugernavnet du indtastede var korrekt, bør du modtage en ny e-mail inden længe med et link til at nulstille dit kodeord.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Den nye adgangskode og bekræftelsesadgangskoden skal stemme overens.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Indtast din nye adgangskode igen for at bekræfte.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Bekræft adgangskode: *</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Indtast din nye adgangskode.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Indtast ny adgangskode:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Tilmeld dig som Super User</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Er du sikker på, at du vil fjerne denne bruger permanent?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Fjern bruger permanent</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Send link til nulstilling af adgangskode</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Gendan bruger</value></data><data name="Role.Header" xml:space="preserve"><value>Rolle</value></data><data name="Roles.Title" xml:space="preserve"><value>Roller</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Side {0} af {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Viser {0}-{1} af {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>Send e-mail</value></data><data name="Start.Header" xml:space="preserve"><value>Start</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Angiver, om denne bruger er tvunget til at opdatere sin adgangskode.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Opdater adgangskode:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Brugeren er blevet godkendt.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Bruger slettet med succes.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>Den mappe, der gemmer denne brugers filer.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Brugermappe:</value></data><data name="Username.Help" xml:space="preserve"><value>Indtast et brugernavn. Den skal mindst have den konfigurerede minimumlængde, og den skal være en alfanumerisk værdi.</value></data><data name="Username.Text" xml:space="preserve"><value>Brugernavn: Adgangskode:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>Brugeren skal opdatere adgangskoden ved næste login.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Bruger gendannet med succes</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} Brugere pr. side</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Viser {0}-{1} af {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Brugeren er blevet uautoriseret.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Brugeren opdateret med succes.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Vis profil »</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Tilføj bruger</value></data><data name="Confirm.Help" xml:space="preserve"><value>Indtast adgangskoden igen for at bekræfte.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Bekræft adgangskode: *</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Adgangskoden og bekræftelsesadgangskoden skal stemme overens.</value></data><data name="LastName.Help" xml:space="preserve"><value>Indtast et efternavn.</value></data><data name="LastName.Text" xml:space="preserve"><value>Dit efternavn: *</value></data><data name="Notify.Text" xml:space="preserve"><value>Send en e-mail til ny bruger</value></data><data name="Password.Help" xml:space="preserve"><value>Indtast en adgangskode for denne bruger.</value></data><data name="Password.Text" xml:space="preserve"><value>Adgangskode:</value></data><data name="Random.Help" xml:space="preserve"><value>Markér dette felt for at generere en tilfældig adgangskode.</value></data><data name="Random.Text" xml:space="preserve"><value>Tilfældig adgangskode</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Bruger oprettet med succes.</value></data><data name="Confirm.Required" xml:space="preserve"><value>Du skal angive en bekræftelse af adgangskoden.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Visningsnavnet er ugyldigt.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Vist navn er påkrævet.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Du skal indtaste en gyldig e-mailadresse.</value></data><data name="Email.Required" xml:space="preserve"><value>E-mail er påkrævet.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Fornavn er ugyldigt.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Fornavn er påkrævet.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Efternavnet er ugyldigt.</value></data><data name="LastName.Required" xml:space="preserve"><value>Efternavn er påkrævet.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>Du skal angive en bekræftelse af adgangskoden.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>Du skal angive en adgangskode.</value></data><data name="Password.Required" xml:space="preserve"><value>Du skal angive en adgangskode.</value></data><data name="Username.RegExError" xml:space="preserve"><value>Det indtastede brugernavn er ugyldigt.</value></data><data name="Username.Required" xml:space="preserve"><value>Brugernavn er påkrævet.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Ingen brugere fundet.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Vis: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Gør almindelig bruger</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>Du har ikke tilstrækkelige tilladelser til at udføre denne handling.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Adgangskoden er ugyldig.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>Registreringen mislykkedes. Prøv venligst igen senere.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Det lykkedes ikke at slette brugeren.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Brugernavn skal være unikt.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Siden blev ikke fundet.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Kan ikke fjerne brugeren.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Kan ikke gendanne brugeren.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Kan ikke tildele en rolle, der ikke er godkendt.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Det lykkedes ikke at låse brugeren op.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Lås bruger op</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Bruger låst op med succes.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Kontodata for brugere</value></data><data name="False.Text" xml:space="preserve"><value>Falsk</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>Fra</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>- Ja.</value></data><data name="True.Text" xml:space="preserve"><value>Sand</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Kan ikke rense bruger, der ikke er blevet slettet først. Prøv delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Kunne ikke finde siden {0} Dato{1}'. Prøv at bruge formatet YYYY-MM-DD.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Der er sendt en e-mail til brugeren.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Hvis du angiver --{0} flag, skal det indstilles til Sand eller Falsk.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Ugyldigt flag '--{0}'. Mener du...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Intet at opdatere. Venligst send et eller flere flag med værdier til at opdatere på brugeren eller skriv 'help set-user' for mere hjælp</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Intet bruger-id er blevet videregivet. Intet at gøre.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Du skal angive et og kun et flag: --{0}, --{1}, eller --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Brugeradgangskoden er blevet nulstillet.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Denne bruger er ikke blevet slettet. Intet at gendanne.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles kan ikke være tomt.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>For at søge efter en bruger skal du angive enten --id (BrugerID), --email (Brugers e-mail) eller --name (Brugernavn).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Startdato kan ikke være mindre end slutdato.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>Brugeren er allerede slettet. Vil du slette permanent? Brug \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>Brugeren blev fundet, men systemet kan ikke slette den.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>Du skal angive et gyldigt bruger-id som enten det første argument eller ved hjælp af flaget --id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>Brugeren er blevet permanent fjernet fra webstedet.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Føj en rolle til en bruger&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Føj en rolle med flere ord til en bruger&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Føj flere roller til en bruger&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Føj en eller flere DNN-sikkerhedsroller til en bruger.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Slutdato for rollen.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Bruger-id for den bruger, som rollerne skal føjes til. Hvis et tal overføres som det første argument, behøver du ikke
+            for at bruge &lt;span class="mono"&gt;-- id&lt;/span&gt; flag eksplicit</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Kommasepareret streng af DNN-rollenavne, der skal anvendes på brugeren.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Ikrafttrædelsesdato for rollen.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Kan ikke finde rolle{0} '{1}'. --roles parameter accepterer kun eksisterende roller.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Sletter den angivne bruger fra portalen. Efter sletning kan brugeren stadig gendannes. For at slette brugeren permanent, skal du følge denne kommando med &lt;code&gt;purge-user&lt;/code&gt; Kommando.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>Brugerens bruger-id. Hvis flaget ikke bruges, skal brugerens id være det første argument.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Hvis sandt, er &amp;quot;Afregistrer bruger&amp;quot; En meddelelses-e-mail vil blive sendt (typisk til webstedets administrator)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Slet en bruger&lt;/h4&gt;
+    &lt;p&gt;Denne sletning er brugeren med et bruger-id på 345. Brugeren slettes ikke permanent på dette tidspunkt. Det er i en slags papirkurv. Du kan bruge &lt;code&gt;get-user 345&lt;/code&gt; for at se brugeroplysningerne, og du vil se, at &lt;code&gt;IsDeleted&lt;/code&gt; Ejendommen er nu True.  Så kan du bruge den &lt;code&gt;restore-user&lt;/code&gt; kommando for at gendanne brugerens post, eller du kan gendanne brugeren ved hjælp af DNN's brugergrænseflade. Hvis du vil slette brugeren permanent, skal du udføre en anden kommando: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Dette er den mere eksplicitte form af ovenstående kode.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Slet en bruger og send meddelelse&lt;/h4&gt;
+    &lt;p&gt;Dette sletter brugeren med et bruger-id på 345 og sender en e-mail-meddelelse. Som ovenfor bliver brugeren ikke permanent slettet på dette tidspunkt. Hvis du vil slette brugeren permanent, skal du udføre en anden kommando: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Dette er den mere eksplicitte form af ovenstående kode.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>E-mailadressen for den bruger, der hentes. Du kan bruge stjernen (&lt;span class="mono"&gt; * &lt;/span&gt;) som et jokertegn
+          at betyde 0 eller flere tegn.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Angiver eksplicit UserId for den bruger, der hentes.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Brugernavnet for den bruger, der hentes. Du kan bruge stjernen (&lt;span class="mono"&gt; * &lt;/span&gt;) som et jokertegn
+          at betyde 0 eller flere tegn.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Hent nuværende bruger&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Få bruger efter bruger-id&lt;/h4&gt;
+
+    &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- id&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det er et heltal, vil Prompt antage, at det er et bruger-id&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- id&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Du kan eksplicit bruge &lt;span class="mono"&gt;-- id&lt;/span&gt; flag for at undgå forvirring&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;BrugerID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Brugernavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;af John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Fornavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sidste login&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Er autoriseret&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sand&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Få bruger via e-mail&lt;/h4&gt;
+
+    &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det indeholder symbolet at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt vil antage, at det er en e-mail&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Du kan eksplicit bruge &lt;span class="mono"&gt;-- email&lt;/span&gt; flag for at undgå forvirring&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;BrugerID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Brugernavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;af John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Fornavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sidste login&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Er autoriseret&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sand&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Søg efter bruger via e-mail ved hjælp af jokertegn&lt;/h4&gt;
+    &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;
+      Når du angiver en enkelt værdi efter kommandonavnet, hvis det indeholder symbolet at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt vil antage, at det er en e-mail. Kun den første matchende brugerpost returneres. Prøv at bruge &lt;span class="mono"&gt;list-users&lt;/span&gt;      hvis du gerne vil finde alle matchende brugere.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;BrugerID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Brugernavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;af John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Fornavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sidste login&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Er autoriseret&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sand&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Få bruger efter brugernavn&lt;/h4&gt;
+    &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det ikke er et tal og ikke indeholder symbolet at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt vil antage, at det er et brugernavn&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Du kan eksplicit bruge &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag for at undgå forvirring&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;BrugerID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Brugernavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;af John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Fornavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sidste login&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Er autoriseret&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sand&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Søg efter bruger ved hjælp af brugernavn&lt;/h4&gt;
+    &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det ikke er et tal og ikke indeholder symbolet at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt vil antage, at det er et brugernavn&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (værdien må ikke have et @ symbol eller fortolkes som et heltal for at dette skal virke)
+    (arbejde)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;BrugerID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Brugernavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;af John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Fornavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternavn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sidste login&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Er autoriseret&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sand&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Find brugere baseret på e-mail eller brugernavn. Understøtter delvis matchning på e-mail eller brugernavn. Du kan kun søge efter et flag ad gangen. Flag kan ikke kombineres.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Et søgemønster, der skal søges efter i brugerens mailadresse. Du kan bruge stjernen (&lt;span class="mono"&gt; * &lt;/span&gt;) som jokertegn til at angive 0 eller flere tegn</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Sidestørrelse for siden. Max er 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Sidenummer for at vise poster.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Navnet på den DNN-sikkerhedsrolle, hvis medlemmer du vil vise. VIGTIGT: Wildcard søgning er IKKE aktiveret for dette flag på nuværende tidspunkt. Rollenavne skelner ikke mellem store og små bogstaver, men afstanden skal stemme overens.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Et søgemønster, der skal søges efter i brugernavnet. Du kan bruge stjernen (&lt;span class="mono"&gt; * &lt;/span&gt;) som jokertegn til at angive 0 eller flere tegn</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Vis alle brugere i den aktuelle portal&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Søg efter brugere via e-mail&lt;/h4&gt;
+        &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det indeholder symbolet at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt vil antage, at det er en e-mail&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;BrugerID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Brugernavn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E- mail&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;af John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Fornavn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Efternavn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sidste login&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Søg efter brugere via e-mail ved hjælp af jokertegn&lt;/h4&gt;
+        &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det indeholder symbolet at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt vil antage, at det er en e-mail&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- email&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;BrugerID&lt;/th&gt;
+                    &lt;th&gt;Brugernavn&lt;/th&gt;
+                    &lt;th&gt;E- mail&lt;/th&gt;
+                    &lt;th&gt;DisplayName&lt;/th&gt;
+                    &lt;th&gt;Fornavn&lt;/th&gt;
+                    &lt;th&gt;Efternavn&lt;/th&gt;
+                    &lt;th&gt;Sidste login&lt;/th&gt;
+                    &lt;th&gt;Er autoriseret&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;af John Smith&lt;/td&gt;
+                    &lt;td&gt;John.&lt;/td&gt;
+                    &lt;td&gt;Smith.&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;af Jerry Smithson&lt;/td&gt;
+                    &lt;td&gt;Jerry.&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Søg efter brugere ved hjælp af brugernavn&lt;/h4&gt;
+        &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det ikke er et tal og ikke indeholder symbolet at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt vil antage, at det er et brugernavn&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;BrugerID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Brugernavn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E- mail&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;af John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Fornavn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Efternavn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sidste login&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Er autoriseret&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;sand&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Oprettet&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ErSlettet&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;falsk&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Søg efter bruger ved hjælp af brugernavn&lt;/h4&gt;
+        &lt;h5&gt;Implicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;p&gt;Når du angiver en enkelt værdi efter kommandonavnet, hvis det ikke er et tal og ikke indeholder symbolet at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt vil antage, at det er et brugernavn&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Eksplicit brug af &lt;span class="mono"&gt;-- brugernavn&lt;/span&gt; flag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;BrugerID&lt;/th&gt;
+                    &lt;th&gt;Brugernavn&lt;/th&gt;
+                    &lt;th&gt;E- mail&lt;/th&gt;
+                    &lt;th&gt;Sidste login&lt;/th&gt;
+                    &lt;th&gt;ErSlettet&lt;/th&gt;
+                    &lt;th&gt;Er autoriseret&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Vis brugere i en DNN-sikkerhedsrolle&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;BrugerID&lt;/th&gt;
+                    &lt;th&gt;Brugernavn&lt;/th&gt;
+                    &lt;th&gt;E- mail&lt;/th&gt;
+                    &lt;th&gt;Sidste login&lt;/th&gt;
+                    &lt;th&gt;ErSlettet&lt;/th&gt;
+                    &lt;th&gt;Er autoriseret&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;admin&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;tuser1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sand&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Opretter en ny brugerpost i portalen</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>Om brugerkontoen er godkendt. Standardværdien er true, hvis ikke angivet.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Brugerens e-mailadresse</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>Brugerens fornavn</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>Brugerens efternavn</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Hvis sand, vil systemets e-mail blive sendt til brugeren på brugerens e-mailadresse. Typen af e-mail er bestemt
+            efter registreringstype. Hvis dette ikke er angivet, vil standardportalindstillingerne blive overholdt. Hvis webstedet er
+            registreringstilstand er indstillet til Ingen, vil ingen e-mail blive sendt uanset værdien af &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>Adgangskoden til brugerkontoen. Hvis ikke angivet, vil en tilfældig adgangskode blive genereret. Bemærk, at medmindre du
+            tvinger brugeren til at nulstille deres adgangskode, bør du sikre dig, at &lt;em&gt;nogen&lt;/em&gt; er blevet underrettet om adgangskoden.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>Brugerens brugernavn</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Opret en ny bruger med kun de nødvendige værdier&lt;/h4&gt;
+    &lt;p&gt;Dette genererer en tilfældig adgangskode og tildeler den til den nyoprettede bruger. Visningsnavn genereres ved sammenkædning
+      Indtast dit fornavn og efternavn. Bemærk, at fordi "van Doorne" indeholder et mellemrum, skal vi omslutte det med dobbelte anførselstegn. Den
+      Det viste navn vil være "Erik van Doorne".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Angiver tokenet til nulstilling af adgangskode for brugeren. &lt;em&gt;Det nulstiller ikke automatisk brugerens adgangskode&lt;/em&gt;. Som standard er
+    Denne kommando vil sende e-mailen til nulstilling af adgangskoden til brugeren. Du kan tilsidesætte denne funktion ved at angive &lt;code&gt;--notify&lt;/code&gt;    flag med en værdi på &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Bruger ID for brugeren at sende nulstilling af adgangskode link til.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Hvis sand, vil systemets e-mail blive sendt til brugeren på brugerens e-mailadresse.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Gør det muligt at angive forskellige værdier, der er relateret til den angivne bruger.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Godkendelsesstatus for brugeren.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>Det navn, der skal vises for brugeren.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>Den e-mailadresse, der skal angives for brugeren.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>Brugerens fornavn.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>UserId for brugeren, der opdateres. Denne værdi er påkrævet, men hvis du overfører værdien som det første argument efter
+                    kommandonavnet, behøver du ikke eksplicit at bruge &lt;span class="mono"&gt;-- id&lt;/span&gt; flag. (se eksemplerne nedenfor)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>Brugerens efternavn.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>Den nye adgangskode, der skal tildeles brugeren. Adgangskoden skal være gyldig i henhold til webstedets regler for adgangskoder.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>Brugernavnet, der skal angives for brugeren.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Godkend/Afvis godkendelse af en bruger&lt;/h4&gt;
+        &lt;p&gt;
+            Godkender/afviser godkendelse af brugeren med et bruger-id på 345. I dette eksempel er sandt overført til den &lt;span class="mono"&gt;-- approve&lt;/span&gt;            flag.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;Skift en brugers brugernavn&lt;/h4&gt;
+        &lt;p&gt;Ændrer brugernavnet på brugeren med et bruger-id på 345 til &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;Ændre et brugernavn Egenskaber&lt;/h4&gt;
+        &lt;p&gt;
+            Angiver første, sidste og viste navn for brugeren med et id på 345. Bemærk, at &lt;em&gt;John.&lt;/em&gt; og &lt;em&gt;Smith.&lt;/em&gt;            behøver ikke at være omgivet af citater, men &lt;em&gt;Johnny Smith.&lt;/em&gt; gør, da det er mere end ét ord.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Gør det muligt at vise den aktuelle brugers oplysninger eller hente en bruger ved deres bruger-id, brugernavn eller e-mail-adresse.
+    Understøtter delvis søgning. Returnerer den første fundne bruger.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Brugerkommandoer</value></data><data name="Answer.Help" xml:space="preserve"><value>Indtast et svar på adgangskodespørgsmålet.</value></data><data name="Answer.Required" xml:space="preserve"><value>Du skal angive et adgangskodesvar.</value></data><data name="Answer.Text" xml:space="preserve"><value>Svar på spørgsmål:</value></data><data name="Question.Help" xml:space="preserve"><value>Indtast et adgangskodespørgsmål, der skal bruges, når du henter adgangskoden.</value></data><data name="Question.Required" xml:space="preserve"><value>Du skal angive et adgangskodespørgsmål.</value></data><data name="Question.Text" xml:space="preserve"><value>Spørgsmål om adgangskode:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Samtykke til vilkår</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Har ikke givet samtykke til vilkår</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Anmodet om fjernelse</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Brugeren har accepteret betingelserne for brug</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Brugeren har ikke accepteret vilkårene for brug</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Brugeren har anmodet om fjernelse fra webstedet</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Brugeren har accepteret vilkårene for brug og erklæringen om beskyttelse af personlige oplysninger på dette websted gennem datasamtykkemekanismen</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Den sidste gang brugeren har accepteret betingelserne på dette websted. Hvis vilkårene er blevet ændret siden, kan brugeren blive markeret som ikke at have givet samtykke</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Sidst samtykket den</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Fjern slettede brugere</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Ønsker du at fjerne slettede brugere permanent? Du kan ikke fortryde denne handling.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alle slettede brugere er blevet fjernet</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kunne ikke fjerne alle brugere</value></data></root>

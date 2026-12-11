@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleControlText.Text" xml:space="preserve"><value>&lt;%@ Control AutoEventWireup="false" Inherits="DotNetNuke.Web.Razor.RazorModuleBase" %&gt;</value></data><data name="ControlTitle_createmodule.Text" xml:space="preserve"><value>Modul erstellen</value></data><data name="SourceFile.Text" xml:space="preserve"><value>Quelltext Script - {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>Quelle: Script Source:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>Wählen Sie das Skript aus, das Sie verwenden möchten.</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>Wählen Sie Skript aus:</value></data><data name="plAddPage.Help" xml:space="preserve"><value>Aktivieren Sie dieses Kontrollkästchen, um eine Testseite für Ihr neues Modul zu erstellen.</value></data><data name="plAddPage.Text" xml:space="preserve"><value>Testseite hinzufügen?</value></data><data name="plDescription.Help" xml:space="preserve"><value>Geben Sie eine Beschreibung für das Modul ein.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Beschreibung: 100% Polyester</value></data><data name="plFolder.Help" xml:space="preserve"><value>Geben Sie den Namen des Ordners für das neue Modul ein.  Dieser Ordner wird ein Kind von "DesktopModules/RazorModules" sein</value></data><data name="plFolder.Text" xml:space="preserve"><value>Ordner:</value></data><data name="plName.Help" xml:space="preserve"><value>Geben Sie einen benutzerfreundlichen Namen für das Modul ein.</value></data><data name="plName.Text" xml:space="preserve"><value>Name des Moduls:</value></data><data name="cmdCreate.Text" xml:space="preserve"><value>Modul erstellen</value></data><data name="SourceControl.Text" xml:space="preserve"><value>Module Control - Funktionen und Funktionalität {0}</value></data><data name="valFolder.Text" xml:space="preserve"><value>Der Ordner ist erforderlich.&lt;br/&gt;</value></data><data name="valName.Text" xml:space="preserve"><value>Der Name ist erforderlich.&lt;br/&gt;</value></data><data name="FolderExists.Text" xml:space="preserve"><value>Der von Ihnen ausgewählte Ordner existiert bereits.  Bitte wählen Sie einen anderen Namen.</value></data><data name="ManifestCreationError.Text" xml:space="preserve"><value>Beim Erstellen des Manifests ist ein unerwarteter Fehler aufgetreten.  Weitere Informationen finden Sie in der Event Viewer.</value></data><data name="ManifestText.Text" xml:space="preserve"><value>&lt;dotnetnuke type="Package" version="5.0"&gt;
+  &lt;packages&gt;
+    &lt;package name="{0}" type="Module" version="01.00.00"&gt;
+      &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+      &lt;description&gt;{1}&lt;/description&gt;
+      &lt;owner&gt;
+        &lt;name/&gt;
+        &lt;organization/&gt;
+        &lt;url/&gt;
+        &lt;email/&gt;
+      &lt;/owner&gt;
+      &lt;license src="license.txt"/&gt;
+      &lt;releaseNotes src="releaseNotes.txt" /&gt;
+      &lt;dependencies&gt;
+        &lt;dependency type="coreversion"&gt;07.00.00&lt;/dependency&gt;
+        &lt;dependency type="type"&gt;System.Tuple&lt;/dependency&gt;
+      &lt;/dependencies&gt;
+      &lt;components&gt;
+        &lt;component type="Module"&gt;
+          &lt;desktopModule&gt;
+            &lt;moduleName&gt;{0}&lt;/moduleName&gt;
+            &lt;foldername&gt;RazorModules/{2}&lt;/foldername&gt;
+            &lt;businessControllerClass /&gt;
+            &lt;supportedFeatures /&gt;
+            &lt;moduleDefinitions&gt;
+              &lt;moduleDefinition&gt;
+                &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+                &lt;defaultCacheTime&gt;0&lt;/defaultCacheTime&gt;
+                &lt;moduleControls&gt;
+                  &lt;moduleControl&gt;
+                    &lt;controlKey /&gt;
+                    &lt;controlSrc&gt;DesktopModules/RazorModules/{2}/{3}&lt;/controlSrc&gt;
+                    &lt;supportsPartialRendering&gt;False&lt;/supportsPartialRendering&gt;
+                    &lt;controlTitle /&gt;
+                    &lt;controlType&gt;View&lt;/controlType&gt;
+                    &lt;iconFile /&gt;
+                    &lt;helpUrl /&gt;
+                    &lt;viewOrder&gt;0&lt;/viewOrder&gt;
+                  &lt;/moduleControl&gt;
+                &lt;/moduleControls&gt;
+              &lt;/moduleDefinition&gt;
+            &lt;/moduleDefinitions&gt;
+          &lt;/desktopModule&gt;
+        &lt;/component&gt;
+        &lt;component type="File"&gt;
+          &lt;files&gt;
+            &lt;basePath&gt;DesktopModules\RazorModules\{2}&lt;/basePath&gt;
+            &lt;file&gt;
+              &lt;name&gt;{3}&lt;/name&gt;
+            &lt;/file&gt;
+            &lt;file&gt;
+              &lt;name&gt;{4}&lt;/name&gt;
+            &lt;/file&gt;
+          &lt;/files&gt;
+        &lt;/component&gt;
+      &lt;/components&gt;
+    &lt;/package&gt;
+  &lt;/packages&gt;
+&lt;/dotnetnuke&gt;</value></data><data name="ModuleControlCreationError.Text" xml:space="preserve"><value>Beim Erstellen des Modulsteuerelements ist ein unerwarteter Fehler aufgetreten.  Weitere Informationen finden Sie in der Event Viewer.</value></data><data name="ScriptCopyError.Text" xml:space="preserve"><value>Beim Kopieren des Skripts in den Zielordner ist ein unerwarteter Fehler aufgetreten.  Weitere Informationen finden Sie in der Event Viewer.</value></data><data name="ImportControl.ErrorMessage" xml:space="preserve"><value>Beim Importieren der Modulsteuerung ist ein Fehler aufgetreten, weitere Details finden Sie im Ereignisprotokoll</value></data><data name="TabExists.Text" xml:space="preserve"><value>Der Seitenname existiert für diesen Modulnamen.  Das Modul wurde erstellt, aber die Testseite wurde nicht generiert.</value></data></root>

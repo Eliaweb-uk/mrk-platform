@@ -174,6 +174,10 @@ namespace DotNetNuke.Modules.Admin.Modules
                 this.cmdDelete.Click += this.OnDeleteClick;
                 this.cmdUpdate.Click += this.OnUpdateClick;
 
+                // START persian-dnnsoftware
+                // The Persian calendar is self-contained in Modulesettings.ascx.
+                // No legacy persian.datepicker script or stylesheet is required.
+                // EDN persian-dnnsoftware
                 this.javaScript.RequestRegistration(CommonJs.DnnPlugins);
 
                 // get ModuleId
@@ -397,6 +401,21 @@ namespace DotNetNuke.Modules.Admin.Modules
         protected void OnInheritPermissionsChanged(object sender, EventArgs e)
         {
             this.dgPermissions.InheritViewPermissionsFromTab = this.chkInheritPermissions.Checked;
+        }
+
+        /// <summary>Validates the scheduling dates submitted by the browser.</summary>
+        /// <param name="source">The validator control.</param>
+        /// <param name="args">The server-side validation result.</param>
+        protected void ValidateModuleDates(object source, System.Web.UI.WebControls.ServerValidateEventArgs args)
+        {
+            DateTime start;
+            DateTime end;
+            bool hasStart = !string.IsNullOrEmpty(this.startDatePicker.Text);
+            bool hasEnd = !string.IsNullOrEmpty(this.endDatePicker.Text);
+            bool validStart = DateTime.TryParseExact(this.startDatePicker.Text, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out start);
+            bool validEnd = DateTime.TryParseExact(this.endDatePicker.Text, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out end);
+            args.IsValid = (!hasStart || validStart) && (!hasEnd || validEnd)
+                && (!hasStart || !hasEnd || end > start);
         }
 
         protected void OnUpdateClick(object sender, EventArgs e)

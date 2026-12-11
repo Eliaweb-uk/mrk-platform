@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>प्रमाणीकरण क़िस्म:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>प्रमाणीकरण तंत्र का प्रकार (जैसे लाइवआईडी, ओपनआईडी आदि)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>इस प्रमाणीकरण तंत्र को सक्षम करने के लिए जाँचें.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>सक्षम करें?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>इस सत्यापन तंत्र के लिए लॉगइन नियंत्रण का स्रोत</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>लॉगइन नियंत्रण स्रोत:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>इस सत्यापन तंत्र के लिए लॉगआउट नियंत्रण का स्रोत</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>लॉगआउट नियंत्रण स्रोत:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>इस सत्यापन तंत्र के लिए विन्यास नियंत्रण का स्रोत</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>विन्यास नियंत्रण स्रोत:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>प्रमाणीकरण विन्यास</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>प्रमाणीकरण विन्यास अद्यतन करें</value></data><data name="HostHelp.Text" xml:space="preserve"><value>यह संपादक आपको प्रमाणीकरण प्रदाता को कॉन्फ़िगर करने देता है.  आप स्रोत फ़ाइलों के स्थान को कॉन्फ़िगर कर सकते हैं तथा प्रदाता को सक्षम कर सकते हैं.  सक्षम प्रदाता वेबसाइट प्रशासक के लिए उपलब्ध हैं, जो फिर अपने वेबसाइट के लिए प्रदाता को कॉन्फ़िगर कर सकते हैं।</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>यह संपादक आपको प्रमाणीकरण प्रदाता को कॉन्फ़िगर करने देता है. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>इस प्रमाणीकरण तंत्र में कॉन्फ़िगर करने के लिए कोई विन्यास नहीं है.</value></data></root>

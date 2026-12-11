@@ -208,14 +208,22 @@ namespace DotNetNuke.Entities.Portals
             portalSettings.DefaultPortalContainer = settings.GetValueOrDefault("DefaultPortalContainer", this.hostSettings.DefaultPortalContainer);
             portalSettings.DefaultPortalSkin = settings.GetValueOrDefault("DefaultPortalSkin", this.hostSettings.DefaultPortalSkin);
             portalSettings.DefaultTabId = settings.GetValueOrDefault("defaulttabid", Null.NullInteger);
-            portalSettings.EnableBrowserLanguage = settings.GetValueOrDefault("EnableBrowserLanguage", this.hostSettings.EnableBrowserLanguage);
+
+            // MRK Platform keeps the canonical site URL free of automatic culture segments by default.
+            // Unlike DNN, the host-level default (true) is not inherited: a portal without its own
+            // setting stays false. A site owner can still enable it per portal (R3).
+            portalSettings.EnableBrowserLanguage = settings.GetValueOrDefault("EnableBrowserLanguage", false);
             portalSettings.EnableCompositeFiles = settings.GetValueOrDefault("EnableCompositeFiles", false);
             portalSettings.EnablePopUps = settings.GetValueOrDefault("EnablePopUps", true);
             portalSettings.HideLoginControl = settings.GetValueOrDefault("HideLoginControl", false);
             portalSettings.EnableSkinWidgets = settings.GetValueOrDefault("EnableSkinWidgets", true);
             portalSettings.ShowCookieConsent = settings.GetValueOrDefault("ShowCookieConsent", false);
             portalSettings.CookieMoreLink = settings.GetValueOrDefault("CookieMoreLink", Null.NullString);
-            portalSettings.EnableUrlLanguage = settings.GetValueOrDefault("EnableUrlLanguage", this.hostSettings.EnableUrlLanguage);
+
+            // Do not inherit the host-level legacy default (true). The portal default language
+            // uses the canonical URL without paths such as /en-gb/ unless the site owner turns
+            // "Use language in URL" on for this portal (R3: the portal setting is honoured again).
+            portalSettings.EnableUrlLanguage = settings.GetValueOrDefault("EnableUrlLanguage", false);
             portalSettings.HideFoldersEnabled = settings.GetValueOrDefault("HideFoldersEnabled", true);
             portalSettings.InlineEditorEnabled = settings.GetValueOrDefault("InlineEditorEnabled", true);
             portalSettings.AllowJsInHtmlModule = settings.GetValueOrDefault("AllowJsInHtmlModule", true);

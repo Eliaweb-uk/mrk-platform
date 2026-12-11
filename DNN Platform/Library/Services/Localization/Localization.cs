@@ -256,10 +256,10 @@ namespace DotNetNuke.Services.Localization
                         var portalLocales = LocaleController.Instance.GetLocales(portalId);
                         var firstExtraLanguage = (portalLocales != null) && portalLocales.Count == 2;
 
-                        if (firstExtraLanguage)
-                        {
-                            AddLanguageHttpAlias(portalId, LocaleController.Instance.GetLocale(portalId, portalInfo.DefaultLanguage));
-                        }
+                        // MRK Platform: the default language keeps the canonical site URL (the bare domain).
+                        // DNN would add a culture alias such as "domain/en-gb" for the default language when
+                        // the first extra language arrives; MRK only gives the extra languages a prefix.
+                        _ = firstExtraLanguage;
 
                         AddLanguageHttpAlias(portalId, newLocale);
                     }

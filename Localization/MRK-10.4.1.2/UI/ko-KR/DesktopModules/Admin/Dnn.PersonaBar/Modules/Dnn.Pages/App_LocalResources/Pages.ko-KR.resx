@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>내보낼 페이지 중 최소한 하나를 선택해야 합니다.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>페이지</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>페이지</value></data><data name="Description.Label" xml:space="preserve"><value>설명</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>홈 디렉터리</value></data><data name="Title.Label" xml:space="preserve"><value>제목</value></data><data name="Delete.Text" xml:space="preserve"><value>삭제</value></data><data name="Edit.Text" xml:space="preserve"><value>편집</value></data><data name="Settings.Text" xml:space="preserve"><value>설정</value></data><data name="View.Text" xml:space="preserve"><value>보기</value></data><data name="Hidden.Text" xml:space="preserve"><value>페이지가 메뉴에 숨겨져 있습니다</value></data><data name="Cancel.Text" xml:space="preserve"><value>취소</value></data><data name="Continue.Text" xml:space="preserve"><value>계속</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>누락된 언어 추가 완료. 부모 페이지에 속한 언어만 추가되었습니다.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>현지화를 업데이트하는 데는 모듈 수에 따라 몇 분이 걸릴 수 있습니다. 프로세스가 완전히 끝날 때까지 기다려 주십시오.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>끝났어!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>페이지를 위치로 드래그</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>페이지를 자체의 자식으로 드래그할 수 없습니다.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;이 페이지를 삭제하려면 확인하십시오.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>원하는 위치로 페이지를 드래그하십시오.</value></data><data name="Search.Text" xml:space="preserve"><value>검색</value></data><data name="page_name_tooltip" xml:space="preserve"><value>페이지 이름</value></data><data name="page_title_tooltip" xml:space="preserve"><value>페이지 제목</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>오류가 발생했습니다.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>모듈을 삭제하시겠습니까? "[MODULETITLE]이 페이지에서 "?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>사이트맵 우선 순위</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>원하는 우선순위를 입력합니다(0에서 1.0 사이). 이렇게 하면 사이트의 다른 페이지(기본값은 0.5)와 비교하여 Google에서 이 페이지가 어떻게 순위를 매길지 결정할 수 있습니다.</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>페이지 머리글 태그</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>태그를 입력하십시오 (예. 이 페이지의 HTML의 "HEAD" 태그에 렌더링되어야 하는 META 태그)입니다.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>태그 추가</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>메시지</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>이름이 필요합니다</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>이름이 이미 존재합니다</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>이름은 30자 이하여야 합니다</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>내용</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>콘텐츠가 필요합니다</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>이 태그를 정말로 삭제하시겠습니까?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>삭제</value></data><data name="AddUrl.Text" xml:space="preserve"><value>URL 추가</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>이 페이지의 URL</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL 종류</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>생성자</value></data><data name="None.Text" xml:space="preserve"><value>없음</value></data><data name="Include.Text" xml:space="preserve"><value>포함</value></data><data name="Exclude.Text" xml:space="preserve"><value>제외</value></data><data name="Security.Text" xml:space="preserve"><value>보안</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>보안 연결</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>이 페이지가 강제로 보안 연결( SSL) 을 사용할 지 여부를 지정합니다. 이 옵션은 관리자가 사이트 설정에서 SSL 사용을 선택한 경우에만 사용할 수 있습니다.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>인덱싱 허용</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>이 설정은 검색 크롤러가 페이지에 인덱스를 추가할지 여부를 제어합니다. ROBOTS 메타 태그에 INDEX/NOINDEX 값을 사용합니다.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>캐시 설정</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>출력 캐시 제공자</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>이 페이지에 사용할 공급자를 선택합니다.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>캐시 기간 (초)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>페이지를 캐시할 기간(초 단위)을 입력합니다. 이것은 정수여야 합니다.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>기본적으로 포함 / 제외 Params</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>INCLUDE로 설정하면, 모든 쿼리스트링 파라미터 값의 변화는 출력 캐시에 새로운 항목을 생성합니다. EXCLUDE 로 설정하면, 쿼리 문자열 파라미터는 캐시된 페이지를 변경하는 데 사용되지 않습니다.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>캐시 검증에 파라미터 포함</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>캐시된 페이지의 변형에 포함될 쿼리스트링크 매개변수 이름의 목록(쉼표로 구분). 이 설정은 위의 기본값이 캐시된 페이지 변형에서 EXCLUDE 쿼리 문자열 매개변수로 설정되어 있을 때만 유효합니다.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>캐시 검증에서 파라미터 제외</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>캐시된 페이지의 변형에서 제외될 쿼리 문자열 매개변수 이름의 목록(쉼표로 구분). 이 설정은 위의 기본값이 캐시된 페이지 변형에서 쿼리 문자열 매개변수를 INCLUDE 로 설정되어 있을 때만 유효합니다.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>한계에 따라 변경</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>이 페이지에 대해 캐시할 변형의 최대 수를 입력합니다. 정수여야 합니다. (이 기능은 서비스 거부 공격을 방지합니다.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>이 페이지의 모듈</value></data><data name="NoModules.Text" xml:space="preserve"><value>이 페이지는 모듈이 없습니다.</value></data><data name="Advanced.Text" xml:space="preserve"><value>고급</value></data><data name="Appearance.Text" xml:space="preserve"><value>모양</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>외관을 하위 페이지로 복사</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>자식 페이지로 복사 권한</value></data><data name="Layout.Text" xml:space="preserve"><value>레이아웃</value></data><data name="PageContainer.Text" xml:space="preserve"><value>페이지 컨테이너</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>페이지 스타일시트</value></data><data name="PageTheme.Text" xml:space="preserve"><value>페이지 테마</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>선택한 테마가 이 페이지에 적용됩니다.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>선택한 레이아웃이 이 페이지에 적용됩니다.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>선택한 컨테이너는 이 페이지의 모든 모듈에 적용됩니다.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>테마 레이아웃 및 컨테이너 미리보기</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>이 필드는 필수입니다</value></data><data name="AddPage.Text" xml:space="preserve"><value>페이지 추가</value></data><data name="PageSettings.Text" xml:space="preserve"><value>페이지 설정</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>여러 페이지 추가</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>고급 필터</value></data><data name="Clear.Text" xml:space="preserve"><value>삭제</value></data><data name="Apply.Text" xml:space="preserve"><value>적용</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>이것은 페이지의 이름입니다. 입력한 텍스트가 메뉴 시스템에 표시됩니다.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>메뉴에서 보기</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>메인 탐색 메뉴에 페이지를 포함할지 여부를 선택할 수 있습니다. 페이지가 메뉴에 포함되어 있지 않은 경우에도 페이지 URL을 기반으로 링크를 만들 수 있습니다.</value></data><data name="Name.Text" xml:space="preserve"><value>메시지</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>스케줄링 사용하기</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>이 페이지에 대한 예약을 활성화합니다.</value></data><data name="StartDate.Text" xml:space="preserve"><value>시작 날짜</value></data><data name="EndDate.Text" xml:space="preserve"><value>종료일</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>페이지의 제목을 입력합니다. 제목은 브라우저 창 제목에 표시됩니다. SEO를 위해 50 - 60 문자를 사용하는 것이 좋습니다</value></data><data name="Keywords.Text" xml:space="preserve"><value>키워드</value></data><data name="Tags.Text" xml:space="preserve"><value>태그</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>기존 페이지</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>사이트의 기존 페이지로 리디렉션합니다.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>절대 또는 상대 URL로 리디렉션합니다.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>영구적 리디렉션</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>이 페이지가 영구적으로 이동되었음을 클라이언트에게 알리려면 이 상자를 선택하십시오. 이것은 검색엔진이 URL을 수정하여 자원에 직접 연결할 수 있도록 허용합니다. LinkType이 None인 경우 이는 무시됩니다.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>새 창에서 링크 열기</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>새 브라우저 창에서 링크 열기</value></data><data name="Save.Text" xml:space="preserve"><value>저장</value></data><data name="Details.Text" xml:space="preserve"><value>자세한 정보</value></data><data name="Permissions.Text" xml:space="preserve"><value>권한</value></data><data name="Modules.Text" xml:space="preserve"><value>모듈</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>더</value></data><data name="Created.Text" xml:space="preserve"><value>생성됨</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] 로 [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>페이지 상위</value></data><data name="Status.Text" xml:space="preserve"><value>상태</value></data><data name="PageType.Text" xml:space="preserve"><value>페이지 종류</value></data><data name="PageId.Text" xml:space="preserve"><value>페이지 ID</value></data><data name="Standard.Text" xml:space="preserve"><value>기본</value></data><data name="Existing.Text" xml:space="preserve"><value>기존</value></data><data name="File.Text" xml:space="preserve"><value>파일</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>이 페이지에서만 불러오는 스타일시트입니다. 파일은 현재 웹사이트의 홈 디렉토리 또는 하위 폴더에 있어야 합니다.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>페이지 컨테이너 설정</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>페이지 레이아웃 설정</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>페이지 테마 설정</value></data><data name="BackToPages.Text" xml:space="preserve"><value>페이지로 돌아가기</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>변경 사항이 저장되지 않았습니다</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>자동</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>외관이 성공적으로 자식 페이지에 복사되었습니다</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>권한이 자식 페이지에 성공적으로 복사되었습니다</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>모듈 "[MODULETITLE]페이지가 삭제되었습니다.</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>대량 페이지 설정</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>추가할 대량 페이지</value></data><data name="AddPages.Text" xml:space="preserve"><value>페이지 추가</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>페이지 확인</value></data><data name="NoContainers.Text" xml:space="preserve"><value>이 테마는 어떤 컨테이너도 없습니다</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>이 테마는 레이아웃이 없습니다</value></data><data name="NoThemes.Text" xml:space="preserve"><value>귀하의 사이트에는 테마가 없습니다.</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>컨테이너를 불러올 테마를 선택하십시오</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>레이아웃을 불러올 테마를 선택하십시오.</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>이 작업을 수행하려면 레이아웃과 컨테이너를 선택해야 합니다.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>정말 닫으시겠습니까? 변경 사항이 있으며 손실됩니다. 계속하시겠습니까? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>같은 이름의 문서가 이미 존재합니다. {0} 동일한 URL 경로에서 {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>같은 URL 경로를 가진 페이지가 이미 있습니다. {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>선택한 페이지 이름은 페이지 계층의 동일한 수준에 있는 다른 페이지에서 이미 사용되고 있습니다.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>이 이름의 페이지는 휴지통에 존재합니다.  이 페이지를 복원하려면 휴지통을 사용합니다.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>줄당 한 페이지, 계층을 만들기 위해 "&gt;"로 시작</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] 날짜 [PAGES_TOTAL] 페이지가 생성되었습니다.</value></data><data name="System.Text" xml:space="preserve"><value>시스템</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>탭 이름이 비어 있습니다</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} 페이지 제목이 잘못되었습니다.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>입력된 페이지 URL에는 URL에서 사용할 수 없거나 URL에 대한 불법 문자가 포함되어 있습니다.   이 문자들은 제거되었습니다.  업데이트 단추를 다시 클릭하여 수정된 URL을 승인합니다.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>이 사용자 지정 URL에 대한 유효한 사이트 별칭을 선택하십시오.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>URL은 기존 URL의 복제입니다.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>요청이 잘못되었습니다</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Path와 일치하는 Querystring 매개변수가 있는 URL에 일치하도록 Redirect URL에 선택적 Querystring을 추가합니다. Querystring은 URL에서 첫번째 ?의 오른쪽에 있는 URL의 세그먼트입니다. 예를 들어 example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>쿼리 문자열</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>선택한 사이트 별칭이 기본 사이트 별칭과 다르면 사용 옵션을 선택합니다.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>선택한 사이트 별칭 사용</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>페이지 및 자식 페이지</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>상위 페이지와 동일</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>이 페이지만</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>특정 별칭을 사용하려면 페이지의 별칭을 선택합니다.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>사이트 별칭</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>URL의 경로를 지정합니다. http:// 또는 사이트 별칭을 입력하지 마십시오.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL 경로</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>'활성화' 또는 '리디렉션'을 선택합니다. 활성화된 URL은 페이지의 URL로 사용되며 HTTP 상태 코드 200을 반환합니다. '리디렉션'은 입력한 URL이 현재 페이지의 활성 URL으로 리디렉션됩니다.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL 종류</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>페이지가 존재하지 않습니다.  제안된 대체 옵션을 수락하려면 저장 을 클릭하십시오.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>이 URL을 제거하시겠습니까?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; 지정되지 않음 &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>권한이 없습니다.</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>템플릿으로 저장</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>페이지 설정으로 돌아가기</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>페이지 중복</value></data><data name="BranchParent.Text" xml:space="preserve"><value>부모 브랜치</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>모듈 설정</value></data><data name="TopPage.Text" xml:space="preserve"><value>페이지 맨 위</value></data><data name="Folder.Text" xml:space="preserve"><value>폴더</value></data><data name="TemplateName.Text" xml:space="preserve"><value>템플릿 이름</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>내용 포함</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>템플릿을 저장할 내보내기 폴더를 선택합니다.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>페이지 템플릿의 이름을 입력합니다.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>이 템플릿에 대한 설명을 입력하십시오.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>모듈 내용을 포함하려면 이 상자를 선택하십시오.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>폴더 검색</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>페이지 템플릿이 생성되었습니다. {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>페이지는 자식 페이지가 있기 때문에 중립 문화로 변환할 수 없습니다.</value></data><data name="Detached.Text" xml:space="preserve"><value>분리됨 {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>이 모듈은 삭제되고 휴지통에 있습니다.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>모듈: {0}&lt;br/&gt;모듈 제목: {1}&lt;br/&gt;네, 맞아요 {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>이 모듈의 제목을 편집할 수 있는 권한이 없습니다.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>번역되지 않음 {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>참조 {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>참조 기본 언어 {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>번역됨 {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>번역가에게 알리는 과정에서 잘못되었습니다.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>번역자 성공적으로 알림.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>다음 페이지는 번역을 위한 새로운 내용을 가지고 있습니다.&lt;br/&gt;페이지: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>번역을 위한 새로운 콘텐츠</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>페이지를 번역 가능하게 만들기</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>페이지 중립화</value></data><data name="Site.Text" xml:space="preserve"><value>사이트</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>페이지 템플릿은 유효한 xml 문서가 아닙니다.  다른 템플릿을 선택하고 다시 시도하십시오.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>누락된 언어 추가</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>번역자에게 알림</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>현지화 업데이트</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>이것은 "언어 중립" 페이지입니다. 이는 사이트의 모든 언어로 페이지가 표시될 수 있다는 것을 의미합니다. 언어 중립 페이지는 번역할 수 없습니다.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>이 번역 가능한 페이지로 변경하려면 여기에 버튼을 클릭하십시오.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>공유: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>공유: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>번역자에게 알림 보내기</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>번역자에게 보낼 메시지를 입력하십시오</value></data><data name="CopyModule.Text" xml:space="preserve"><value>모듈 복사</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>번역됨</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>게시됨</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>이것은 페이지의 모든 번역 버전을 삭제합니다. 페이지의 기본 문화 버전만 남아 있습니다. 정말 이렇게 하시겠습니까?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>페이지가 성공적으로 업데이트되었습니다.</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>페이지가 성공적으로 삭제되었습니다.</value></data><data name="DisableLink.Text" xml:space="preserve"><value>페이지 비활성화</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>페이지가 비활성화되면 어떤 탐색 메뉴에서도 클릭할 수 없습니다. 이 옵션은 자식 메뉴 항목에 대한 위치 지정자를 제공하는 데 사용됩니다.</value></data><data name="Description.Text" xml:space="preserve"><value>설명</value></data><data name="Title.Text" xml:space="preserve"><value>제목</value></data><data name="AddRole.Text" xml:space="preserve"><value>추가</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>역할을 추가하려면 입력하기 시작합니다.</value></data><data name="AddUser.Text" xml:space="preserve"><value>추가</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>사용자를 추가하려면 입력하기 시작합니다.</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>편집</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>역할별로 권한을 설정하는 역할 추가</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>사용자별로 권한을 설정하는 사용자 추가</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>그룹별 필터:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>역할별 권한</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>사용자에 의한 권한</value></data><data name="Role.Text" xml:space="preserve"><value>역할</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>숨겨진</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>보이는</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>비활성화됨</value></data><data name="User.Text" xml:space="preserve"><value>사용자</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>사이트 기본값</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>캐시 지우기 - 이 페이지</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>현재 캐시 수: {0} 이 페이지의 변형</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>캐시 기간은 정수여야 합니다.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Vary By Limit는 정수여야 합니다.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>태그 추가</value></data><data name="On.Text" xml:space="preserve"><value>켜짐</value></data><data name="Off.Text" xml:space="preserve"><value>꺼짐</value></data><data name="ParentPage.Text" xml:space="preserve"><value>부모 페이지</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>사용자가 이 메서드에 액세스할 수 없습니다.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>페이지를 찾을 수 없습니다.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>페이지를 찾을 수 없습니다.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>페이지 ID에 유효한 번호를 지정해야 합니다.</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>유효한 페이지 ID가 지정되지 않았습니다</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Page Id 또는 Page Name 플래그 --name를 지정해야 합니다.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>명령어를 지정하면 --{0} 플래그는 True 또는 False로 설정되어야 합니다.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>지정할 때 --{0}, 유효한 숫자 페이지 (탭) ID를 제공해야합니다</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>페이지가 없습니다.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>그건...{0} flag의 값은 유효한 Page(Tab) ID여야 합니다.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>페이지가 존재하지 않습니다.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>페이지가 삭제되었습니다.</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>새 페이지를 만들 수 없습니다.</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} 필수입니다.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>참이나 거짓을 통과해야 합니다.{0} 깃발</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>페이지를 찾을 수 없습니다.{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>그건...{0} 플래그 값은 업데이트하려는 페이지와 동일할 수 없습니다.</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>업데이트할 사항이 없습니다! 업데이트할 내용을 --{0} --{1} --{2} --{3}, 등등</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>포털 내의 페이지를 삭제하고 휴지통으로 보냅니다. 추가적인 안전을 위해, 이 방법은 자녀 페이지, 호스트 페이지 또는 //Admin 경로에 있는 페이지를 삭제할 수 없습니다.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>삭제할 Page ID를 명시적으로 지정합니다. 플래그 이름을 사용하는 것은 필요하지 않습니다. ID 값을 첫 번째 인수로 제공하기만 하면 됩니다. 필요한 경우 &lt;span class="mono"&gt;괄호&lt;/span&gt; 지정되지 않음</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>삭제할 문서의 이름(제목이 아닌)입니다.</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>페이지 계층에서 페이지의 부모 페이지/탭 ID. --name 를 delete 파라미터로 지정하고 page가 root에 없을 때만 필요합니다.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;페이지 ID별로 페이지 삭제&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;다른 부모 아래 이름으로 페이지 삭제&lt;/h4&gt;
+    &lt;p&gt;참고: 이 시점에서, Prompt는 자식이 있는 페이지를 삭제할 수 없습니다.&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;지정된 페이지에 대한 정보를 제공합니다.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;페이지 vs. 탭&lt;/strong&gt;: 역사적 이유로, DNN
+        내부적으로 페이지를 다음과 같이 참조합니다. &amp;quot;탭&amp;quot;. 그래서, 당신이 언제든지 참조를 볼 수 있습니다 &lt;em&gt;탭&lt;/em&gt;
+        또는 &lt;em&gt;페이지&lt;/em&gt;, 그들은 동등하다는 것을 기억하십시오. Prompt에서 반환된 값은 보통
+        DNN의 내부 명명 규칙을 사용합니다 (그래서 &lt;em&gt;탭&lt;/em&gt;), Prompt의 자체 구문은 보통 단어를 사용할지라도 &lt;em&gt;페이지&lt;/em&gt; 대신 &lt;em&gt;탭&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>검색할 Page ID를 명시적으로 지정합니다. 플래그의 사용은 필요하지 않습니다. ID 값을 첫 번째 인수로 제공하기만 하면 됩니다.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>페이지의 이름(제목이 아닌)입니다.</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>페이지 계층에서 페이지의 부모 페이지/탭 ID. --name 를 get 파라미터로 지정하고 page가 root에 없을 때만 필요합니다.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;페이지별로 페이지를 가져오기 (탭) ID&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;페이지 이름으로 페이지 가져오기&lt;/h4&gt;
+        &lt;p&gt;
+            참고: 이 방법은 포털 내에서만 페이지를 검색하므로 Host 페이지를 검색할 수 없습니다. 호스트 페이지는 기술적으로 포털 외부에 있습니다. 그러나 페이지 ID(DNN 용어로 TabID)를 사용하여 검색할 수 있습니다.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;탭 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;메시지&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;홈&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;제목&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;내 웹사이트&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;부모 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;컨테이너&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;메시지&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;테마&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]2014년 1월 1일 15시 30분&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;경로&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/홈&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;메뉴에 포함&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;참&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;키워드&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, 프롬프트&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;설명&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;범위에 그놈, 그놈 ...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;페이지 이름 및 부모에 의해 페이지를 가져옵니다&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;탭 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;메시지&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;페이지 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;제목&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;페이지 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;부모 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;컨테이너&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;메시지&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;테마&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;경로&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/ 페이지1 / 페이지1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;메뉴에 포함&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;참&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;키워드&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;설명&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;페이지 1은 내 부모님입니다. 페이지 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>DNN 포털 내에서 지정된 페이지로 이동합니다.</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>탐색할 페이지의 페이지(탭) ID를 지정합니다. 본문의 표현 &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; 플래그는 필요하지 않습니다. 명령 이름 후에 Page ID를 첫 번째 인수로 전달하십시오.</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>페이지의 이름(제목이 아닌)입니다.</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>페이지 계층에서 페이지의 부모 페이지/탭 ID. --name 를 goto 파라미터로 지정하고 page 가 root에 없을 때만 필요합니다.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;사이트 내의 페이지로 이동&lt;/h4&gt;
+    &lt;p&gt;이 명령은 Page ID 74의 페이지로 브라우저를 이동합니다.&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;지정된 기준에 따라 페이지 목록을 가져옵니다.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;페이지 vs. 탭&lt;/strong&gt;: 역사적 이유로, DNN
+        내부적으로 페이지를 다음과 같이 참조합니다. &amp;quot;탭&amp;quot;. 그래서, 당신이 언제든지 참조를 볼 수 있습니다 &lt;em&gt;탭&lt;/em&gt;
+        또는 &lt;em&gt;페이지&lt;/em&gt;, 그들은 동등하다는 것을 기억하십시오. Prompt에서 반환된 값은 보통
+        DNN의 내부 명명 규칙을 사용합니다 (그래서 &lt;em&gt;탭&lt;/em&gt;), Prompt의 자체 구문은 보통 단어를 사용할지라도 &lt;em&gt;페이지&lt;/em&gt; 대신 &lt;em&gt;탭&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>만약 &lt;span class="mono"&gt;참&lt;/span&gt;, 삭제된 페이지만(예: DNN의 휴지통에 있는) 반환됩니다. 만약 &lt;span class="mono"&gt;틀렸습니다&lt;/span&gt; 삭제되지 않은 페이지만 반환됩니다. 플래그가 지정되어 있지만 값이 없다면, &lt;span class="mono"&gt;참&lt;/span&gt; 로 가정됩니다. 플래그가 지정되지 않으면, 삭제된 페이지와 삭제되지 않은 페이지가 반환됩니다.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>표현식과 일치하는 이름의 페이지만 가져옵니다. 별표 와일드카드를 사용할 수 있습니다 (&lt;span class="mono"&gt;*&lt;/span&gt;0 이상의 문자를 일치시키는 )</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>검색할 자식 페이지가 있는 부모 페이지의 Page ID(Tab ID). 첫 번째 인수가 유효한 Page ID라면 --parentid 플래그를 사용할 필요가 없습니다.</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>경로가 표현식과 일치하는 페이지만 가져옵니다. 별표 와일드카드를 사용할 수 있습니다 (&lt;span class="mono"&gt;*&lt;/span&gt;0 이상의 문자를 일치시키는 )</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>표현식과 일치하는 스킨이 있는 페이지만 가져옵니다. 별표 와일드카드를 사용할 수 있습니다 (&lt;span class="mono"&gt;*&lt;/span&gt;0 이상의 문자를 일치시키는 )</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>표현식과 일치하는 제목의 페이지만 가져옵니다. 별표 와일드카드를 사용할 수 있습니다 (&lt;span class="mono"&gt;*&lt;/span&gt;0 이상의 문자를 일치시키는 )</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;현재 포털의 모든 페이지 목록&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;탭 ID&lt;/th&gt;
+                    &lt;th&gt;메시지&lt;/th&gt;
+                    &lt;th&gt;제목&lt;/th&gt;
+                    &lt;th&gt;부모 ID&lt;/th&gt;
+                    &lt;th&gt;테마&lt;/th&gt;
+                    &lt;th&gt;경로&lt;/th&gt;
+                    &lt;th&gt;메뉴에 포함&lt;/th&gt;
+                    &lt;th&gt;삭제됨&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;홈&lt;/td&gt;
+                    &lt;td&gt;홈 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]2014년 1월 1일 15시 30분&lt;/td&gt;
+                    &lt;td&gt;/홈&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;페이지 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ 페이지1&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;활동 피드&lt;/td&gt;
+                    &lt;td&gt;활동 피드&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ / 활동 피드&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33 페이지 찾음&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;부모 페이지의 자식 페이지 목록&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;탭 ID&lt;/th&gt;
+                    &lt;th&gt;메시지&lt;/th&gt;
+                    &lt;th&gt;제목&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;부모 ID&lt;/th&gt;
+                    &lt;th&gt;테마&lt;/th&gt;
+                    &lt;th&gt;경로&lt;/th&gt;
+                    &lt;th&gt;메뉴에 포함&lt;/th&gt;
+                    &lt;th&gt;삭제됨&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;사이트 설정&lt;/td&gt;
+                    &lt;td&gt;사이트 설정&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ 관리자 / 사이트 설정&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;확장자&lt;/td&gt;
+                    &lt;td&gt;확장자&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/admin/ 에 대한 검색 결과&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;보안 역할&lt;/td&gt;
+                    &lt;td&gt;보안 역할&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/admin/ 에 대한 검색 결과&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 페이지 찾음&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;휴지통에 있는 모든 페이지 목록&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;탭 ID&lt;/th&gt;
+                    &lt;th&gt;메시지&lt;/th&gt;
+                    &lt;th&gt;제목&lt;/th&gt;
+                    &lt;th&gt;부모 ID&lt;/th&gt;
+                    &lt;th&gt;테마&lt;/th&gt;
+                    &lt;th&gt;경로&lt;/th&gt;
+                    &lt;th&gt;메뉴에 포함&lt;/th&gt;
+                    &lt;th&gt;삭제됨&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;페이지 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ 페이지1&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 페이지 발견&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;모두 목록으로 보기 &amp;quot;관리&amp;quot; 관리자 메뉴에 있는 페이지&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;탭 ID&lt;/th&gt;
+                    &lt;th&gt;메시지&lt;/th&gt;
+                    &lt;th&gt;제목&lt;/th&gt;
+                    &lt;th&gt;부모 ID&lt;/th&gt;
+                    &lt;th&gt;테마&lt;/th&gt;
+                    &lt;th&gt;경로&lt;/th&gt;
+                    &lt;th&gt;메뉴에 포함&lt;/th&gt;
+                    &lt;th&gt;삭제됨&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;파일 관리Name&lt;/td&gt;
+                    &lt;td&gt;파일 관리Name&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;네이버 블로그&lt;/span&gt;파일&lt;span class="bg-info"&gt;관리&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;사이트 리디렉션 관리&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;네이버 블로그&lt;/span&gt;사이트 리디렉션&lt;span class="bg-info"&gt;관리&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;장치 미리보기 관리&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;네이버 블로그&lt;/span&gt;장치 미리 보기&lt;span class="bg-info"&gt;관리&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 페이지 찾음&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>페이지의 페이지 크기. 최대 500이야</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>레코드를 보여줄 페이지 번호.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>만약 &lt;span class="mono"&gt;참&lt;/span&gt;, 탐색 메뉴에서 볼 수있는 페이지 만 반환됩니다. 만약 &lt;span class="mono"&gt;틀렸습니다&lt;/span&gt; 숨겨진 페이지만 반환됩니다. 플래그가 지정되어 있지만 값이 없다면, &lt;span class="mono"&gt;참&lt;/span&gt; 로 가정됩니다. 플래그가 지정되지 않으면, 보이는 페이지와 숨겨진 페이지 모두 반환됩니다.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>포털 내에서 새 페이지를 생성합니다.</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>페이지에 사용할 설명</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>페이지에 사용할 키워드</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>페이지에 사용할 이름입니다. 너희들 &lt;code&gt;--name&lt;/code&gt; flag 는 첫번째 인수가 string 이고 flag 이 아닌 경우에는 명시적으로 선언할 필요가 없습니다.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>이 페이지가 페이지의 자식 페이지가 되기를 원한다면, 해당 페이지의 ID를 메인 페이지로 지정하세요. &lt;span class="mono"&gt;괄호&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>페이지에 사용할 표시 제목</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>페이지에 사용할 사용자 지정 URL. 지정되지 않으면, &lt;span class="mono"&gt;--name 로 시작합니다&lt;/span&gt; URL을 만들 때 DNN에서 사용합니다.</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>true이면, 페이지는 사이트의 탐색 메뉴에서 볼 수 있습니다.</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;새 페이지 만들기 (최소 구문)&lt;/h4&gt;
+    &lt;h5&gt;암시적으로 사용 &lt;span class="mono"&gt;--name 로 시작합니다&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;명시적으로 사용 &lt;span class="mono"&gt;--name 로 시작합니다&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;탭 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;메시지&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;새 페이지&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;제목&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;부모 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;컨테이너&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;메시지&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;테마&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;경로&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/ / 메시지를 보내기&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;메뉴에 포함&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;키워드&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;설명&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;추가 옵션이 있는 자식 페이지 만들기&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;탭 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;메시지&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;내 서브 페이지&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;제목&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;이것은 페이지 제목입니다&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;부모 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;컨테이너&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;메시지&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;테마&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;경로&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/home/ 에 대한 검색 결과&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;메뉴에 포함&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;키워드&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;샘플, 하위 페이지, 프롬프트, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;설명&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>지정된 페이지의 속성을 설정하거나 업데이트합니다.</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>페이지에 사용할 설명</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>업데이트할 페이지의 ID입니다.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>페이지에 사용할 키워드</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>페이지에 사용할 이름</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>이 페이지가 페이지의 자식 페이지가 되기를 원한다면, 해당 페이지의 ID를 메인 페이지로 지정하세요. &lt;span class="mono"&gt;괄호&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>페이지에 사용할 표시 제목</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>페이지에 사용할 사용자 지정 URL. 지정되지 않으면, &lt;span class="mono"&gt;--name 로 시작합니다&lt;/span&gt; URL을 만들 때 DNN에서 사용합니다.</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>true이면, 페이지는 사이트의 탐색 메뉴에서 볼 수 있습니다.</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;페이지의 속성 업데이트&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;탭 ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;메시지&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;페이지25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;제목&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;새 페이지 제목&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;부모 ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;컨테이너&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;메시지&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;테마&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;경로&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;/ / 메시지를 보내기&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;메뉴에 포함&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;참&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;키워드&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;설명&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;페이지의 부모 변경&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;탭 ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;메시지&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;페이지2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;제목&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;페이지 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;부모 ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;컨테이너&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;메시지&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;테마&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;경로&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;페이지 2 / 페이지 3&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;메뉴에 포함&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;참&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;키워드&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;샘플, 하위 페이지, 프롬프트, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;설명&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>페이지 명령</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>페이지를 추가할 수 있는 권한이 없습니다.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>이 페이지를 편집할 수 있는 권한이 없습니다.</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>이 페이지를 복사할 수 있는 권한이 없습니다.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>페이지를 관리할 수 있는 권한이 없습니다.</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>페이지를 찾을 수 없습니다.</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>이 페이지를 삭제할 수 있는 권한이 없습니다.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>특수 문서를 삭제할 수 없습니다.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>새 편지함</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>복사</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>참조</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>수정된 날짜 범위로 필터링</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>페이지 유형별로 필터링</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>게시 상태에 의해 필터링</value></data><data name="lblDraft.Text" xml:space="preserve"><value>초안</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>일반 필터</value></data><data name="lblNone.Text" xml:space="preserve"><value>없음</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>페이지가 발견되었습니다.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>게시됨</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>태그 필터</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>모두 축소</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>모두 확장</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>현재 선택된 페이지가 없습니다.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>페이지가 성공적으로 생성되었습니다.</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>날짜 범위</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>날짜부터</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>페이지 찾음</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>게시 날짜</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>게시 상태</value></data><data name="lblAll.Text" xml:space="preserve"><value>모두</value></data><data name="lblFile.Text" xml:space="preserve"><value>파일</value></data><data name="lblNormal.Text" xml:space="preserve"><value>기본</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>수정일</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>페이지를 찾을 수 없습니다.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>페이지 검색 결과</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>태그로 필터링하려면 입력하기 시작합니다.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>수정된 날짜 범위</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>누르기 {save|[ENTER]} 저장하려면, 또는 {cancel|[ESC]} 취소</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>파일 시스템 찾아보기</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>이미지</value></data><data name="DragDefault.Text" xml:space="preserve"><value>파일 드래그 및 드롭 또는 옵션 선택</value></data><data name="DragOver.Text" xml:space="preserve"><value>파일 드래그 앤 드롭</value></data><data name="LinkButton.Text" xml:space="preserve"><value>URL 링크 입력</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>누르기 {save|[ENTER]} 저장하려면, 또는 {cancel|[ESC]} 취소</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL 링크</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>파일 검색...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>폴더 검색...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>파일 업로드</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>업로드 완료</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>업로드 실패</value></data><data name="Uploading.Text" xml:space="preserve"><value>업로드 중...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>잘못된 형식</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>절대 또는 상대 URL이 필요합니다.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>리디렉션 페이지를 보려면 로그인 해야 합니다.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>리디렉션할 페이지가 필요합니다.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>유효한 파일이 필요합니다.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] 페이지가 유효하다고 판단되었습니다.</value></data><data name="EditContent.Text" xml:space="preserve"><value>내용 편집</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>영구적으로 폐쇄될 거야 &lt;b&gt;삭제&lt;/b&gt; 메시지&lt;b&gt;{0}&lt;/b&gt;이 페이지의 ' 번역. 진정으로 계속하시겠습니까?</value></data><data name="IconFile.Help" xml:space="preserve"><value>페이지 아이콘은 테마나 메뉴 시스템에서 각 페이지에 사용할 수 있는 이미지입니다.</value></data><data name="IconFile.Text" xml:space="preserve"><value>작은 아이콘</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>페이지 아이콘은 테마나 메뉴 시스템에서 각 페이지에 사용할 수 있는 이미지입니다.</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>큰 아이콘</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>이 모듈의 로컬라이제이션을 사용하려면 클릭하십시오</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>이 모듈의 로컬라이제이션을 비활성화하려면 누르십시오</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>번역된 모듈을 표시하려면 선택하십시오</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>번역 중인 모듈로 표시하려면 선택 해제</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>모든 모듈을 번역된 것으로 표시하려면 선택하십시오</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>모든 모듈을 번역 중인 것으로 표시하려면 선택 해제</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>모든 모듈을 로컬리제이션하려면 클릭</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>모든 모듈의 현지화를 비활성화하려면 클릭하십시오</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>이 언어로 번역된 페이지를 표시하려면 선택하십시오.</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>이 언어의 번역이 미뤄지고 있는 페이지로 표시하려면 선택 해제</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>이 언어로 게시된 것으로 표시하려면 선택하십시오.</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>이 언어의 게시 중인 페이지로 표시하려면 선택 해제</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>이것은 현지화된 공유 모듈입니다</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>부모 페이지가 제공되지 않음</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>게시 날짜로 필터링</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>워크플로우별 필터링</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>워크플로우</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>워크플로 설정</value></data><data name="EnabledVersioning" xml:space="preserve"><value>버전 관리 사용하기</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>활성화되면, DNN은 편집 중에 게시된 페이지의 새로운 버전을 생성하고 이전 버전을 기록에 보관합니다.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>콘텐츠 워크플로우 사용</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>활성화되면 DNN은 페이지 편집의 게시 프로세스 중에 선택한 콘텐츠 워크플로를 적용합니다.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>보기</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>페이지를 보는 것을 허용합니다.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>추가</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>자식 페이지를 추가할 수 있습니다.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>내용</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>페이지의 내용을 편집할 수 있습니다.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>복사</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>페이지를 복사할 수 있습니다.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>삭제</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>페이지를 삭제할 수 있습니다.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>내보내기</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>페이지를 내보낼 수 있습니다.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>가져오기</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>페이지 가져오기를 허용합니다.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>관리</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>권한을 제외한 페이지 설정을 관리할 수 있습니다.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>탐색</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>탐색 메뉴에서 페이지를 보는 것을 허용합니다.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>편집</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>모듈 추가 및 권한 변경을 포함한 전체 제어를 허용합니다.</value></data></root>

@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>عرض حالة الجدول الزمني</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>رؤية تاريخ الجدول الزمني</value></data><data name="plType.Text" xml:space="preserve"><value>اسم الرتبة الكامل ومجموعتها</value></data><data name="plEnabled.Text" xml:space="preserve"><value>تمكين الجدول الزمني</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>التواتر</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>حدد الفترة الزمنية لتحديد مدى تواتر تشغيل هذه المهمة.</value></data><data name="Minutes.Text" xml:space="preserve"><value>المحاضر</value></data><data name="Days.Text" xml:space="preserve"><value>أيام</value></data><data name="Hours.Text" xml:space="preserve"><value>الساعات</value></data><data name="Weeks.Text" xml:space="preserve"><value>أسابيع</value></data><data name="Months.Text" xml:space="preserve"><value>الشهور</value></data><data name="Years.Text" xml:space="preserve"><value>السنوات</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>إعادة محاولة الزمن</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>حدد الفترة الزمنية لإعادة تشغيل هذه المهمة بعد الفشل.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>الاحتفاظ بتاريخ الجدول الزمني</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>انقر على عدد البنود التي تريد الاحتفاظ بها في تاريخ الجدول الزمني.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>التشغيل عند الحدث</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>اختر "بدء التطبيق" لتشغيل هذا الحدث عندما يبدأ تطبيق الويب. لاحظ أن الأحداث التي تجري على APPLICATION_END قد لا تجري بشكل موثوق به على بعض المضيفين.</value></data><data name="None.Text" xml:space="preserve"><value>لا شيء</value></data><data name="All.Text" xml:space="preserve"><value>جميع</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>مهام اللحاق بالركب</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>حدد هذا المربع لتشغيل هذا الحدث مرة واحدة لكل تردد تم تفويته أثناء أي وقت توقف الخادم.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>الوحدات</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>أدخل الجداول أو الأشياء الأخرى التي يعتمد عليها هذا الحدث.  مثل "المستخدمين,المستخدمين على الانترنت"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>تم حفظ تغييراتك.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>حذف البند من الجدول.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>لم يتسن حذف بند الجدول. يرجى محاولة لاحقاً.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>تحرير المهمة</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;الجدول الزمني&lt;/h1&gt;&lt;p&gt;يسمح لك بتحديد مواعيد المهام التي ستنفذ في فترات محددة.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>هذا هو اسم الفئة الكاملة يليه اسم التجميع.  على سبيل المثال "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>اسم الخادم:</value></data><data name="plServers.Help" xml:space="preserve"><value>تصفية المهام المقررة بواسطة خادم واحد أو اختر كل لعرض جميع المهام.</value></data><data name="Seconds.Text" xml:space="preserve"><value>ثانية</value></data><data name="plEnabled.Help" xml:space="preserve"><value>حدد هذا المربع لتفعيل الجدول الزمني لهذه المهمة.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>أدخل اسماً للمهمة المقررة.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>الاسم الودي</value></data><data name="cmdRun.Text" xml:space="preserve"><value>إبدأ الآن</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>تحذف</value></data><data name="RunNow.Text" xml:space="preserve"><value>أضيف البند إلى الجدول الزمني للتنفيذ الفوري.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>نوع البند من الجدول مطلوب.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>ويتراوح نطاق الترددات بين ١ و ٩٩٩٩٩٩ .</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>يجب أن تحدد قيمة التردد من 1 إلى 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>نطاق تردد إعادة المحاولة هو من 1 إلى 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>تاريخ/وقت البدء</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>أدخل تاريخ/وقت البدء للمهمة المقررة.  ملاحظة: إذا كان الخادم متوقفاً في الوقت المحدد أو كانت هناك أعمال أخرى جارية بالفعل، فإن العمل سيجري بمجرد أن يعود الخادم إلى التشغيل.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>وقيمتا التواتر وإعادة المحاولة غير صحيحتين لأن الفترة الفاصلة بين إعادة المحاولة تتجاوز الفترة الفاصلة بين التواتر.</value></data><data name="AddContent.Action" xml:space="preserve"><value>إضافة بند إلى الجدول الزمني</value></data><data name="Type.Header" xml:space="preserve"><value>النوع</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>تمكين</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>زمن المحاولة</value></data><data name="NextStart.Header" xml:space="preserve"><value>البداية التالية</value></data><data name="NextStart.Label" xml:space="preserve"><value>البداية التالية</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>تاريخ المشروع</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>كل</value></data><data name="Minute.Text" xml:space="preserve"><value>دقيقة</value></data><data name="Hour.Text" xml:space="preserve"><value>الساعة</value></data><data name="Day.Text" xml:space="preserve"><value>يوم</value></data><data name="n/a.Text" xml:space="preserve"><value>غير متاح</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>الجدول الزمني</value></data><data name="Name.Header" xml:space="preserve"><value>اسم المهمة</value></data><data name="History.Text" xml:space="preserve"><value>رؤية التاريخ</value></data><data name="Status.Text" xml:space="preserve"><value>عرض الحالة</value></data><data name="ViewLog.Header" xml:space="preserve"><value>السجل</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>طريقة الجدول الزمني:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>طريقة التحكم في الوقت تحتفظ بخيط منفصل لتنفيذ المهام المقررة بينما العملية العاملة حية. بدلا من ذلك، طريقة الطلب ينفذ المهام عندما يتم تقديم طلبات HTTP.  يمكنك أيضاً تعطيل المخطط باختيار خيار المعطل.</value></data><data name="Disabled.Text" xml:space="preserve"><value>المعوقون</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>طريقة التوقيت</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>طريقة الطلب</value></data><data name="Settings.Text" xml:space="preserve"><value>الإعدادات</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>الجدول الزمني للتأخير:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>عدد الدقائق التي ينبغي للنظام الانتظار قبل تنفيذ أي أعمال مخططة بعد إعادة التشغيل. الافتراض هو دقيقة واحدة.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>وينبغي أن تكون القيمة بالدقائق.</value></data><data name="Started.Header" xml:space="preserve"><value>بدأت</value></data><data name="Ended.Header" xml:space="preserve"><value>انتهى</value></data><data name="Duration.Header" xml:space="preserve"><value>المدة (بالثواني)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>نجح</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>البدء/النهاية/البداية التالية</value></data><data name="Notes.Header" xml:space="preserve"><value>حواشي</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>تاريخ المهمة</value></data><data name="Description.Header" xml:space="preserve"><value>وصف المشروع</value></data><data name="Start.Header" xml:space="preserve"><value>البدء/النهاية/التالي</value></data><data name="Server.Header" xml:space="preserve"><value>تشغيل على الخادم</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>الحالة:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>الحد الأقصى للمسارات:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>المواضيع النشطة:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>1 - المادة 2</value></data><data name="lblCommand.Text" xml:space="preserve"><value>القيادة:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>تجهيز البنود</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>الوحدات: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>المسبب: </value></data><data name="Thread.Header" xml:space="preserve"><value>الخيط: </value></data><data name="Servers.Header" xml:space="preserve"><value>حواسيب خدمة الشبكة: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>البنود في قائمة الانتظار</value></data><data name="Overdue.Header" xml:space="preserve"><value>التأخر (بالثواني): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>الوقت المتبقي: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>لا توجد مهام في الصف</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>كلما كان لديك مهام في صف أو معالجة، سوف تظهر هنا.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>المخطط معطل حاليا.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>توقفت يدويا من صفحة حالة الجدول الزمني</value></data><data name="cmdStart.Text" xml:space="preserve"><value>البدء</value></data><data name="cmdStop.Text" xml:space="preserve"><value>توقف</value></data><data name="cmdSave.Text" xml:space="preserve"><value>حفظ</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>الجدول الزمني</value></data><data name="Stop.Header" xml:space="preserve"><value>توقف</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>صف المهام</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>التاريخ</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>تاريخ المهمة: </value></data><data name="Cancel.Text" xml:space="preserve"><value>إلغاء</value></data><data name="Update.Text" xml:space="preserve"><value>آخر المستجدات</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>لم يحدد</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>إنتظار الخيط المفتوح</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>الجدول الزمني للأحداث الجارية</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>الجدول الزمني للتنفيذ</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>الجدول الزمني للطلبات الجارية</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>في انتظار الطلب</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>إغلاق</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>تم تحديث إعدادات المخطط بنجاح.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>لم يكن بالإمكان تحديث إعدادات الجدول الزمني. يرجى محاولة لاحقاً.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>بدأ الجدول الزمني بنجاح.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>لم يكن بالإمكان بدء المخطط. يرجى محاولة لاحقاً.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>توقّف المخطط بنجاح.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>لم يكن من الممكن إيقاف المخطط. يرجى محاولة لاحقاً.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>الجدول الزمني للبدء</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>جدول توقيف</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>لتجنب الفشل، يوصى بشدة بإنشاء هذا المخطط ليعمل على الخادم (الخواديم) الشبكية التالية:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;هل تستمر على أي حال؟</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>تأخير البدء (دقائق):</value></data><data name="processing.Text" xml:space="preserve"><value>تجهيز ...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>لم يتسن إضافة هذا البند إلى الجدول الزمني. يرجى محاولة لاحقاً.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>تشغيل على الخادم</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>المدة (ثانيات)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>جدول زمني</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>تم تحديث البند الجدولي بنجاح.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>لم يتسن تحديث بند الجدول. يرجى محاولة لاحقاً.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>تم إنشاء البند الجدولي بنجاح.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>لم يكن بالإمكان إنشاء البند المقرر. يرجى محاولة لاحقاً.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>هل أنت متأكد من أنك تريد حذف هذا البند من الجدول الزمني؟</value></data><data name="Yes.Text" xml:space="preserve"><value>نعم</value></data><data name="No.Text" xml:space="preserve"><value>لا</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>هل أنت متأكد من أنك تريد إلغاء تغييراتك؟</value></data><data name="ServerTime.Text" xml:space="preserve"><value>وقت الخادم:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>إضافة مهمة</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} النتائج لكل صفحة</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>عرض {0}-{1} من {2} النتائج</value></data><data name="Servers.Text" xml:space="preserve"><value>حواسيب خدمة الشبكة</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>أقل من دقيقة</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>دقيقة</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>دقائق</value></data><data name="HourSingular.Text" xml:space="preserve"><value>الساعة</value></data><data name="HourPlural.Text" xml:space="preserve"><value>الساعات</value></data><data name="DaySingular.Text" xml:space="preserve"><value>يوم</value></data><data name="DayPlural.Text" xml:space="preserve"><value>أيام</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>فشل في استعادة تفاصيل المهمة. يرجى الرجوع إلى سجل الأحداث للحصول على مزيد من التفاصيل.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>عندما يحدد،{0} لا يمكن أن يكون هذا الرمز فارغا.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>عندما يحدد،{0} يجب أن يكون الراية رقماً.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>عندما يحدد،{0} يجب أن يكون الراية صحيح أو خاطئ.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>.... الـ{0} مطلوب إعطاء علم.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>يجب عليك تحديد هوية البند المحدد باستخدام --{0} أو عن طريق نقل الرقم كحجة أولى.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>المهمة معطلة بالفعل.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>المهمة مُمكنة بالفعل.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>لم توجد مهمة مع رمز {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>المهمة {0} تم العثور على</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} لم توجد مهام.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>تم تحديث المهمة بنجاح.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>فشل تحديث المهمة.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>يسترجع تفاصيل مهمة الجدول الزمني المحددة. وتشير الشبكة إلى هذه العناصر بوصفها جداول أو بنود جدولة. يشير إليها الطلب بوصفها مهام.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>هوية الجدول للبنود التي تريد استرجاعها. إذا مررت قيمة ID كقيمة أولى بعد اسم الأمر، فلن تحتاج إلى استخدام قيمة id صراحةً. &lt;span class="mono"&gt;--id&lt;/span&gt; اسم العلم.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;أحصل على مهمة&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;النتائج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;الجدول&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1 - التعاون&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;إرسال الرسائل&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;النوع&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;خدمة البريد الإلكتروني (DotNetNuke)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;التالي&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53 التوقيت العالمي المنسق&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تمكين&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;اللحاق بالركب&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;أنشئت&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 الفصل الثالث&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تاريخ البدء&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 الفصل الثالث&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>يسترجع قائمة بالمهام المقررة استنادا إلى المعايير المحددة. وتشير الشبكة إلى هذه العناصر بوصفها جداول أو بنود جدولة. يشير إليها الطلب بوصفها مهام.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>عندما يتم تحديدها، سوف يعيد Prompt المهام التي تم تمكينها (إذا تم تعيين هذه الراية إلى true) أو تم تعطيلها (إذا تم تعيينها إلى false). إذا لم يتم تحديد هذه العلامة، فإن Prompt سيعيد المهام بغض النظر عن حالتها المُمكنة.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>عندما يتم تحديدها، سوف يعيد Prompt المهام التي يطابق اسمها الودي التعبير. هذا يدعم مطابقة الرمز الواسع من خلال النجمة ( &lt;span class="mono"&gt;*&lt;/span&gt; ) لتمثيل صفر )٠( أو أكثر من الحروف.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;قائمة جميع المهام&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;النتائج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;الجدول&lt;/th&gt;
+      &lt;th&gt;1 - التعاون&lt;/th&gt;
+      &lt;th&gt;التالي&lt;/th&gt;
+      &lt;th&gt;تمكين&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;الرسائل&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;تطهير الخادم&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;تنظيف ملفات اعتماد الزبون&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;ذاكرة التخزين المؤقت لتسجيل التطهير&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;نموذج التخلص من الخادم المؤقت&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533 الوثائق الرسمية&lt;/td&gt;
+      &lt;td&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;عُثر على 10 مهام&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;قائمة جميع المهام المسموح بها&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;النتائج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;الجدول&lt;/th&gt;
+      &lt;th&gt;1 - التعاون&lt;/th&gt;
+      &lt;th&gt;التالي&lt;/th&gt;
+      &lt;th&gt;تمكين&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;الرسائل&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;نموذج التخلص من الخادم المؤقت&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533 الوثائق الرسمية&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;تاريخ جدول التطهير&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;البحث:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94 الوثائق الرسمية&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;عُثر على 4 مهام&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;قائمة جميع المهام التي يبدأ اسمها ب &amp;quot;التطهير&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;النتائج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;الجدول&lt;/th&gt;
+      &lt;th&gt;1 - التعاون&lt;/th&gt;
+      &lt;th&gt;التالي&lt;/th&gt;
+      &lt;th&gt;تمكين&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تطهير الخادم&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تنظيف ملفات اعتماد الزبون&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ذاكرة التخزين المؤقت لتسجيل التطهير&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;نموذج التخلص من الخادم المؤقت&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تطهير مخزن المخرجات&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تاريخ جدول التطهير&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تطهير المستخدمين على الإنترنت&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;عُثر على 7 مهام&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;قائمة جميع المهام التي تبدأ بأسم &amp;quot;التطهير&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;النتائج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;الجدول&lt;/th&gt;
+      &lt;th&gt;1 - التعاون&lt;/th&gt;
+      &lt;th&gt;التالي&lt;/th&gt;
+      &lt;th&gt;تمكين&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;نموذج التخلص من الخادم المؤقت&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تاريخ جدول التطهير&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45 التوقيت العالمي المنسق&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;عُثر على مهمتين&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>تحديد أو تحديث خصائص المهمة المحددة المقررة.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>عندما يكون صحيحاً، ستتم تفعيل المهمة المحددة. إذا كان قيمة هذا الخيار غير صحيحة، فإن المهمة المحددة ستُعطل.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>هوية الجدول الزمني للمهمة التي تريد تحديثها. يمكنك أن تتجنب كتابة &lt;span class="mono"&gt;--id&lt;/span&gt; علامة من خلال مجرد نقل جدول هوية كحجة أولى.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;تعطيل &amp;quot;تاريخ جدول التطهير&amp;quot; المهمة&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;النتائج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;الجدول&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1 - التعاون&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;تاريخ جدول التطهير&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;النوع&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;قائمة النجوم في كوكبة السرطان "Dwarf Star".&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;التالي&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تمكين&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;اللحاق بالركب&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;غير صحيح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;أنشئت&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 الفصل الثالث&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تاريخ البدء&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79 الوثائق الرسمية&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        استكمل 1 مهمة
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>أوامر الجدول الزمني</value></data></root>

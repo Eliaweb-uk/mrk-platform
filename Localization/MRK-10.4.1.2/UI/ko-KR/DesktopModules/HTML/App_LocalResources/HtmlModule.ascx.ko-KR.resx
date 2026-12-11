@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>내용 편집</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Text/HTML 모듈은 일반 텍스트, 리치 텍스트 또는 HTML을 렌더링합니다. 다섯 가지 편집 보기를 사용할 수 있습니다. &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;기본 텍스트 상자 / 텍스트&lt;/strong&gt;: 기본적인 텍스트와 HTML 태그를 렌더링합니다.  새 줄에 입력한 텍스트는 줄바꿈으로 렌더링됩니다. 텍스트 스타일은 스타일 시트에 설정된 일반 스타일입니다.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;기본 텍스트 상자 / HTML&lt;/strong&gt;: HTML 형식으로 기본 텍스트를 표시합니다.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;기본 텍스트 상자 / Raw&lt;/strong&gt;: HTML 형식으로 기본 텍스트를 표시합니다. 새 줄에 입력한 텍스트는 줄바꿈으로 렌더링되지 않습니다.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;리치 텍스트 편집기 / HTML&lt;/strong&gt;: 다른 소스에서 HTML을 붙여넣을 수 있습니다.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;리치 텍스트 편집기 / 디자인&lt;/strong&gt;: 하이퍼링크, 이메일 링크, 파일 관리자 이미지 갤러리, 글자점, 철자 검사 등의 기능을 가진 전체 워드 프로세서 또는 WYSIWYG (What You See Is What You Get) 편집기.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;또한 모듈은 버전 관리 및 워크플로우를 지원합니다.  커뮤니티 에디션에서는 두 가지 워크플로우 모드를 사용할 수 있습니다 - 직접 게시 및 콘텐츠 스테이징.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>귀하의 콘텐츠를 입력하려면 여기를 클릭하십시오.</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>편집(연필 아이콘) 작업 메뉴에서 "내용 편집"을 선택합니다.</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>콘텐츠를 입력하려면 편집 모드에 있어야 하며, 그 다음에는 모듈 작업 메뉴 또는 모듈 작업 버튼을 사용하여 콘텐츠를 관리할 수 있습니다.</value></data><data name="Workflow.Action" xml:space="preserve"><value>워크플로우</value></data><data name="MyWork.Action" xml:space="preserve"><value>내 작품</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>굵게</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>들여쓰기</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>윤곽선</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>들여쓰기</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>밑줄</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>취소</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>링크 만들기</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>편집</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>중앙 정렬</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>왼쪽 정렬</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>오른쪽으로 정렬</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>순서대로 목록</value></data><data name="Save.ToolTip" xml:space="preserve"><value>저장</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>순서가 없는 목록</value></data></root>

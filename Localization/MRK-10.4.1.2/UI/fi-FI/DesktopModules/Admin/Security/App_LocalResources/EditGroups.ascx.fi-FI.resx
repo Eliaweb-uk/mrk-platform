@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plRoleGroupName.Text" xml:space="preserve"><value>Ryhmän nimi:</value></data><data name="plRoleGroupName.Help" xml:space="preserve"><value>Kirjoita rooliryhmän nimi.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Kuvaus:</value></data><data name="plDescription.Help" xml:space="preserve"><value>Kirjoita rooliryhmän kuvaus.</value></data><data name="valRoleGroupName.Text" xml:space="preserve"><value>Sinun on annettava kelvollinen nimi.</value></data><data name="ControlTitle_editgroup.Text" xml:space="preserve"><value>Muokkaa rooliryhmää</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Tietoja rooliryhmien muokkaamisesta&lt;/h1&gt;&lt;p&gt;Järjestelmänvalvojat voivat hallita sivustolleen määritettyjä suojausroolien ryhmiä. Moduulin avulla voit lisätä uusia ryhmiä, muokata olemassa olevia ryhmiä ja poistaa ryhmiä.&lt;/p&gt;</value></data><data name="DuplicateRoleGroup.Text" xml:space="preserve"><value>Samaa nimeä käyttävä rooliryhmä on jo olemassa. Uusi ryhmä ei lisätty.</value></data></root>

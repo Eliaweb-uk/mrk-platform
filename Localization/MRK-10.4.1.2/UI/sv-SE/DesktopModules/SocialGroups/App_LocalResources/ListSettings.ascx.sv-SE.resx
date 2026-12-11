@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Inställningar för gruppmodul</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Välj den rollgrupp som innehåller de roller du vill visa.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Standardrollgrupp</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Välj sidan där användarna ska gå för att skapa nya grupper.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Markera den här rutan om du vill tillåta användare att filtrera grupper.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Aktivera gruppsökning</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Ange antalet grupper som ska visas per sida.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Sidstorlek för grupplista</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Välj sorteringsriktning för listan med grupper.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Sortera efter riktning</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Välj det fält som ska användas för att sortera listan med grupper.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Sortera listan efter</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Du kan ändra standardmallen för att anpassa visningen av grupplistan.  Vanliga tokens är: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Grupplista mall</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Markera den här rutan om du bara vill visa grupper som den aktuella användaren tillhör.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Visa endast användargrupper</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Markera den här rutan om du vill att nya grupper ska godkännas av en gruppmoderator.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Gruppskapande kräver godkännande</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Välj den sida som användarna ska gå till för att visa en viss grupp.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Du kan ändra standardmallen för att anpassa visningen av grupplistan.  Vanliga tokens är: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Ogiltig sidstorlek anges. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Välj det läge som modulen ska visas i.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Modulvyläge</value></data></root>

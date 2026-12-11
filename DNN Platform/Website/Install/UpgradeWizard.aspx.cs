@@ -9,7 +9,7 @@ namespace DotNetNuke.Services.Install
     using System.IO;
     using System.Linq;
     using System.Text;
-    using System.Threading;
+
     using System.Web;
     using System.Web.Services;
     using System.Web.UI;
@@ -340,6 +340,7 @@ namespace DotNetNuke.Services.Install
 
             base.OnLoad(e);
             this.LocalizePage();
+            WizardPresentation.Apply(this.ClientDependencyHeadCss);
 
             if (this.Request.RawUrl.EndsWith("?complete"))
             {
@@ -563,7 +564,7 @@ namespace DotNetNuke.Services.Install
 
             if (culture != null)
             {
-                Thread.CurrentThread.CurrentUICulture = new CultureInfo(culture);
+                WizardPresentation.SetCulture(culture);
             }
 
             // bail out early if upgrade is in progress
@@ -833,24 +834,16 @@ namespace DotNetNuke.Services.Install
 
         private void SetBrowserLanguage()
         {
-            string cultureCode;
-            if (string.IsNullOrEmpty(this.PageLocale.Value) && string.IsNullOrEmpty(culture))
+            var cultureCode = WizardPresentation.ResolveCulture(new[]
             {
-                cultureCode = TestableLocalization.Instance.BestCultureCodeBasedOnBrowserLanguages(supportedLanguages);
-            }
-            else if (string.IsNullOrEmpty(this.PageLocale.Value) && !string.IsNullOrEmpty(culture))
-            {
-                cultureCode = culture;
-            }
-            else
-            {
-                cultureCode = this.PageLocale.Value;
-            }
+                this.PageLocale.Value,
+                this.Request.QueryString["culture"],
+            });
 
             this.PageLocale.Value = cultureCode;
             culture = cultureCode;
 
-            Thread.CurrentThread.CurrentUICulture = new CultureInfo(cultureCode);
+            WizardPresentation.SetCulture(cultureCode);
         }
 
         private void CompleteUpgrade()
@@ -869,7 +862,7 @@ namespace DotNetNuke.Services.Install
             Upgrade.Upgrade.DeleteInstallerFiles();
 
             Config.Touch(this.applicationStatus);
-            this.Response.Redirect("../Default.aspx", true);
+            this.Response.Redirect("~/", true);
         }
 
         private void SslRequiredCheck()

@@ -37,7 +37,7 @@ namespace DotNetNuke.Entities.Portals.Internal
             string path = Globals.HostMapPath;
             if (Directory.Exists(path))
             {
-                return Directory.GetFiles(path, "*.template.??-??.resx");
+                return Directory.GetFiles(path, "*.template.*.resx");
             }
 
             return [];

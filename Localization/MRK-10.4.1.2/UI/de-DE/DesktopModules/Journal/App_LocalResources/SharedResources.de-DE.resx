@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="comment.Text" xml:space="preserve"><value>Kommentar</value></data><data name="Comments.Text" xml:space="preserve"><value>Kommentare</value></data><data name="journal_status.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;
+</value></data><data name="{resx:like}.Text" xml:space="preserve"><value>Like</value></data><data name="{resx:unlike}.Text" xml:space="preserve"><value>Unlike</value></data><data name="{resx:and}.Text" xml:space="preserve"><value>und</value></data><data name="{resx:likesthis}.Text" xml:space="preserve"><value>1 Person gefällt das.</value></data><data name="{resx:likethis}.Text" xml:space="preserve"><value>Ich mag das</value></data><data name="{resx:other}.Text" xml:space="preserve"><value>Andere</value></data><data name="{resx:others}.Text" xml:space="preserve"><value>Andere</value></data><data name="{resx:you}.Text" xml:space="preserve"><value>You</value></data><data name="{resx:youlikethis}.Text" xml:space="preserve"><value>Dir gefällt das?</value></data><data name="{resx:comment}.Text" xml:space="preserve"><value>Kommentar</value></data><data name="{resx:leavecomment}.Text" xml:space="preserve"><value>Einen Kommentar schreiben...</value></data><data name="journal_link.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jlink dnnClear"&gt;
+			&lt;a href="[journaldata:Url]" target="_blank"&gt;&lt;img src="[journaldata:ImageUrl]" /&gt;&lt;/a&gt;
+			&lt;div&gt;&lt;a href="[journaldata:Url]" target="_blank"&gt;[journaldata:Title]&lt;/a&gt;&lt;br /&gt;[journaldata:Description]&lt;/div&gt;
+			
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="journal_photo.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jphoto dnnClear"&gt;
+			&lt;a href="[journaldata:ImageUrl]" target="_blank"&gt;&lt;img src="[journaldata:ImageUrl]" style="width:250px;" /&gt;&lt;/a&gt;
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="UserFolderTitle.Text" xml:space="preserve"><value>Meine Dateien</value></data><data name="journal_file.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jfile dnnClear"&gt;
+			&lt;img src="[journaldata:ImageUrl]" /&gt;
+			&lt;div&gt;&lt;a href="[journaldata:Url]" target="_blank"&gt;[journaldata:Title]&lt;/a&gt;&lt;br /&gt;[journaldata:Description]&lt;/div&gt;
+			
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="file.Text" xml:space="preserve"><value>Dateien</value></data><data name="link.Text" xml:space="preserve"><value>Links</value></data><data name="photo.Text" xml:space="preserve"><value>Fotos</value></data><data name="status.Text" xml:space="preserve"><value>Posts</value></data><data name="forum_reply.Text" xml:space="preserve"><value>Forum Antworten und Kommentare</value></data><data name="forum_topic.Text" xml:space="preserve"><value>Forum Themen anzeigen</value></data><data name="journal_forum_reply.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;Der Autor hat geantwortet: &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="journal_forum_topic.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;Erstellt das Thema: &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="blog.Text" xml:space="preserve"><value>Blogs</value></data><data name="journal_blog.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;&lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="groupcreate.Text" xml:space="preserve"><value>Erstellte Gruppen</value></data><data name="groupjoin.Text" xml:space="preserve"><value>Gruppen, denen man beigetreten ist</value></data><data name="journal_groupcreate.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;Die Gruppe erstellt &lt;a href="[journaldata:Url]"&gt;[JournalItem:Title]&lt;/a&gt;&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;</value></data><data name="journal_groupjoin.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;Der Gruppe beigetreten &lt;a href="[journaldata:Url]"&gt;[JournalItem:Title]&lt;/a&gt;&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;</value></data><data name="achievement.Action" xml:space="preserve"><value>hat die Auszeichnung erhalten</value></data><data name="achievement.Text" xml:space="preserve"><value>Errungenschaften verdient</value></data><data name="answer.Action" xml:space="preserve"><value>Ich habe die Frage beantwortet</value></data><data name="answer.Text" xml:space="preserve"><value>Antworten</value></data><data name="articleadd.Action" xml:space="preserve"><value>hat einen Artikel hinzugefügt</value></data><data name="articleadd.Text" xml:space="preserve"><value>Artikel</value></data><data name="comment.Action" xml:space="preserve"><value>Kommentare zu:</value></data><data name="documentadd.Action" xml:space="preserve"><value>Das Dokument hinzugefügt</value></data><data name="documentadd.Text" xml:space="preserve"><value>Dokumente</value></data><data name="documentupdate.Action" xml:space="preserve"><value>Das Dokument aktualisiert</value></data><data name="documentupdate.Text" xml:space="preserve"><value>Dokumente aktualisiert</value></data><data name="eventattend.Action" xml:space="preserve"><value>Niklas ist anwesend bei der Veranstaltung</value></data><data name="eventattend.Text" xml:space="preserve"><value>Teilnahme an Veranstaltungen</value></data><data name="eventcreate.Action" xml:space="preserve"><value>Erstellt das Event</value></data><data name="eventcreate.Text" xml:space="preserve"><value>Events</value></data><data name="friend.Text" xml:space="preserve"><value>Friends</value></data><data name="ideaadd.Action" xml:space="preserve"><value>Die Idee hinzugefügt</value></data><data name="ideaadd.Text" xml:space="preserve"><value>Ideen</value></data><data name="ideaupdate.Action" xml:space="preserve"><value>Die Idee aktualisiert</value></data><data name="ideaupdate.Text" xml:space="preserve"><value>Aktualisierte Ideen</value></data><data name="journal_generic.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="privilege.Action" xml:space="preserve"><value>Hat sich das Privileg verdient</value></data><data name="privilege.Text" xml:space="preserve"><value>Erworbene Privilegien</value></data><data name="projectcreated.Action" xml:space="preserve"><value>Neues Projekt erstellt</value></data><data name="projectcreated.Text" xml:space="preserve"><value>Erstelltes Projekt</value></data><data name="projectupdate.Action" xml:space="preserve"><value>Das Projekt aktualisiert</value></data><data name="projectupdated.Text" xml:space="preserve"><value>Aktualisiertes Projekt</value></data><data name="question.Action" xml:space="preserve"><value>hat die Frage gestellt</value></data><data name="question.Text" xml:space="preserve"><value>Fragen</value></data><data name="reviewadd.Action" xml:space="preserve"><value>Bewertung hinzugefügt für</value></data><data name="reviewadd.Text" xml:space="preserve"><value>Bewertungen</value></data><data name="reviewupdate.Action" xml:space="preserve"><value>Aktualisierte Bewertung für</value></data><data name="reviewupdate.Text" xml:space="preserve"><value>Aktualisierte Bewertungen von Kunden</value></data><data name="survey.Action" xml:space="preserve"><value>Abgeschlossene Umfrage</value></data><data name="survey.Text" xml:space="preserve"><value>Abgeschlossene Umfrage</value></data><data name="taskadd.Action" xml:space="preserve"><value>Eine neue Aufgabe erstellt</value></data><data name="taskadd.Text" xml:space="preserve"><value>Tasks</value></data><data name="taskupdate.Action" xml:space="preserve"><value>Die Aufgabe aktualisiert</value></data><data name="taskupdate.Text" xml:space="preserve"><value>Aktualisierte Aufgaben</value></data><data name="videoadd.Action" xml:space="preserve"><value>Das Video wurde hinzugefügt</value></data><data name="videoadd.Text" xml:space="preserve"><value>Videos</value></data><data name="vote.Action" xml:space="preserve"><value>Ich habe dafür gestimmt</value></data><data name="vote.Text" xml:space="preserve"><value>Stimmen</value></data><data name="wikiadd.Action" xml:space="preserve"><value>Das Wiki-Element hinzugefügt</value></data><data name="wikiadd.Text" xml:space="preserve"><value>Wiki</value></data><data name="wikiupdate.Action" xml:space="preserve"><value>Der Wiki-Eintrag wurde aktualisiert</value></data><data name="wikiupdate.Text" xml:space="preserve"><value>Aktualisiertes Wiki</value></data><data name="badge.Action" xml:space="preserve"><value>Ich habe den Badge erhalten</value></data><data name="badge.Text" xml:space="preserve"><value>Abzeichen erhalten</value></data><data name="journal_badge.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_comment.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_ideaadd.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_ideaupdate.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_vote.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Lesen Sie mehr »&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="Notification_Mention.Body" xml:space="preserve"><value>{0}</value></data><data name="Notification_Mention.Subject" xml:space="preserve"><value>{0} Ich habe dich in einem {1}</value></data><data name="Notification_MentionType_Comment.Text" xml:space="preserve"><value>Kommentar</value></data><data name="Notification_MentionType_Post.Text" xml:space="preserve"><value>Post</value></data><data name="product.Text" xml:space="preserve"><value>Produkte</value></data><data name="challengeadded.Action" xml:space="preserve"><value>Die Challenge ist eröffnet</value></data><data name="challengeadded.Text" xml:space="preserve"><value>Herausforderungen hinzugefügt</value></data><data name="challengecompleted.Action" xml:space="preserve"><value>Ich habe die Challenge abgeschlossen</value></data><data name="challengecompleted.Text" xml:space="preserve"><value>Abgeschlossene Herausforderungen</value></data></root>

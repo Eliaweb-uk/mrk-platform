@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>리소스 관리자 설정</value></data><data name="lblHomeFolder.Help" xml:space="preserve"><value>모듈의 루트 폴더를 선택하십시오</value></data><data name="lblHomeFolder.Text" xml:space="preserve"><value>홈 폴더</value></data><data name="lblMode.Help" xml:space="preserve"><value>모듈이 작동해야 하는 모드, 일반, 그룹 또는 사용자 (그룹 모드는 그룹의 폴더와 모듈 인스턴스를 연결하고, 사용자 모드는 사용자의 폴더와 모듈 인스턴스를 연결합니다)</value></data><data name="lblMode.Text" xml:space="preserve"><value>모드</value></data></root>

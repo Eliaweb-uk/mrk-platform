@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>سينيڈا</value></data><data name="ExportModule.Action" xml:space="preserve"><value>مواد برآمد کریں</value></data><data name="ImportModule.Action" xml:space="preserve"><value>مواد وارد کریں</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>آن لائن مدد</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>مدد</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>ترتیبات</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>حذف</value></data><data name="PrintModule.Action" xml:space="preserve"><value>پرنٹ</value></data><data name="ClearCache.Action" xml:space="preserve"><value>تازہ کریں</value></data><data name="MoveTop.Action" xml:space="preserve"><value>اوپر</value></data><data name="MoveUp.Action" xml:space="preserve"><value>اوپر</value></data><data name="MoveDown.Action" xml:space="preserve"><value>نیچے</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>نیچے</value></data><data name="MovePane.Action" xml:space="preserve"><value>دو</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>منتقل</value></data><data name="//Admin.String" xml:space="preserve"><value>انتظام</value></data><data name="//Host.String" xml:space="preserve"><value>میزبان</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>بانڈر</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>مائیکرو بٹن</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>بٹن</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>بلا ک</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>آسماني عمارت</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>متن</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>سکرپٹ</value></data><data name="View.Permission" xml:space="preserve"><value>ماڈل دیکھیں</value></data><data name="Edit.Permission" xml:space="preserve"><value>ماڈول تغیر دیں</value></data><data name="View Tab.Permission" xml:space="preserve"><value>صفحہ دیکھیں</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>صفحہ</value></data><data name="View Folder.Permission" xml:space="preserve"><value>فولڈر میں فائلیں کھولیں</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>فولڈر میں لکھیں</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>فولڈر میں فائلیں براؤز کریں</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP ترتیبات کی جانچ [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] آپ کی نجی زندگی کی حفاظت اور ٹیکنالوجی کی ترقی کے لئے عہد بستہ ہے
+        جو آپ کو سب سے زیادہ طاقتور اور محفوظ آن لائن تجربہ دیتا ہے. نجی زندگی کا یہ بیان
+        عين [Portal:PortalName] یہ ویب سائٹ ڈیٹا کی جمع اور استعمال کو کنٹرول کرتی ہے۔
+        استعمال کر کے [Portal:PortalName] سایٹ، آپ کو ڈیٹا عمل کی وضاحت سے رضامند
+        اس بیان میں.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;آپ کی ذاتی معلومات کا مجموعہ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ذاتی شناختی معلومات جمع کرتا ہے، جیسے آپ کا ای میل
+        پتہ، نام، گھر یا کام کا پتہ یا ٹیلی فون نمبر. [Portal:PortalName] بھی
+        نامعلوم ڈیموگرافک معلومات جمع کرتا ہے، جو آپ کے لیے منفرد نہیں ہے، جیسے
+        آپ کا زپ کوڈ، عمر، جنس، ترجیحات، دلچسپی اور پسندیدہ.&lt;/p&gt;
+        &lt;p&gt;آپ کے کمپیوٹر ہارڈ ویئر اور سوفٹ ویئر کے بارے میں معلومات بھی ہے جو خودکار طور پر محفوظ کی جاتی ہے
+        جمع کیا گیا [Portal:PortalName]. اس معلومات میں شامل ہو سکتا ہے: آپ کا IP پتہ،
+        براؤزر کی قسم، ڈومین نام، رسائی وقت اور حوالہ ویب سائٹ کے پتہ. یہ
+        معلومات استعمال کريں [Portal:PortalName] اس سروس کے آپریشن کے لئے،
+        خدمات کی معیار کو برقرار رکھنا اور استعمال کے بارے میں عام اعدادوشمار فراہم کرنا
+        ے کا [Portal:PortalName] سائٹ&lt;/p&gt;
+        &lt;p&gt;براہ مہربانی یاد رکھیں کہ اگر آپ براہ راست ذاتی شناختی معلومات ظاہر
+        یا ذاتی حساس ڈیٹا کے ذریعے [Portal:PortalName] عوامی پیغام بورڈ،
+        یہ معلومات جمع کی جاسکتی ہے اور دوسروں کے ذریعہ استعمال کی جاسکتی ہے۔ نوٹ: [Portal:PortalName]
+        آپ کے کسی بھی نجی آن لائن مواصلات کو نہیں پڑھتا.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] آپ کو ویب سائٹس کے رازداری بیانات کو دیکھنے کی ترغیب دیتی ہے
+        آپ نے رابطے کے لیے منتخب کیا ہے [Portal:PortalName] تاکہ آپ سمجھ سکتے ہیں کہ ان لوگوں کو کیسے
+        ویب سائٹس آپ کی معلومات جمع، استعمال اور تقسیم کرتے ہیں۔ [Portal:PortalName] ذمہ دار نہیں ہے
+        خصوصیت کے بیانات یا دیگر محتوائے کے لیے یا اس کے باہر ویب سائٹس پر [Portal:PortalName]
+        اور [Portal:PortalName] ویب سائٹس کا خاندان&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;آپ کی ذاتی معلومات کا استعمال&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] جمع اور آپ کی ذاتی معلومات کو استعمال کرتا ہے [Portal:PortalName]
+        ویب سائٹ اور آپ کو درخواست کی خدمات فراہم کرنے کے لئے. [Portal:PortalName] استعمال بھی کرتا ہے
+        آپ کو دوسرے مصنوعات یا خدمات کے بارے میں اطلاع دینے کے لئے آپ کی ذاتی شناختی معلومات
+        سے دستیاب [Portal:PortalName] اور اس کے ساتھیوں. [Portal:PortalName] بھی ہوسکتا ہے
+        آپ سے سروے کے ذریعے رابطہ کریں تاکہ آپ کی حالی خدمات کے بارے میں تحقیق کریں
+        یا ممکنہ نئے خدمات کے بارے میں جو پیش کی جا سکتی ہے۔&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 3. وہ اپنے کلائنٹ کی فهرستوں کو تیسرے فریقوں کو فروخت، کرایہ یا لیز نہیں کرتا۔
+        [Portal:PortalName] ممکن ہے، وقت سے وقت، باہری کاروبار کی طرف سے آپ سے رابطہ کر سکتے ہیں
+        آپ کو اپنی دلچسپی کے مطابق کسی خاص پیشکش کے بارے میں شریک بنائیں ان معاملات میں،
+        آپ کا منفرد ذاتی شناختی معلومات (ای میل ، نام ، پتہ ، ٹیلی فون
+        نمبر) کو تیسرے پارٹی کو منتقل نہیں کیا جاتا ہے. اس کے علاوہ، [Portal:PortalName]
+        ہم اعداد و شمار کے تجزیے کو انجام دینے میں مدد کرنے کے لئے قابل اعتماد شراکت داروں کے ساتھ ڈیٹا کا اشتراک کر سکتے ہیں۔
+        آپ ای میل یا ڈاک میل، کلائنٹ کی مدد فراہم کرتے ہیں، یا بھیجنے کے لئے ترتیب. سب
+        اس طرح کے تیسری پارٹیوں کو آپ کی ذاتی معلومات استعمال کرنے سے منع کیا گیا ہے سوائے
+        ان خدمات کو فراہم کرنا [Portal:PortalName]اور وہ پاکدامنی کی حفاظت کے لئے مطالبہ کیا
+        آپ کی معلومات کی رازداری.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] حساس ذاتی معلومات کو استعمال یا ظاہر نہیں کرتا، جیسے
+        آپ کی واضح رضامندی کے بغیر، نسل، مذہب یا سیاسی وابستگی کے طور پر.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ویب سائٹس اور صفحات کی ریکارڈ رکھتا ہے ہمارے کلائنٹس کے اندر
+        [Portal:PortalName], اس کے لئے کیا طے کرنے کے لئے [Portal:PortalName] سروس
+        سب سے زیادہ مقبول. یہ ڈیٹا کو استعمال کیا جاتا ہے ذاتي مواد اور اشتہارات فراہم کرنے کے لئے
+        اندر [Portal:PortalName] جس کے رویے سے یہ پتہ چلتا ہے کہ وہ دلچسپی رکھتے ہیں
+        ایک خاص موضوع کے شعبے میں.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ویب سائٹس، آپ کی ذاتی معلومات کو بلا اطلاع ظاہر کریں گے،
+        صرف اگر قانون کے ذریعے یا نیک نیت کے یقین میں ایسا کرنے کی ضرورت ہے کہ ایسی عمل ہے
+        (ا) قانون کے احکام سے مطابقت یا قانونی عمل سے مطابقت
+        سروس پر [Portal:PortalName] (ب) حقوق کی حفاظت اور دفاع یا
+        خصلت [Portal:PortalName]اور، (سی) ضروری حالات میں حفاظت کے لئے عمل کریں
+        1- نیٹ ورک کے استعمال کرنے والوں کی ذاتی حفاظت [Portal:PortalName], یا عوام.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;کوکیز کا استعمال&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;´ظ [Portal:PortalName] ویب سائٹ "کوکیز" کا استعمال آپ کو آپ کے آن لائن شخصیات میں مدد دینے کے لئے کرتا ہے
+        تجربہ. کوکی ایک ٹیکس فائل ہے جو آپ کے ہارڈ ڈسک پر ویب صفحے کے ذریعے رکھا جاتا ہے
+        سرور کوکیز کو پروگرام چلانے کے لیے استعمال نہیں کیا جاسکتا یا آپ کے کمپیوٹر میں وائرس بھیجنے کے لئے استعمال نہیں کیا جاسکتا.
+        کوکیز آپ کو منفرد طور پر مقرر کیے جاتے ہیں اور صرف ویب سرور کے ذریعے پڑھا جاسکتا ہے
+        ڈومین جس نے آپ کو کوکی بھیجا ہے.&lt;/p&gt;
+        &lt;p&gt;کوکیز کے بنیادی مقصدوں میں سے ایک محفوظ کرنے کے لئے آسانی کی خصوصیت فراہم کرنا ہے
+        آپ کو وقت. کو کی کا مقصد ويب سرور کو بتانا ہے کہ آپ واپس آئے ہیں
+        ایک خاص صفحے پر. مثال کے طور پر، اگر آپ کی ذاتی [Portal:PortalName] صفحے
+        رجسٹر [Portal:PortalName] سا ئٹ يا سروس، کو کی مدد [Portal:PortalName]
+        بعد میں آنے والے دوروں پر آپ کی مخصوص معلومات یاد کرنے کے لئے. اس سے عمل آسان ہوجاتا ہے
+        آپ کی ذاتی معلومات کو ریکارڈ کرنے کے، جیسے بلنگ ایڈرز، بھیجنے کے ایڈرز،
+        اور اس طرح. جب آپ کو اسی کے واپس [Portal:PortalName] ویب سائٹ، معلومات
+        آپ پہلے فراہم کیا گیا ہے، تو آپ آسانی سے استعمال کر سکتے ہیں [Portal:PortalName]
+        آپ کو مطلوبہ خصوصیات.&lt;/p&gt;
+        &lt;p&gt;آپ کو کیس قبول یا رد کرنے کی صلاحیت رکھتے ہیں. زیادہ تر ویب براؤزرز خودکار
+        کوکی قبول کریں، لیکن آپ عام طور پر اپنے براؤزر کی ترتیبات کو کوکی رٹنے کے لیے تبدیل کر سکتے ہیں
+        اگر آپ پسند کرتے ہیں. اگر آپ کوکیز کو رد کرنے کا انتخاب کریں تو آپ مکمل طور پر تجربہ نہیں کر سکتے
+        اس کے تعاملی خصوصیات [Portal:PortalName] سروس یا ویب سائٹس جو آپ دیکھتے ہیں.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;آپ کی ذاتی معلومات کی حفاظت&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] غیر قانونی رسائی سے آپ کی ذاتی معلومات محفوظ،
+        استعمال یا افشا. [Portal:PortalName] ذاتی شناختی معلومات کو محفوظ رکھتا ہے
+        آپ کو ایک کنٹرول، محفوظ ماحول میں کمپیوٹر سرور پر فراہم کر رہے ہیں، سے محفوظ
+        غیر قانونی رسائی، استعمال یا افشا. جب ذاتی معلومات (جیسے کریڈٹ کارڈ)
+        کارڈ نمبر) دوسرے ویب سائٹس پر منتقل کیا جاتا ہے، یہ استعمال کے ذریعے محفوظ ہے
+        خفیہ کاری کے طریقے، جیسے محفوظ ساکٹ لییر (SSL) پروٹوکول.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;اس بیان میں تبدیلییں&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ہم کبھی کبھی نجی زندگی کے اس بیان کو تبدیل کریں گے تاکہ یہ
+کمپنی اور کلائنٹ رائے. [Portal:PortalName] آپ کو دورہ ایش کے لئے ترغیب دیتی ہے
+        اس بیان کو دیکھیں [Portal:PortalName] آپ کی حفاظت کر رہا ہے
+        معلومات.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;رابطہ معلومات&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] اس رازداری بیان کے بارے میں آپ کے تبصروں کا استقبال کرتا ہے۔
+        اگر آپ کو یقین ہے کہ [Portal:PortalName] اس بیان سے متفق نہیں ہے، لطفاً
+        رابطہ [Portal:PortalName] پر &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        ہم جلدی سے طے اور علاج کے لئے تجارتی طور پر معقول کوششوں کا استعمال کریں گے
+        مسئلہ.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] پورٹل رجسٹریشن</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا ویب سائٹ بنایا گیا ہے. براہ مہربانی نیچے کی معلومات کو غور سے پڑھو اور اس پیغام کو مستقبل کے حوالے کے لیے محفوظ جگہ پر محفوظ کرنے میں یقین رکھیں.
+
+ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام: [User:UserName]
+تصدیق کوڈ: [User:VerificationCode]
+
+براہ مہربانی ویب سائٹ کا دورہ کرنے کے موقع کو استعمال کریں تاکہ اس کے مواد کو دیکھ سکیں اور اس کی بہت سی خصوصیات کا فائدہ اٹھا سکیں۔
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;صارف اور [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;´ظ [Portal:PortalName] ویب سائٹ مختلف ویب صفحات سے بنتی ہے جنہیں آپریٹ کرتا ہے [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;´ظ [Portal:PortalName] ویب سائٹ آپ کو آپ کی قبولیت پر شرط کے ساتھ پیش کی جاتی ہے
+        اس میں شامل شرطوں، حالات اور نوٹس کو تبدیل کرنے کے بغیر۔ آپ کا
+        عين [Portal:PortalName] ویب سائٹ تمام ایسے شرطوں پر آپ کی معاہدہ کو تشکیل دیتا ہے،
+        حالات اور نوٹس.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;استعمال کے ان شرطوں کی تبدیلی&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ضمیمه، حالات اور اطلاعات کو تبدیل کرنے کا حق محفوظ رکھتا ہے
+        جس کے تحت [Portal:PortalName] ویب سائٹ فراہم کی جاتی ہے، اس میں شامل ہیں لیکن محدود نہیں
+        اس کے استعمال سے متعلق چارج کی حد تک [Portal:PortalName] ویب سائٹ.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;تیسری پارٹی کے سائٹس کے لئے رابطے&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;´ظ [Portal:PortalName] ویب سائٹ میں دوسرے ویب سائٹس ("لینکڈ سائٹس") کے لئے رابطے شامل ہو سکتے ہیں۔
+        رابطہ دار سائٹس کو ہدایت نہیں دی جاتی [Portal:PortalName] اور [Portal:PortalName]
+        کسی بھی لنکڈ سائٹ کے مواد کے لئے ذمہ دار نہیں ہے، بشمول بغیر حد کے
+        کسی بھی رابطہ میں شامل کسی بھی رابطہ کے ساتھ سائٹ، یا کوئی تبدیلی یا اپڈیٹ ایک رابطہ کی سائٹ.
+        [Portal:PortalName] ویبکاسٹنگ یا کسی بھی دوسرے قسم کے ٹرانسمیشن کے لئے ذمہ دار نہیں ہے
+        کسی بھی لنکڈ سائٹ سے حاصل کیا گیا. [Portal:PortalName] آپ کو یہ رابطے فراہم کر رہا ہے
+        صرف آسانی کے طور پر، اور کسی بھی رابطے کا شامل کرنا اس کی تصدیق نہیں ہے
+        سے [Portal:PortalName] سائٹ کے یا اس کے آپریٹرز کے ساتھ کسی بھی اتحاد.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;کوئی غیر قانونی یا منع شدہ استعمال&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;آپ کے استعمال کی ایک حالت کے طور پر [Portal:PortalName] ویب سائٹ، آپ کو ضمانت [Portal:PortalName]
+        تمہیں نہیں ہے کہ [Portal:PortalName] کسی بھی مقصد کے لئے ویب سائٹ جو غیر قانونی ہے
+        یا ان شرطوں، حالات اور اطلاعوں کے تحت منع کیا گیا ہے۔ آپ استعمال نہیں کر سکتے [Portal:PortalName]
+        ویب سائٹ کو کسی بھی ایسے طریقہ سے استعمال نہ کریں جو نقصان پہنچا سکے، غیرفعال کر سکے، زیادہ بوجھ اٹھا سکے یا ویب سائٹ کو نقصان پہنچا سکے [Portal:PortalName]
+        ویب سائٹ یا کسی بھی دوسرے پارٹی کے استعمال اور مزے سے مداخلت [Portal:PortalName]
+        ویب سائٹ. آپ کو نہیں مل سکتا یا کسی بھی مواد یا معلومات حاصل کرنے کی کوشش کر سکتے ہیں
+        کسی بھی وسیلے سے جو ارادی طور پر فراہم نہیں کیا گیا یا اس کے ذریعے فراہم کیا گیا [Portal:PortalName]
+        ویب سائٹس.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;مواصلات سروس کا استعمال&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;´ظ [Portal:PortalName] ويب سائٹ میں بلٹن بورڈ سروسز، چیٹ ایريا،
+        خبروں کے گروپ، فورمز، کمیونٹیز، ذاتی ویب صفحات، کلنڈرز، اور/یا دوسرے پیغامات
+        یا آپ کو عوام کے ساتھ رابطہ کرنے میں مدد کرنے کے لئے ڈیزائن کی گئی مواصلاتی سہولتوں
+        عام طور پر یا ایک گروپ کے ساتھ (جمعاً، "مواصلات خدمات") ، آپ اس بات پر متفق ہیں کہ
+        مواصلات سروس صرف پوسٹ ، بھیجنے اور حاصل کرنے کے ليے استعمال کريں
+        جو مناسب اور مخصوص مواصلاتی سروس سے متعلق ہیں۔ مثال کے طور پر،
+        اور ایک حد کے طور پر نہیں، آپ اس بات سے متفق ہیں کہ ایک مواصلاتی سروس استعمال کرتے وقت، آپ
+        نہیں:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;اذیت، بدعنوانی، تشدد، دھمکیاں، خطرے یا غیر قانونی حقوق کی خلاف ورزی (جیسے
+                خفیہ اور اشاعت کے حقوق کے طور پر) دوسروں کی.&lt;/li&gt;
+            &lt;li&gt;نشر، پوسٹ، اپ لوڈ، تقسیم یا پھیلاؤ کسی بھی غیر مناسب، بے حیائی، طعنہ زنی،
+                غیر قانونی، بے ادب، غیر مناسب یا غیر قانونی موضوع، نام، مواد یا معلومات.&lt;/li&gt;
+            &lt;li&gt;فائلیں اپ لوڈ کریں جن میں سوفٹ ویئر یا دیگر مواد ہو جو ذہنی ملکیت کے تحت محفوظ ہیں
+                قانون (یا نجی خصوصیت کے حقوق سے) مگر آپ کو ملے یا حقوں کو کنٹرول
+                یا اس کے لئے تمام ضروری اجازت حاصل کر لیا.&lt;/li&gt;
+            &lt;li&gt;فائلیں اپ لوڈ کریں جن میں وائرس، خراب فائلیں یا کوئی اور ایسی ہی سوفٹ ویئر شامل ہو
+                یا پروگرام جو کسی اور کے کمپیوٹر کی آپریشن کو نقصان پہنچا سکتے ہیں.&lt;/li&gt;
+            &lt;li&gt;اعلانات یا کسی بھی تجارتی مقصد کے لئے کسی بھی چیز یا خدمات کو فروخت یا خریدنے کی پیشکش،
+                مگر یہ کہ کمونیکیشن سروس خاص طور پر ایسے پیغامات کو اجازت دے.&lt;/li&gt;
+            &lt;li&gt;سروے، مسابقت، پیرامڈ اسکیم یا زنجیروں کے خط چلانا یا آگے بڑھانا.&lt;/li&gt;
+            &lt;li&gt;کسی بھی فائلیں کو ڈاؤنلوڈ کریں جو آپ کو معلوم ہیں کہ کامیونیکشن سروس کے دوسرے صارف نے پوسٹ کی ہیں،
+                یا عقلی طور پر جاننا چاہیے، ایسی طرح قانونی طور پر تقسیم نہیں کیا جاسکتا.&lt;/li&gt;
+            &lt;li&gt;کسی بھی مصنف کی لقب، قانونی یا دیگر مناسب اطلاعات یا ملکیت کو جھوٹ بنانا یا حذف کرنا
+                سا فرٹ يا ديگر مواد کے اصل يا ذريعے کے ليبل يا علامات
+                ایک فائلیں میں جو اپ لوڈ کیا گیا ہے.&lt;/li&gt;
+            &lt;li&gt;کمیونیکشن سروسز کو استعمال کرنے اور اس کا لطف اندوز ہونے سے کسی بھی دوسرے صارف کو روکنا یا روکنا.&lt;/li&gt;
+            &lt;li&gt;کسی بھی عمل کے کوڈ یا دیگر رہنما خطوط کی خلاف ورزی جو کسی خاص مواصلاتی سروس کے لئے قابل عمل ہو سکتا ہے.&lt;/li&gt;
+            &lt;li&gt;دوسرے کے بارے میں معلومات جمع کریں، بشمول ای میل پتہ، ان کی رضامندی کے بغیر.&lt;/li&gt;
+            &lt;li&gt;کسی بھی لاگو قوانین یا ضابطوں کی خلاف ورزی.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] کامیونیکشن سروسز کو دیکھ بھال کرنے کی کوئی ذمہ داری نہیں ہے۔ اگرچہ،
+        [Portal:PortalName] ایک کمیونیکیشن میں پوسٹ کیے گئے مواد کو دیکھنے کا حق محفوظ رکھتا ہے
+        سروس اور اس کے خود اختیاری میں کسی بھی مواد کو ہٹانے کے لئے. [Portal:PortalName]
+        آپ کی رسائی کو کمونیکیشن سروسز کے کسی بھی یا تمام حصوں سے ختم کرنے کا حق محفوظ رکھتا ہے
+        کسی بھی وقت میں بغیر کسی بھی وجہ سے اطلاع کے.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ہر وقت کسی بھی معلومات کو ظاہر کرنے کا حق محفوظ رکھتا ہے
+        کسی بھی لاگو قانون، ضابطہ، قانونی عمل یا حکومتی درخواست کو پورا کرنے کے لئے ضروری
+        آپ کو اس کے لئے اجازت دی جاتی ہے کہ آپ کو کسی بھی معلومات یا مواد کو نقل کرنے، نشر کرنے سے انکار کرنے یا ہٹا دینے کی درخواست کر سکتے ہیں
+        پورا يا جزوي طور پر [Portal:PortalName]'کی ایک ہی اختیار.&lt;/p&gt;
+        &lt;p&gt;ہر وقت احتیاط استعمال کریں جب کسی بھی ذاتی شناخت کی معلومات کے بارے میں باہر دینے
+        آپ کو یا آپ کے بچوں کو کسی بھی مواصلاتی سروس میں. [Portal:PortalName] کرتا ہے
+        کسی بھی مواصلات میں ملنے والے مواد، پیغامات یا معلومات کو کنٹرول نہیں کرتے یا اس کی تصدیق نہیں کرتے
+        خدمت اور، اس لئے، [Portal:PortalName] خاص طور پر کوئی ذمہ داری سے انکار کرتا ہے
+        مواصلاتی خدمات اور آپ کی شرکت سے پیدا ہونے والی کسی بھی سرگرمی کے بارے میں
+        کسی بھی مواصلاتی سروس میں. منیجر اور میزبان کو اجازت نہیں ہے [Portal:PortalName]
+        ناطق، اور ان کے خیالات ضروری نہیں ہے کہ ان کو منعکس [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;مواصلات سروس پر اپ لوڈ کیے گئے مواد کو محدودیتوں کے تحت شائع کیا جاسکتا ہے
+        استعمال، نقل و نشر اور/یا پھیلاؤ پر آپ کو پابندی کے لئے ذمہ دار ہیں
+        آپ مواد کو ڈاؤنلوڈ کریں تو ایسی حدیں.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;مواد [Portal:PortalName] یا کسی بھی پر پوسٹ کیا [Portal:PortalName]
+            ویب سائٹ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] آپ کو ملنے والے مواد کے متعلق آپ کا دعویٰ نہیں ہے [Portal:PortalName]
+        (مطالبات اور تجویزات شامل ہیں) یا پوسٹ، اپ لوڈ، انٹگ [Portal:PortalName]
+        ویب سائٹ یا اس سے متعلق خدمات (جمع "سمبریشنز")۔ لیکن، پوسٹ کر کے،
+        آپ کو آپ کی پیشکش آپ کو عطا کر رہے ہیں آپ کو اپ لوڈ، انٹرگیٹ، فراہم یا پیش کرنے [Portal:PortalName],
+        اس کے متعلقہ کمپنیوں اور ضروری سب لائسنس رکھنے والوں کو آپ کی پیشکش کا استعمال کرنے کی اجازت
+        ان کے انٹرنیٹ کاروباروں کے آپریشن کے سلسلے میں، اس کے بغیر
+        محدودیت، حق: کاپی، تقسیم، منتقل، عوامی طور پر دکھائی، عوامی
+        آپ کے پیش کردہ کو اجرا، نقل، ترمیم، ترجمہ اور فارمیٹ کریں اور نشر کریں
+        آپ کے نام کے ساتھ آپ کی درخواست کے سلسلے میں.&lt;/p&gt;
+        &lt;p&gt;آپ کے پیش کردہ مواد کے استعمال کے بارے میں کوئی معاوضہ نہیں دیا جائے گا، جیسا کہ فراہم کیا گیا ہے
+        میں داخل ہو جاؤ. [Portal:PortalName] کسی بھی پیشکش کو پوسٹ کرنے یا استعمال کرنے کی ذمہ داری نہیں رکھتا
+        آپ کو فراہم کر سکتے ہیں اور کسی بھی وقت میں کوئی بھی پیشکش ہٹا سکتے ہیں [Portal:PortalName]گز
+        صرف اختیار.&lt;/p&gt;
+        &lt;p&gt;آپ کو اپنے ضمیمی کو پوسٹ، اپ لوڈ، انٹگریٹ، فراہم یا پیش کرنے سے آپ کی ضمانت ہے
+        اور یہ ظاہر کرتے ہیں کہ آپ کے پاس یا آپ کے اسسٹنٹ کے تمام حقوق کو کنٹرول کرتے ہیں
+        اس حصے میں بیان کی گئی ہے، اس میں شامل ہیں، بغیر کسی حد کے، تمام ضروری حقوق
+        آپ کو فراہم کرنے کے لیے، پوسٹ، اپ لوڈ، انٹرگ یا پیش کردہ.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ذمہ داری سے انکار&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;معلومات، سوفٹ ویئر، مصنوعات اور خدمات شامل یا اس کے ذریعے دستیاب
+        THE [Portal:PortalName] ویب سائٹ میں غیر صحیح یا تحریری غلطیاں شامل ہو سکتے ہیں۔
+        اس معلومات میں تبدیلیوں کو دور دراز سے شامل کیا جاتا ہے۔ [Portal:PortalName] AND/OR
+        اس کے سپلائرز میں بہتری اور / یا تبدیلیوں کو بنا سکتے ہیں [Portal:PortalName] WEB
+        کسی بھی وقت میں سائٹ. اس کے ذریعے حاصل نصیحت [Portal:PortalName] ویب سائٹ نہیں ہونا چاہئے
+        ذاتی، طبی، قانونی یا مالی فیصلوں کے لئے اعتماد کیا جا سکتا ہے اور آپ کو چاہئے
+        آپ کی حالت کے مطابق مخصوص مشورے کے لئے ایک مناسب پیشہ ور سے مشورہ کریں.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] اور / یا اس کے سپلائرز مناسبت کے بارے میں کوئی نمائندگی نہیں کرتے،
+        معلومات، سافٹ ویئر،
+        مصنوعات، خدمات اور متعلقہ گرافکس پر شامل [Portal:PortalName] WEB
+        کسی بھی مقصد کے لئے سائٹ. آپ کو ایک وقفہ کے لئے ایک وقفہ کے لئے ایک وقفہ کے لئے ایک وقفہ
+        معلومات، سوفٹ ویئر، مصنوعات، خدمات اور متعلقہ گرافکس فراہم کی جاتی ہیں "کیونکہ
+        ہے "کوئی بھی قسم کی ضمانت یا حالت کے بغیر. [Portal:PortalName] اور/یا اس کے سپلائرز
+        اس معلومات، سوفٹ ویئر کے بارے میں تمام ضمانت اور حالات کو یہاں سے رد کر دیا
+        مصنوعات، خدمات اور متعلقہ گرافکس، شامل تمام ضمنی ضمانت یا حالات
+        تجارتی قابلیت، ایک خاص مقصد کے لئے فٹنس، عنوان اور غیر-تعدیل کی.&lt;/p&gt;
+        &lt;p&gt;آپ کو ایک وقفہ کے لئے ایک وقفہ کے لئے ایک وقفہ کے لئے ایک وقفہ [Portal:PortalName]
+        اور / یا اس کے سپلائرز کسی بھی براہ راست، غیر براہ راست، سزائی، حادثاتی، خاص کے لئے ذمہ دار ہو
+        اس کے نتیجے میں نقصان یا کسی بھی نقصان شامل کیا بھی، بغیر حد، نقصان
+        استعمال کے نقصان کے لئے، ڈیٹا یا منافع، سے نکلنے یا کسی بھی طرح سے متعلق ہے
+        استعمال يا پرفارمنس [Portal:PortalName] ویب سائٹ، دیر یا غیرقابلیت کے ساتھ
+        استعمال کرنے کے ليے [Portal:PortalName] ویب سائٹ یا متعلقہ خدمات، یا
+        خدمات فراہم کرنے میں ناکامی، یا کسی بھی معلومات کے لئے، سوفٹ ویئر، مصنوعات، خدمات
+        اور متعلقہ گرافکس کے ذریعے حاصل [Portal:PortalName] ويب سا ئٹ يا
+        استعمال سے نکلنے [Portal:PortalName] ویب سائٹ، قرارداد پر مبنی یا نہیں،
+        جرم، غفلت، سخت ذمہ داری یا دوسری طرح، اگرچہ اگر [Portal:PortalName] OR
+        اس کے سپلائرز میں سے کوئی بھی نقصان کی امکان کی ہدایت کی گئی ہے. کچھ کیونکہ
+        ریاستوں / نافذہ حدود کے لئے جواب دہی کے استثناء یا حد بندی کی اجازت نہیں دیتے
+        یا حادثاتی نقصان، اوپر کی حد بندی آپ پر لاگو نہیں ہو سکتا. اگر آپ ناراض ہیں
+        اس کے کسی بھی حصے کے ساتھ [Portal:PortalName] ویب سائٹ، یا ان شرطوں میں سے کسی بھی
+        استعمال کے، آپ کا ایک اور خاص علاج استعمال کو روکنے کے لئے ہے [Portal:PortalName]
+        ویب سائٹ.&lt;/p&gt;
+        &lt;p&gt;سروس رابطہ: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ختم/ رسائی محدود&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] آپ کی خدمت کو ختم کرنے کے لئے، اپنے انفرادی اختیار میں، حق محفوظ رکھتا ہے
+        حصول [Portal:PortalName] ویب سائٹ اور متعلقہ خدمات یا کوئی حصہ
+        اور اس کے بارے میں کوئی خبر نہیں ہے عام حد تک
+        قانون، یہ معاہدہ واشنگٹن کے ریاست کے قوانین، U.S.A. اور
+        آپ یہاں سان میٹو کاؤنٹی میں محکموں کے خصوصی اختیارات اور جگہ کو قبول کرتے ہیں،
+        کیلیفورنیا، U.S.A. میں تمام اختلافات سے نکلتے ہیں یا استعمال سے متعلق
+        [Portal:PortalName] ویب سائٹ. استعمال [Portal:PortalName] ویب سائٹ غیر قانونی ہے
+        کسی بھی انتظامی دائرہ اختیار میں جو ان شرطوں کے تمام بندشوں کو اثر نہیں دیتا اور
+        اس پرائمری میں 100 سے زائد تعاون کے معاملات شامل ہیں۔ آپ کو کوئی مشترکہ کہ قبول
+        آپ اور میرے درمیان کوئی شراکت داری، اشتہارات یا ایجنسیوں کا تعلق موجود ہے
+        [Portal:PortalName] اس معاہدہ کے نتیجے میں یا استعمال کے طور پر [Portal:PortalName]
+        ویب سائٹ. [Portal:PortalName]اس معاہدہ کے عملدار کی کارکردگی موجود
+        قانون اور قانونی عمل، اور اس معاہدہ میں شامل کچھ بھی تفریق میں ہے
+        يا [Portal:PortalName]حکومتی، عدالت اور قانون کی نفاذ کے ساتھ مطابقت کرنے کے حق
+        آپ کے استعمال سے متعلق درخواستیں یا ضرورتیں [Portal:PortalName] ویب سائٹ
+        یا معلومات فراہم کیا گیا ہے یا جمع کیا [Portal:PortalName] اس کے بارے میں
+        استعمال. اگر اس معاہدہ کا کوئی حصہ غلط یا غیر قابل عمل ثابت کیا جاتا ہے
+        اس کے علاوہ، آپ کو اس بات پر بھی غور کرنا چاہئے کہ آپ کی ہدایات اور مشورے کے مطابق آپ کا
+        اور ذمہ داری کی حدیں اوپر مقرر، پھر باطل یا غیر قابل عمل شرط
+        اس کے بعد ایک صحیح اور قابل عمل شرط لگائی جائے گی جو سب سے قریبی ہے
+        اصل شرط کا مقصد اور معاہدہ کے باقی حصوں کو جاری رکھا جائے گا۔
+        اصل میں. اگر اس میں کوئی اور بات نہیں بیان کی گئی ہے تو یہ معاہدہ
+        صارف اور [Portal:PortalName] اس کے بارے میں [Portal:PortalName]
+        ویب سائٹ اور یہ تمام سابق یا ہم عصر مواصلات اور تجویزوں کو تبدیل کرتا ہے،
+        استعمال کرنے والے اور [Portal:PortalName] ساتھ
+        اس کے ساتھ تعلق [Portal:PortalName] ویب سائٹ. اس معاہدہ کا پرنٹ ورژن
+        اور الیکٹرانک فارم میں دی گئی کسی بھی نوٹیس کی قضائی یا انتظامی اداروں میں قبولیت ہوگی ۔
+        اس معاہدہ پر مبنی یا اس سے متعلق عمل درازی کو ایک ہی حد تک ایک موضوع کے طور پر
+        اسی طرح کے حالات کے تحت دیگر کاروباری دستاویزات اور ریکارڈز کی طرح
+        لکھی ہوئی کتاب میں یہ واضح خواہش ہے کہ پارٹیوں کے لئے یہ
+        اس معاہدہ اور متعلقہ تمام دستاویزات کو انگریزی میں تیار کیا جائے گا۔&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;کپی رایٹ اور ٹریڈ مارک نوٹس:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;تمام مواد [Portal:PortalName] ویب سائٹیں ہیں: [Portal:FooterText] اور/یا
+        اس کے سپلائیرز. تمام حقوق محفوظ ہیں.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;حقیقی کمپنیوں اور مصنوعات کے نام جو یہاں ذکر کیے گئے ہیں وہ ٹریڈ مارک ہو سکتے ہیں۔
+        اپنے متعلقہ مالکوں سے.&lt;/p&gt;
+        &lt;p&gt;مثالی کمپنیاں، تنظیمیں، مصنوعات، لوگ اور واقعات یہاں بیان کی گئی ہیں
+        وہ جھوٹ ہیں. کسی بھی حقیقی کمپنی، تنظیم، مصنوعات، شخص کے ساتھ کوئی تعلق نہیں ہے،
+        یا واقعہ ارادی ہے یا استنباط کیا جانا چاہیے.&lt;/p&gt;
+        &lt;p&gt;کوئی بھی حق جو یہاں واضح طور پر نہیں دیا گیا محفوظ رکھا گیا ہے۔&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;کپی را ئے کی خلاف ورزی کے دعوے کرنے کے لئے اطلاعات اور عمل&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;عنوان 17، امریکہ کوڈ، Section 512 (c) (2) کے مطابق، دعوی کی نوٹیفیکیشن
+        يو اين ايش ايش کاپي رائيٹ ليگ کے تحت کپي رٹی افراط کي سر و سيز ميں بھیجا جا ئيے
+        فراہم کُنندہ کے مقرر ایجنٹ. تمام سوالات کے لئے نہیں متعلق ہے اس کے بعد عمل
+        کوئی جواب ملے گا. کپی رایٹ کے مطالبات کرنے کے لیے اطلاع اور عمل دیکھیں
+        نافرمانیاں.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] نیا صارفين ريگيسٹريشن</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>تاریخ: [Date:Current]
+نام دکھائیں: [User:DisplayName]
+ای میل: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] نیا صارفين ريگيسٹريشن</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا شکریہ [Portal:PortalName]. براہ مہربانی نیچے کی معلومات کو غور سے پڑھو اور اس پیغام کو مستقبل کے حوالے کے لیے محفوظ جگہ پر محفوظ کرنے میں یقین رکھیں.
+
+ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام: [User:UserName]
+
+آپ کے اکاؤنٹ کی تفصیلات ویب سائٹ کے انتظامیہ کے ذریعہ دیکھے جائیں گے اور آپ کو ایک اکاؤنٹ فعال ہونے پر اطلاع مل جائے گی۔
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] صارفين کا اکاؤنٹ</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا صارف اکاؤنٹ [Portal:PortalName] حالیہ میں مزید سیکورٹی رول کو شامل کرنے کے لیے اپڈیٹ کیا گیا ہے:
+
+کردار: [Custom:0]
+بیان: [Custom:1]
+تاریخِ اثر: [Custom:2]
+ختم ہونے کی تاریخ: [Custom:3]
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] صارفين کا اکاؤنٹ</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا صارف اکاؤنٹ [Portal:PortalName] حال ہی میں آپ کو ذیل سیکورٹی رول تک رسائی محدود کرنے کے لیے اپڈیٹ کیا گیا ہے:
+
+کردار: [Custom:0]
+بیان: [Custom:1]
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>اپنا خفیہ لفظ واپس لینے کے لیے، آپ کو اپنا صارف نام اور پاس ورڈ فراہم کرنے کی ضرورت ہوگی
+			پاس ورڈ سوال کا جواب
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] خفیہ لفظ یاد دلا ئے</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ نے ایک خفیہ لفظ ریسٹ ٹوکن مانگا ہے [Portal:PortalName].
+
+براہ مہربانی نیچے کی معلومات کا استعمال کرکے لاگ ان کریں:
+
+ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام:   [User:Username]
+
+خفیہ لفظ دوبارہ مقرر کرنے کے لیے رابطہ: [Portal:PASSWORDREMINDERURL]?ctl=پاس ورڈ ری سیٹ&amp;resetToken=[Membership:PasswordResetToken]
+
+شکریہ،
+[Portal:PortalName]
+
+*تذکرہ: اگر آپ نے پاس ورڈ ریسٹ ٹوکن کی درخواست نہیں کی تو، براہ مہربانی اس پیغام کو نظرانداز کریں.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>رجسٹريشن کے لئے منظور کیا گیا ہے [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا شکریہ [Portal:PortalName]. آپ کی رجسٹریشن کو منظور کر لیا گیا ہے اور آپ کا اکاؤنٹ اب فعال ہے۔
+
+ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام: [User:UserName]
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] پروفا ئل اپڈیٹ نوٹ</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا پروفائل [Portal:PortalName] آپ کو کامیابی سے اپڈیٹ کیا گیا ہے.
+
+شکریہ،
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] استعمال کرنے والے کو رجسٹر نہ کریں</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>تاریخ: [Date:Current]
+نام: [Profile:FirstName]
+آخری نام: [Profile:LastName]
+واحد: [Profile:Unit]
+سڑک: [Profile:Street]
+شہر: [Profile:City]
+علاقہ: [Profile:Region]
+ملک: [Profile:Country]
+پوسٹ کوڈ: [Profile:PostalCode]
+فون: [Profile:Telephone]
+ای میل: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] نیا صارفين ريگيسٹريشن</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+ہمیں آپ کو بتا کر خوشی ہوئی کہ آپ کو رجسٹرڈ صارف کے طور پر شامل کیا گیا ہے [Portal:PortalName]. براہ مہربانی نیچے کی معلومات کو غور سے پڑھو اور اس پیغام کو مستقبل کے حوالے کے لیے محفوظ جگہ پر محفوظ کرنے میں یقین رکھیں.
+
+پورٹل ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام: [User:UserName]
+
+آپ اپنے تصدیق شدہ رجسٹریشن کو مکمل کرنے کے لئے نیچے لینک کا استعمال کرسکتے ہیں:
+
+[Portal:FULLURL]/default.aspx؟ctl=لوگ ان&amp;کارو ن نام=[Custom:0]&amp;تحقیق کوڈ=[Custom:1]
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] نیا صارفين ريگيسٹريشن</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+ہمیں آپ کو بتا کر خوشی ہوئی کہ آپ کو رجسٹرڈ صارف کے طور پر شامل کیا گیا ہے [Portal:PortalName]. براہ مہربانی نیچے کی معلومات کو غور سے پڑھو اور اس پیغام کو مستقبل کے حوالے کے لیے محفوظ جگہ پر محفوظ کرنے میں یقین رکھیں.
+
+پورٹل ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام: [User:UserName]
+
+اگر آپ کو اپنا خفیہ لفظ معلوم نہیں ہے یا یاد نہیں آتا تو ، لطفاً یہاں جائیں [Portal:FULLURL]/default.aspx؟ctl=پاس ورڈ ری سیٹ&amp;resetToken=[Membership:PasswordResetToken] اسے دوبارہ قائم کرنے کے لئے.
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] اطلاع</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>عزیز [Custom:0],
+
+آپ کا حساب [Portal:PortalName] رابطہ دار پروگرام بنایا گیا ہے.
+
+انعام حاصل کرنے کے لئے، لطفاً ہمارے سائٹ سے رابطہ بنانے کے لئے نیچے URL کا استعمال کریں:
+
+[Custom:1]
+
+آپ کا شکریہ،
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>بانڈر: [Custom:0]
+بیان: [Custom:1]
+تصویر: [Custom:2]
+CPM/کسٹ: [Custom:3]
+امپریشنز: [Custom:4]
+شروع کی تاریخ: [Custom:5]
+ختم ہونے کی تاریخ: [Custom:6]
+نظريے: [Custom:7]
+کلک کر کے: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>تاریخ: [Custom:0]
+نام: [Custom:1]
+نام: [Custom:2]
+آخری نام: [Custom:3]
+واحد: [Custom:4]
+سڑک: [Custom:5]
+شہر: [Custom:6]
+علاقہ: [Custom:7]
+ملک: [Custom:8]
+پوسٹ کوڈ: [Custom:9]
+فون: [Custom:10]
+فائکس: [Custom:11]
+خلیے: [Custom:12]
+ای میل: [Custom:13]
+ویب سائٹ: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] وینڈر ایپلیکیشن</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>عزیز [Custom:0] [Custom:1],
+
+ [Custom:2], کو کامیابی سے رجسٹر کیا گیا ہے [Portal:PortalName].
+
+ آپ کا شکریہ،
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] وینڈر ایپلیکیشن</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] صارفين اکاؤنٹ لاک کی خبرداری</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>ایک لاکڈ آؤٹ صارف اکاؤنٹ (سکارف نام: [Custom:0] ) پر [Date:Current]. آپ اس معاملے میں مزید تحقیق کرنا چاہیں گے...
+
+آپ کا شکریہ،
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;ڈومین نام {0} ڈیٹا بیس میں موجود نہیں ہے&lt;/p&gt;
+   &lt;p&gt;یہ نظام ایک واحد ڈیٹا بیس / کوڈ بیس سے متعدد ویب سائٹس کی حمایت کرتا ہے. یہ پورٹلز ڈیٹا بیس ٹیبل میں ایک صحیح پورٹل قطار میں کلائنٹ براؤزر درخواست کے URL کو تبدیل کر کے یہ پورا کرتا ہے. نیچے قدموں میں اس عمل کی وضاحت کی گئی ہے:&lt;/p&gt;
+    _بائیں list-style-type: اعشاری list-style-position: خارجي;"&gt;
+        &lt;li&gt;&lt;strong&gt;ویب سرور پروسیسنگ&lt;/strong&gt;&lt;br /&gt;
+            :مطابقتlist-style-type:disc;"&gt;
+                &lt;li&gt;جب ایک ویب سرور کلائنٹ براؤزر سے درخواست حاصل کرتا ہے، تو یہ IIS میں تعریف کی گئی اپنی ایپلیکیشن ایکسٹینشن میپنگز کے لیے ہدف URL وسائل پر فائلیں نام کے توسیع کو موازنہ کرتا ہے۔&lt;/li&gt;
+                &lt;li&gt;مطابقت کی بنیاد پر، IIS پھر تعریف شدہ Executable Path (ASP.NET درخواستوں کے معاملے میں aspnet_isapi.dll) کو درخواست بھیجتا ہے۔&lt;/li&gt;
+                &lt;li&gt;aspnet_isapi.dll انجن درخواست کو Application_BeginRequest سے شروع ہونے والی واقعات کی ایک ترتیب دار سیریز میں پروسیسنگ کرتا ہے۔&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb)&lt;/strong&gt;&lt;br /&gt;
+            :مطابقتlist-style-type:disc;"&gt;
+                &lt;li&gt;درخواست URL کو "/" اکر پر مبنی تجزیہ کیا گیا&lt;/li&gt;
+                &lt;li&gt;ایک ڈومین نام کو ہر متعلقہ URL segments کے استعمال سے بنایا جاتا ہے.&lt;br /&gt;
+                    &lt;br /&gt;
+                    مثالیں:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx _نام: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx ڈومین نام:&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx _نام: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx _نام: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx _نام: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;ڈومین نام کا استعمال کرتے ہوئے ، ایپلیکیشن ڈیٹا بیس کو پوچھتا ہے (PortalAlias ٹیبل - کالم HTTPAlias) ایک مطابقت رکھنے والے ریکارڈ کو تلاش کرنے کے لئے.&lt;br /&gt;
+                    &lt;br /&gt;
+                    یادداشت: اگر آپ ایک ریٹو سرور پر ایپلیکیشن انسٹال کر رہے ہیں تو آپ کو پورٹل ایلیس ٹیبل میں HTTPAlias فیلڈ کی قیمت کو صحیح PortalID کے ساتھ ریکارڈ کے لیے تبدیل کرنا ہوگا، اوپر بیان کردہ قوانین کے مطابق. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN ترتیبات غلطی&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;آپ کی DNN انسٹالیشن میں ایک سیکورٹی ترتیبات مسئلہ نظر آتا ہے (اکثر مواقع پر اجازتیں). DNN میں مواد، ماڈولز اور تھیم کے لئے وسیع فائلیں اپ لوڈ کرنے کی صلاحیتیں ہیں۔ ان خصوصیات کو مطلوبہ سیکورٹی ترتیبات کی ضرورت ہوتی ہے تاکہ ایپلیکیشن آپ کی ویب سائٹ میں فائلیں بنانے اور حذف کرنے کے قابل ہو.&lt;/p&gt;     &lt;p&gt;اپنے ویب سرور پر، ویب سائٹ کے روٹ فولڈر (C:\DotNetNuke default) تک وینڈوز ایکسپلورر کے استعمال سے براؤز کریں. فولڈر پر دائیں کلک کریں اور پوپ اپ مینو سے "شیئرنگ اور سیکورٹی" منتخب کریں. "سیکورٹی" ٹیب منتخب کریں. مناسب صارف اکاؤنٹ شامل کریں اور ASP.Net صارف کے لیے مناسب اجازتیں قائم کریں، IIS ایپلیکیشن پول کی اعلیٰ ترتیبات میں مختص کیا گیا ہے جو آپ کی ویب سائٹ کو مہمان بنا رہا ہے۔&lt;/p&gt;     _بائیں list-style-type: کوئی نہیں list-style-position: خارجي;"&gt;         &lt;li&gt;&lt;strong&gt;اگر ایک نامدار اکاؤنٹ استعمال کر رہے ہو تو جیسے "NT AUTHORITY"\NETWORK سروس"&lt;/strong&gt;&lt;br/&gt;             :مشکلlist-style-type: دائرہ;"&gt;                 &lt;li&gt;صارف اکاونٹ کو پڑھنے، لکھنے، پڑھنے اور عمل میں لانے اور تبدیل کرنے کی اجازت دی جائے گی.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;اگر آپ "ApplicationPoolIdentity" استعمال کر رہے ہیں (مشورت دی جاتی ہے)&lt;/strong&gt;&lt;br/&gt;             :مشکلlist-style-type: دائرہ;"&gt;                 &lt;li&gt;صارفين کا اکاؤنٹ[AppPool Name] (بدلہ کريں [AppPool Name] IIS ایپلیکیشن پول کے حقیقی نام سے) پڑھنے، لکھنے، پڑھنے اور چلنے اور تبدیل کرنے کی اجازت دی جائے گی.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>غلطی.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>ای میل رپورٹ{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;بلک میل رپورٹ&lt;/h1&gt;
+    آپریشن شروع ہوا: [Custom:0]&lt;br /&gt;
+    ای میل حاصل کرنے والے: [Custom:1]&lt;br /&gt;
+    ای میل پیغامات: [Custom:2]&lt;br /&gt;
+    آپریشن مکمل: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    حالت رپورٹ: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>آپریشن شروع ہوا: [Custom:0]
+ای میل حاصل کرنے والے:      [Custom:1]
+ای میل پیغامات:        [Custom:2]
+آپریشن مکمل:  [Custom:3]
+
+غلطیوں کی تعداد:     {0}
+حالت رپورٹ:
+[Custom:5]
+--------------------------------
+[خاص:6|متلقین:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>بھیجنے کے دوران کوئی غلطی نہیں ہوئی.</value></data><data name="Return.Text" xml:space="preserve"><value>سائٹ پر واپس جائیں</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>ایک نا ہنڈل شدہ غلطی ہو گی۔</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>رسائی میں غلطی [{0}:{1}], {0} نامعلوم چیز ذريعہ ٹوکن ہے</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>رسائی میں غلطی [{0}:{1}], رسائی {1} ڈیٹا سورس کے لیے محدود ہے {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>رسائی میں غلطی [{0}:{1}], {1} ڈیٹا سورس کے لیے نامعلوم ہے {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>ماڈول متعارف کرائیں</value></data><data name="Authentication.String" xml:space="preserve"><value>توثیق</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MIT لائسنس (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;کپی رائيٹ (c) NET فا ونڈيشن اور شراکت دار&lt;/h3&gt;
+&lt;p&gt;تمام حقوق محفوظ&lt;/p&gt;
+
+&lt;p&gt;اجازت ہے یہاں سے، مفت میں، کسی بھی شخص کو ایک کاپی حاصل کرنے کے لئے
+اس سوفٹ ویئر اور متعلقہ دستاویزی فائلوں ("سافٹ ویئر") کا استعمال
+سوفٹ ویئر میں بغیر کسی تحفظ کے، بشمول بغیر کسی تحفظ کے حقوق
+استعمال، نقل، ترمیم، مل جات، شائع، تقسیم، سب لائسنس اور/یا فروخت کے لیے
+سافٹ ویئر کی کاپیوں کو، اور ان لوگوں کو اجازت دینے کے لئے جنہیں سافٹ ویئر
+یہ سب کچھ ہم نے اس کے لئے کیا ہے،&lt;/p&gt;
+
+&lt;p&gt;اوپر کپی رایٹ نوٹ اور یہ اجازت نامہ نوٹ تمام
+سوفٹ ویئر کی کاپی یا اہم حصوں.&lt;/p&gt;
+
+&lt;p&gt;سوفٹ ویئر "جس طرح ہے" فراہم کیا جاتا ہے، کسی بھی قسم کی ضمانت کے بغیر، واضح یا
+اس میں شامل ہے لیکن محدود نہیں ہے، تجارتی قابلیت کی ضمانت،
+ایک خاص مقصد اور غیر خلاف ورزی کے لئے فٹنس. کسی بھی صورت میں
+مصنف یا کاپی رائٹ کے مالک کسی بھی دعوے، نقصان یا دوسرے کے لئے ذمہ دار ہیں
+ذمہ داری، قرارداد کے ایک عمل میں ہو یا نہیں، قصور یا دوسری طرح، سے نکلتا ہے،
+یا سافٹ ویئر کے ساتھ رابطہ میں یا استعمال یا دیگر معاملوں میں
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>موضوع لوڈ نہیں کیا جاسکتا {0}غلطی: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] صارفين کا اکاؤنٹ</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا صارف اکاؤنٹ [Portal:PortalName] حال ہی میں آپ کو ذیل سیکورٹی رول کے لئے رسائی تبدیل کرنے کے لیے اپڈیٹ کیا گیا ہے:
+
+کردار: [Custom:0]
+بیان: [Custom:1]
+تاریخِ اثر: [Custom:2]
+ختم ہونے کی تاریخ: [Custom:3]
+
+آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>اس کیشنگ پرو ویئر کو PurgeCache خصوصیات کی ضرورت نہیں ہے۔</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>آپ کو اس ڈیفالٹ لاگ ان صفحے پر واپس بھیجا گیا ہے کیونکہ لاگ ان صفحہ اس ویب سائٹ کے لیے مقرر کیا گیا ہے جس میں کوئی معتبر DNN اکاؤنٹ لاگ ان ماڈیول نہیں ہے، یا اجازتیں صحیح طور پر متعین نہیں کی گئی تھیں.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ نے اپنا خفیہ لفظ بدل دیا ہے [Portal:PortalName].
+
+براہ مہربانی نیچے کی معلومات کا استعمال کرکے لاگ ان کریں:
+
+ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام:   [User:Username]
+
+شکریہ،
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] خفیہ لفظ اپڈیٹ کیا گیا</value></data><data name="ViewSource.Action" xml:space="preserve"><value>ترقی</value></data><data name="EnglishName.Text" xml:space="preserve"><value>انگريزي</value></data><data name="NativeName.Text" xml:space="preserve"><value>مقامی نام</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>نيم کلچر</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>ڈی لوکالائز</value></data><data name="Localize.Action" xml:space="preserve"><value>مقامي</value></data><data name="Translate.Action" xml:space="preserve"><value>ترجمہ</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>ترجمہ نہیں</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>سکرولرز</value></data><data name="Manage.Text" xml:space="preserve"><value>انتظام</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>انتظام</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>ایڈٹ</value></data><data name="//AboutUs.String" xml:space="preserve"><value>ہمارے بارے میں</value></data><data name="//Home.String" xml:space="preserve"><value>گھر</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML ایڈیٹر منیجر</value></data><data name="//SearchResults.String" xml:space="preserve"><value>تلاش کے نتائج</value></data><data name="//UserProfile.String" xml:space="preserve"><value>صارفين کا پروفائل</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>صارفين {1} فہرست{0}100% 100% آپ کو مبارک ہو {2} حاصل کرنے والے. لطفاً ناکام ٹرانسمیشن کے لیے سنڈ آؤٹ رپورٹ کو دیکھیں اور واپسی کے لیے بھیجنے والے کے ان باکس کو.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>بلک میل{0}ضم</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>خبریں اور ترغیب</value></data><data name="//OurProducts.String" xml:space="preserve"><value>ہمارے مصنوعات</value></data><data name="//Modules.Text" xml:space="preserve"><value>ماڈل</value></data><data name="//Pages.Text" xml:space="preserve"><value>صفحے</value></data><data name="//Tools.Text" xml:space="preserve"><value>اوزار</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>رابطہ {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>رابطہ {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>رابطہ {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>رابطہ شامل کیا گیا {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>رابطہ حذف کیا گیا {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>رابطہ {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>شامل UserRelationshipPreference ID {0} صارفين کے ليے {1} اور رشتہ ID {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>حذف کردہ UserRelationshipPreference ID {0} صارفين کے ليے {1} اور رشتہ ID {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>اپڈیٹ UserRelationshipPreference ID {0} صارفين کے ليے {1} اور رشتہ ID {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>استعمال کرنے والا رابطہ ID شامل کیا گیا {0} صارفين کے ليے {1}, متعلقہUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>حذف شدہ UserRelationship ID {0} صارفين کے ليے {1}, متعلقہUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>اپڈیٹ UserRelationship ID {0} صارفين کے ليے {1}, متعلقہUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} دوست بننا چاہتا ہے</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} آپ کے ساتھ دوست ہونا چاہتا ہے</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} اب آپ کا پیچھا کر رہا ہے</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>آپ کا حال یہ ہے کہ آپ کے پیچھے وہی لوگ {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>سرگرمی فڈ</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>دوست</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>پیغامات</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>میرا پروفائل</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>اس سے نیا پیغام {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>موضوع: {0}
+
+{1}
+
+براہ مہربانی اس ای میل کا جواب نہ دیں.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>پورٹل رابطے</value></data><data name="LogClicks.Text" xml:space="preserve"><value>ہر کلک کے لیے صارف، تاریخ اور وقت لاگ</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>اس لنک پر کلک کی گنجائش کو ٹکراؤ کریں</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>ایپلیکیشن اپگریڈ</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>عام بہتری کی پیشکش</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>سکرپٹ چلا رہا ہے</value></data><data name="LogStart.Text" xml:space="preserve"><value>شروع </value></data><data name="LogEnd.Text" xml:space="preserve"><value>ختم </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>اجازتیں</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>دو {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>ماڈول یہاں ڈالیں</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>اس ماڈول کو نئے مقام پر کھينچیں</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>ما ٶ س کو دوڑنے کے زون پر منتقل کريں</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>ما ٶ س بٹن چھوڑ کر ما ڈول یہاں ڈاليں</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>انداز</value></data><data name="//ContactUs.String" xml:space="preserve"><value>رابطہ</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>فائلیں</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>صفحہ URL جسے آپ نے داخل کیا ہے اس میں وہ حروف ہیں جو URL میں استعمال نہیں کی جاسکتے یا URL کے لیے غیر قانونی حروف ہیں.   یہ حروف ہٹا دئے گئے هے  تبدیل شدہ URL قبول کرنے کے لیے 'انجام' بٹن دوبارہ کلک کریں.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>پیش کردہ URL دستیاب نہیں ہے.  اگر آپ اس تجویز کو قبول کرنا چاہتے ہیں تو محفوظ کرو کلک کریں.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;ای میل دیکھنے میں مشکل؟ &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;آن لائن دیکھنے کے لئے یہاں کلک کریں.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;اطلاع&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; اپنی سبسکریپشن کا انتظام کریں&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; آن لائن دیکھو&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;کپی رائٹ [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; تمام حقوق محفوظ ہیں.&lt;/p&gt;
+                                    &lt;p&gt;اگر آپ مستقبل میں ای میل حاصل نہیں کرنا چاہتے ہیں، براہ مہربانی &lt;a href="[UNSUBSCRIBEURL]"&gt;غیر اشتہاری&lt;/a&gt; یہاں.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا پاس ورڈ [Portal:PortalName] بدل دیا گیا ہے.
+
+لطفاً ذیل ای میل پتہ پر سائٹ کے انتظامیہ سے رابطہ کریں - [Portal:Email]
+
+شکریہ،
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] خفیہ لفظ اپڈیٹ کیا گیا</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>فائلیں</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>اس اضافے کو مکمل اعتماد کی ضرورت ہے.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>اس اضافے کو انعکاس اجازت چاہیے</value></data><data name="WebPermission.Text" xml:space="preserve"><value>اس اضافے کو ویب اجازت چاہیے</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;قبول کریں&lt;/a&gt; | &lt;a href="{1}"&gt;پروفا ئل دیکھیں&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;پیچھے سے پیروی کریں&lt;/a&gt; | &lt;a href="{1}"&gt;پروفا ئل دیکھیں&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>براہ مہربانی اپنے ای میل پتہ کی تبدیلی کو تصدیق کریں اپنے پاس ورڈ کو دوبارہ داخل کر کے.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ نے ایک خفیہ لفظ ریسٹ ٹوکن مانگا ہے [Portal:PortalName], لیکن آپ کا اکاؤنٹ تائید کے انتظار میں ہے۔
+انتظامیہ [Portal:PortalName] آپ کو جائزہ لینے کے لیے اطلاع دی گئی ہے اور اگر آپ کا اکاؤنٹ منظور کیا گیا تو ایک اور پاس ورڈ ری سیٹ ای میل بھیج دیا جائے گا۔
+
+شکریہ،
+[Portal:PortalName]
+
+*تذکرہ: اگر آپ نے پاس ورڈ ریسٹ ٹوکن کی درخواست نہیں کی تو، براہ مہربانی اس پیغام کو نظرانداز کریں.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] خفیہ لفظ یاد دلا ئے</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+ذیل کارفرما نے ایک خفیہ لفظ ریسٹ ٹوکن کی درخواست کی ہے [Portal:PortalName], لیکن صارف کا اکاؤنٹ تصدیق کے انتظار میں ہے۔
+صارف کا نام: [User:UserName]
+نام دکھائیں: [User:DisplayName]
+
+اس صارف کا جائزہ لینے کے بعد، اگر اکاؤنٹ تصدیق شدہ ہو تو ، صارف کو ایک خفیہ لفظ ری سیٹ ای میل دوبارہ بھیجیں.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] نا تسلیم شدہ صارف کے لیے خفیہ لفظ یاد دلا نے کی درخواست [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} سروس دستیاب نہیں</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>اس انسٹالیشن کے لیے کوئی سائٹس موجود نہیں ہیں.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>سائٹ کو اس وقت رسائی ملی جب ایک انسٹالیشن/اضافہ ترقی میں تھی.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>ایک انسٹالیشن اب بھی جاری ہے. لطفاً بعد میں دوبارہ کوشش کریں.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>عزیز [User:DisplayName],
+
+آپ کا اکاؤنٹ [Portal:PortalName] غیر مجاز کیا گیا ہے.
+
+ویب سائٹ کا پتہ: [Portal:URL]
+صارف کا نام: [User:UserName]
+
+اگر آپ کے پاس کوئی سوال ہے تو، انتظامیہ سے رابطہ کرنے کے لئے آزاد محسوس کریں [Portal:Email]
+
+شکریہ،
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>آپ کا اکاؤنٹ غیر مجاز تھا [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>اور، ہیں، لیکن، کے لئے، میں، نہیں، ایسا، کہ، ان کی، پھر، وہاں، یہ، وہ، یہ، تھا، ہوگا، ساتھ</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>DNN، dotnetnuke</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>اسے پکڑ لیا!</value></data><data name="cc_link.Text" xml:space="preserve"><value>مزید سیکھیں</value></data><data name="cc_message.Text" xml:space="preserve"><value>یہ ویب سائٹ کوکیز کا استعمال کرتی ہے تاکہ آپ کو ہماری ویب سائٹ پر بہترین تجربہ حاصل ہو.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>صفحہ پیش کیا گیا</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>صفحہ{0}'میں'{1}'حالت اور پیش کرنے کے لئے انتظار.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>صفحہ منظوری</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>صفحہ{0}'میں'{1}'حالت اور جائزے اور منظوری کے انتظار میں.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>صفحہ رد کیا گیا</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>صفحہ{0}'انکار کر دیا گیا تھا، اور یہ اب' میں ہے{1}ریاست.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>صفحہ شائع</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>صفحہ{0}'پیدھے میں شائع کیا گیا ہے اور اب زندہ ہے.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>صفحہ منسوخ کیا گیا</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>صفحہ{0}'اُتار دیا گیا ہے.</value></data><data name="Administrators.Role" xml:space="preserve"><value>انتظامیہ</value></data><data name="All Users.Role" xml:space="preserve"><value>ہر کوئی</value></data><data name="Superuser.Role" xml:space="preserve"><value>سپر صارفين</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>غیر توثیق شدہ استعمال کرنے والے</value></data><data name="Registered Users.Role" xml:space="preserve"><value>رجسٹرڈ صارفين</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>نا تصدیق شدہ صارفين</value></data><data name="Subscribers.Role" xml:space="preserve"><value>سبسکرائبرز</value></data><data name="Content Editors.Role" xml:space="preserve"><value>مواد کے ایڈیٹر</value></data><data name="Content Managers.Role" xml:space="preserve"><value>مواد کے منیجر</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>انتظامیہ اس سائٹ کے تمام مواد تک رسائی اور تبدیلی کرسکتے ہیں اور تمام سائٹ کی ترتیبات کو کنٹرول کرسکتے ہیں۔ وہ سائٹ کے استعمال کرنے والوں کی رسائی کو انتظام کرسکتے ہیں اور دوسرے انتظامیہ کے ساتھ ساتھ انتظام بھی کر سکتے ہیں۔  یہ صارفين کا قسم نظام سطح پر تبدیلی نہیں کر سکتا يا خاص انتظامی کام نہیں کر سکتا جو سپر یوزر کر سکتے ہیں.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>یہ پلیٹ فارم سے منظّم کردار ہے (یعنی آپ اس کردار سے صارفين کو شامل یا حذف نہیں کرسکتے) یہ کردار ویب سائٹ کے کسی بھی مہمان کی نمائندگی کرتا ہے خواہ ان کا لاگ ان/اکھاؤنٹ کی حیثیت کی بات ہو.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>مواد ادیئر کو اس سائٹ پر مواد شامل کرنے اور تبدیل کرنے کی اجازت دی جاتی ہے۔ صحیح فنکشنلٹی اس سا یٹ میں استعمال کئے گئے ماڈولز کی مدد پر منحصر ہے.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>مواد کے منیجر یہ فیصلہ کر سکتے ہیں کہ ویب سائٹ پر کیا دکھایا جائے گا۔ وہ اس مضمون کو تبدیل کر سکتے ہیں جس میں ادیئر نے تعاون کیا ہے اور فیصلہ کر سکتے ہیں کہ یہ شائع کیا جائے یا نہیں. صحیح فنکشنلٹی اس پر منحصر ہے کہ اس سائٹ پر استعمال کئے جانے والے ماڈول کیا ہیں.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>سبسکرائبرز کو خود کو ای میل کے ذریعے اس ویب سائٹ سے رابطہ کرنے کی اجازت دی جاتی ہے۔ صارفين اس کردار سے خود کو ہٹا سکتے ہیں تاکہ وہ اس کو کنٹرول کر سکیں.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>سپر یوزرز (کبھی کبھی ہوسٹ یوزرز کے طور پر بھی کہا جاتا ہے) کو سائٹ پر "ہوست" رسائی ہوتی ہے، جس کا مطلب یہ ہے کہ وہ اس انسٹالیشن کی کسی بھی سائٹ سے مواد تک رسائی اور تبدیل کرسکتے ہیں۔ شامل ہے ادائیگی اور دیگر سپر یوزرز کو شامل کرنے اور ہٹانے. وہ بھی نظام سطح کے کاموں کو انجام دے سکتے ہیں جیسے کیش صاف کرنا، ایپلیکیشن کو دوبارہ شروع کرنا، کنفگریٹیو فائلوں کا انتظام، اور عالمی ترتیبات کی کنفگریٹیو.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>یہ پلیٹ فارم سے منظّم کردار ہے (یعنی آپ اس کردار کے لیے صارفين کو متعین نہیں کرسکتے) یہ استعمال کرنے والوں کو ظاہر کرنے کے لئے ہے جو لاگ ان نہیں ہیں.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>اگر یہ سائٹ اکاؤنٹ کی تصدیق استعمال کرتی ہے تو پھر کوئی بھی صارف جو رجسٹر ہوتا ہے اس رول کا پہلا حصہ ہوتا ہے اور نہ ہی "رجیسٹرڈ صارف". جب وہ تصدیق کی جا چکے ہیں (سیٹنگ پر منحصر یا تو ای میل لینک کو کلک کر کے یا انتظامی سے) پھر صارف اس رول کا ایک رکن نہیں ہے اور ایک عام "رجیسٹرڈ صارف" بن جاتا ہے.</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>تمام صارفين جن کے پاس اس سائٹ پر ایک اکاؤنٹ ہے اور (اگر تصدیق فعال ہو چکی ہو) تو تصدیق کی گئی ہے۔</value></data></root>

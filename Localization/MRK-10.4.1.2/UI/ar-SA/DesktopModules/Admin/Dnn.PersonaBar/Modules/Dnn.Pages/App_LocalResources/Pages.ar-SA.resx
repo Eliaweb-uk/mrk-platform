@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>يجب أن تختار صفحة واحدة على الأقل للتصدير.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>الصفحات</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>الصفحات</value></data><data name="Description.Label" xml:space="preserve"><value>وصف المشروع</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>دليل البيت</value></data><data name="Title.Label" xml:space="preserve"><value>العنوان</value></data><data name="Delete.Text" xml:space="preserve"><value>تحذف</value></data><data name="Edit.Text" xml:space="preserve"><value>تحرير</value></data><data name="Settings.Text" xml:space="preserve"><value>الإعدادات</value></data><data name="View.Text" xml:space="preserve"><value>انظر</value></data><data name="Hidden.Text" xml:space="preserve"><value>الصفحة مخفية في القائمة</value></data><data name="Cancel.Text" xml:space="preserve"><value>إلغاء</value></data><data name="Continue.Text" xml:space="preserve"><value>مستمر</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>تم إضافة اللغات الناقصة. ولم تضاف سوى اللغات التي تنتمي إلى الصفحة الأم.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>وقد يستغرق تحديث الترجمة المحلية دقائق قليلة حسب عدد النماذج. يرجى الانتظار حتى تنتهي العملية بالكامل.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>لقد انتهى الأمر</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>سحب الصفحة إلى المكان</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>لا يمكنك أن تسحب صفحة كطفل من نفسه.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;يرجى تأكيد أنك ترغب في حذف هذه الصفحة.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>يرجى سحب الصفحة إلى المكان المطلوب.</value></data><data name="Search.Text" xml:space="preserve"><value>البحث</value></data><data name="page_name_tooltip" xml:space="preserve"><value>اسم الصفحة</value></data><data name="page_title_tooltip" xml:space="preserve"><value>الصفحة عنوان</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>حدث خطأ.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>هل أنت متأكد من أنك تريد حذف النموذج؟ "[MODULETITLE]من هذه الصفحة؟</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>الأولوية</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>يدرج الأولوية المرغوبة (بين صفر و1.0). وهذا يساعد على تحديد كيفية هذه الصفحة في ترتيب جوجل فيما يتعلق بالصفحات الأخرى في موقعك (0.5 هو الافتراضي).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>عناوين الصفحات</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>أدخل أي علامات (مثل علامات META) التي ينبغي أن تظهر في علامة "HEAD" من HTML لهذه الصفحة.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>أضف علامة</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>الاسم</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>الاسم مطلوب</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>الاسم موجود بالفعل</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>يجب أن يكون الاسم 30 حرفاً أو أقل</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>المحتويات</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>المحتوى مطلوب</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>هل أنت متأكد من أنك تريد حذف هذا الوسم؟</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>تحذف</value></data><data name="AddUrl.Text" xml:space="preserve"><value>أضف عنوان URL</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>عناوين URL لهذه الصفحة</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>نوع العنوان</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>المولدة من</value></data><data name="None.Text" xml:space="preserve"><value>لا شيء</value></data><data name="Include.Text" xml:space="preserve"><value>تشمل</value></data><data name="Exclude.Text" xml:space="preserve"><value>استبعاد</value></data><data name="Security.Text" xml:space="preserve"><value>الأمن</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>الاتصال الآمن</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>حدد ما إذا كان ينبغي إرغام هذه الصفحة على استخدام اتصال آمن (SSL) أم لا. لن يتم تفعيل هذا الخيار إلا إذا قام المدير بتفعيل SSL في إعدادات الموقع.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>السماح بالفهرسة</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>هذا الوضع يتحكم في ما إذا كان ينبغي فهرس صفحة من قبل البحث الزاحف. وهو يستخدم قيم INDEX/NOINDEX لعلامة ROBOTS meta.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>إعدادات التخزين المؤقت</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>مقدم خدمة مخزن المخرجات</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>انقر على مقدم الخدمة الذي تريد استخدامه لهذه الصفحة.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>مدة التخزين المؤقت (بالثواني)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>أدخل المدة (بالثواني) التي ستحفظ فيها الصفحة في الخزان. يجب أن يكون هذا عددا صحيحا.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>إدراج/استبعاد البارامترات تلقائياً</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>إذا تم تحديده على INCLUDE، فإن جميع التغيرات في قيمة بارامترات سلسلة الاستفسار ستسفر عن بند جديد في مخزن المخرج. إذا تم تحديده على EXCLUDE، لا تستخدم بارامترات سلسلة الاستفسار لتغيير الصفحة المخزنة.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>ضم البارامترات في التحقق من المخزن المؤقت</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>قائمة بأسماء بارامترات سلسلة الاستفسار (المفصلة بفاصلة) التي يجب إدراجها في الاختلافات في الصفحات المخزنة. هذا الوضع صحيح فقط عندما يكون الافتراضي أعلاه محددا على EXCLUDE البارامترات سلسلة الاستفسار من تباينات الصفحة المخزنة.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>استبعاد البارامترات في التحقق من المخزن المؤقت</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>قائمة بأسماء بارامترات سلسلة الاستفسار (المفصلة بفاصلة) التي يجب استبعادها من الاختلافات في الصفحات المخزنة. هذا الوضع صحيح فقط عندما يكون الافتراضي أعلاه محددا على INCLUDE البارامترات الاستفسارية من تباينات الصفحة المخزنة.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>تختلف حسب الحد</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>أدخل العدد الأقصى من الاختلافات التي ستحفظ في الخزن المؤقت لهذه الصفحة. ويجب أن يكون هذا الرقم عددا صحيحا. (لاحظ أن هذه الخاصية تمنع هجمات الحرمان من الخدمة المحتملة).</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>الوحدات النموذجية في هذه الصفحة</value></data><data name="NoModules.Text" xml:space="preserve"><value>لا توجد أي وحدات في هذه الصفحة.</value></data><data name="Advanced.Text" xml:space="preserve"><value>متقدمة</value></data><data name="Appearance.Text" xml:space="preserve"><value>المظهر</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>نسخ المظهر إلى الصفحات المتتالية</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>نسخ تصاريح إلى صفحات متفرعة</value></data><data name="Layout.Text" xml:space="preserve"><value>التصميم</value></data><data name="PageContainer.Text" xml:space="preserve"><value>صفحة حاوية</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>جدول أسلوب الصفحة</value></data><data name="PageTheme.Text" xml:space="preserve"><value>الموضوع الصفحة</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>وسيطبق الموضوع المختار على هذه الصفحة.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>وسيطبق التصميم المختار على هذه الصفحة.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>وسيطبق الحاوية المختارة على جميع النماذج في هذه الصفحة.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>عرض مسبق لتخطيط الموضوع ومحبس</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>هذا الحقل مطلوب</value></data><data name="AddPage.Text" xml:space="preserve"><value>إضافة صفحة</value></data><data name="PageSettings.Text" xml:space="preserve"><value>إعدادات الصفحة</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>صفحات متعددة</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>المرشحات المتقدمة</value></data><data name="Clear.Text" xml:space="preserve"><value>.أزيل</value></data><data name="Apply.Text" xml:space="preserve"><value>تطبيق</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>هذا اسم الصفحة النص الذي تدخله سوف يظهر في نظام القائمة.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>عرض في القائمة</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>لديك خيار على ما إذا كان أو لا يشمل الصفحة في قائمة التنقل الرئيسية. إذا لم تكن صفحة ما مدرجة في القائمة، يمكنك مع ذلك الربط بها بناءً على عنوانها الشبكي.</value></data><data name="Name.Text" xml:space="preserve"><value>الاسم</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>تمكين الجدول الزمني</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>يسمح الجدول الزمني لهذه الصفحة.</value></data><data name="StartDate.Text" xml:space="preserve"><value>تاريخ البدء</value></data><data name="EndDate.Text" xml:space="preserve"><value>تاريخ الانتهاء</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>أدخل عنوان الصفحة. وسيظهر العنوان في عنوان نافذة المتصفح. بالنسبة لـ SEO يوصى باستخدام 50-60 حرفاً</value></data><data name="Keywords.Text" xml:space="preserve"><value>الكلمات الرئيسية</value></data><data name="Tags.Text" xml:space="preserve"><value>العلامات</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>الصفحة الحالية</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>إعادة توجيه إلى صفحة موجودة على موقعك.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>إعادة توجيه إلى URL مطلق أو نسبي.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>إعادة توجيه دائمة</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>حدد هذا المربع إذا كنت تريد إخطار العميل بأن هذه الصفحة يجب أن تعتبر منقولة بشكل دائم. وهذا من شأنه أن يسمح لمحركات البحث بتعديل عناوينها الإلكترونية للربط مباشرة بالمورد. يتم تجاهل هذا إذا كان LinkType هو None.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>افتح الرابط في نافذة جديدة</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>فتح الرابط في نافذة متصفح جديدة</value></data><data name="Save.Text" xml:space="preserve"><value>حفظ</value></data><data name="Details.Text" xml:space="preserve"><value>التفاصيل</value></data><data name="Permissions.Text" xml:space="preserve"><value>الإذن</value></data><data name="Modules.Text" xml:space="preserve"><value>الوحدات</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>أكثر</value></data><data name="Created.Text" xml:space="preserve"><value>أنشئت</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] بـاء - [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>الصفحة</value></data><data name="Status.Text" xml:space="preserve"><value>الحالة</value></data><data name="PageType.Text" xml:space="preserve"><value>نوع الصفحة</value></data><data name="PageId.Text" xml:space="preserve"><value>رقم الصفحة</value></data><data name="Standard.Text" xml:space="preserve"><value>المعيار</value></data><data name="Existing.Text" xml:space="preserve"><value>الموجود</value></data><data name="File.Text" xml:space="preserve"><value>الملف</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>ورقة نمط سوف تحمّل فقط لهذه الصفحة. ويجب أن يكون الملف موجودا في الدليل الرئيسي أو المجلد الفرعي للموقع الحالي.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>قائمة الصفحات</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>حدد ترتيب الصفحة</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>حدد موضوع الصفحة</value></data><data name="BackToPages.Text" xml:space="preserve"><value>العودة إلى الصفحة</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>لم يتم حفظ التغييرات</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>آلي</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>تم نسخ المظهر إلى الصفحات المتتالية بنجاح</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>تم نسخ الإذن إلى صفحات متفرعة بنجاح</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>الوحدة النموذجية[MODULETITLE]" تم حذف بنجاح</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>إعدادات الصفحة الجماعية</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>الصفحات التي ستضاف</value></data><data name="AddPages.Text" xml:space="preserve"><value>الصفحة (الصفحات)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>الصفحة (الصفحات)</value></data><data name="NoContainers.Text" xml:space="preserve"><value>لا يوجد أي محتوى لهذا الموضوع</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>هذا الموضوع لا يحتوي على أي ترتيبات</value></data><data name="NoThemes.Text" xml:space="preserve"><value>موقعك لا يحتوي على أي مواضيع</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>يرجى اختيار موضوع لتحميل الحاويات</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>يرجى اختيار موضوع لتحميل التصميمات</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>يجب عليك اختيار تخطيط وحاويه لتنفيذ هذه العملية.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>هل أنت متأكد من أنك تريد إغلاق؟ لقد تم إحداث تغييرات وسوف تضيع. هل تريد أن تستمر؟ </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>هناك صفحة بالفعل بنفس الاسم، {0} في نفس مسار العنوان {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>هناك صفحة بالفعل مع نفس مسار URL {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>اسم الصفحة الذي اخترته هو بالفعل يستخدم لصفحة أخرى في نفس المستوى من هرمية الصفحة.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>صفحة بهذا الاسم موجودة في سلة المهملات.  لاستعادة هذه الصفحة، استخدم سلة المهملات.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>صفحة واحدة في السطر، ويسبقها "&gt;" لإنشاء التسلسل الهرمي</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] من [PAGES_TOTAL] صفحة تم إنشاؤها.</value></data><data name="System.Text" xml:space="preserve"><value>النظام</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>اسم العلامة فارغ</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} عنوان الصفحة غير صحيح.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>يحتوي عنوان الصفحة المدخل على حروف لا يمكن استخدامها في عنوان URL أو هي حروف غير قانونية لعنوان URL.   وقد أزيلت هذه الحروف.  انقر على زر التحديث مرة أخرى لقبول العنوان الشبكي المعدّل.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>يرجى اختيار اسم موقع صحيح لهذا العنوان الشبكي المخصص.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>ويعتبر عنوان URL نسخة من عنوان URL موجود.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>الطلب غير صحيح</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>أضف سلسلة استفسارات اختيارية إلى عنوان URL لإعادة التوجيه للتطابق على URL مع Path وأي بارامترات متطابقة لسلسلة الاستفسارات. سلسلة الاستفسار هي الجزء من العنوان على يمين أول ? في العنوان. مثل example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>سلسلة الاستفسار</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>إذا كان اسم الموقع المختار مختلفا عن اسم الموقع الرئيسي، حدد خيار الاستخدام.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>استخدام اسم الموقع المختار</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>الصفحة والصفحات الفرعية</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>نفس الصفحة الأم</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>هذه الصفحة فقط</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>انقر على اسم مستعار للصفحة لاستخدام اسم مستعار محدد.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>اسم الموقع</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>حدد مسار العنوان URL. لا تدخل http:// أو اسم الموقع المستعار.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>مسار URL</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>انقر على "نشط" أو "إعادة توجيه". النشط يعني أن العنوان سيستخدم كعنوان للصفحة، وسوف يعيد رمز حالة HTTP 200. 'إعادة التوجيه' يعني أن العنوان المدخل سيعاد توجيهه إلى العنوان النشط للصفحة الحالية.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>نوع العنوان</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>لا يوجد عنوان URL متاح.  وإذا أردت قبول البديل المقترح، يرجى النقر على زر &amp;quot; حفظ &amp;quot; .</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>هل أنت متأكد من أنك تريد إزالة هذا العنوان؟</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; لم يحدد &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>لا تملك الإذن بنقل الإذن إلى صفحات متفرعة</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>حفظ كنموذج</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>العودة إلى الصفحة الرئيسية</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>الصفحة</value></data><data name="BranchParent.Text" xml:space="preserve"><value>الفرع الأم</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>إعدادات الوحدة</value></data><data name="TopPage.Text" xml:space="preserve"><value>الصفحة الرئيسية</value></data><data name="Folder.Text" xml:space="preserve"><value>المجلد</value></data><data name="TemplateName.Text" xml:space="preserve"><value>اسم النموذج</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>ضم المحتوى</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>اختار مجلد التصدير حيث سيتم حفظ النموذج.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>أدخل اسماً لنموذج الصفحة.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>أدخل وصفا لهذا النموذج.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>حدد هذا المربع لإدراج محتوى الوحدة.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>مجلدات البحث</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>وقد أنشئ نموذج الصفحة من أجل {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>لا يمكن تحويل الصفحة إلى ثقافة محايدة، لأن هناك صفحات تابعة.</value></data><data name="Detached.Text" xml:space="preserve"><value>منفصلة {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>هذا النموذج هو محذوف، وهناك في سلة المهملات.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>الوحدة: {0}&lt;br/&gt;العنوان: {1}&lt;br/&gt;سيدي: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>لا تملك الإذن الكافي لتحرير عنوان هذا النموذج.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>لم تترجم {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>المرجع {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>اللغة الافتراضية {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>ترجمة {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>شيء ما حدث خطأ في إخطار المترجمين</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>تم إخطار المترجمين بنجاح.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>تحتوي الصفحة التالية على محتوى جديد جاهز للترجمة&lt;br/&gt;الصفحة: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>المحتوى الجديد الجاهز للترجمة</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>جعل الصفحة قابلة للترجمة</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>جعل الصفحة محايدة</value></data><data name="Site.Text" xml:space="preserve"><value>الموقع</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>نموذج الصفحة ليس وثيقة XML صحيحة.  يرجى اختيار نموذج مختلف ثم محاولة مرة أخرى.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>إضافة اللغات الناقصة</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>إخطار المترجمين</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>تحديث الترجمة المحلية</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>هذه صفحة "لغة محايدة"، مما يعني أن الصفحة ستكون مرئية في كل لغة من لغات الموقع. لا يمكن ترجمة الصفحات المحايدة لغويا.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>لتغيير هذا إلى صفحة قابلة للترجمة، انقر على الزر هنا.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>مشترك: صحيح</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>مشترك: لا</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>إرسال إخطار إلى المترجمين</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>أدخل رسالة ترسل إلى المترجمين</value></data><data name="CopyModule.Text" xml:space="preserve"><value>وحدة النسخ</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>ترجمة</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>المنشورة</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>هذا سيحذف جميع النسخ المترجمة من الصفحة. ولن تبقى سوى النسخة الثقافية الافتراضية من الصفحة. هل أنت متأكد من أنك تريد القيام بهذا؟</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>تم تحديث الصفحة بنجاح</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>تم حذف الصفحة بنجاح</value></data><data name="DisableLink.Text" xml:space="preserve"><value>الصفحة</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>وإذا كانت الصفحة معطلة، لا يمكن النقر عليها في أي قائمة تصفح. يستخدم هذا الخيار لتوفير علامات مكانية لبنود القائمة الفرعية.</value></data><data name="Description.Text" xml:space="preserve"><value>وصف المشروع</value></data><data name="Title.Text" xml:space="preserve"><value>العنوان</value></data><data name="AddRole.Text" xml:space="preserve"><value>إضافة</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>ابدأ بالكتابة لإضافة دور</value></data><data name="AddUser.Text" xml:space="preserve"><value>إضافة</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>ابدأ بالكتابة لإضافة مستخدم</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>تحرير</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>إضافة دور لتحديد الإذن حسب الدور</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>أضف مستخدماً لتحديد الإذن حسب المستخدم</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>المجموعة:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>الأذون حسب الدور</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>الإذن حسب المستخدم</value></data><data name="Role.Text" xml:space="preserve"><value>الدور</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>مخفي</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>مرئي</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>المعوقون</value></data><data name="User.Text" xml:space="preserve"><value>المستعمل</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>الموقع الافتراضي</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>إزالة ذاكرة التخزين المؤقت - هذه الصفحة</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>عدد المخزن الاحتياطي الحالي: {0} تغيرات لهذه الصفحة</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>يجب أن تكون مدة التخزين المؤقت عدداً صحيحاً.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>يجب أن يكون نطاق التباين بحسب الحد عدداً صحيحاً.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>أضف علامات</value></data><data name="On.Text" xml:space="preserve"><value>انه</value></data><data name="Off.Text" xml:space="preserve"><value>قف</value></data><data name="ParentPage.Text" xml:space="preserve"><value>الصفحة الأم</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>لا يسمح للمستخدم بالوصول إلى هذه الطريقة.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>لم يتم العثور على الصفحة.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>عُثر على الصفحة.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>يجب أن تحدد رقماً صحيحاً لـ Page ID</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>لا يوجد تعريف صحيح للصفحة</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>يجب تحديد إما Page Id أو Page Name مع العلامة --name.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>إذا حددت...{0} إذا كان هناك علامة، يجب أن تكون صحيحة أو خاطئة.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>عند تحديد...{0}يجب أن تقدم رقماً صحيحاً لتحديد الصفحة (Tab)</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>لم يتم العثور على صفحات.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>.... الـ{0} يجب أن تكون قيمة flag قيمة صحيحة لتحديد هوية الصفحة (Tab)؛</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>الصفحة غير موجودة</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>تم إنشاء الصفحة</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>لا يمكن إنشاء الصفحة الجديدة</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} مطلوب.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>يجب أن تحصل على علامة صحيح أو خاطئ{0} العلم.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>لا يمكن العثور على الصفحة المحددة لـ --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>.... الـ{0} لا يمكن أن تكون قيمة الراية هي نفس الصفحة التي تحاول تحديثها</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>لا شيء لتحديثه أخبرني ماذا أقوم بتحديثه مع رموز مثل{0} --{1} --{2} --{3})١( انظر الفقرة ٤٢ أعﻻه.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>يحذف صفحة داخل البوابة ويرسلها إلى سلة المهملات. لمزيد من الأمان، هذه الطريقة لن تسمح بحذف الصفحات مع الأطفال، صفحات المضيف، أو الصفحات في //Admin path.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>يحدد صراحة هوية الصفحة التي ستحذف. ولا يشترط استخدام اسم العلم. يمكنك ببساطة تقديم قيمة الهوية كحجة أولى. مطلوب إذا &lt;span class="mono"&gt;الأقواس&lt;/span&gt; لم يحدد.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>اسم الصفحة التي ستحذف (وليس عنوانها).</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>Page/Tab ID للصفحة الأم في التسلسل الهرمي للصفحة. مطلوب فقط إذا كان --name محددا كبارامترات حذف والصفحة ليست في الجذر.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;حذف الصفحة حسب رقم التعريف&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;حذف الصفحة بحسب الاسم تحت صفحة أخرى&lt;/h4&gt;
+    &lt;p&gt;ملاحظة: في الوقت الحالي، لن يسمح لك Prompt بحذف أي صفحات لها أبناء&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;يقدم معلومات عن الصفحة المحددة.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;الصفحات مقابل قائمة&lt;/strong&gt;: لأسباب تاريخية، DNN
+        يشير داخليا إلى الصفحات على أنها &amp;quot;قائمة&amp;quot;. لذا، كلما رأيت إشارة إلى &lt;em&gt;علامة التبويب&lt;/em&gt;
+        أو &lt;em&gt;الصفحة&lt;/em&gt;, تذكروا أنهم متساوون القيم التي يعيدها Prompt عادة ما تكون
+        استخدام اتفاقيات التسمية الداخلية لـ DNN (من ثم &lt;em&gt;علامة التبويب&lt;/em&gt;) ، على الرغم من أن بنية Prompt الخاصة عادة ما تستخدم الكلمة &lt;em&gt;الصفحة&lt;/em&gt; بدلا من &lt;em&gt;علامة التبويب&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>يحدد صراحةً هوية الصفحة التي يتعين استرجاعها. ولا يشترط استخدام العلم. يمكنك ببساطة تقديم قيمة الهوية كحجة أولى.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>اسم الصفحة (وليس عنوانها).</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>Page/Tab ID للصفحة الأم في التسلسل الهرمي للصفحة. مطلوب فقط إذا كان --name محددا كبارامترات get و الصفحة ليست في الجذر.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;احصل على الصفحة بصفحة (تبويب)&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;احصل على الصفحة حسب اسم الصفحة&lt;/h4&gt;
+        &lt;p&gt;
+            ملاحظة: لا يمكنك استرجاع صفحات المضيف باستخدام هذه الطريقة لأنها لا تسترجع سوى الصفحات داخل البوابة. وتوجد الصفحات المضيفة من الناحية الفنية خارج البوابة. يمكنك، مع ذلك، استردادها باستخدام رمز الصفحة (TabID في لغة DNN).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;علامة التبويب&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الاسم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;البيت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;موقعي الشبكي&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الوالد&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;حاوية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الموضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]1 - المادة 2&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;المسار&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//البيت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;قائمة&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحيح&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الكلمات الرئيسية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;شبكة DNN، KnowBetter، Prompt&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;وصف المشروع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;(غنوم)، (غنوم) على المدى...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;احصل على الصفحة من اسم الصفحة والوالد&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;علامة التبويب&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الاسم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;الصفحة ١)أ(&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;الصفحة ١)أ(&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الوالد&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;حاوية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الموضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;المسار&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;الصفحة 1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;قائمة&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحيح&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الكلمات الرئيسية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;وصف المشروع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;الصفحة الأولى هي والدي الصفحة 1أ&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>يتنقل إلى الصفحة المحددة داخل بوابة الشبكة العالمية للبيانات</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>حدد Page (Tab) ID للصفحة التي تريد أن تتنقل إليها. الاستخدام الصريح لمصطلح &amp;quot; النزاع المسلح &amp;quot; &lt;span class="mono"&gt;--id&lt;/span&gt; لا يلزم وضع علم. ببساطة أدخل Page ID كأول حجة بعد اسم الأمر</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>اسم الصفحة (وليس عنوانها).</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>Page/Tab ID للصفحة الأم في التسلسل الهرمي للصفحة. مطلوب فقط إذا كان --name محددا كبارامترات goto والصفحة ليست في الجذر.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;التنقل إلى صفحة داخل الموقع&lt;/h4&gt;
+    &lt;p&gt;هذا الأمر ينقل المتصفح إلى صفحة مع Page ID من 74&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;يسترجع قائمة بالصفحات استنادا إلى المعايير المحددة&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;الصفحات مقابل قائمة&lt;/strong&gt;: لأسباب تاريخية، DNN
+        يشير داخليا إلى الصفحات على أنها &amp;quot;قائمة&amp;quot;. لذا، كلما رأيت إشارة إلى &lt;em&gt;علامة التبويب&lt;/em&gt;
+        أو &lt;em&gt;الصفحة&lt;/em&gt;, تذكروا أنهم متساوون القيم التي يعيدها Prompt عادة ما تكون
+        استخدام اتفاقيات التسمية الداخلية لـ DNN (من ثم &lt;em&gt;علامة التبويب&lt;/em&gt;) ، على الرغم من أن بنية Prompt الخاصة عادة ما تستخدم الكلمة &lt;em&gt;الصفحة&lt;/em&gt; بدلا من &lt;em&gt;علامة التبويب&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>إذا &lt;span class="mono"&gt;صحيح&lt;/span&gt;, فقط الصفحات التي تم حذفها (أي في سلة المهملات DNN) سوف تعود. إذا &lt;span class="mono"&gt;غير صحيح&lt;/span&gt; ثم لن تعود إلا الصفحات التي لم تحذف. إذا تم تحديد الراية ولكن ليس لها قيمة، &lt;span class="mono"&gt;صحيح&lt;/span&gt; يفترض. إذا لم يتم تحديد الراية، فإن كل من الصفحات المحذوفة وغير المحذوفة سوف تعاد.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>استعادة فقط الصفحات التي يطابق اسمها التعبير. يمكن استخدام النجمة كرمز غيـر رسمي (&lt;span class="mono"&gt;*&lt;/span&gt;) لمطابقة صفر أو أكثر من الحروف.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>Page ID (Tab ID) للصفحة الأم التي تريد أن تسترجع صفحاتها الفرعية. إذا كانت الحجة الأولى هو صالح Page ID، لا تحتاج إلى استخدام صراحة -- parentid العلامة</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>استعادة فقط الصفحات التي يطابق المسار التعبير. يمكن استخدام النجمة كرمز غيـر رسمي (&lt;span class="mono"&gt;*&lt;/span&gt;) لمطابقة صفر أو أكثر من الحروف.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>استعادة فقط الصفحات التي تطابق الجلد التعبير. يمكن استخدام النجمة كرمز غيـر رسمي (&lt;span class="mono"&gt;*&lt;/span&gt;) لمطابقة صفر أو أكثر من الحروف.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>استعادة فقط الصفحات التي يطابق عنوانها التعبير. يمكن استخدام النجمة كرمز غيـر رسمي (&lt;span class="mono"&gt;*&lt;/span&gt;) لمطابقة صفر أو أكثر من الحروف.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;قائمة جميع الصفحات في البوابة الحالية&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;علامة التبويب&lt;/th&gt;
+                    &lt;th&gt;الاسم&lt;/th&gt;
+                    &lt;th&gt;العنوان&lt;/th&gt;
+                    &lt;th&gt;الوالد&lt;/th&gt;
+                    &lt;th&gt;الموضوع&lt;/th&gt;
+                    &lt;th&gt;المسار&lt;/th&gt;
+                    &lt;th&gt;قائمة&lt;/th&gt;
+                    &lt;th&gt;محذوف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;البيت&lt;/td&gt;
+                    &lt;td&gt;المنزل 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]1 - المادة 2&lt;/td&gt;
+                    &lt;td&gt;//البيت&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;الصفحة ١&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;الصفحة 1&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;تغذية الأنشطة&lt;/td&gt;
+                    &lt;td&gt;تغذية الأنشطة&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//النشاط&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;عُثر على 33 صفحة&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;قائمة الصفحات الفرعية للصفحة الأم&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;علامة التبويب&lt;/th&gt;
+                    &lt;th&gt;الاسم&lt;/th&gt;
+                    &lt;th&gt;العنوان&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;الوالد&lt;/th&gt;
+                    &lt;th&gt;الموضوع&lt;/th&gt;
+                    &lt;th&gt;المسار&lt;/th&gt;
+                    &lt;th&gt;قائمة&lt;/th&gt;
+                    &lt;th&gt;محذوف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;إعدادات الموقع&lt;/td&gt;
+                    &lt;td&gt;إعدادات الموقع&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//إدارة//&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;التمديدات&lt;/td&gt;
+                    &lt;td&gt;التمديدات&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//إدارة//التوسعات&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;الأدوار الأمنية&lt;/td&gt;
+                    &lt;td&gt;الأدوار الأمنية&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//إدارة//أدوار الأمن&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 صفحة&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;قائمة جميع الصفحات في سلة المهملات&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;علامة التبويب&lt;/th&gt;
+                    &lt;th&gt;الاسم&lt;/th&gt;
+                    &lt;th&gt;العنوان&lt;/th&gt;
+                    &lt;th&gt;الوالد&lt;/th&gt;
+                    &lt;th&gt;الموضوع&lt;/th&gt;
+                    &lt;th&gt;المسار&lt;/th&gt;
+                    &lt;th&gt;قائمة&lt;/th&gt;
+                    &lt;th&gt;محذوف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;الصفحة ١&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;الصفحة 1&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 صفحة&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;قائمة جميع &amp;quot;دال - الإدارة&amp;quot; الصفحات في قائمة الإداريين&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;علامة التبويب&lt;/th&gt;
+                    &lt;th&gt;الاسم&lt;/th&gt;
+                    &lt;th&gt;العنوان&lt;/th&gt;
+                    &lt;th&gt;الوالد&lt;/th&gt;
+                    &lt;th&gt;الموضوع&lt;/th&gt;
+                    &lt;th&gt;المسار&lt;/th&gt;
+                    &lt;th&gt;قائمة&lt;/th&gt;
+                    &lt;th&gt;محذوف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;إدارة الملفات&lt;/td&gt;
+                    &lt;td&gt;إدارة الملفات&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;1 - الإدارة&lt;/span&gt;الملف&lt;span class="bg-info"&gt;دال - الإدارة&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;إدارة إعادة توجيه المواقع&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;1 - الإدارة&lt;/span&gt;الموقع&lt;span class="bg-info"&gt;دال - الإدارة&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;إدارة الأجهزة&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;1 - الإدارة&lt;/span&gt;جهاز&lt;span class="bg-info"&gt;دال - الإدارة&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 صفحات&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>حجم الصفحة. الحد الأقصى هو 500</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>رقم الصفحة لعرض السجلات.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>إذا &lt;span class="mono"&gt;صحيح&lt;/span&gt;, لن يعاد سوى الصفحات التي ترد في قائمة التصفح. إذا &lt;span class="mono"&gt;غير صحيح&lt;/span&gt; ثم فقط الصفحات التي تم إخفاؤها سوف تعود إذا تم تحديد الراية ولكن ليس لها قيمة، &lt;span class="mono"&gt;صحيح&lt;/span&gt; يفترض. إذا لم يتم تحديد الراية، فإن كل من الصفحات الظاهرة والمخفية سوف تعاد.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>يقوم بإنشاء صفحة جديدة داخل البوابة</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>الوصف الذي سيستخدم للصفحة</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>الكلمات الرئيسية التي ستستخدم في الصفحة</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>الاسم الذي يستخدم للصفحة. اللجنة &lt;code&gt;--name&lt;/code&gt; لا يحتاج flag أن يتم الإعلان عنه صراحة إذا كانت الحجة الأولى هي سلسلة وليس علماً.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>إذا كنت تريد أن يكون هذا هو الطفل من صفحة، حدد تلك الصفحة هوية ك &lt;span class="mono"&gt;الأقواس&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>عنوان العرض الذي يستخدم للصفحة</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>عنوان URL مخصص لاستخدامه في الصفحة. إذا لم يحدد، فإنه &lt;span class="mono"&gt;-- الاسم&lt;/span&gt; يستخدمه DNN عند إنشاء العنوان الشبكي</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>إذا كان صحيحا، سوف تكون الصفحة مرئية في قائمة تصفح الموقع</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;إنشاء صفحة جديدة (الشكل النحوي الأدنى)&lt;/h4&gt;
+    &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;-- الاسم&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;-- الاسم&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;علامة التبويب&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;الصفحة الجديدة&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الوالد&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;حاوية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الموضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المسار&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;الصفحة الجديدة&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;قائمة&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الكلمات الرئيسية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وصف المشروع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;إنشاء صفحة فرعية مع خيارات إضافية&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;علامة التبويب&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفحتي الفرعية&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;هذا هو عنوان الصفحة الفرعية&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الوالد&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;حاوية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الموضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المسار&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;// الصفحة الجديدة// الصفحة الفرعية&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;قائمة&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;العنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الكلمات الرئيسية&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;عينة، صفحة فرعية، نداءات، KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وصف المشروع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>يحدد أو يستكمل خصائص الصفحة المحددة</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>الوصف الذي سيستخدم للصفحة</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>هوية الصفحة التي تريد تحديثها.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>الكلمات الرئيسية التي ستستخدم في الصفحة</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>الاسم الذي سيستخدم للصفحة</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>إذا كنت تريد أن يكون هذا هو الطفل من صفحة، حدد تلك الصفحة هوية ك &lt;span class="mono"&gt;الأقواس&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>عنوان العرض الذي يستخدم للصفحة</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>عنوان URL مخصص لاستخدامه في الصفحة. إذا لم يحدد، فإنه &lt;span class="mono"&gt;-- الاسم&lt;/span&gt; يستخدمه DNN عند إنشاء العنوان الشبكي</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>إذا كان صحيحا، سوف تكون الصفحة مرئية في قائمة تصفح الموقع</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;تحديث خصائص الصفحة&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;علامة التبويب&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الاسم&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;الصفحة 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;العنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;عنوان الصفحة الجديدة&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الوالد&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;حاوية&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفر&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الموضوع&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;المسار&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;الصفحة الجديدة&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;قائمة&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صحيح&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;العنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الكلمات الرئيسية&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;وصف المشروع&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;تغيير الأب لصفحة&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;علامة التبويب&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الاسم&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;الصفحة 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;العنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;الصفحة 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الوالد&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;حاوية&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفر&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الموضوع&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;المسار&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;الصفحة 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;قائمة&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صحيح&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;العنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;الكلمات الرئيسية&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;عينة، صفحة فرعية، نداءات، KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;وصف المشروع&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>أوامر الصفحة</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>لا تملك إذناً لإضافة صفحة.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>لا تملك إذناً لتحرير هذه الصفحة</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>لا يوجد لديك إذن لنسخ هذه الصفحة</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>لا تملك الإذن لإدارة الصفحة</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>لا تملك الإذن لرؤية الصفحة</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>لا تملك الإذن لحذف الصفحة</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>لا يمكنك حذف صفحة خاصة.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>جديدة</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>نسخة</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>المرجع</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>الترشيح حسب نطاق التواريخ المعدّل</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>نوع الصفحة</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>الترشيح حسب حالة النشر</value></data><data name="lblDraft.Text" xml:space="preserve"><value>مشروع</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>المرشحات العامة</value></data><data name="lblNone.Text" xml:space="preserve"><value>لا شيء</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>الصفحات التي وجدت.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>المنشورة</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>مرشحات العلامات</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>كلها</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>توسيع كل</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>لا توجد صفحة مختارة حاليا.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>تم إنشاء الصفحة بنجاح</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>نطاق التواريخ</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>من التاريخ</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>الصفحة التي عُثر عليها</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>تاريخ النشر</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>حالة النشر</value></data><data name="lblAll.Text" xml:space="preserve"><value>جميع</value></data><data name="lblFile.Text" xml:space="preserve"><value>الملف</value></data><data name="lblNormal.Text" xml:space="preserve"><value>المعيار</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>تاريخ التعديل</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>لم يتم العثور على الصفحة.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>نتائج البحث</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>ابدأ بالكتابة للترشيح حسب العلامات.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>نطاق التواريخ المعدّل</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>الصحافة {save|[ENTER]} لحفظ، أو {cancel|[ESC]} المقرر إلغاؤها</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>تصفح نظام الملفات</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>الصورة</value></data><data name="DragDefault.Text" xml:space="preserve"><value>سحب وإسقاط ملف أو اختيار خيار</value></data><data name="DragOver.Text" xml:space="preserve"><value>سحب وإسقاط ملف</value></data><data name="LinkButton.Text" xml:space="preserve"><value>أدخل رابط URL</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>الصحافة {save|[ENTER]} لحفظ، أو {cancel|[ESC]} المقرر إلغاؤها</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>رابط URL</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>البحث عن الملفات...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>البحث في المجلدات...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>تحميل ملف</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>اكتملت عملية التحميل</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>فشل التحميل</value></data><data name="Uploading.Text" xml:space="preserve"><value>.. تحميل</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>الشكل غير الصحيح</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>يلزم ذكر عنوان URL مطلق أو نسبي.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>لا تملك إذناً لرؤية صفحة إعادة التوجيه.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>الصفحة التي يعاد توجيهك إليها مطلوبة.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>الملف الصحيح مطلوب.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] صفحة تم التحقق منها.</value></data><data name="EditContent.Text" xml:space="preserve"><value>تحرير المحتويات</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>أنت على وشك أن تصبح دائماً &lt;b&gt;تحذف&lt;/b&gt; الـ&lt;b&gt;{0}&lt;/b&gt;ترجمة هذه الصفحة هل أنت متأكد من أنك تريد المضي قدماً؟</value></data><data name="IconFile.Help" xml:space="preserve"><value>أيقونة الصفحة هي صورة يمكن أن تستخدم من قبل موضوعك أو نظام القائمة لكل صفحة</value></data><data name="IconFile.Text" xml:space="preserve"><value>رمز صغير</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>أيقونة الصفحة هي صورة يمكن أن تستخدم من قبل موضوعك أو نظام القائمة لكل صفحة</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>رمز كبير</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>انقر لتفعيل الترجمة لهذا الوحدة</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>انقر لتعطيل الترجمة لهذا الوحدة</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>حدد لترميز وحدة الترجمة</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>إزالة العلامة لتعليم الوحدة كترجمة قيد التنفيذ</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>حدد لوضع علامة على جميع النماذج باعتبارها مترجمة</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>أزل العلامة لإظهار جميع النماذج كترجمات قيد الترجمة</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>انقر لترجمة جميع الوحدات إلى اللغة المحلية</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>انقر لتعطيل الترجمة المحلية لجميع النماذج</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>حدد لترميز هذه الصفحة كترجمة لهذه اللغة</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>أزل العلامة لإشارة هذه الصفحة كترجمة تنتظر الترجمة لهذه اللغة</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>حدد لترسم هذه الصفحة على أنها منشورة لهذه اللغة</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>أزل العلامة لإظهار هذه الصفحة كصفحة تنتظر النشر لهذه اللغة</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>هذا هو وحدة محلية مشتركة</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>لم تقدم الصفحة الأم</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>تاريخ النشر</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>الترشيح حسب تدفق العمل</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>تدفق العمل</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>إعدادات تدفق العمل</value></data><data name="EnabledVersioning" xml:space="preserve"><value>تمكين نسخة</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>عندما يتم تمكينه، سيقوم DNN بإنشاء نسخة جديدة من الصفحة المنشورة أثناء التحرير ويحافظ على العديد من النسخ القديمة في التاريخ.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>تمكين تدفق العمل المتعلق بالمحتوى</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>وعندما يتم تمكين الشبكة، فإنها ستفرض تدفق العمل المختار للمحتوى أثناء عملية نشر تحريرات الصفحات.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>انظر</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>يسمح بعرض الصفحة.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>إضافة</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>يسمح بإضافة صفحات الطفل.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>المحتويات</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>يسمح بتحرير محتوى الصفحة.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>نسخة</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>يسمح بنسخ الصفحة.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>تحذف</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>يسمح بحذف الصفحة.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>الصادرات</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>يسمح بتصدير الصفحة.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>الواردات</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>يسمح باستيراد الصفحة.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>إدارة</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>يسمح بإدارة إعدادات الصفحة باستثناء الإذن.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>التنقل</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>يسمح بعرض الصفحة في قوائم التصفح.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>تحرير</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>يسمح بالتحكم الكامل بما في ذلك إضافة وحدات وتغيير الإذن.</value></data></root>

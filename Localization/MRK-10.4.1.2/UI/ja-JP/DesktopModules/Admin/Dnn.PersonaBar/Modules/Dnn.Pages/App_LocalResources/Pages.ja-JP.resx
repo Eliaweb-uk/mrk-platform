@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>エクスポートするページを少なくとも 1 ページ選択しなければなりません。</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>ページ</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>ページ</value></data><data name="Description.Label" xml:space="preserve"><value>説明</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>ホームディレクトリ</value></data><data name="Title.Label" xml:space="preserve"><value>タイトル</value></data><data name="Delete.Text" xml:space="preserve"><value>削除</value></data><data name="Edit.Text" xml:space="preserve"><value>編集</value></data><data name="Settings.Text" xml:space="preserve"><value>設定</value></data><data name="View.Text" xml:space="preserve"><value>ビュー</value></data><data name="Hidden.Text" xml:space="preserve"><value>メニューにページが隠されています</value></data><data name="Cancel.Text" xml:space="preserve"><value>キャンセル</value></data><data name="Continue.Text" xml:space="preserve"><value>続行</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>欠けている言語の追加が完了しました。 親ページに属する言語のみを追加しました。</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>ローカル化を更新するには、モジュールの数に依存して数分かかるかもしれません。 プロセスが完了するまで待ってください。</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>終わりだ！</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>ページを場所にドラッグ</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>ページをそのまま子としてドラッグすることはできません。</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;このページを削除するかどうか確認してください。&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>ページを望む場所にドラッグしてください。</value></data><data name="Search.Text" xml:space="preserve"><value>検索</value></data><data name="page_name_tooltip" xml:space="preserve"><value>ページ名</value></data><data name="page_title_tooltip" xml:space="preserve"><value>ページタイトル</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>エラーが発生しました。</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>本当にこのモジュールを削除しますか？[MODULETITLE]ここから?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>サイトマップの優先度</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>優先度を入力 (0 から 1.0 まで)。 これは、このページがGoogleでどのようにランク付けされているかを決定するために役立ちます。</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>ページヘッダタグ</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>任意のタグを入力します。 ページのヘッダに表示されるメタタグを指定します。</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>タグを追加</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>ネーム</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>名前が必要です</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>名前は既に存在します</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>名前は 30 文字以下でなければなりません</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>コンテンツ</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>コンテンツが必要です</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>本当にこのタグを削除しますか？</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>削除</value></data><data name="AddUrl.Text" xml:space="preserve"><value>URL を追加</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>このページのURL</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL タイプ</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>生成者</value></data><data name="None.Text" xml:space="preserve"><value>なし</value></data><data name="Include.Text" xml:space="preserve"><value>含む</value></data><data name="Exclude.Text" xml:space="preserve"><value>除外</value></data><data name="Security.Text" xml:space="preserve"><value>セキュリティ</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>セキュリティ接続</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>このページに対して強制的にセキュリティ接続 (SSL) を使用するかどうかを指定します。 このオプションは、サイトの設定で管理者が SSL を有効にした場合にのみ有効になります。</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>インデックス作成を許可</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>この設定は、検索クライアントがページをインデックスするかどうかを決めます。 これは，ＲＯＢＯＴＳメタタグに対してＩＮＤＥＸ／ＮＯＩＮＤＥＸの値を使用する。</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>キャッシュの設定</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>出力キャッシュプロバイダ</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>このページで使用するプロバイダを選択します。</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>キャッシュの持続時間 (秒)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>ページをキャッシュする時間 (秒) を入力します。 これは整数でなければなりません。</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>パラメータをデフォルトで含む/除外する</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>クエリ文字列パラメータの値変化は、出力キャッシュに新しい項目を生成します。 クエリ文字列パラメータはキャッシュされたページを変更するのに使われません。</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>キャッシュ検証にパラメータを含める(P)</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>クエリ文字列パラメータ名のリスト (コンマで区切り) をキャッシュされたページのバリエーションに含めます。 これは、キャッシュされたページの変種からクエリ文字列パラメータを排除するように上記のデフォルトを設定した場合にのみ有効です。</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>キャッシュ検証のパラメータを除外</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>クエリ文字列パラメータ名のリスト (コンマで区切り) をキャッシュされたページの変種から除外します。 これは、キャッシュされたページの変種からクエリ文字列パラメータを INCLUDE に設定した場合のみ有効です。</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>制限による変化</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>このページのキャッシュするバージョンの最大数を入力します。 これは整数でなければなりません。 (注意: この機能はサービス拒否攻撃を防ぐためです)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>このページのモジュール</value></data><data name="NoModules.Text" xml:space="preserve"><value>このページにはモジュールがありません。</value></data><data name="Advanced.Text" xml:space="preserve"><value>進化</value></data><data name="Appearance.Text" xml:space="preserve"><value>外見</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>下位ページに外観をコピー</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>子ページに権限をコピー</value></data><data name="Layout.Text" xml:space="preserve"><value>レイアウト</value></data><data name="PageContainer.Text" xml:space="preserve"><value>ページコンテナ</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>ページスタイルシート</value></data><data name="PageTheme.Text" xml:space="preserve"><value>ページテーマ</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>選択したテーマをこのページに適用します。</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>選択したレイアウトをこのページに適用します。</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>選択したコンテナはこのページのすべてのモジュールに適用されます。</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>テーマレイアウトとコンテナのプレビュー</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>このフィールドは必須です</value></data><data name="AddPage.Text" xml:space="preserve"><value>ページを追加</value></data><data name="PageSettings.Text" xml:space="preserve"><value>ページの設定</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>複数のページを追加</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>追加フィルタ</value></data><data name="Clear.Text" xml:space="preserve"><value>クリア</value></data><data name="Apply.Text" xml:space="preserve"><value>適用</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>これがページの名前です。 入力したテキストはメニューシステムに表示されます。</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>メニューに表示</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>メインナビゲーションメニューにページを含めるかどうかを選択できます。 ページがメニューに含まれていない場合でも、ページURLに基づいてリンクすることができる。</value></data><data name="Name.Text" xml:space="preserve"><value>ネーム</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>スケジューリングを有効にする</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>このページのスケジューリングを有効にします。</value></data><data name="StartDate.Text" xml:space="preserve"><value>開始日</value></data><data name="EndDate.Text" xml:space="preserve"><value>終了日</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>ページのタイトルを入力してください。 タイトルはブラウザウィンドウのタイトルに表示されます。 SEOのためには50-60文字を推奨します</value></data><data name="Keywords.Text" xml:space="preserve"><value>キーワード</value></data><data name="Tags.Text" xml:space="preserve"><value>タグ</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>既存のページ</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>サイト上の既存ページにリダイレクトします。</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>絶対的なURLまたは相対的なURLにリダイレクトします。</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>永久リダイレクト</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>このページが永久に移動されたとクライアントに通知するには、このボックスをチェックしてください。 これにより、検索エンジンはURLを修正してリソースに直接リンクできるようになる。 これは、LinkTypeがNoneの場合無視されます。</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>リンクを新しいウィンドウで開く</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>リンクを新しいブラウザウィンドウで開く</value></data><data name="Save.Text" xml:space="preserve"><value>保存</value></data><data name="Details.Text" xml:space="preserve"><value>詳細</value></data><data name="Permissions.Text" xml:space="preserve"><value>権限</value></data><data name="Modules.Text" xml:space="preserve"><value>モジュール</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>モア</value></data><data name="Created.Text" xml:space="preserve"><value>作成日</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] あなたは [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>ページパートナー</value></data><data name="Status.Text" xml:space="preserve"><value>ステータス</value></data><data name="PageType.Text" xml:space="preserve"><value>ページタイプ</value></data><data name="PageId.Text" xml:space="preserve"><value>ページ ID</value></data><data name="Standard.Text" xml:space="preserve"><value>標準</value></data><data name="Existing.Text" xml:space="preserve"><value>既存</value></data><data name="File.Text" xml:space="preserve"><value>ファイル</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>このページのみにロードされるスタイルシート。 ファイルは現在のウェブサイトのホームディレクトリまたはサブフォルダにある必要があります。</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>ページコンテナを設定</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>ページレイアウトを設定</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>ページテーマを設定</value></data><data name="BackToPages.Text" xml:space="preserve"><value>ページに戻る</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>変更は保存されていません</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>自動</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>外観を下位ページにコピーしました</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>権限を子ページにコピーしましたName</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>モジュール "%1" を削除[MODULETITLE]" 成功して削除されました</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>バルクページの設定</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>追加するページのバルク</value></data><data name="AddPages.Text" xml:space="preserve"><value>ページを追加</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>ページを検証</value></data><data name="NoContainers.Text" xml:space="preserve"><value>このテーマにはコンテナがありません</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>このテーマにはレイアウトがありません</value></data><data name="NoThemes.Text" xml:space="preserve"><value>あなたのサイトにはテーマがありません</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>コンテナを読み込むテーマを選択してください</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>レイアウトを読み込むテーマを選択してください</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>この操作を行うには、レイアウトとコンテナを選択する必要があります。</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>本当に閉じますか？ 変更が行われました。これは失われます。 続けますか？ </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>同じ名前のページが既に存在します。 {0} それぞれのURLパスに {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>同じ URL パスのページは既に存在します {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>選択したページ名は、ページ階層の同じレベルの他のページで既に使用されています。</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>この名前のページはごみ箱に既に存在します。  このページを復元するには、ごみ箱を使用してください。</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>1 行あたりのページ数、階層を作成するために "&gt;" を前置き</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] あの [PAGES_TOTAL] ページが作られました</value></data><data name="System.Text" xml:space="preserve"><value>システム</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>タブ名は空です</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} ページタイトルが無効です。</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>入力されたページ URL には URL に使用できない文字または URL において不正な文字が含まれています。   これらの文字は削除されています。  更新ボタンを再度クリックして変更された URL を受け入れます。</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>このカスタム URL のために有効なサイトエイリアスを選択してください。</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>URL は既存の URL の複製です。</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>要求は無効です</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>クエリ文字列をリダイレクト URL に追加します。URL はパスとクエリ文字列パラメータに合致する必要があります。 クエリ文字列は URL の最初の? の右側にあるセグメントです。例えば example.com/url-to-redirect?id=123 です。</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>クエリ文字列</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>選択したサイトエイリアスが主なサイトエイリアスと異なる場合は、使用オプションを選択します。</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>選択したサイトのエイリアスの使用</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>ページと子ページ</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>親ページと同じ</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>このページのみ</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>特定のエイリアスを使用するページのエイリアスを選択します。</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>サイトエイリアス</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>URL のパスを指定します。 http://やサイトエイリアスは入力しないでください。</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL パス</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>アクティブまたはリダイレクトを選択します。 Active は URL をページの URL として使用し、HTTP ステータスコード 200 を返します。Redirect は入力した URL を現在のページの Active URL にリダイレクトします。</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL タイプ</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>提出された URL は利用できません。  提案された代替案を受け入れるには、保存をクリックしてください。</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>本当にこの URL を削除しますか？</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; 指定なし &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>あなたには子ページに権限をコピーする権限がありません</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>テンプレートとして保存</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>ページ設定に戻る</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>ページの複製</value></data><data name="BranchParent.Text" xml:space="preserve"><value>親ブランチ</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>モジュールの設定</value></data><data name="TopPage.Text" xml:space="preserve"><value>トップページ</value></data><data name="Folder.Text" xml:space="preserve"><value>フォルダ</value></data><data name="TemplateName.Text" xml:space="preserve"><value>テンプレート名</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>コンテンツを含める</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>テンプレートを保存するフォルダを選択します。</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>ページテンプレートの名前を入力します。</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>このテンプレートの説明を入力してください。</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>モジュールの内容を含めるには、このボックスをチェックしてください。</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>フォルダを検索</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>ページテンプレートは次のために作成されました {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>ページは子ページがあるために中立文化に変換できない。</value></data><data name="Detached.Text" xml:space="preserve"><value>離脱 {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>これは、モジュールの削除を行うための方法です。</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>モジュール: {0}&lt;br/&gt;モジュールタイトル: {1}&lt;br/&gt;あなたは？ {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>あなたにはこのモジュールのタイトルを編集する権限がありません。</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>翻訳されていません {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>参照 {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>参照デフォルト言語 {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>翻訳 {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>翻訳者に通知するのに 何かが間違ってた</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>翻訳者に通知しました。</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>以下のページには翻訳用の新しいコンテンツがある&lt;br/&gt;ページ: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>新しいコンテンツが翻訳用に準備済み</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>ページを翻訳可能にする</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>ページを中立にする(N)</value></data><data name="Site.Text" xml:space="preserve"><value>サイト</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>ページテンプレートは有効な xml 文書ではありません。  別のテンプレートを選択して、もう一度試してください。</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>欠けている言語を追加</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>翻訳者に通知</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>ローカル化を更新</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>これは「言語中立」ページで、サイトのすべての言語で見ることができる。 言語中立ページは翻訳できません。</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>翻訳可能なページに変更するには、ここでボタンをクリックしてください。</value></data><data name="SharedModule.Text" xml:space="preserve"><value>共有: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>共有: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>翻訳者に通知を送信</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>翻訳者に送るメッセージを入力</value></data><data name="CopyModule.Text" xml:space="preserve"><value>モジュールをコピー</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>翻訳</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>出版</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>これはページの翻訳版をすべて削除します。 ページのデフォルトの文化版のみが残ります。 本当にやりたいの？</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>ページを更新しました</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>ページを削除しました</value></data><data name="DisableLink.Text" xml:space="preserve"><value>ページを無効にする</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>ページを無効にすると、どのナビゲーションメニューでもクリックできません。 このオプションは子メニューアイテムの位置指定を提供します。</value></data><data name="Description.Text" xml:space="preserve"><value>説明</value></data><data name="Title.Text" xml:space="preserve"><value>タイトル</value></data><data name="AddRole.Text" xml:space="preserve"><value>追加</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>役割を追加するには、タイプを始めてください</value></data><data name="AddUser.Text" xml:space="preserve"><value>追加</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>ユーザを追加するには、タイプを開始してください</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>編集</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>権限を設定するための役割を追加</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>ユーザごとの権限を設定するためにユーザを追加します</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>グループでフィルタ:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>役割別の権限</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>ユーザによる権限</value></data><data name="Role.Text" xml:space="preserve"><value>役割</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>隠し</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>視覚的</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>障害</value></data><data name="User.Text" xml:space="preserve"><value>ユーザ</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>サイトのデフォルト</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>キャッシュをクリア - このページ</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>現在のキャッシュ数: {0} こちらのページの変種</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>キャッシュの持続時間は整数でなければなりません。</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>変化の限界は整数でなければなりません。</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>タグを追加</value></data><data name="On.Text" xml:space="preserve"><value>オン</value></data><data name="Off.Text" xml:space="preserve"><value>オフ</value></data><data name="ParentPage.Text" xml:space="preserve"><value>親ページ</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>ユーザはこのメソッドにアクセスできません。</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>ページが見つかりません。</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>ページが見つかりました。</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>ページ ID に有効な数字を指定してください</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>有効なページ ID が指定されていません</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>ページIDまたはページ名を --nameフラグで指定する必要があります。</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>指定した場合 --{0} これは、実行時に 実行される</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>指定するとき --{0}ページ ID を指定してください</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>ページが見つかりません。</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>あの...{0} ファイルの名前を変更するには、 ファイルの名前を変更する必要があります。</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>ページは存在しません。</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>ページが作成されました</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>新しいページを作成できません</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} 必要なのです</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>真か偽を選択しなければならない{0} 旗だ</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>指定されたページを見つけられません --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>あの...{0} 更新しようとしているページと同じ値ではありません</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>アップデートはありません 何を更新するかを次のようなフラグで指示します。{0} --{1} --{2} --{3}など</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>ポータル内のページを削除し、ごみ箱に送ります。 これは、子ページを含むページ、ホストページ、または //Admin パス内のページを削除することを許可しません。</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>削除するページ ID を明示的に指定します。 フラグ名の使用は必要ありません。 これは、ID 値を最初の引数として単純に与えることができる。 必要な場合 &lt;span class="mono"&gt;括弧&lt;/span&gt; 特定されていません</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>削除するページの名前 (タイトルではありません)。</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>ページの階層におけるページの親のページ/タブ ID。 必要なのは --name が delete パラメータとして指定され、ページがルートではない場合のみです。</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;ページ毎の ID を削除&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;他の親の下にあるページを名前で削除&lt;/h4&gt;
+    &lt;p&gt;注意: 現在、プロンプトは子ページを含むページの削除を許可しません。&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;指定したページの情報を提供します。&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;ページズ・ヴァーサス タブ&lt;/strong&gt;歴史的理由によりDNN
+        内部的にはページを &amp;quot;タブ&amp;quot;. だから あなたが 何かを見つけたら &lt;em&gt;タブ&lt;/em&gt;
+        それとも &lt;em&gt;ページ&lt;/em&gt;それらは等価だと思い出してください プロンプトから返される値は通常
+        DNNの内部命名規約を使うことになります &lt;em&gt;タブ&lt;/em&gt;プロンプトの構文では &lt;em&gt;ページ&lt;/em&gt; それは &lt;em&gt;タブ&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>取得するページ ID を明示的に指定します。 旗の使用は必要ない。 これは、ID 値を最初の引数として単純に与えることができる。</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>ページの名前 (タイトルではありません)。</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>ページの階層におけるページの親のページ/タブ ID。 必要なのは --name が get パラメータとして指定され、ページがルートではない場合のみです。</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;ページ毎のタブ ID を取得&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;ページ名でページを取得&lt;/h4&gt;
+        &lt;p&gt;
+            注意: この方法ではホストページを検索できません。ポートの内部のページだけを検索します。 ホストページは技術的にポータルの外に住んでいる。 ページのIDを使って検索することもできます。
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;タブID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ネーム&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ホーム&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;タイトル&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;私のウェブサイト&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;親ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;コンテナ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ヌル&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;テーマ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]開口部&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;パス&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;家&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu を使用&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真実だ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL を指定&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;キーワード&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, ノウベター, プロンプト&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;説明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ノーム　ノーム　射程内で...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;ページ名と親によるページを取得&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;タブID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ネーム&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ページ1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;タイトル&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ページ1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;親ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;コンテナ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ヌル&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;テーマ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;パス&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;こんにちは&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu を使用&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真実だ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL を指定&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;キーワード&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;説明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ページ1は私の両親です。 ページ1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>DNN ポータル内の指定したページに移動します</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>ナビゲートするページのページ (タブ) ID を指定します。 明示的な使用 &lt;span class="mono"&gt;--id は、ユーザ名を指定します。&lt;/span&gt; 旗は必要ない コマンド名の後に PageID を最初の引数として渡すだけです。</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>ページの名前 (タイトルではありません)。</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>ページの階層におけるページの親のページ/タブ ID。 必要なのは --name が goto パラメータとして指定され、ページがルートではない場合のみです。</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;サイト内のページへ移動&lt;/h4&gt;
+    &lt;p&gt;このコマンドは、ブラウザを Page ID 74 のページにナビゲートします。&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;指定した条件に基づいてページのリストを取得します&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;ページズ・ヴァーサス タブ&lt;/strong&gt;歴史的理由によりDNN
+        内部的にはページを &amp;quot;タブ&amp;quot;. だから あなたが 何かを見つけたら &lt;em&gt;タブ&lt;/em&gt;
+        それとも &lt;em&gt;ページ&lt;/em&gt;それらは等価だと思い出してください プロンプトから返される値は通常
+        DNNの内部命名規約を使うことになります &lt;em&gt;タブ&lt;/em&gt;プロンプトの構文では &lt;em&gt;ページ&lt;/em&gt; それは &lt;em&gt;タブ&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>もし &lt;span class="mono"&gt;真実だ&lt;/span&gt;ページを削除した場合は、削除されたページのみが返されます。 もし &lt;span class="mono"&gt;偽&lt;/span&gt; 削除されていないページのみ返されます 値がない場合は、このフラグを使用して &lt;span class="mono"&gt;真実だ&lt;/span&gt; 仮定されます もしフラグが指定されなければ、削除されたページと削除されていないページの両方を返します。</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>表現に合ったページのみを検索します。 星型ワイドキャラクタ () を使うことができます。&lt;span class="mono"&gt;*&lt;/span&gt;0 以上の文字に一致する文字を検索します。</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>子ページを取得したい親ページのページ ID (タブ ID)。 1 番目の引数が有効なページ ID ならば --parentid フラグを明示的に使う必要はありません。</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>表現に一致するパスのページのみを検索します。 星型ワイドキャラクタ () を使うことができます。&lt;span class="mono"&gt;*&lt;/span&gt;0 以上の文字に一致する文字を検索します。</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>表現に合ったスキンのページのみを取得します。 星型ワイドキャラクタ () を使うことができます。&lt;span class="mono"&gt;*&lt;/span&gt;0 以上の文字に一致する文字を検索します。</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>表現に一致するタイトルのページのみを検索します。 星型ワイドキャラクタ () を使うことができます。&lt;span class="mono"&gt;*&lt;/span&gt;0 以上の文字に一致する文字を検索します。</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;現在のポートフォリオのすべてのページを表示&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;タブID&lt;/th&gt;
+                    &lt;th&gt;ネーム&lt;/th&gt;
+                    &lt;th&gt;タイトル&lt;/th&gt;
+                    &lt;th&gt;親ID&lt;/th&gt;
+                    &lt;th&gt;テーマ&lt;/th&gt;
+                    &lt;th&gt;パス&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu を使用&lt;/th&gt;
+                    &lt;th&gt;削除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;ホーム&lt;/td&gt;
+                    &lt;td&gt;ホーム3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]開口部&lt;/td&gt;
+                    &lt;td&gt;家&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;ページ1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;ページ1&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;アクティビティフィード&lt;/td&gt;
+                    &lt;td&gt;アクティビティフィード&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;フィード&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33ページ&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;親ページの子ページを表示&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;タブID&lt;/th&gt;
+                    &lt;th&gt;ネーム&lt;/th&gt;
+                    &lt;th&gt;タイトル&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;親ID&lt;/th&gt;
+                    &lt;th&gt;テーマ&lt;/th&gt;
+                    &lt;th&gt;パス&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu を使用&lt;/th&gt;
+                    &lt;th&gt;削除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;サイトの設定&lt;/td&gt;
+                    &lt;td&gt;サイトの設定&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;サイト設定&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;拡張子&lt;/td&gt;
+                    &lt;td&gt;拡張子&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;拡張子&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;セキュリティ役割&lt;/td&gt;
+                    &lt;td&gt;セキュリティ役割&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;管理者&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18ページ&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;ごみ箱のすべてのページを表示&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;タブID&lt;/th&gt;
+                    &lt;th&gt;ネーム&lt;/th&gt;
+                    &lt;th&gt;タイトル&lt;/th&gt;
+                    &lt;th&gt;親ID&lt;/th&gt;
+                    &lt;th&gt;テーマ&lt;/th&gt;
+                    &lt;th&gt;パス&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu を使用&lt;/th&gt;
+                    &lt;th&gt;削除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;ページ1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;ページ1&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1ページが見つかりました&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;すべてリスト &amp;quot;管理&amp;quot; 管理者メニューのページ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;タブID&lt;/th&gt;
+                    &lt;th&gt;ネーム&lt;/th&gt;
+                    &lt;th&gt;タイトル&lt;/th&gt;
+                    &lt;th&gt;親ID&lt;/th&gt;
+                    &lt;th&gt;テーマ&lt;/th&gt;
+                    &lt;th&gt;パス&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu を使用&lt;/th&gt;
+                    &lt;th&gt;削除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;ファイル管理&lt;/td&gt;
+                    &lt;td&gt;ファイル管理&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;管理者&lt;/span&gt;ファイル&lt;span class="bg-info"&gt;管理&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;サイトリダイレクト管理&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;管理者&lt;/span&gt;サイトリダイレクト&lt;span class="bg-info"&gt;管理&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;デバイスプレビュー管理&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;管理者&lt;/span&gt;DevicePreview を使用してデバイスのプレビューを行う&lt;span class="bg-info"&gt;管理&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;真実だ&lt;/td&gt;
+                    &lt;td&gt;偽&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3ページ&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>ページのサイズ 最大５００人</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>レコードを表示するページ番号。</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>もし &lt;span class="mono"&gt;真実だ&lt;/span&gt;ナビゲーションメニューに表示されているページのみを返します。 もし &lt;span class="mono"&gt;偽&lt;/span&gt; 隠しページのみ返します 値がない場合は、このフラグを使用して &lt;span class="mono"&gt;真実だ&lt;/span&gt; 仮定されます もしこのフラグが指定されなければ、見えるページと隠されたページの両方を返します。</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>ポータル内で新しいページを作成します</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>ページに使用する説明</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>ページで使用するキーワード</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>ページの名前を指定します。 あの &lt;code&gt;--name&lt;/code&gt; flag は、最初の引数が文字列であり、フラグではない場合は、明示的に宣言する必要はありません。</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>ページの子ページにするには、そのページのIDを 次のように指定してください。 &lt;span class="mono"&gt;括弧&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>ページの表示タイトル</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>ページに使用するカスタム URL。 指定しないと、 &lt;span class="mono"&gt;--name は、名前を指定します。&lt;/span&gt; URLを作成する際にDNNが使うものです</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>true なら、サイトのナビゲーションメニューにページが表示されます。</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;新しいページを作成 (最小構文)&lt;/h4&gt;
+    &lt;h5&gt;暗黙的に使用 &lt;span class="mono"&gt;--name は、名前を指定します。&lt;/span&gt; 旗&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;明示的に使用 &lt;span class="mono"&gt;--name は、名前を指定します。&lt;/span&gt; 旗&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;タブID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ネーム&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;新しいページ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;タイトル&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;親ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;コンテナ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ヌル&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;テーマ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;パス&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ページを作成&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu を使用&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真実だ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL を指定&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;キーワード&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;説明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;追加オプションを含む子ページを作成&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;タブID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ネーム&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;私のサブページ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;タイトル&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;これはサブページのタイトルです&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;親ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;コンテナ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ヌル&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;テーマ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;パス&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ここで、私は、このページの最初のページを作成しました。&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu を使用&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真実だ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL を指定&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;キーワード&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;例えばサブページ、プロンプト、KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;説明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>指定したページのプロパティを設定または更新します。</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>ページに使用する説明</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>更新するページの ID。</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>ページで使用するキーワード</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>ページの名前</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>ページの子ページにするには、そのページのIDを 次のように指定してください。 &lt;span class="mono"&gt;括弧&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>ページの表示タイトル</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>ページに使用するカスタム URL。 指定しないと、 &lt;span class="mono"&gt;--name は、名前を指定します。&lt;/span&gt; URLを作成する際にDNNが使うものです</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>true なら、サイトのナビゲーションメニューにページが表示されます。</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;ページのプロパティを更新&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;タブID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ネーム&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;25ページ&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;タイトル&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;新しいページタイトル&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;親ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;コンテナ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;ヌル&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;テーマ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;パス&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;ページを作成&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu を使用&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;真実だ&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL を指定&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;キーワード&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;説明&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;ページの親を変更&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;タブID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ネーム&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;ページ2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;タイトル&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;2ページ目&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;親ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;コンテナ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;ヌル&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;テーマ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;パス&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;こんにちは&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu を使用&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;真実だ&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL を指定&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;キーワード&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;例えばサブページ、プロンプト、KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;説明&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>ページコマンド</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>ページを追加する権限がありません。</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>あなたにはこのページを編集する権限がありません</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>あなたはこのページをコピーする権限がありません。</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>あなたにはページを管理する権限がありません</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>あなたにはこのページを見る権限がありません</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>あなたにはページを削除する権限がありません。</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>特別ページを削除できません。</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>新規</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>コピー</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>参照</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>変更日付の範囲でフィルタ</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>ページタイプでフィルタ</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>発行状態でフィルタ</value></data><data name="lblDraft.Text" xml:space="preserve"><value>草案</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>一般フィルタ</value></data><data name="lblNone.Text" xml:space="preserve"><value>なし</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>ページが見つかった</value></data><data name="lblPublished.Text" xml:space="preserve"><value>出版</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>タグフィルタ</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>すべて縮小</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>すべて展開</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>現在ページが選択されていません。</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>ページを作成しました</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>日付範囲</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>日付から</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>ページを見つけました</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>発行日</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>発行状態</value></data><data name="lblAll.Text" xml:space="preserve"><value>すべて</value></data><data name="lblFile.Text" xml:space="preserve"><value>ファイル</value></data><data name="lblNormal.Text" xml:space="preserve"><value>標準</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>修正日</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>ページが見つかりません。</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>ページ検索結果</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>タグでフィルタリングするには、タイプを開始してください。</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>変更日付の範囲</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>プレス {save|[ENTER]} 救うために {cancel|[ESC]} キャンセルする</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>ファイルシステムをブラウズ</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>イメージ</value></data><data name="DragDefault.Text" xml:space="preserve"><value>ファイルをドラッグして落とすか、オプションを選択します</value></data><data name="DragOver.Text" xml:space="preserve"><value>ファイルをドラッグ＆ドロップ</value></data><data name="LinkButton.Text" xml:space="preserve"><value>URL リンクを入力</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>プレス {save|[ENTER]} 救うために {cancel|[ESC]} キャンセルする</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL リンク</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>ファイルを検索...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>フォルダを検索...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>ファイルをアップロード</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>アップロード完了</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>アップロードに失敗しました</value></data><data name="Uploading.Text" xml:space="preserve"><value>アップロード中...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>不正なフォーマット</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>絶対的なURLまたは相対的なURLが必要です。</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>あなたはリダイレクトページを見る権限がありません。</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>再指定するページが必要です。</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>有効なファイルが必要です。</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] ページが確認された</value></data><data name="EditContent.Text" xml:space="preserve"><value>コンテンツを編集</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>永久に &lt;b&gt;削除&lt;/b&gt; あの&lt;b&gt;{0}&lt;/b&gt;翻訳を 本当に続行しますか？</value></data><data name="IconFile.Help" xml:space="preserve"><value>ページアイコンはテーマやメニューシステムで各ページに使用する画像です。</value></data><data name="IconFile.Text" xml:space="preserve"><value>小さいアイコン</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>ページアイコンはテーマやメニューシステムで各ページに使用する画像です。</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>大型アイコン</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>このモジュールのローカル化を有効にするにはクリック</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>このモジュールのローカル化を無効にするにはクリック</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>モジュールを翻訳されたものとしてフラグするにはチェック</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>モジュールを翻訳中のものとしてフラグするにはチェックを外します</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>すべてのモジュールを翻訳されたものとしてフラグするにはチェック</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>すべてのモジュールを翻訳中のものとしてフラグするにはチェックを外します</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>すべてのモジュールをローカル化するにはクリック</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>すべてのモジュールのローカル化を無効にするにはクリック</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>このページを翻訳されたものとしてフラグするにはチェックを入れてください</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>このページを未翻訳の翻訳としてフラグするにはチェックを外します</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>このページをこの言語で公開されたものとしてフラグするにはチェックします</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>このページをこの言語の未公開ページとしてフラグするには、チェックを外します</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>これは共有モジュールです</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>親ページが指定されていません</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>発行日によるフィルタ</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>ワークフローでフィルタ</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>ワークフロー</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>ワークフローの設定</value></data><data name="EnabledVersioning" xml:space="preserve"><value>バージョン管理を有効にする</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>これを有効にすると、DNNは編集中に公開ページの新しいバージョンを作成し、歴史に古いバージョンを保持します。</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>コンテンツワークフローを有効にする</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>ページ編集の公開プロセス中に、DNNは選択したコンテンツワークフローを強制します。</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>ビュー</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>ページを表示することができます。</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>追加</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>子ページを追加することができます。</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>コンテンツ</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>ページのコンテンツを編集できます。</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>コピー</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>ページのコピーを許可します。</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>削除</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>ページの削除を許可します。</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>エクスポート</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>ページをエクスポートすることができます。</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>インポート</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>ページのインポートを許可します。</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>マネージ</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>権限以外のページ設定を管理します。</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>ナビゲート</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>ナビゲーションメニューでページを表示する。</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>編集</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>これは、モジュールの追加や権限の変更を含む完全なコントロールを可能にします。</value></data></root>

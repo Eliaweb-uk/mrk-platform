@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>접근성</value></data><data name="Cancel.Text" xml:space="preserve"><value>취소</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>그룹 만들기</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>그룹 만들기</value></data><data name="Description.Text" xml:space="preserve"><value>설명</value></data><data name="documents.Text" xml:space="preserve"><value>문서</value></data><data name="GroupName.Required" xml:space="preserve"><value>그룹 이름이 필요합니다. </value></data><data name="GroupName.Text" xml:space="preserve"><value>그룹 이름</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>컴퓨터에서 이미지를 선택하십시오. 최대 파일 크기는 2.5MB입니다.</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>그룹 사진</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;멤버십 보류 중&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>참여</value></data><data name="members.Text" xml:space="preserve"><value>구성원</value></data><data name="photos.Text" xml:space="preserve"><value>사진</value></data><data name="posts.Text" xml:space="preserve"><value>게시물</value></data><data name="Private.Help" xml:space="preserve"><value>(아무도 볼 수 없습니다 회원 이외)</value></data><data name="Private.Text" xml:space="preserve"><value>개인</value></data><data name="Public.Help" xml:space="preserve"><value>(모두가 볼 수 있고 참여)</value></data><data name="Public.Text" xml:space="preserve"><value>공개</value></data><data name="Remove.Text" xml:space="preserve"><value>삭제</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>필수 필드를 나타냅니다</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>입력한 이름이 이미 사용 중입니다.</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;그룹 이름:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;설명:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;그룹 종류: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;그룹 생성자:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>너희들 [groupitem:GroupName] 그룹은 승인을 기다리고 있습니다.</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>축하해요!  귀하의 그룹이 승인되었습니다! 그룹에 액세스하려면 아래의 링크를 클릭하십시오.&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>너희들 [groupitem:GroupName] 그룹이 승인되었습니다.</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;그룹 이름:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;설명:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;그룹 종류: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;그룹 생성자:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>너희들 [groupitem:GroupName] 그룹이 생성되었습니다.</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>페이지를 만들기 위해 요청하신 페이지입니다. &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; 그룹  현재 단체 요청을 승인할 수 없습니다.</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>새 그룹 요청이 거부되었습니다.</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>새 그룹 만들기</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>요청하신 페이지를 찾을 수 없습니다.  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>그룹이 없습니다.</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>이것은 샘플 그룹에 대한 설명입니다.  이 그룹은 실제로 존재하지 않습니다.  이 메시지는 처음으로 모듈을 설정하거나 관리자가 그룹 ID 없이 이 페이지로 이동했기 때문입니다.</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>샘플 사회 그룹</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>소셜 그룹 설정</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>소셜 그룹 모듈은 사용자가 그룹을 탐색, 보기 및 만들 수 있습니다.  모듈을 구성하는 가장 좋은 방법은 그룹 목록을 위한 페이지와 그룹 세부사항을 보기 위한 다른 페이지를 만드는 것입니다.  모듈 설정에 액세스하여 모듈을 직접 구성하거나 아래의 자동 구성 버튼을 클릭할 수 있습니다.  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;모듈에 익숙하지 않다면 Auto Configure 옵션을 사용하는 것이 좋습니다.&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>이 그룹 거부</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;리뷰 신규 회원:&lt;/b&gt; 사용자는 이 그룹에 가입하려면 그룹 관리자에게 요청하고 승인을 받아야 합니다.</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>가입 요청 &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; 승인되었습니다.</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>에 오신 것을 환영합니다 [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; 참여를 요청했습니다 [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] 가입하고 싶습니다 [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>귀하의 요청이 접수되지 않았습니다. &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; 검색이 거부되었습니다.</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>가입 요청에 대한 응답 [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>그룹 떠나기</value></data><data name="Pending.Text" xml:space="preserve"><value>멤버십 보류 중</value></data><data name="RejectMember.Text" xml:space="preserve"><value>거부</value></data><data name="EditGroup.Text" xml:space="preserve"><value>그룹 편집</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;그룹 편집&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>그룹 가입</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>자동 설정</value></data><data name="SearchButton.Text" xml:space="preserve"><value>검색</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>검색어가 필요합니다.</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>이름이 잘못되었습니다. 역할은 다음 문자를 포함할 수 없습니다: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

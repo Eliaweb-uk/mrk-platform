@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Planlaşdırma vəziyyətini göstər</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Geçmişi Göstər</value></data><data name="plType.Text" xml:space="preserve"><value>Tam sinif adı və quruluş</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Planlaşdırma</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Frekans</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Bu iş nə qədər tez-tez yerinə yetiriləcəyini müəyyən etmək üçün vaxt aralığını təyin et.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Dəqiqə</value></data><data name="Days.Text" xml:space="preserve"><value>Günlər</value></data><data name="Hours.Text" xml:space="preserve"><value>Saat</value></data><data name="Weeks.Text" xml:space="preserve"><value>Haftalar</value></data><data name="Months.Text" xml:space="preserve"><value>Aylar</value></data><data name="Years.Text" xml:space="preserve"><value>İllər</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Zaman keçidi</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Xətadan sonra bu iş üçün yenidən başlatma müddətini təyin et.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Geçmişi saxla</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Planlaşdırma keçmişində saxlanılacaq elementlərin sayını seçin.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Hadisə</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Veb tətbiqi başlatıldığında bu hadisəni icra etmək üçün "İşlətmə Başlat" seç. APPLICATION_END-də işləyən hadisələrin bəzi qovşaqlarda etibarlı işləməyəcəyini nəzərə al.</value></data><data name="None.Text" xml:space="preserve"><value>Heç biri</value></data><data name="All.Text" xml:space="preserve"><value>Hamısı</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Görüşləri _Göstər</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Bu hadisəni hər bir tezliyə bir dəfə işlətmək üçün bu qutuyu işarə et.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Cisim Əsasları</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Bu hadisənin asılı olduğu cədvəl və ya digər cisimləri daxil edin.  Məsələn "İstehlakçılar,İstehlakçılarOnlayn"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Dəyişmələr qeyd olundu.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Bu iş vaxtı elementləri silinmişdir.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Planlaşdırma üzvü silinə bilmədi. Xahiş edirik, sonra sınayın.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Görüşməni Düzəlt</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Təqvim&lt;/h1&gt;&lt;p&gt;İşləri müəyyən edilmiş aralıqlarda icra etmək üçün planlaşdırmağa imkan verir.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Bu, assembly adından sonra gələn tam sinif adıdır.  Məsələn, "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Verici adı:</value></data><data name="plServers.Help" xml:space="preserve"><value>Planlaşdırılmış işləri tək bir verici ilə filtrlə və ya bütün işləri görmək üçün All seç.</value></data><data name="Seconds.Text" xml:space="preserve"><value>saniyə</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Bu iş üçün planlaşdırmanı fəallaşdırmaq üçün bu qutuyu seçin.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Planlaşdırılan iş üçün bir ad daxil edin.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Dost Ad</value></data><data name="cmdRun.Text" xml:space="preserve"><value>İndi İcra Et</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>_Sil</value></data><data name="RunNow.Text" xml:space="preserve"><value>Bu element dərhal icra edilməsi üçün planlaşdırmaya əlavə edildi.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Planlaşdırma element növü tələb olunur.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>1-dən 999999-a qədər olan rəqəmlər.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Frekans dəyərini 1-dən 999999-a qədər müəyyən etməlisiniz.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Tekrarlamaq tezliyi 1-dən 999999-a qədərdir.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Başlanğıc Tarixi/Vaxtını Təqdim Et</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Planlaşdırılan iş üçün başlanğıc tarixi/vaxtını daxil edin.  Qeyd: Əgər verici planlaşdırılmış vaxtda işləməsə və ya digər iş artıq işləyirsə, onda iş verici yenidən əlaqədə olduqda işlənəcəkdir.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Frekans və təkrarlamaq üçün dəyərlər səhvdir, çünki təkrarlama aralığı frekans aralığından çoxdur.</value></data><data name="AddContent.Action" xml:space="preserve"><value>_Göstərilənləri əlavə et</value></data><data name="Type.Header" xml:space="preserve"><value>Növ</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Fəallaşdır</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>DƏYİŞMƏ ZAMANI SONLANDI</value></data><data name="NextStart.Header" xml:space="preserve"><value>Sonrakı Başlanğıc</value></data><data name="NextStart.Label" xml:space="preserve"><value>Sonrakı Başlanğıc</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Keçmiş</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Hər</value></data><data name="Minute.Text" xml:space="preserve"><value>Dəqiqə</value></data><data name="Hour.Text" xml:space="preserve"><value>Saat</value></data><data name="Day.Text" xml:space="preserve"><value>Gün</value></data><data name="n/a.Text" xml:space="preserve"><value>mövcud deyil</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Təqvim</value></data><data name="Name.Header" xml:space="preserve"><value>İş Adı</value></data><data name="History.Text" xml:space="preserve"><value>Keçmişi Göstər</value></data><data name="Status.Text" xml:space="preserve"><value>Vəziyyət</value></data><data name="ViewLog.Header" xml:space="preserve"><value>_Göndər</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Planlaşdırma modu:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Timer Metodu iş prosesi canlı olduğu müddətdə planlaşdırılmış işlərə başlamaq üçün ayrı bir iplik saxlayır. Alternativ olaraq, Request Method HTTP tələbləri edildikdə işlərə başlayır.  _Yaxınlıqda olanları seçərək planlayıcını işə sala bilərsiniz.</value></data><data name="Disabled.Text" xml:space="preserve"><value>_Qeyd Et</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Zamanlayıcı</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Tələb Metodu</value></data><data name="Settings.Text" xml:space="preserve"><value>Qurğular</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Təqvim</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Yenidən başlatmadan sonra sistemin planlaşdırılmış işlərə başlamazdan əvvəl gözləməli olduğu dəqiqələr. Ön qurğulu 1 dəqiqədir.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Qiymət dəqiqələrlə göstərilməlidir.</value></data><data name="Started.Header" xml:space="preserve"><value>Başla</value></data><data name="Ended.Header" xml:space="preserve"><value>Bitdi</value></data><data name="Duration.Header" xml:space="preserve"><value>Sür'ət (saniyə)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Müvəffəqiyyətli</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Başla/Sonrakı Başla</value></data><data name="Notes.Header" xml:space="preserve"><value>Qeydlər</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>İş Keçmişi</value></data><data name="Description.Header" xml:space="preserve"><value>İzahat</value></data><data name="Start.Header" xml:space="preserve"><value>Başla/Sonra/Növbəti</value></data><data name="Server.Header" xml:space="preserve"><value>Vericidə işləyir</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Vəziyyət:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Maksimum İt</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Fayl adı:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>_İşıqlandırma tərzi:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Əmr:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Çərçivə</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Cisim Əsasları </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Tetikleyici: </value></data><data name="Thread.Header" xml:space="preserve"><value>İp </value></data><data name="Servers.Header" xml:space="preserve"><value>Vericilər </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Qutuda olan şeylər</value></data><data name="Overdue.Header" xml:space="preserve"><value>Gecikmə (saniyə): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Qalan vaxt: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Qutuda heç bir iş yoxdur</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Hər dəfə işləriniz sırada və ya işləmə mərhələsində olduqda, onlar burada görünəcək.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Planlayıcı hazırda fəal deyil.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Planlayıcı vəziyyət səhifəsindən əllə dayandırıldı</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Başla</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Bağlan</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Qeyd Et</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>İdarəetmə</value></data><data name="Stop.Header" xml:space="preserve"><value>Bağlan</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>İş Qrupu</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Geçmişi _Göstər</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>İş Keçmişi </value></data><data name="Cancel.Text" xml:space="preserve"><value>_Qeyd Et</value></data><data name="Update.Text" xml:space="preserve"><value>Yenilə</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>Qurulmamış</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>İtələk Açılması üçün gözlənilir</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>İcra olunan hadisələr</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>İcra vaxtı</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>İcra olunan tələb təqvimi</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>TƏKLİF İSTƏNİLƏR</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>Bağlan</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Planner qurğuları müvəffəqiyyətlə yeniləndi.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Planlaşdırma qurğuları yenilənə bilmədi. Xahiş edirik, sonra sınayın.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Planner müvəffəqiyyətlə başladıldı.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Planlayıcı başlatıla bilmədi. Xahiş edirik, sonra sınayın.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Planlayıcı müvəffəqiyyətlə dayandı.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Planlayıcı dayandırıla bilmədi. Xahiş edirik, sonra sınayın.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Başlanğıc</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Təqvim</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Bacarılmamalardan qaçmaq üçün bu planlayıcını aşağıdakı veb vericilərdə işlətməyiniz tövsiyə olunur:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Hər halda davam et?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Planlaşdırma Başlanğıc Gecikməsi (dəqiqə):</value></data><data name="processing.Text" xml:space="preserve"><value>İşlənir ...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Bu element planlaşdırmaya əlavə edilə bilmədi. Xahiş edirik, sonra sınayın.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Vericidə işləyir</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>DURAĞI (s)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Planlayıcı</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Planlaşdırma elementləri müvəffəqiyyətlə yeniləndi.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Planlaşdırma üzvü yenilənmədi. Xahiş edirik, sonra sınayın.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Təqvim elementi müvəffəqiyyətlə yaradıldı.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Planlaşdırma üzvü yaradıla bilmədi. Xahiş edirik, sonra sınayın.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Siz bu planlaşdırma elementini silmək istəyirsiniz?</value></data><data name="Yes.Text" xml:space="preserve"><value>Bəli</value></data><data name="No.Text" xml:space="preserve"><value>_Yox</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Dəyişmələri geri qaytarmaq istəyirsiniz?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Verici vaxtı:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Görüşmə əlavə et</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} səhifə başına nəticələr</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Göstər {0}-{1} ya da {2} nəticələr</value></data><data name="Servers.Text" xml:space="preserve"><value>Vericilər</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>bir dəqiqədən az</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>dəqiqə</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>dəqiqə</value></data><data name="HourSingular.Text" xml:space="preserve"><value>saat</value></data><data name="HourPlural.Text" xml:space="preserve"><value>saat</value></data><data name="DaySingular.Text" xml:space="preserve"><value>gün</value></data><data name="DayPlural.Text" xml:space="preserve"><value>gün</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>İşin detalları alına bilmədi. Daha ətraflı məlumat üçün hadisə qeydini bax.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Xüsusiləşdirildikdə, --{0} bayraq boş ola bilməz.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Xüsusiləşdirildikdə, --{0} bayraq bir nömrə olmalıdır.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Xüsusiləşdirildikdə, --{0} bayraq doğru ya da yalan olmalıdır.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>Bu...{0} bayraq lazımlıdır.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Siz planlaşdırılan elementin ID-sini -- istifadə edərək göstərməlisiniz{0} ya da nömrəni ilk arqument kimi keçərək.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>İş artıq fəallaşdırılıb.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>İş artıq fəallaşdırılıb.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>İd ilə iş tapıla bilmədi {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>_İş {0} tapıldı.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} iş tapılmadı.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>İş müvəffəqiyyətlə yeniləndi.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>İşi yeniləmə bacarılmadı.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Verilən Planlayıcı İşi üçün ətraflı məlumatları əldə edir. DNN bu planları və ya planlaşdırıcı elementləri adlandırır. Onlara "Prompt" deyilir.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Göstərmək istədiyiniz elementin Planner ID-si. Əgər əmr adından sonra ilk dəyər kimi ID-ni keçirsəniz, bu əmri açıq şəkildə istifadə etməyə ehtiyac yoxdur &lt;span class="mono"&gt;_İd&lt;/span&gt; bayraq adı.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Görüşmə&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Nəticə&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Planlaşdırma&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Dost&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;İsmarış göndər&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Növ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Sonrakı&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Fəallaşdır&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Çap Et&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Yaradılmış&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Başlanğıc&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Verilən şərtlərə əsasən planlaşdırılmış işlərin siyahısını alır. DNN bu planları və ya planlaşdırıcı elementləri adlandırır. Onlara "Prompt" deyilir.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Bu parametr göstərildikdə, Prompt fəallaşdırılmış (bu bayrağın true olması halında) və ya qeyri-fəallaşdırılmış (bu bayrağın false olması halında) işləri geri qaytaracaqdır. Əgər bu bayrağı göstərməmisənsə, Prompt işlərin fəal vəziyyətindən asılı olmayaraq onları geri qaytaracaq.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Xüsusiləşdirildikdə, Prompt ifadəyə uyğun olan Friendly Name'li işləri geri qaytaracaq. Bu, ulduz vasitəsilə wildcard uyğunlaşmasını dəstəkləyir ( &lt;span class="mono"&gt;*&lt;/span&gt; ) sıfır (0) və ya daha çox xarakter təmsil etmək üçün.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Bütün İşləri Siyahısı&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Nəticə&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Planlaşdırma&lt;/th&gt;
+      &lt;th&gt;Dost&lt;/th&gt;
+      &lt;th&gt;Sonrakı&lt;/th&gt;
+      &lt;th&gt;Fəallaşdır&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;İsmarış&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Ön yaddaşı təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;İmtahan fayllarını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;_Göndər&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Modulun ön yaddaşını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 iş tapıldı&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Bütün Fəallaşdırılmış İşləri Siyahısı&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Nəticə&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Planlaşdırma&lt;/th&gt;
+      &lt;th&gt;Dost&lt;/th&gt;
+      &lt;th&gt;Sonrakı&lt;/th&gt;
+      &lt;th&gt;Fəallaşdır&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;İsmarış&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Modulun ön yaddaşını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Planlaşdırma Keçmişini Təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Axtar:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 iş tapıldı&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Adları bu ilə başlayan bütün işləri siyahıya al &amp;quot;təmizlə&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Nəticə&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Planlaşdırma&lt;/th&gt;
+      &lt;th&gt;Dost&lt;/th&gt;
+      &lt;th&gt;Sonrakı&lt;/th&gt;
+      &lt;th&gt;Fəallaşdır&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Ön yaddaşı təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;İmtahan fayllarını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;_Göndər&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Modulun ön yaddaşını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Çıxış ön yaddaşını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Planlaşdırma Keçmişini Təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;İstifadəçiləri _Təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 iş tapıldı&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Adları bu ilə başlayan bütün fəallaşdırılmış işləri göstər &amp;quot;təmizlə&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Nəticə&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Planlaşdırma&lt;/th&gt;
+      &lt;th&gt;Dost&lt;/th&gt;
+      &lt;th&gt;Sonrakı&lt;/th&gt;
+      &lt;th&gt;Fəallaşdır&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Modulun ön yaddaşını təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Planlaşdırma Keçmişini Təmizlə&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 iş tapıldı&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Verilən Planlaşdırılmış iş üçün xüsusiyyətləri təyin və ya yenilə.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Əgər doğrudursa, göstərilən iş fəallaşdırılacaq. Əgər yanlışsa, göstərilən iş fəallaşdırılacaq.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Yeniləmək istədiyiniz işin planlaşdırma ID-si. Bu əmri açıqca yazmaqdan çəkinmək olar &lt;span class="mono"&gt;_İd&lt;/span&gt; plan</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;_Səs &amp;quot;Planlaşdırma Keçmişini Təmizlə&amp;quot; _İş&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Nəticə&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Planlaşdırma&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Dost&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Planlaşdırma Keçmişini Təmizlə&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Növ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Sonrakı&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Fəallaşdır&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Çap Et&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;səhv&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Yaradılmış&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Başlanğıc&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 iş yeniləndi
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Planlayıcı Əmrləri</value></data></root>

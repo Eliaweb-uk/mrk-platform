@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Advanced</value></data><data name="Date.Text" xml:space="preserve"><value>Date</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Limit the search results modified within the specified time.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Last Modified:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Limit the search results from the specified source.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Filter:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Limit the search results with the specified tags.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Filter by Tags:</value></data><data name="NoResults.Text" xml:space="preserve"><value>No results found.</value></data><data name="optionAll.Text" xml:space="preserve"><value>All</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 day</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 days</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 days</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 days</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 year</value></data><data name="Relevance.Text" xml:space="preserve"><value>Relevance</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Results per Page:</value></data><data name="Source.Text" xml:space="preserve"><value>Source:</value></data><data name="Tags.Text" xml:space="preserve"><value>Tags:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Clear Advanced</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Search</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Search results must be an exact match for the keywords.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Exact Search:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Advanced Tips</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Type&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Example&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Notes&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Fuzzy&lt;/td&gt;
+                    &lt;td&gt;kettle&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Contain terms that are close to the word &lt;i&gt;kettle&lt;/i&gt;, such as &lt;i&gt;cattle&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Wild&lt;/td&gt;
+                    &lt;td&gt;cat*&lt;/td&gt;
+                    &lt;td&gt;Contain terms that begin with &lt;i&gt;cat&lt;/i&gt;, such as &lt;i&gt;category&lt;/i&gt; and the exact term &lt;i&gt;cat&lt;/i&gt; itself&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Exact-Single&lt;/td&gt;
+                    &lt;td&gt;orange&lt;/td&gt;
+                    &lt;td&gt;Contain the term &lt;i&gt;orange&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Exact-Phrase&lt;/td&gt;
+                    &lt;td&gt;"dnn is awesome"&lt;/td&gt;
+                    &lt;td&gt;Contain the exact phase &lt;i&gt;dnn is awesome&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;orange bike&lt;/td&gt;
+                    &lt;td&gt;Contain the term &lt;i&gt;orange&lt;/i&gt; or &lt;i&gt;bike&lt;/i&gt;, or both. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, if used, must be in uppercase&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;orange &lt;b&gt;OR&lt;/b&gt; bike&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;orange &lt;b&gt;AND&lt;/b&gt; bike&lt;/td&gt;
+                    &lt;td&gt;Contain both &lt;i&gt;orange&lt;/i&gt; and &lt;i&gt;bike&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; must be in uppercase&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Combo&lt;/td&gt;
+                    &lt;td&gt;(agile &lt;b&gt;OR&lt;/b&gt; extreme) &lt;b&gt;AND&lt;/b&gt; methodology&lt;/td&gt;
+                    &lt;td&gt;Contain &lt;i&gt;methodology&lt;/i&gt; and must also contain &lt;i&gt;agile&lt;/i&gt; and/or &lt;i&gt;extreme&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Updated:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Add a tag</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>All</value></data><data name="Author.Text" xml:space="preserve"><value>Author:</value></data><data name="Comments.Text" xml:space="preserve"><value>Comments:</value></data><data name="Likes.Text" xml:space="preserve"><value>Likes:</value></data><data name="Views.Text" xml:space="preserve"><value>Views:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Page:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>About {0} Results</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Enter Search Term</value></data></root>

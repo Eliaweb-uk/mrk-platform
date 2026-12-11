@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>Sostituire i gettoni:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>Abilita &lt;strong&gt;Sostituzione migliorata&lt;/strong&gt; Per sostituire i token come "[object:property|format]" per gli oggetti Tab, Module, PortalSettings o User con i valori di ambiente appropriati.&lt;br /&gt;
+        Nota: l'editing in linea e la cache dei moduli saranno disabilitati, se viene utilizzata la sostituzione Token.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>Gestire i flussi di lavoro</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>Flusso di lavoro</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>Selezionare un flusso di lavoro di pubblicazione di contenuti</value></data><data name="chkReplace.Text" xml:space="preserve"><value>Sostituire le impostazioni esistenti?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>Aiuto sulle impostazioni</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>Impostazioni del modulo HTML</value></data><data name="Module.Text" xml:space="preserve"><value>Modulo</value></data><data name="Page.Text" xml:space="preserve"><value>Pagina</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>Selezionare l'oggetto a cui si applica questo flusso di lavoro.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>Applica flusso di lavoro a:</value></data><data name="Site.Text" xml:space="preserve"><value>Sito</value></data><data name="plDecorate.Help" xml:space="preserve"><value>Se decorare i controlli html nel contenuto per mantenere la stessa vista in tutto il sito.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>Decorazione della forma di uso:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>Definire la lunghezza massima della descrizione utilizzata nella ricerca core.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>Descrizione nella ricerca:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>È necessario inserire un numero di lunghezza massima della descrizione.</value></data></root>

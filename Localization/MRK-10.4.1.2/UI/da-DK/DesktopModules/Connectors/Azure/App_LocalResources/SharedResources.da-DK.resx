@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>Navn på lagerkonto:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>Lagringskontonøgle:</value></data><data name="Container.Text" xml:space="preserve"><value>Container navn:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>Der opstod en godkendelsesfejl.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>Adgang nægtet.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>Den angivne konto blev ikke fundet.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>Det indtastede containernavn er ikke gyldigt.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>-Vælg en container-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>Adgangsnøgle til lager og navn på lagerkonto er påkrævet.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>Forbindelsesnavnet findes allerede.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>Indtastningen er ikke en gyldig lagerkontonøgle.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>Indtastningen er ikke et gyldigt navn på lagerkonto.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Lagringskontonavn kan ikke være tomt.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Lagringskontonøgle kan ikke være tom.</value></data></root>

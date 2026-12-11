@@ -1,0 +1,24 @@
+@import "~@dnnsoftware/dnn-react-common/styles/index";
+:local(.vocabulariesLeftPane) {
+    padding: 0 30px 30px 40px;
+    display: block;
+    box-sizing: border-box;
+    float: left;
+    width: 100%;
+    height: auto;
+    border-right: 1px solid #ddd;
+    margin-bottom: 15px;
+    .dnn-editable-field:first-child{
+        padding-top: 2px;
+    }
+}
+
+
+// START Persian-DnnSoftware
+.rtl :local(.vocabulariesLeftPane) {
+  padding: 0 40px 30px 30px;
+  float: right;
+  border-right: none;
+  border-left: 1px solid #ddd;
+}
+// END Persian-DnnSoftware

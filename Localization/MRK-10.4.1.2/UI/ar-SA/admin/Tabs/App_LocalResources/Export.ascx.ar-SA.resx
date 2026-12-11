@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>المجلد:</value></data><data name="plFolder.Help" xml:space="preserve"><value>اختار مجلد التصدير حيث سيتم حفظ النموذج.</value></data><data name="plFile.Text" xml:space="preserve"><value>اسم النموذج:</value></data><data name="plFile.Help" xml:space="preserve"><value>أدخل اسماً لنموذج الصفحة.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>الصادرات</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>الصفحة</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;الصفحة&lt;/h1&gt;&lt;p&gt;ويمكن للمديرين تصدير المحتوى للصفحة المحددة.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>حدث خطأ أثناء التصدير.</value></data><data name="Validation.Text" xml:space="preserve"><value>يجب أن تحدد مجلدا و اسم النموذج للتصدير.</value></data><data name="Root.Text" xml:space="preserve"><value>الجذر</value></data><data name="plDescription.Help" xml:space="preserve"><value>أدخل وصفا لهذا النموذج.</value></data><data name="plDescription.Text" xml:space="preserve"><value>الوصف:</value></data><data name="plContent.Help" xml:space="preserve"><value>حدد هذا المربع لإدراج محتوى الوحدة.</value></data><data name="plContent.Text" xml:space="preserve"><value>المحتوى:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>وقد أنشئ نموذج الصفحة من أجل &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>ويطلب منك تقديم وصف للنموذج.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>يجب أن توفر اسم ملف للنموذج.</value></data></root>

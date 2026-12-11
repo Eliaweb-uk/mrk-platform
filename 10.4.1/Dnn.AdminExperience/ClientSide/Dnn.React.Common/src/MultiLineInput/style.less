@@ -1,0 +1,34 @@
+@import "../../styles/index";
+.dnn-ui-common-multi-line-input {
+    resize: none;
+    width: 100%;
+    margin-bottom: 10px;
+    background-color: var(--dnn-color-background, @white);
+    border: 1px solid var(--dnn-color-foreground-light, @mountainMist);
+    border-radius: var(--dnn-controls-radius, 0);
+    box-sizing: border-box;
+    padding: 8px 16px 8px !important;
+    min-height: 142px;
+    color: var(--dnn-color-foreground, @bulgarianRose);
+    &:focus {
+        border: 1px solid var(--dnn-color-primary, @curiousBlue);
+        outline: none;
+    }
+    &:disabled {
+        background: var(--dnn-color-neutral, @mercury);
+        border-color: var(--dnn-color-neutral, @mercury);
+        // Keep read-only text readable against the neutral background (browsers fade disabled text by default).
+        color: var(--dnn-color-neutral-contrast, @thunder);
+        -webkit-text-fill-color: var(--dnn-color-neutral-contrast, @thunder);
+        opacity: 1;
+    }
+}
+
+::-webkit-input-placeholder, :-moz-placeholder, ::-moz-placeholder, :-ms-input-placeholder {
+    color: var(--dnn-color-foreground-light, @alto);
+}
+
+
+// START Persian-DnnSoftware
+// نیازی به تغییرات RTL برای این بخش نیست.
+// END Persian-DnnSoftware

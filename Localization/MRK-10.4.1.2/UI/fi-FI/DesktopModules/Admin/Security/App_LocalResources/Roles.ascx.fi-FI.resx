@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>Nimi</value></data><data name="Description.Header" xml:space="preserve"><value>Kuvaus</value></data><data name="Fee.Header" xml:space="preserve"><value>Maksu</value></data><data name="Every.Header" xml:space="preserve"><value>Joka</value></data><data name="Period.Header" xml:space="preserve"><value>Kausi</value></data><data name="Trial.Header" xml:space="preserve"><value>Kokeilu</value></data><data name="Public.Header" xml:space="preserve"><value>Julkinen</value></data><data name="Auto.Header" xml:space="preserve"><value>Auto</value></data><data name="AddContent.Action" xml:space="preserve"><value>Lisää uusi rooli</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Tietoturvaroolit</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Tietoja rooleista&lt;/h1&gt;&lt;p&gt;Järjestelmänvalvojat voivat hallita verkkosivustolleen määritettyjä suojausrooleja. Moduulin avulla voit lisätä uusia suojausrooleja, muokata olemassa olevia suojausrooleja, poistaa suojausrooleja ja hallita suojausrooleihin määritettyjä käyttäjiä.&lt;/p&gt;</value></data><data name="plRoleGroups.Text" xml:space="preserve"><value>Suodata rooliryhmän mukaan:</value></data><data name="plRoleGroups.Help" xml:space="preserve"><value>Valitse rooliryhmä, jos haluat tarkastella kyseisen ryhmän rooleja.</value></data><data name="AddGroup.Action" xml:space="preserve"><value>Lisää uusi rooliryhmä</value></data><data name="UserRoles.Text" xml:space="preserve"><value>Hallitse käyttäjiä</value></data><data name="UserSettings.Action" xml:space="preserve"><value>Käyttäjän asetukset</value></data><data name="UserCount.Header" xml:space="preserve"><value>Käyttäjät</value></data></root>

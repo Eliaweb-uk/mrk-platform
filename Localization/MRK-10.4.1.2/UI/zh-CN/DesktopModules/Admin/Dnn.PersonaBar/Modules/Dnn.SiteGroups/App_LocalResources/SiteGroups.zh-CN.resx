@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="nav_SiteGroups.Text" xml:space="preserve"><value>站点组</value></data><data name="Cancel.Button" xml:space="preserve"><value>取消</value></data><data name="Save.Button" xml:space="preserve"><value>萨维</value></data><data name="Add.Button" xml:space="preserve"><value>加</value></data><data name="AuthenticationDomain.Label" xml:space="preserve"><value>域名: 您的域名</value></data><data name="AuthenticationDomain.Help" xml:space="preserve"><value>可选提供身份验证 Cookie 的根域,允许用户在共享同一根域的子域之间保持登录状态。</value></data><data name="EditModule_Unassigned.Label" xml:space="preserve"><value>未分配</value></data><data name="EditModule_Assigned.Label" xml:space="preserve"><value>分配</value></data><data name="GroupName.Header" xml:space="preserve"><value>集团名称</value></data><data name="GroupName.Label" xml:space="preserve"><value>公司名称:</value></data><data name="GroupName.Help" xml:space="preserve"><value>该名称有助于识别该组。</value></data><data name="GroupName.Required" xml:space="preserve"><value>需要组名称</value></data><data name="Description.Label" xml:space="preserve"><value>说明：</value></data><data name="Description.Help" xml:space="preserve"><value>描述您的站点组</value></data><data name="Edit.Button" xml:space="preserve"><value>编辑</value></data><data name="MasterSite.Header" xml:space="preserve"><value>主站点</value></data><data name="MasterSite.Label" xml:space="preserve"><value>主站点:</value></data><data name="MasterSite.Help" xml:space="preserve"><value>此组的主站点</value></data><data name="ChooseASite.Label" xml:space="preserve"><value>选择一个站点</value></data><data name="NewSiteGroup.Button" xml:space="preserve"><value>新站点组</value></data><data name="SiteGroup.Label" xml:space="preserve"><value>网站组:</value></data><data name="Sites.Label" xml:space="preserve"><value>地点：</value></data><data name="Delete.Button" xml:space="preserve"><value>删除</value></data><data name="DeleteGroup.Confirm" xml:space="preserve"><value>您是否确定要删除此站点组?</value></data><data name="NoData.Text" xml:space="preserve"><value>还没有网站组定义。</value></data></root>

@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>シンジケート</value></data><data name="ExportModule.Action" xml:space="preserve"><value>コンテンツをエクスポート</value></data><data name="ImportModule.Action" xml:space="preserve"><value>コンテンツをインポート</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>オンラインヘルプ</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>ヘルプ</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>設定</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>削除</value></data><data name="PrintModule.Action" xml:space="preserve"><value>印刷</value></data><data name="ClearCache.Action" xml:space="preserve"><value>更新</value></data><data name="MoveTop.Action" xml:space="preserve"><value>トップ</value></data><data name="MoveUp.Action" xml:space="preserve"><value>アップ</value></data><data name="MoveDown.Action" xml:space="preserve"><value>ダウン</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>ボトム</value></data><data name="MovePane.Action" xml:space="preserve"><value>二</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>移動</value></data><data name="//Admin.String" xml:space="preserve"><value>管理者</value></data><data name="//Host.String" xml:space="preserve"><value>ホスト</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>バナー</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>マイクロボタン</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>ボタン</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>ブロック</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>高層ビル</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>テキスト</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>スクリプト</value></data><data name="View.Permission" xml:space="preserve"><value>ビューモジュール</value></data><data name="Edit.Permission" xml:space="preserve"><value>モジュールを編集</value></data><data name="View Tab.Permission" xml:space="preserve"><value>ページを表示</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>ページを編集</value></data><data name="View Folder.Permission" xml:space="preserve"><value>フォルダ内のファイルを開く</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>フォルダに書き込み</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>フォルダのファイルをブラウズ</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP 設定テスト [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] プライバシーを守り テクノロジーを開発し
+        あなたに最も強力で安全なオンライン体験を提供します プライバシーポリシー
+        あの あの あの あの [Portal:PortalName] サイトのデータ収集と使用を規制しています
+        これを使って [Portal:PortalName] あなたはこのサイトを使用して、 記述されたデータの実践に同意します
+        言いました&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;個人情報の収集&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 個人情報を収集するのです
+        住所 名前 家庭や職場の住所 電話番号 [Portal:PortalName] それに
+        匿名の統計情報を収集します あなたに特有ではない
+        郵便番号 年齢 性別 好み 興味 好きなもの&lt;/p&gt;
+        &lt;p&gt;また、コンピュータのハードウェアとソフトウェアに関する情報も自動的に提供されます。
+        収集したのは [Portal:PortalName]. あなたのIPアドレス、
+        ブラウザの種類 ドメイン名 アクセス時間 参照サイトのアドレス これ
+        情報は 人間の行動を [Portal:PortalName] サービスの運営に必要な
+        サービスの質を維持し 利用者の総合的な統計を提供するため
+        あの人は [Portal:PortalName] サイト&lt;/p&gt;
+        &lt;p&gt;個人情報を直接公開すると
+        個人情報を盗むこともあります [Portal:PortalName] 公共のメッセージボードや
+        情報が他人に 収集され 利用される可能性があります ノート: [Portal:PortalName]
+        あなたの個人的なオンライン通信を読み取ることはありません&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ウェブサイトのプライバシーポリシーを 読んでいただきたいと思います
+        あなたがリンクを選ぶのは [Portal:PortalName] どうやって これらの人々が
+        ウェブサイトはあなたの情報を収集し、使用し、共有します。 [Portal:PortalName] 責任はない
+        私たちは 個人情報保護方針や 他のコンテンツについて [Portal:PortalName]
+        それに [Portal:PortalName] ウェブサイトのファミリーです&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;個人情報の使用&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 個人情報を収集し、使用する目的は [Portal:PortalName]
+        ウェブサイトを使用し、お客様が要求したサービスを提供します。 [Portal:PortalName] また これは
+        その他の製品やサービスをご紹介するために
+        ここから [Portal:PortalName] 関連会社です [Portal:PortalName] また
+        調査を通じて あなたに連絡し 現行サービスに対する あなたの意見を調査します
+        可能性のある新しいサービスを提供するのです&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 株式会社アークテリクスは第三者に顧客リストを売却、貸与、またはリースしません。
+        [Portal:PortalName] 外部のビジネスのために 時々 あなたに連絡を取るかもしれません
+        特定のオファーについて パートナーに連絡します それらの場合は
+        個人情報を入力するときに
+        第三者に譲渡されません。 さらに [Portal:PortalName]
+        統計分析を行うために 信頼できるパートナーとデータを共有し
+        メールや郵便を送り 顧客サポートを提供し 配達を手配します すべて
+        第三者は、以下の目的以外にあなたの個人情報を使用することは禁止されています。
+        これらのサービスを提供するために [Portal:PortalName]彼らは 保持する必要があります
+        情報の機密性を守るためです&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 個人情報を使用しない
+        個人情報を収集するのです&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 顧客が訪れたウェブサイトやページを追跡し
+        [Portal:PortalName]何が起きているのかを [Portal:PortalName] サービスは
+        もっとも人気のある これはカスタマイズされたコンテンツと広告を提供するために
+        内部に [Portal:PortalName] 顧客の行動が 興味を示していると
+        特定の分野での研究を行うことです&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ウェブサイトは あなたの個人情報を 予告なく公開します
+        法律により必要とされる場合や それが正当な理由があると
+        法令に従うか 法的手続きに従うため
+        10月25日に [Portal:PortalName] または、本サイトの利用者の権利を保護し、防衛するために
+        私の財産です [Portal:PortalName]緊急事態下での行動をとる
+        利用者の個人的な安全を [Portal:PortalName]または一般市民です&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;クッキーの使用&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;あの [Portal:PortalName] ウェブサイトは、オンライン体験をパーソナライズするために「クッキー」を使用します。
+        経験だ クッキーはウェブページがハードディスクに保存するテキストファイルです。
+        サーバ クッキーはプログラムを実行したり、コンピュータにウイルスを送信するのに使えません。
+        クッキーはユーザに一意に割り当てられ、ウェブサーバが読み取るだけです。
+        クッキーを発行したドメインです&lt;/p&gt;
+        &lt;p&gt;クッキーの主要な目的の一つは，ユーザの情報を保存する便利な機能を提供することである。
+        時間だ クッキーの目的は、ウェブサーバにあなたがこのサイトに戻ったことを伝えることです。
+        特定のページに行くことです 例えば 個人化した場合 [Portal:PortalName] ページ数が増えたり
+        登録してください [Portal:PortalName] サイトやサービスを利用する際に [Portal:PortalName]
+        次回の訪問時に 特定の情報を 思い出すためです これはプロセスを簡単にする
+        個人情報を記録するのです 請求先住所 配送先住所
+        それに あとは どうなるのか あなたが同じ場所に戻った時 [Portal:PortalName] ウェブサイト、情報
+        あなたが以前に提供した情報を 検索できるので [Portal:PortalName]
+        特徴を作り出すのです&lt;/p&gt;
+        &lt;p&gt;クッキーを受け入れるか拒否するかの選択ができます。 ほとんどのウェブブラウザが自動的に
+        クッキーを受け入れるかどうかは ブラウザの設定で変更できます
+        もしそうなら クッキーを拒否すると、本サイトの機能が利用できなくなります。
+        これらのインタラクティブな機能は [Portal:PortalName] サービスやウェブサイトを 監視することができます&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;個人情報のセキュリティ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 個人情報を無許可のアクセスから守ります
+        使用か公開か [Portal:PortalName] 個人情報を守るために
+        コンピュータサーバに保存され 制御された安全な環境で
+        権限外のアクセス、使用、または公開 個人情報（クレジットカード情報など）を
+        カード番号を他のウェブサイトに送信する際には
+        暗号化のプロトコルを使って 情報を送信するのです&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;この政策の変更&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 私たちは、このプライバシーポリシーを時々更新します。
+会社や顧客のフィードバックを 受け取ることができます [Portal:PortalName] 定期的に
+        私たちがどのように個人情報を収集し [Portal:PortalName] あなたを守っているのです
+        情報を&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;連絡先情報&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 株式会社アークテリクスは、このプライバシーポリシーに関するあなたのコメントを歓迎します。
+        もしあなたが信じるなら [Portal:PortalName] これを守らないとしたら
+        接触 [Portal:PortalName] あの時 &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        私たちは、商業的に合理的な努力を行い、 迅速に原因を判断し、修正します。
+        問題だ&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] ポータル登録</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたのウェブサイトが作成されました。 以下の情報を注意深く読んで、これを安全な場所に保存しておいて、将来参照するようにしてください。
+
+ウェブアドレス: [Portal:URL]
+ユーザ名: [User:UserName]
+検証コード: [User:VerificationCode]
+
+ウェブサイトを訪問して，その内容を見て，多くの機能を利用してください。
+
+ありがとう　あなたの支援に感謝します
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ユーザとサーバ間の合意 [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;あの [Portal:PortalName] ウェブサイトは，株式会社エイチ・アンド・エム・インターナショナルが運営する各種ウェブページから構成される。 [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;あの [Portal:PortalName] ウェブサイトは、あなたが受け入れる条件で提供されます。
+        条件や通知を変更することなく あなた
+        使用するのは [Portal:PortalName] ウェブサイトを利用することは あなたの条件に対する同意を意味します
+        条件と通知を&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;利用規約の変更&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 条件や通知を変更する権利を保有します
+        それは [Portal:PortalName] ウェブサイトは，以下のようなものを提供する。
+        利用料金に関する 問題を解決するために [Portal:PortalName] ウェブサイト&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;第三者サイトへのリンク&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;あの [Portal:PortalName] 本ウェブサイトは他のウェブサイト（「リンクされたサイト」）へのリンクを含むことがある。
+        リンクされたサイトは、 私たちのコントロール下にありません。 [Portal:PortalName] それに [Portal:PortalName]
+        また、リンクされたサイトのコンテンツに対しては責任を負いません。
+        リンクサイトに含まれるリンク、またはリンクサイトの変更や更新。
+        [Portal:PortalName] ウェブカメラの映像を 放送する際に
+        受け取ったものです [Portal:PortalName] あなたにリンクを提供しています
+        便利な情報を提供するためにリンクを含んでいますが
+        あなたは [Portal:PortalName] サイトの運営者との関係はありません&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;違法な使用は禁止&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;あなたがこのサイトを利用する条件として [Portal:PortalName] ウェブサイトにおいて、あなたは [Portal:PortalName]
+        あなたが あの あの あの あの [Portal:PortalName] 違法な目的のためにウェブサイトを利用すること
+        またはこの条件、条件、および通知により禁止されているものを使用することです。 あなたは、この [Portal:PortalName]
+        ウェブサイトを破壊、無効化、過負荷、または損傷させるような方法で使用する [Portal:PortalName]
+        ウェブサイトの使用を妨げる [Portal:PortalName]
+        ウェブサイト あなたは、このウェブサイトを通じて、またはそのようなウェブサイトにアクセスすることによって、どんな材料や情報も取得しない。
+        意図的に提供されない手段は [Portal:PortalName]
+        ウェブサイト。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;通信サービスの利用&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;あの [Portal:PortalName] ウェブサイトには、掲示板サービス、チャットエリア、
+        ニュースグループ、フォーラム、コミュニティ、個人のウェブページ、カレンダー、その他のメッセージ
+        市民とのコミュニケーションを可能にするために
+        一般的にまたはグループと共有するコミュニケーションサービス（総称して「コミュニケーションサービス」）を提供する場合、あなたは
+        メッセージや資料を投稿、送信、受信するためのみにコミュニケーションサービスを使用する
+        特定の通信サービスに関連するものである 例えば
+        また、コミュニケーションサービスを使用する際に
+        こういうことはしない&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;悪名をつけ、侮辱、脅迫、ストーカー、脅迫、または他の法的権利（例えば
+                人権を侵害していると 認められています&lt;/li&gt;
+            &lt;li&gt;あなたは不適切な、不敬な、侮辱的な、
+                侵害的な、淫らな、不雅な、違法な テーマ、名前、資料、情報を&lt;/li&gt;
+            &lt;li&gt;ソフトウェアや他の知的財産権で保護されている素材を含むファイルをアップロード
+                法律により 許可されない限り あなたが権利を所有し
+                必要な同意を得たことはありません&lt;/li&gt;
+            &lt;li&gt;ウイルス、損傷したファイル、その他の類似ソフトウェアを含むファイルをアップロード
+                プログラムをダウンロードして 使うことはできません&lt;/li&gt;
+            &lt;li&gt;商業目的のために 物品やサービスを売買する宣伝や提案
+                特に通信サービスが 特にそのようなメッセージを許可しない限り&lt;/li&gt;
+            &lt;li&gt;調査やコンテスト、ピラミッドシステム、連鎖信を行うこと。&lt;/li&gt;
+            &lt;li&gt;あなたが知っているコミュニケーションサービスの他のユーザーが投稿したファイルをダウンロードする
+                合法的に配布できないことを 知るべきである&lt;/li&gt;
+            &lt;li&gt;著者の名前、法的なまたは他の適切な通知、または所有権を偽造または削除する
+                ソフトウェアやその他の素材の起源や 出所を示す
+                ファイルに保存されます&lt;/li&gt;
+            &lt;li&gt;その他のユーザーがコミュニケーションサービスを利用し、楽しむことを制限または妨害する。&lt;/li&gt;
+            &lt;li&gt;特定の通信サービスに適用される行動規範やその他のガイドラインを違反する。&lt;/li&gt;
+            &lt;li&gt;電子メールアドレスを含む他人の情報を、同意なしに収集する。&lt;/li&gt;
+            &lt;li&gt;適用される法律や規則を違反する。&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] サービスを監視する義務はありません。 しかし
+        [Portal:PortalName] 委員会は 委員会のコミュニケーションに投稿された
+        サービスを提供し、または独自の判断でどんな材料も削除する権利があります。 [Portal:PortalName]
+        株式会社アークテリクスは、いかなる理由でもお客様のコミュニケーションサービスへのアクセスを停止する権利を保有します。
+        いつでも 何らかの理由で 予告なく変更することがあります&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] いつでも 情報を公開する権利を保有します
+        適用される法律、規則、法的手続き、政府の要求に応じて
+        情報や資料を要求、編集、掲載拒否、削除する権利を
+        完全にも部分的にも [Portal:PortalName]判断は 彼のものです&lt;/p&gt;
+        &lt;p&gt;個人情報を提供する際は 常に注意してください
+        あらゆる通信サービスにおいて 自分や子供を保護するための措置をとります [Portal:PortalName] ああ
+        コンテンツやメッセージ、情報を管理し 支持することはありません
+        サービスとは、それゆえに [Portal:PortalName] 特に これらの情報を利用して
+        コミュニケーションサービスに関して あなたの参加によって生じる行動について
+        どんな通信サービスでも マネージャとホストは権限がない [Portal:PortalName]
+        彼らの意見は必ずしも 私たちの意見を反映しているわけではありません [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;情報通信サービスにアップロードされた資料は、掲載制限の対象となる場合があります。
+        使用、複製、または広めることに関する権利を 保護するものです あなたは　この規則に従う責任がある
+        ダウンロードすると 制限があるんです&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;提供された資料 [Portal:PortalName] または、どのサイトにも掲載されない [Portal:PortalName]
+            ウェブサイト&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] あなたが提供した資料の所有権を主張しません [Portal:PortalName]
+        または どんなウェブサイトにも 投稿、アップロード、入力、提出する [Portal:PortalName]
+        ウェブサイトまたはその関連サービス（総称して「提出物」）を提供する。 しかし　投稿をして
+        提出物をアップロード、入力、提供または提出する場合 [Portal:PortalName],
+        関連会社や必要な次期ライセンス者が あなたの提出物を使用する権利を
+        彼らのインターネットビジネスの運営に関連して
+        制限は複製、配布、送信、公開、公開展示、
+        あなたの提出物を実行し、複製し、編集し、翻訳し、再構成し
+        あなたの名前を 提出したときに&lt;/p&gt;
+        &lt;p&gt;提出した資料の使用に関しては、
+        入って [Portal:PortalName] 提出された情報を公開または使用する義務はありません
+        あなたは いつでも 提出した情報を提供し 削除することができる [Portal:PortalName]時間
+        独自の判断で&lt;/p&gt;
+        &lt;p&gt;提出した情報を投稿、アップロード、入力、提供または提出することで、あなたは
+        提出した内容に関する全ての権利を 所有または管理していることを証明します
+        必要な権利を含む
+        提出物を提供、公開、アップロード、入力または提出するためのものです。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;責任の免除&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;ウェブサイトに含まれる情報、ソフトウェア、製品およびサービスについて
+        THE [Portal:PortalName] ウェブサイトには不正確な情報や印刷上の誤りが含まれる場合があります。
+        ここに記載された情報は定期的に更新されます。 [Portal:PortalName] AND/OR
+        これらの製品は、その製造者が、改良または変更を行うことがあります。 [Portal:PortalName] WEB
+        いつでもサイトに これは　私の [Portal:PortalName] ウェブサイトは
+        個人的な医療的 法的 財務的な決定に 依存するべきではありません
+        あなたの状況に合った具体的なアドバイスのために適切な専門家に相談してください。&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 適合性、
+        情報，ソフトウェア，ソフトウェアの信頼性，利用可能性，時効性，正確性，
+        製品、サービスおよび関連グラフィックス [Portal:PortalName] WEB
+        あらゆる目的のサイトです 適用法律により許容される限り
+        情報、ソフトウェア、製品、サービスおよび関連グラフィックスは「あるいはそのまま」提供されます。
+        保証や条件はありません [Portal:PortalName] 供給者
+        ここで、この情報、ソフトウェア、
+        製品、サービスおよび関連グラフィックス、すべての暗黙の保証または条件を含む
+        特定の目的に適合するか、権利を有するか、違反しないか&lt;/p&gt;
+        &lt;p&gt;適用法律により許容される限り [Portal:PortalName]
+        直接的、間接的、罰金、偶然、特別、
+        損害賠償の責任は
+        使用、データ、利益の損失に対して
+        使用または実行 [Portal:PortalName] ウェブサイトの遅延や不具合に関して
+        使用する [Portal:PortalName] ウェブサイトまたは関連サービスの提供
+        サービスの提供に失敗した場合、または情報、ソフトウェア、製品、サービス
+        これらのデータを用いて，地球上の地形の変化を [Portal:PortalName] ウェブサイト
+        使用に伴う損害について [Portal:PortalName] ウェブサイトの利用に関する 契約に基づくものであれ
+        過失、過失、厳格な責任など [Portal:PortalName] OR
+        供給者は 損害の可能性を 知らされている なぜなら
+        州/司法管轄区域によっては、特定の損害に対する責任の除外または制限を許可しない場合があります。
+        上記の制限は、あなたに適用されないかもしれません。 もし不満があるなら
+        あなたは 私の家族を [Portal:PortalName] ウェブサイトの使用に関する
+        使用条件に違反した場合、 あなたが唯一の救済は、 [Portal:PortalName]
+        ウェブサイト&lt;/p&gt;
+        &lt;p&gt;サービス連絡先: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;終了/アクセス制限&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] あなたのサービスを終了する権利を保有します
+        アクセスするのです [Portal:PortalName] ウェブサイトおよび関連サービスまたはその一部
+        いつでも 予告なく変更する権利を有します 一般的に 法律で許される限り
+        法律に従って この契約は 米国ワシントン州の法律に 従うものであり
+        あなたは サンマテオ郡の裁判所の 専属管轄権と場所に同意します
+        ウェブサイトの使用に関するすべての紛争については、アメリカ合衆国カリフォルニア州の
+        [Portal:PortalName] ウェブサイト 使用 [Portal:PortalName] ウェブサイトは認証されていません
+        これらの条件の全ての規定が有効でない あらゆる司法管轄区域において
+        条件を満たすことを 約束します あなたは　共同で
+        あなたと 私の間に ベンチャー、パートナーシップ、雇用、代理関係がある
+        [Portal:PortalName] これらの契約や 利用により [Portal:PortalName]
+        ウェブサイト [Portal:PortalName]これまでの協定の履行は
+        法律と法的手続きに従って この合意の内容は
+        あの [Portal:PortalName]政府や法廷の命令に従う権利を
+        あなたの利用に関する要求や要件 [Portal:PortalName] ウェブサイト
+        情報を提供したり 集めたりするのです [Portal:PortalName] こういうことは
+        使う もしこの合意のどの部分が無効か 実施不能と判断された場合
+        適用法に基づき 保証免責を含むが限定されない
+        上記の責任制限を適用する場合 無効または実施不能な条項は
+        適用される条項により 代替されるとみなされます
+        原則として 原則条項の意図と 合意の残りは
+        実際に ここで別に明記されない限り、この合意は、
+        ユーザーと プロバイダの間の合意で [Portal:PortalName] 私たちの国民の [Portal:PortalName]
+        ウェブサイトであり、これはすべての以前または同時代の通信と提案を置き換えます。
+        電子的に 口頭で 書面で ユーザーと [Portal:PortalName] あなたは
+        あの人に対して [Portal:PortalName] ウェブサイト 印刷版のこの合意は
+        電子的な形式で送られた通知は 司法行政上の訴訟において
+        これに基づくか関連する 訴訟は
+        当初作成された他のビジネス文書や記録と同じ条件で
+        印刷された形で保存されています 当事者は，この協定が，
+        合意書と関連する全ての文書を英語で作成する&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;著作権と商標の注意事項:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;すべての内容 [Portal:PortalName] ウェブサイトは以下の通りである。 [Portal:FooterText] それとも
+        供給者を見つける すべての権利は保有する。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;実際の企業名や製品名は商標となる場合がある。
+        それぞれの所有者のものです&lt;/p&gt;
+        &lt;p&gt;ここで描かれた例えば企業、組織、製品、人物、事件
+        虚構のものです 実際の会社、組織、製品、人物との関連性はありません
+        意図的に行われたり 推測されるべきでしょう&lt;/p&gt;
+        &lt;p&gt;ここで明示的に認められていないすべての権利は保留されます。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;著作権侵害の通知と訴訟手続き&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;合衆国法典第１７章５１２条ｃ項２項に基づき
+        著作権侵害の訴えは アメリカ合衆国著作権法に基づき
+        プロバイダの指定エージェント 次の手続きに関係ないすべての問い合わせ
+        返事はない 著作権の主張に関する通知と手続きを参照
+        侵害だ&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 新規ユーザ登録</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>日付: [Date:Current]
+表示名: [User:DisplayName]
+メールアドレス: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 新規ユーザ登録</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+ご登録ありがとうございます [Portal:PortalName]. 以下の情報を注意深く読んで、これを安全な場所に保存しておいて、将来参照するようにしてください。
+
+ウェブアドレス: [Portal:URL]
+ユーザ名: [User:UserName]
+
+あなたのアカウントの詳細は、ウェブサイト管理者により検証され、アカウントが有効化されたときに通知を受け取ります。
+
+ありがとう　あなたの支援に感謝します
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ユーザアカウントの更新</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたのユーザアカウント [Portal:PortalName] 次のセキュリティ役割へのアクセスを含むように 更新されました:
+
+役割: [Custom:0]
+説明: [Custom:1]
+効力の日時: [Custom:2]
+失効日: [Custom:3]
+
+ありがとう　あなたの支援に感謝します
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ユーザアカウントの更新</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたのユーザアカウント [Portal:PortalName] 次のセキュリティ役割にアクセスを制限するために 最近更新されました:
+
+役割: [Custom:0]
+説明: [Custom:1]
+
+ありがとう　あなたの支援に感謝します
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>パスワードを取得するには、ユーザ名とパスワードを入力してください。
+			パスワードの質問に答えて
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] パスワードリマインダー</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたはパスワードリセットトークンを要求しました。 [Portal:PortalName].
+
+次の情報を使ってログインしてください:
+
+ウェブアドレス: [Portal:URL]
+ユーザ名:   [User:Username]
+
+パスワードをリセットするリンク: [Portal:PASSWORDREMINDERURL]ファイルを開くには、次の手順を実行してください。[Membership:PasswordResetToken]
+
+誠に恐れ入りますが
+[Portal:PortalName]
+
+*注意: パスワードリセットトークンを要求しなかった場合は、このメッセージを無視してください。
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>登録が承認された [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+ご登録ありがとうございます [Portal:PortalName]. 登録が承認され、アカウントは現在アクティブです。
+
+ウェブアドレス: [Portal:URL]
+ユーザ名: [User:UserName]
+
+ありがとう　あなたの支援に感謝します
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] プロファイル更新通知</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたのプロフィール [Portal:PortalName] アップデートに成功しました
+
+誠に恐れ入りますが
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ユーザの登録を解除</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>日付: [Date:Current]
+名前: [Profile:FirstName]
+姓: [Profile:LastName]
+単位: [Profile:Unit]
+通り: [Profile:Street]
+都市: [Profile:City]
+地域: [Profile:Region]
+国: [Profile:Country]
+郵便番号: [Profile:PostalCode]
+電話番号: [Profile:Telephone]
+メールアドレス: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 新規ユーザ登録</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたが登録ユーザとして追加されたことを喜んでお知らせします。 [Portal:PortalName]. 以下の情報を注意深く読んで、これを安全な場所に保存しておいて、将来参照するようにしてください。
+
+ポータルウェブサイトのアドレス: [Portal:URL]
+ユーザ名: [User:UserName]
+
+次のリンクを使って、確認された登録を完了できます。
+
+[Portal:FULLURL]ユーザ名[Custom:0]確認コード[Custom:1]
+
+ありがとう　あなたの支援に感謝します
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 新規ユーザ登録</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたが登録ユーザとして追加されたことを喜んでお知らせします。 [Portal:PortalName]. 以下の情報を注意深く読んで、これを安全な場所に保存しておいて、将来参照するようにしてください。
+
+ポータルウェブサイトのアドレス: [Portal:URL]
+ユーザ名: [User:UserName]
+
+パスワードを忘れたり覚えられない場合は、こちらへ行ってください。 [Portal:FULLURL]ここにあるファイルは、 あなたが ファイルを開くときに 必要なものです。[Membership:PasswordResetToken] 再起動するのです
+ありがとう　あなたの支援に感謝します
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 関連通知</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>親愛なる [Custom:0],
+
+あなたのアカウントは [Portal:PortalName] また，アフィリエイトプログラムを作成した。
+
+報酬を得るには、次のURLを使って我々のサイトにリンクしてください。
+
+[Custom:1]
+
+ありがとう
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>バナー: [Custom:0]
+説明: [Custom:1]
+画像: [Custom:2]
+CPM/コスト: [Custom:3]
+印象: [Custom:4]
+開始日: [Custom:5]
+終了日: [Custom:6]
+ビュー: [Custom:7]
+クリック通過: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>日付: [Custom:0]
+ベンダー名: [Custom:1]
+名前: [Custom:2]
+姓: [Custom:3]
+単位: [Custom:4]
+通り: [Custom:5]
+都市: [Custom:6]
+地域: [Custom:7]
+国: [Custom:8]
+郵便番号: [Custom:9]
+電話番号: [Custom:10]
+ファクス: [Custom:11]
+セル: [Custom:12]
+メールアドレス: [Custom:13]
+ウェブサイト: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ベンダーアプリケーション</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>親愛なる [Custom:0] [Custom:1],
+
+ [Custom:2]登録に成功しました [Portal:PortalName].
+
+ ありがとう
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ベンダーアプリケーション</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ユーザアカウントロック警告</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>ロックされたユーザアカウントにアクセスしようとしました。 (ユーザ名: [Custom:0] ) は [Date:Current]. もっと調べて欲しいかもしれません...
+
+ありがとう
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;ドメイン名 {0} データベースに存在しません&lt;/p&gt;
+   &lt;p&gt;単一のデータベース／コードベースから複数のウェブサイトを支援する。 クライアントブラウザ要求のＵＲＬを，ポータルデータベーステーブルにある有効なポータル行に変換することでこれを達成する。 次の段階でプロセスを記述した。&lt;/p&gt;
+    ファイルを開く list-style-type: デシベル; list-style-position: 外側;"&gt;
+        &lt;li&gt;&lt;strong&gt;ウェブサーバ処理&lt;/strong&gt;&lt;br /&gt;
+            これは、list-style-typeファイルを開く
+                &lt;li&gt;ウェブサーバがクライアントブラウザからの要求を受け取るとき，目標URLリソース上のファイル名拡張子をＩＩＳで定義されたアプリケーション拡張マッピングと比較する。&lt;/li&gt;
+                &lt;li&gt;対応するマッチに基づいて、IISは要求を定義された実行パス（ASP.NET要求の場合はaspnet_isapi.dll）に送る。&lt;/li&gt;
+                &lt;li&gt;これは，アプリケーションの要求を処理するためのプログラムである。&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;ユーザが URL を書き換えるときに、URL の内容を変更するためのプログラムを作成します。&lt;/strong&gt;&lt;br /&gt;
+            これは、list-style-typeファイルを開く
+                &lt;li&gt;要求 URL は / 文字に基づいて解析されます&lt;/li&gt;
+                &lt;li&gt;各関連解析ＵＲＬセグメントを用いてドメイン名を構築する。&lt;br /&gt;
+                    &lt;br /&gt;
+                    例:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx ドメイン名: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx ドメイン名:&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx ドメイン名: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx ドメイン名: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx ドメイン名: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;これは，ドメイン名を用いてデータベース（PortalAlias table - column HTTPAlias）を検索し，一致するレコードを探す。&lt;br /&gt;
+                    &lt;br /&gt;
+                    注意: リモートサーバにアプリケーションをインストールする場合は、上記のルールに従って、PortalIDを持つレコードのテーブル PortalAlias の HTTPAlias フィールドの値を修正する必要があります。 &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN 設定エラー&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;あなたの DNN インストールにはセキュリティ設定の問題があるようです。おそらく権限に問題があります。 ＤＮＮはコンテンツ，モジュール，テーマのための広範なファイルアップロード機能を持つ。 これらの機能は、アプリケーションがウェブサイトにあるファイルを作成・削除できるように、カスタムセキュリティ設定を必要とします。&lt;/p&gt;     &lt;p&gt;ウェブサーバ上で、Windows エクスプローラを使ってウェブサイトのルートフォルダ (標準では C:\DotNetNuke) をブラウズします。 フォルダを右クリックし、ポップアップメニューから「共有とセキュリティ」を選択します。 安全性タブを選択します。 適切なユーザアカウントを追加し、ASP.Netユーザの適切な権限を設定します。これは、ウェブサイトをホストするIISアプリケーションプールの高度な設定で指定されています。&lt;/p&gt;     ここに list-style-type: なし; list-style-position: 外側;"&gt;         &lt;li&gt;&lt;strong&gt;内蔵の "NT AUTHORITY" のような名前付きアカウントを使う場合\Nサービス」&lt;/strong&gt;&lt;br/&gt;             ファイルを開くlist-style-type: 円;"&gt;                 &lt;li&gt;ユーザアカウントには読み込み、書き込み、読み込みと実行、修正の権限が与えられなければなりません。&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;ApplicationPoolIdentity を使用する場合 (推奨)&lt;/strong&gt;&lt;br/&gt;             ファイルを開くlist-style-type: 円;"&gt;                 &lt;li&gt;ユーザアカウント IIS AppPool\[AppPool Name] あなたは [AppPool Name] ファイルの管理者は、IIS アプリケーションプールの実名で指定される必要があります。&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>エラーが発生しました。</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>グループメールレポート{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;バルクメールレポート&lt;/h1&gt;
+    運用開始時刻: [Custom:0]&lt;br /&gt;
+    メール受信者: [Custom:1]&lt;br /&gt;
+    メールメッセージ: [Custom:2]&lt;br /&gt;
+    操作完了: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    状態レポート: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>運用開始時刻: [Custom:0]
+メール受信者:      [Custom:1]
+メールメッセージ:        [Custom:2]
+操作完了:  [Custom:3]
+
+エラーの数:     {0}
+状態報告:
+[Custom:5]
+--------------------------------
+受信者:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>送信中にエラーが発生しました。</value></data><data name="Return.Text" xml:space="preserve"><value>サイトに戻る</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>扱われないエラーが発生しました。</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>アクセスエラー [{0}:{1}], {0} 未知のオブジェクトソーストークンです</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>アクセスエラー [{0}:{1}]アクセスする {1} データ源に制限されています {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>アクセスエラー [{0}:{1}], {1} データ源に不明なもの {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>モジュールを展開</value></data><data name="Authentication.String" xml:space="preserve"><value>認証</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MITライセンス&lt;/h2&gt;
+
+&lt;h3&gt;著作権 (c) .NET 財団とその貢献者&lt;/h3&gt;
+&lt;p&gt;すべての権利保有&lt;/p&gt;
+
+&lt;p&gt;これを取得した者に対しては、無償で許可する。
+ソフトウェアと関連する文書ファイル（「ソフトウェア」）を
+ソフトウェアの権利を制限なく与えられます
+使用、複製、修正、合併、公開、配布、再ライセンス、販売
+ソフトウェアのコピーを提供し、ソフトウェアを受け取った人が
+次の条件を満たすと&lt;/p&gt;
+
+&lt;p&gt;著作権の有効性を確認するために，著作権者の許可を得た上で，著作権者の許可を得たものを，著作権者の許可を得たものと同一の形式で，著作権者の許可を得たものと同じ形式で，著作権者の許可を得たものと同一の形式で，著作権者の許可を得たものと同一の形式で，著作権者の許可を得たものと同一の形
+ソフトウェアのコピーまたは実質的な部分を&lt;/p&gt;
+
+&lt;p&gt;ソフトウェアは「そのまま」提供され、明示的または暗黙的な保証を含む
+商業的適合性の保証を含むが限定されない
+特定の目的に適合するか、著作権を侵害しないか どんな場合でも
+著者または著作権者は、 どんな主張、損害、その他の
+責任は 契約の行為に関係なく
+ソフトウェアの使用またはその他の取引に関連して生じた損害について
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>テーマを読み込めませんでした: {0}, エラー: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ユーザアカウントの更新</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたのユーザアカウント [Portal:PortalName] 次のセキュリティ役割へのアクセスを変更するために 最近アップデートされました:
+
+役割: [Custom:0]
+説明: [Custom:1]
+効力の日時: [Custom:2]
+失効日: [Custom:3]
+
+ありがとう　あなたの支援に感謝します
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>このキャッシュプロバイダは PurgeCache 機能を必要としません。</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>このウェブサイトのログインページに有効な DNN アカウントログインモジュールが含まれていないか、権限が正しく設定されていないため、このデフォルトのログインページにリダイレクトされました。</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたはパスワードを変更しました [Portal:PortalName].
+
+次の情報を使ってログインしてください:
+
+ウェブアドレス: [Portal:URL]
+ユーザ名:   [User:Username]
+
+誠に恐れ入りますが
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] パスワードを更新しました</value></data><data name="ViewSource.Action" xml:space="preserve"><value>開発</value></data><data name="EnglishName.Text" xml:space="preserve"><value>英語名</value></data><data name="NativeName.Text" xml:space="preserve"><value>ネイティブ・ネーム</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>中立文化</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>デロカライズ</value></data><data name="Localize.Action" xml:space="preserve"><value>ローカライズ</value></data><data name="Translate.Action" xml:space="preserve"><value>マーク・トランスレーション</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>翻訳されていないマーク</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler 管理者</value></data><data name="Manage.Text" xml:space="preserve"><value>マネージ</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>管理者</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>編集</value></data><data name="//AboutUs.String" xml:space="preserve"><value>私たちについて</value></data><data name="//Home.String" xml:space="preserve"><value>ホーム</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML エディタマネージャ</value></data><data name="//SearchResults.String" xml:space="preserve"><value>検索結果</value></data><data name="//UserProfile.String" xml:space="preserve"><value>ユーザプロファイル</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>ユーザ {1} 送信されたバルクメール{0}あなたは {2} 受け取る者 送信失敗の報告を確認し、返信のために送信者の受信箱を確認してください。</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>バーチャルメール{0}提出しました</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>ニュース・プロモーション</value></data><data name="//OurProducts.String" xml:space="preserve"><value>製品</value></data><data name="//Modules.Text" xml:space="preserve"><value>モジュール</value></data><data name="//Pages.Text" xml:space="preserve"><value>ページ</value></data><data name="//Tools.Text" xml:space="preserve"><value>ツール</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>RelationshipType を追加 {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>関係型を削除 {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>更新された関係のタイプ {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>関係を追加 {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>関係を削除 {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>更新された関係 {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>UserRelationshipPreference ID を追加しました {0} ユーザID {1} 関係IDを作成しました {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>UserRelationshipPreference ID を削除しました {0} ユーザID {1} 関係IDを作成しました {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>UserRelationshipPreference ID を更新しました {0} ユーザID {1} 関係IDを作成しました {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>UserRelationship ID を追加しました {0} ユーザID {1}関連ユーザID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>削除された UserRelationship ID {0} ユーザID {1}関連ユーザID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>UserRelationship ID を更新 {0} ユーザID {1}関連ユーザID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} 友達になりたいと思ってる</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} 友達になりたいと思ってる</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} あなたを追いかけているのです</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>あなたをフォローしているのは {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>アクティビティフィード</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>フレンズ</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>メッセージ</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>プロフィール</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>送信者からの新しいメッセージ {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>テーマ: {0}
+
+{1}
+
+このメールには返信しないでください。</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>ポータルリンク</value></data><data name="LogClicks.Text" xml:space="preserve"><value>クリックごとにユーザ、日付、時間をログします</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>このリンクがクリックされた回数を追跡します</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>アプリケーションのアップグレード</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>一般的なアップグレードを実行</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>スクリプトを実行中</value></data><data name="LogStart.Text" xml:space="preserve"><value>スタート </value></data><data name="LogEnd.Text" xml:space="preserve"><value>終了 </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>権限</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>二 {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>モジュールをここにドラッグ</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>このモジュールを新しい場所にドラッグ</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>ドラッグゾーンにマウスを移動します。</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>マウスボタンを離してモジュールをここに落とします。</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>スタイルガイド</value></data><data name="//ContactUs.String" xml:space="preserve"><value>連絡先</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>ファイル管理</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>入力されたページ URL には URL に使用できない文字または URL において不正な文字が含まれています。   これらの文字は削除されています。  更新ボタンを再度クリックして変更された URL を受け入れます。&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>提出された URL は利用できません。  提案された代替案を受け入れるには、保存をクリックしてください。</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+ここに あなたの名前を入力してください。www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;メールを見るには問題がありますか？ &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;こちらをクリックしてオンラインで閲覧する。&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;通知&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; 購読を管理&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; ネット上での視聴&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;著作権 [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; すべての権利は保有する。&lt;/p&gt;
+                                    &lt;p&gt;これからメールを受け取らない場合は、 &lt;a href="[UNSUBSCRIBEURL]"&gt;購読解除&lt;/a&gt; ここだ&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+パスワードを入力 [Portal:PortalName] 変わってしまったのです
+
+サイト管理者に連絡してください。 [Portal:Email]
+
+誠に恐れ入りますが
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] パスワードを更新しました</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>ファイル管理</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>この拡張はフル・トラストを必要とします。</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>この拡張機能は Reflection 権限を必要とします。</value></data><data name="WebPermission.Text" xml:space="preserve"><value>この拡張機能には Web 権限が必要です。</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;受け入れ&lt;/a&gt; | &lt;a href="{1}"&gt;プロファイルを表示&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;フォローバック&lt;/a&gt; | &lt;a href="{1}"&gt;プロファイルを表示&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>パスワードを再入力してメールアドレスの変更を確認してください。</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたはパスワードリセットトークンを要求しました。 [Portal:PortalName]あなたのアカウントは 承認待ちです
+管理者 [Portal:PortalName] 検討のために通知を受けました あなたのアカウントが承認されたら パスワードリセットメールを 別のメールで送ります
+
+誠に恐れ入りますが
+[Portal:PortalName]
+
+*注意: パスワードリセットトークンを要求しなかった場合は、このメッセージを無視してください。
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] パスワードリマインダー</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+以下のユーザがパスワードリセットトークンを要求しました [Portal:PortalName]ユーザーアカウントは 承認待ちです
+ユーザ名: [User:UserName]
+表示名: [User:DisplayName]
+
+このユーザを検証した後、アカウントが認証されている場合は、ユーザにパスワードのリセットメールを再送信します。
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 未承認ユーザに対してパスワードリマインダーが要求されました [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 サービスが利用できません</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>この設置のためのサイトは現在存在しません。</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>サイトはインストール／アップグレード中にアクセスされた。</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>設置中です 後で再度試してください。</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>親愛なる [User:DisplayName],
+
+あなたのアカウントは [Portal:PortalName] 許可がないのです
+
+ウェブアドレス: [Portal:URL]
+ユーザ名: [User:UserName]
+
+質問があれば、管理者に連絡してください。 [Portal:Email]
+
+誠に恐れ入りますが
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>あなたのアカウントは以下のために認証されませんでした [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>それに、そうじゃない、そうだ、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そうだった、そう</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>あなたはドットネットの奴隷です</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>分かった！</value></data><data name="cc_link.Text" xml:space="preserve"><value>詳細を知る</value></data><data name="cc_message.Text" xml:space="preserve"><value>このウェブサイトは、あなたが我々のウェブサイトで最良の体験を得るためにクッキーを使用しています。</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>ページ送信</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>ページ{0}ここにいる{1}提出を待ってる</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>ページの承認</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>ページ{0}ここにいる{1}審査と承認を待っています</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>ページ拒否</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>ページの編集{0}拒否されてしまい 今は{1}州だ</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>ページを公開</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>ページ{0}ライブ配信を開始しました</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>ページを削除</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>ページの編集{0}捨てられた</value></data><data name="Administrators.Role" xml:space="preserve"><value>管理者</value></data><data name="All Users.Role" xml:space="preserve"><value>みんな</value></data><data name="Superuser.Role" xml:space="preserve"><value>スーパーユーザ</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>認証されていないユーザ</value></data><data name="Registered Users.Role" xml:space="preserve"><value>登録ユーザ</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>未確認ユーザ</value></data><data name="Subscribers.Role" xml:space="preserve"><value>加入者</value></data><data name="Content Editors.Role" xml:space="preserve"><value>コンテンツエディタ</value></data><data name="Content Managers.Role" xml:space="preserve"><value>コンテンツマネージャ</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>管理者はこのサイトのすべてのコンテンツにアクセスし、変更することができ、すべてのサイト設定を制御できます。 ユーザアクセス管理，他の管理者管理などを行う。  このユーザタイプは、スーパーユーザが行うことができるシステムレベルの変更や特権管理タスクを行うことができません。</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>これはプラットフォーム管理された役割です。つまり、この役割からユーザを追加したり削除したりすることはできません。 これは，ログイン／アカウント状態に関係なく，ウェブサイトの訪問者を代表する。</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>コンテンツエディタはこのサイトのコンテンツを追加・変更することが許可されています。 詳細な機能は、このサイトで使用されているモジュールがサポートするものに依存します。</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>コンテンツマネージャは，ウェブサイト上に表示されるものを決定できる。 編集者がどのようなコンテンツを提供したかを変更し，それを公開するかどうかを決定できる。 詳細な機能は、このサイトで使用されているモジュールがサポートするものに依存します。</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>加入者はこのウェブサイトからメールで連絡を受けることを許可する。 ユーザはこの役割から自分を除外することができ、これを制御できる。</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>スーパーユーザ（ホストユーザと呼ばれる）はサイトに対して「ホスト」アクセスを持ち、このインストールのどのサイトからもコンテンツにアクセスし変更できる。 管理者や他のスーパーユーザを追加・削除する また，キャッシュクリア，アプリケーションの再起動，設定ファイルの管理，グローバル設定の設定などのシステムレベルのタスクも実行できる。</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>これはプラットフォーム管理された役割です。ユーザをこの役割に割り当てることはできません。 これはログインしていないユーザを示すためである。</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>このサイトがアカウント確認を使用している場合、登録したユーザはこの役割の第一部分であり、「登録ユーザ」ではありません。 確認が行われたら（設定によりメールリンクをクリックしたり管理者によって）、ユーザーはもはやこの役割のメンバーではなくなり、通常の「登録ユーザー」となる。</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>このサイトにアカウントを持つすべてのユーザは（確認が有効になっている場合）確認されています。</value></data></root>

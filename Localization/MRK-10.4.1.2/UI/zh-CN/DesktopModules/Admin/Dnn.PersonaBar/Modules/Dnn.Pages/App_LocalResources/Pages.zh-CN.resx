@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>您必须至少选择一个要导出的页面。</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>页数</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>页数</value></data><data name="Description.Label" xml:space="preserve"><value>说明</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>主目录</value></data><data name="Title.Label" xml:space="preserve"><value>标题</value></data><data name="Delete.Text" xml:space="preserve"><value>删除</value></data><data name="Edit.Text" xml:space="preserve"><value>编辑</value></data><data name="Settings.Text" xml:space="preserve"><value>设置</value></data><data name="View.Text" xml:space="preserve"><value>查看</value></data><data name="Hidden.Text" xml:space="preserve"><value>页面被隐藏了</value></data><data name="Cancel.Text" xml:space="preserve"><value>取消</value></data><data name="Continue.Text" xml:space="preserve"><value>继续</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>完成添加缺失语言。 只有属于父页面的语言才被添加。</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>更新本地化可能需要几分钟,具体取决于模块数量。 请等待,直到过程完成。</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>完成了！</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>将页面拖动到位置</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>您不能将页面拖动为其自身的子页面。</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除此页面。&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>请将页面拖动到所需位置。</value></data><data name="Search.Text" xml:space="preserve"><value>搜索</value></data><data name="page_name_tooltip" xml:space="preserve"><value>页面名称</value></data><data name="page_title_tooltip" xml:space="preserve"><value>页次</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>发生错误了!</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>您是否确定要删除该模块 "[MODULETITLE]从这个页面?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>网站地图优先级</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>输入所需的优先级(在 0 和 1.0 之间 ) 。 这有助于确定此网页在 Google 中相对于您网站上的其他网页的排名(默认值为 0.5 ) 。</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>页面标题标签</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>输入任何标签(即. 该页面的HTML标签"HEAD"中应显示的META标签。</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>添加标签</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>姓名</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>姓名是必填项</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>该名称已存在</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>名称必须为30个字符或更少</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>内容</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>内容是必需的</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>您确定要删除此标签吗?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>删除</value></data><data name="AddUrl.Text" xml:space="preserve"><value>添加网址</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>此页面的URL</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL类型</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>由</value></data><data name="None.Text" xml:space="preserve"><value>无</value></data><data name="Include.Text" xml:space="preserve"><value>包括</value></data><data name="Exclude.Text" xml:space="preserve"><value>排除</value></data><data name="Security.Text" xml:space="preserve"><value>安全</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>安全连接</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>指定是否应强制此页面使用安全连接 (SSL ) 。 只有管理员在站点设置中启用了 SSL 时,才会启用此选项。</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>允许索引</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>此设置控制网页是否应由搜索爬虫程序编制索引。 它使用 INDEX/NOINDEX 值来表示 ROBOTS meta tag。</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>缓存设置</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>输出缓存提供程序</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>选择要用于此页面的提供程序。</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>缓存持续时间(秒)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>输入缓存页面的持续时间(秒 ) 。 必须是整数。</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>默认情况下包含/排除参数</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>如果设置为INCLUDE,所有查询字符串参数值的变化都会导致输出缓存中的新项。 如果设置为EXCLUDE,则查询字符串参数不会用于改变缓存页面。</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>缓存验证中的参数</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>要在缓存页面的变体中包含的查询字符串参数名称列表(以逗号分隔 ) 。 此设置仅在上述默认值设置为 EXCLUDE 缓存页面变体中的查询字符串参数时才有效。</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>缓存验证中的参数排除</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>要从缓存页面的变体中排除的查询字符串参数名称列表(以逗号分隔 ) 。 此设置仅在上述默认值设置为 INCLUDE 缓存页面变体的查询字符串参数时有效。</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>按限制变化</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>输入要缓存的页面变体的最大数量。 必须是整数。 (注意,此功能可防止可能的拒绝服务攻击。</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>此页面上的模块</value></data><data name="NoModules.Text" xml:space="preserve"><value>此页面不存在!</value></data><data name="Advanced.Text" xml:space="preserve"><value>高级</value></data><data name="Appearance.Text" xml:space="preserve"><value>外表</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>复制外观到下一页</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>复制权限到子页面</value></data><data name="Layout.Text" xml:space="preserve"><value>布局</value></data><data name="PageContainer.Text" xml:space="preserve"><value>页面容器</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>页面样式表</value></data><data name="PageTheme.Text" xml:space="preserve"><value>主题</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>选择的主题将应用到此页面。</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>选择的布局将应用到此页面。</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>选定的容器将应用于此页面上的所有模块。</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>预览主题布局和容器</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>此字段为必填字段</value></data><data name="AddPage.Text" xml:space="preserve"><value>添加页面</value></data><data name="PageSettings.Text" xml:space="preserve"><value>页面设置</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>添加多个页面</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>高级过滤器</value></data><data name="Clear.Text" xml:space="preserve"><value>清除</value></data><data name="Apply.Text" xml:space="preserve"><value>申请</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>这个是最好的。 您输入的文本将显示在菜单系统中。</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>在菜单中显示</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>您可以选择是否将页面包含在主导航菜单中。 如果某个页面不在菜单中,您仍然可以根据其页面 URL 链接到它。</value></data><data name="Name.Text" xml:space="preserve"><value>姓名</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>启用排程</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>启用此页面的排程。</value></data><data name="StartDate.Text" xml:space="preserve"><value>开始日期</value></data><data name="EndDate.Text" xml:space="preserve"><value>结束日期</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>输入页面的标题。 标题将显示在浏览器窗口标题中。 对于SEO,建议使用50 - 60个字符</value></data><data name="Keywords.Text" xml:space="preserve"><value>关键词</value></data><data name="Tags.Text" xml:space="preserve"><value>标签</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>现有页面</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>重定向到您网站上的现有页面。</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>重定向到绝对或相对 URL。</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>永久重定向</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>如果您想通知客户端该页面应被视为永久移动,请选中此框。 这将允许搜索引擎修改其URL,直接链接到资源。 如果 LinkType 为 None,则忽略此项。</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>在新窗口打开链接</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>在新浏览器窗口中打开链接</value></data><data name="Save.Text" xml:space="preserve"><value>萨维</value></data><data name="Details.Text" xml:space="preserve"><value>详细情况</value></data><data name="Permissions.Text" xml:space="preserve"><value>权限</value></data><data name="Modules.Text" xml:space="preserve"><value>模块</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>更多</value></data><data name="Created.Text" xml:space="preserve"><value>设立</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] 由 [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>页次</value></data><data name="Status.Text" xml:space="preserve"><value>现状</value></data><data name="PageType.Text" xml:space="preserve"><value>页面类型</value></data><data name="PageId.Text" xml:space="preserve"><value>页面ID</value></data><data name="Standard.Text" xml:space="preserve"><value>标准</value></data><data name="Existing.Text" xml:space="preserve"><value>现有</value></data><data name="File.Text" xml:space="preserve"><value>文件</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>一个只会在这个页面上加载的样式表。 文件必须位于当前网站的主目录或子文件夹中。</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>设置页面容器</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>设置页面布局</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>设置页面主题</value></data><data name="BackToPages.Text" xml:space="preserve"><value>返回上一页</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>更改未保存</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>自动</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>已成功复制到下一页面</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>权限已成功复制到子页面</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>模块[MODULETITLE]您访问的页面已删除</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>批量页面设置</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>批量页面添加</value></data><data name="AddPages.Text" xml:space="preserve"><value>添加页面(s)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>验证页面(s)</value></data><data name="NoContainers.Text" xml:space="preserve"><value>此主题没有任何容器</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>此主题没有任何布局</value></data><data name="NoThemes.Text" xml:space="preserve"><value>您的网站没有任何主题</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>请选择一个主题加载容器</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>请选择一个主题加载布局</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>请选择一个布局和容器来执行此操作。</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>您确定要关闭吗? 已做出的更改将丢失。 您想继续吗? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>已经有一个页面以同样的名称, {0} 相同的URL路径 {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>已经有一个页面具有相同的URL路径 {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>您选择的页面名称已经被页面层次结构中相同级别的另一个页面使用。</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>回收站中存在一个以此名称的页面。  要恢复此页面,请使用回收站。</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>每行一个页面,前面加上"&gt;"来创建层次结构</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] 的 [PAGES_TOTAL] 创建了网页。</value></data><data name="System.Text" xml:space="preserve"><value>系统</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>标签名称是空的</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} 页面标题:</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>输入的页面URL包含了不能在URL中使用的字符或URL中的非法字符。   这些字符已被移除。  再次单击更新 按钮以接受修改后的 URL。</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>请选择一个有效的站点别名为此自定义URL。</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>该URL是现有URL的重复。</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>请求无效</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>将可选的查询字符串添加到重定向 URL,以匹配具有 Path 和任何匹配的查询字符串参数的 URL。 查询字符串是 URL 中第一个? 右侧的部分,例如 example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>查询字符串</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>如果所选站点别名与主站点别名不同,请选择使用选项。</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>选定站点别名使用</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>页面和子页面</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>与父页面相同</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>仅此页面</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>选择页面的别名,以使用特定别名。</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>站点别名</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>指定 URL 的路径。 请勿输入 http : / / 或站点别名。</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL路径</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>选择"活动"或"重定向 " 。 Active 表示 URL 将被用作页面的 URL,并返回 HTTP 状态代码 200。 'Redirect' 表示输入的 URL 将被重定向到当前页面的 Active URL。</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL类型</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>您访问的页面不存在  如果您希望接受建议的替代方案,请单击保存。</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>您是否确定要删除此 URL?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; 未指定 &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>您没有权限编辑这些页面</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>保存为模板</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>返回上一页</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>重复页面</value></data><data name="BranchParent.Text" xml:space="preserve"><value>分支机构</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>模块设置</value></data><data name="TopPage.Text" xml:space="preserve"><value>首页</value></data><data name="Folder.Text" xml:space="preserve"><value>文件夹</value></data><data name="TemplateName.Text" xml:space="preserve"><value>模板名称</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>包括内容</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>选择将保存模板的导出文件夹。</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>输入页面模板的名称。</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>输入此模板的描述。</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>选中此复选框以包括模块内容。</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>搜索文件夹</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>页面模板已创建 {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>页面不能转换为中立文化,因为有子页面。</value></data><data name="Detached.Text" xml:space="preserve"><value>分离 {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>该模块被删除,并存在于回收站中。</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>模块： {0}&lt;br/&gt;模块标题： {1}&lt;br/&gt;先生： {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>您没有权限编辑此模块的标题。</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>未翻译 {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>参考文献 {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>参考默认语言 {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>翻译 {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>404 - 页面不存在 页面不存在.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>翻译成功通知。</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>下面的页面有新内容准备翻译&lt;br/&gt;页数： &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>新内容准备翻译</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>使页面可翻译</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>使页面中立</value></data><data name="Site.Text" xml:space="preserve"><value>地点</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>页面模板不是一个有效的xml文档。  请选择一个不同的模板,然后再试一次。</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>添加缺失语言</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>通知翻译者</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>更新本地化</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>这是一个"语言中立"的页面,这意味着该页面将在网站的每种语言可见。 语言中立的页面不能翻译。</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>要将此页面更改为可翻译页面,请点击这里 按钮。</value></data><data name="SharedModule.Text" xml:space="preserve"><value>共享: 真实</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>共享: 错误</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>向翻译员发送通知</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>输入要发送给翻译员的消息</value></data><data name="CopyModule.Text" xml:space="preserve"><value>复制模块</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>翻译</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>已发表</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>这将删除页面的所有翻译版本。 只有默认的文化版本页面将保留。 你确定要这样做吗?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>页面更新中</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>页面已删除</value></data><data name="DisableLink.Text" xml:space="preserve"><value>禁用页面</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>如果页面已禁用,则无法在任何导航菜单中点击。 此选项用于为子菜单项提供占位符。</value></data><data name="Description.Text" xml:space="preserve"><value>说明</value></data><data name="Title.Text" xml:space="preserve"><value>标题</value></data><data name="AddRole.Text" xml:space="preserve"><value>加</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>开始键入以添加角色</value></data><data name="AddUser.Text" xml:space="preserve"><value>加</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>开始键入以添加用户</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>编辑</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>添加角色以按角色设置权限</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>添加用户以按用户设置权限</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>按组别筛选:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>按角色分列的权限</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>用户权限</value></data><data name="Role.Text" xml:space="preserve"><value>角色</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>隐藏</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>可见</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>残疾人</value></data><data name="User.Text" xml:space="preserve"><value>用户</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>站点默认</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>清除缓存 - 本页</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>当前缓存计数: {0} 此页面的变体</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>缓存持续时间必须为整数。</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>按限制变化 必须是整数。</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>添加标签</value></data><data name="On.Text" xml:space="preserve"><value>上</value></data><data name="Off.Text" xml:space="preserve"><value>关闭</value></data><data name="ParentPage.Text" xml:space="preserve"><value>父页</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>用户不允许访问此方法。</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>页面未找到</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>页面找不到</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>您必须指定一个有效的页面ID</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>没有指定有效的页面ID</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>应该指定 Page Id 或 Page Name 并使用标志 - - name。</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>您可以指定以下条件:{0} 必须将其设置为真或假。</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>指定时 -- --{0},您必须提供有效的数字页面(标签)ID</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>没有找到页面</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>是的{0} flag 的值必须是有效的页面(标签)ID;</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>您访问的页面不存在</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>页面已删除</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>无法找到该页面</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} 需要。</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>您必须通过真或假的 - -{0} 旗帜。</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>无法找到该页面{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>是的{0} 您访问的页面不存在,请检查您输入的地址是否正确。</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>没有什么可更新! 用标志告诉你要更新什么,例如 - -{0} --{1} --{2} --{3}等等。</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>删除门户中的页面并将其发送到回收站。 为了增加安全性,此方法不允许删除有子页面、主机页面或 / / Admin 路径中的页面。</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>显式指定要删除的页面 ID。 使用标志名称是不必要的。 您可以简单地将 ID 值作为第一个参数提供。 如需 &lt;span class="mono"&gt;括号&lt;/span&gt; 未指定。</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>要删除的页面的名称(不是标题 ) 。</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>页面层次结构中页面父页面的页面/标签 ID。 只有在 - - name 作为 delete 参数指定且页面不在根目录时才需要。</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;删除页面按页面 ID&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;删除另一个父页面下的按名称排列的页面&lt;/h4&gt;
+    &lt;p&gt;注意:此时,提示符不会允许您删除任何有子页面的页面。&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;提供指定页面上的信息。&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;页数与 标签&lt;/strong&gt;: 由于历史原因,DNN
+        内部指向页面为 &amp;quot;片剂&amp;quot;. 所以,当你看到一个引用 &lt;em&gt;标签&lt;/em&gt;
+        或者 &lt;em&gt;页次&lt;/em&gt;,记住他们是等价的。 从 Prompt 返回的值通常会
+        使用DNN的内部命名规则(因此 &lt;em&gt;标签&lt;/em&gt;) , 但Prompt的语法通常会使用 &lt;em&gt;页次&lt;/em&gt; 代替 &lt;em&gt;标签&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>显式指定要检索的页面 ID。 使用旗帜是不必要的。 您可以简单地将 ID 值作为第一个参数提供。</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>页面的名称(不是标题 ) 。</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>页面层次结构中页面父页面的页面/标签 ID。 只有在 - - name 作为 get 参数指定且页面不在根目录时才需要使用。</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;按页面获取(选项卡) ID&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;按页面名称查找页面&lt;/h4&gt;
+        &lt;p&gt;
+            注意: 您无法使用此方法检索 Host 页面,因为它只检索门户内的页面。 主机页面在技术上位于门户外。 但是,您可以使用页面 ID(DNN 语言中的 TabID)来检索它们。
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;标签ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;姓名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;家庭&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;标题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;我的网站 首页&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;父母ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;集装箱&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;零&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;主题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]光圈&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;路径&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/ / 首页&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;菜单&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;网址&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;关键词&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, 更好地了解, 提示&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;说明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;格诺姆,格诺姆在范围 . . .&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;按页面名称和父页面获取页面&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;标签ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;姓名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;第1页a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;标题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;第1页a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;父母ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;集装箱&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;零&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;主题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;路径&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;1. 关于《公约》的决定&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;菜单&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;网址&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;关键词&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;说明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;1页是我的父母。 页面1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>导航到 DNN 门户内指定的页面</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>指定要导航到页面的页面(标签)ID。 使用条款 &lt;span class="mono"&gt;标识符&lt;/span&gt; 标志不需要。 只需将页面ID作为命令名后的第一个参数传递即可</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>页面的名称(不是标题 ) 。</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>页面层次结构中页面父页面的页面/标签 ID。 只有在 - - name 作为 goto 参数指定且 page 不在根目录时才需要。</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;导航到网站内的页面&lt;/h4&gt;
+    &lt;p&gt;此命令将浏览器导航到页面 ID 为 74 的页面&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;根据指定的条件检索页面列表&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;页数与 标签&lt;/strong&gt;: 由于历史原因,DNN
+        内部指向页面为 &amp;quot;片剂&amp;quot;. 所以,当你看到一个引用 &lt;em&gt;标签&lt;/em&gt;
+        或者 &lt;em&gt;页次&lt;/em&gt;,记住他们是等价的。 从 Prompt 返回的值通常会
+        使用DNN的内部命名规则(因此 &lt;em&gt;标签&lt;/em&gt;) , 但Prompt的语法通常会使用 &lt;em&gt;页次&lt;/em&gt; 代替 &lt;em&gt;标签&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>假如 &lt;span class="mono"&gt;真&lt;/span&gt;,只有已删除的页面(即DNN回收站中的页面)才会返回。 假如 &lt;span class="mono"&gt;假&lt;/span&gt; 然后,只有未删除的页面将被返回。 如果指定了标志但没有值,则 &lt;span class="mono"&gt;真&lt;/span&gt; 假设。 如果没有指定标志,则将返回删除和未删除的页面。</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>仅检索名称与表达式匹配的页面。 能使用星号通配符 (&lt;span class="mono"&gt;*&lt;/span&gt;) 匹配0或更多字符。</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>父页面的页面 ID(Tab ID ) , 您想要检索其子页面。 如果第一个参数是有效的页面ID,则无需明确使用 - - parentid 标志</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>仅检索路径与表达式匹配的页面。 能使用星号通配符 (&lt;span class="mono"&gt;*&lt;/span&gt;) 匹配0或更多字符。</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>仅检索皮肤与表达式匹配的页面。 能使用星号通配符 (&lt;span class="mono"&gt;*&lt;/span&gt;) 匹配0或更多字符。</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>仅检索标题与表达式匹配的页面。 能使用星号通配符 (&lt;span class="mono"&gt;*&lt;/span&gt;) 匹配0或更多字符。</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;列出当前门户中的所有页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;标签ID&lt;/th&gt;
+                    &lt;th&gt;姓名&lt;/th&gt;
+                    &lt;th&gt;标题&lt;/th&gt;
+                    &lt;th&gt;父母ID&lt;/th&gt;
+                    &lt;th&gt;主题&lt;/th&gt;
+                    &lt;th&gt;路径&lt;/th&gt;
+                    &lt;th&gt;菜单&lt;/th&gt;
+                    &lt;th&gt;已删除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;家庭&lt;/td&gt;
+                    &lt;td&gt;家庭3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]光圈&lt;/td&gt;
+                    &lt;td&gt;/ / 首页&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;第1页&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;页面1&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;活动提要&lt;/td&gt;
+                    &lt;td&gt;活动提要&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ / 关于我们&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33页 找不到&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;父页面的子页面列表&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;标签ID&lt;/th&gt;
+                    &lt;th&gt;姓名&lt;/th&gt;
+                    &lt;th&gt;标题&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;父母ID&lt;/th&gt;
+                    &lt;th&gt;主题&lt;/th&gt;
+                    &lt;th&gt;路径&lt;/th&gt;
+                    &lt;th&gt;菜单&lt;/th&gt;
+                    &lt;th&gt;已删除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;站点设置&lt;/td&gt;
+                    &lt;td&gt;站点设置&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;管理员/用户&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;延长&lt;/td&gt;
+                    &lt;td&gt;延长&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ / 管理员/扩展&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;安全角色&lt;/td&gt;
+                    &lt;td&gt;安全角色&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/ / 管理员/安全角色&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18页面 搜索结果&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;回收站中的所有页面列表&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;标签ID&lt;/th&gt;
+                    &lt;th&gt;姓名&lt;/th&gt;
+                    &lt;th&gt;标题&lt;/th&gt;
+                    &lt;th&gt;父母ID&lt;/th&gt;
+                    &lt;th&gt;主题&lt;/th&gt;
+                    &lt;th&gt;路径&lt;/th&gt;
+                    &lt;th&gt;菜单&lt;/th&gt;
+                    &lt;th&gt;已删除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;第1页&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;页面1&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1页面找不到&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;列出所有 &amp;quot;管理&amp;quot; 管理员菜单上的页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;标签ID&lt;/th&gt;
+                    &lt;th&gt;姓名&lt;/th&gt;
+                    &lt;th&gt;标题&lt;/th&gt;
+                    &lt;th&gt;父母ID&lt;/th&gt;
+                    &lt;th&gt;主题&lt;/th&gt;
+                    &lt;th&gt;路径&lt;/th&gt;
+                    &lt;th&gt;菜单&lt;/th&gt;
+                    &lt;th&gt;已删除&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;文件管理&lt;/td&gt;
+                    &lt;td&gt;文件管理&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;管理员&lt;/span&gt;文件&lt;span class="bg-info"&gt;管理&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;网站重定向管理&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;管理员&lt;/span&gt;站点重定向&lt;span class="bg-info"&gt;管理&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;设备预览管理&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;管理员&lt;/span&gt;设备预览&lt;span class="bg-info"&gt;管理&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3页面找不到&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>页面大小 页面的大小。 最大值是500。</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>页面号显示记录。</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>假如 &lt;span class="mono"&gt;真&lt;/span&gt;, 只有在导航菜单中可见的页面将被返回. 假如 &lt;span class="mono"&gt;假&lt;/span&gt; 然后只会返回隐藏的页面。 如果指定了标志但没有值,则 &lt;span class="mono"&gt;真&lt;/span&gt; 假设。 如果没有指定标志,则可见和隐藏页面都将返回。</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>在门户中创建新页面</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>页面的描述</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>页面使用的关键字</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>页面的名称。 该 &lt;code&gt;--name&lt;/code&gt; 如果第一个参数是字符串而不是标志,则 flag 不需要显式声明。</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>如果您想要将此文件作为页面的子文件,请指定该页面的 ID 作为标记。 &lt;span class="mono"&gt;括号&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>页面的显示标题</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>一个用于页面的自定义 URL。 如果没有指定,则 &lt;span class="mono"&gt;姓名&lt;/span&gt; 是DNN在创建URL时使用的</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>如果是真,页面将在网站的导航菜单中可见</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;创建新页面(最小语法)&lt;/h4&gt;
+    &lt;h5&gt;隐性使用 &lt;span class="mono"&gt;姓名&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;明确使用 &lt;span class="mono"&gt;姓名&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;标签ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;新页面&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;标题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;父母ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;集装箱&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;零&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;主题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;路径&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/ / 关于我们&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;菜单&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;网址&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;关键词&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;说明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;创建带有附加选项的子页面&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;标签ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;我的子页面&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;标题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;这个是什么?&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;父母ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;集装箱&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;零&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;主题&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;路径&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;/ / 关于我们&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;菜单&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;网址&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;关键词&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;样本,子页面,提示, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;说明&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>设置或更新指定页面的属性</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>页面的描述</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>您要更新的页面的 ID。</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>页面使用的关键字</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>页面的名称</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>如果您想要将此文件作为页面的子文件,请指定该页面的 ID 作为标记。 &lt;span class="mono"&gt;括号&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>页面的显示标题</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>一个用于页面的自定义 URL。 如果没有指定,则 &lt;span class="mono"&gt;姓名&lt;/span&gt; 是DNN在创建URL时使用的</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>如果是真,页面将在网站的导航菜单中可见</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;更新页面的属性&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;标签ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;姓名&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;第25页&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;标题&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;新页面加载中&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;父母ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;集装箱&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;零&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;主题&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;路径&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;/ / 关于我们&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;菜单&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;真&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;网址&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;关键词&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;说明&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;更改页面的父页&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;标签ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;姓名&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;第2页&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;标题&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;第2页&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;父母ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;集装箱&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;零&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;主题&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;路径&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;2016年03月中国农业机械展会&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;菜单&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;真&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;网址&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;关键词&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;样本,子页面,提示, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;说明&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>页面命令</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>您没有权限查看该页面</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>您没有权限编辑此页面</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>您没有权限查看该页面</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>您没有权限查看该页面</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>您没有权限查看该页面</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>您没有权限删除该页面。</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>您不能删除特殊页面。</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>新增</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>复制</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>参考文献</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>按修改日期范围过滤</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>按页面类型筛选</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>按发布状态过滤</value></data><data name="lblDraft.Text" xml:space="preserve"><value>草案</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>一般过滤器</value></data><data name="lblNone.Text" xml:space="preserve"><value>无</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>找到页面</value></data><data name="lblPublished.Text" xml:space="preserve"><value>已发表</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>标签过滤器</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>所有</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>展开所有</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>当前没有页面</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>页面成功创建</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>日期范围</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>从日期</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>页面找不到</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>出版日期</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>发布状态</value></data><data name="lblAll.Text" xml:space="preserve"><value>所有</value></data><data name="lblFile.Text" xml:space="preserve"><value>文件</value></data><data name="lblNormal.Text" xml:space="preserve"><value>标准</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>修改日期</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>没有找到页面</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>搜索结果</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>开始键入以按标签进行过滤。</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>修改日期范围</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>新闻 {save|[ENTER]} 要保存,或 {cancel|[ESC]} 取消</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>浏览文件系统</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>图像</value></data><data name="DragDefault.Text" xml:space="preserve"><value>拖放文件或选择选项</value></data><data name="DragOver.Text" xml:space="preserve"><value>拖放文件</value></data><data name="LinkButton.Text" xml:space="preserve"><value>输入URL链接</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>新闻 {save|[ENTER]} 要保存,或 {cancel|[ESC]} 取消</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL链接</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>搜索文件 . . .</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>搜索文件夹</value></data><data name="UploadButton.Text" xml:space="preserve"><value>上传一个文件</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>上传完成</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>上传失败</value></data><data name="Uploading.Text" xml:space="preserve"><value>上传文件</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>格式错误</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>需要绝对或相对 URL。</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>您没有权限查看该页面</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>您访问的页面不存在</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>需要有效的文件。</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] 页面得到验证。</value></data><data name="EditContent.Text" xml:space="preserve"><value>编辑内容</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>你是我的! &lt;b&gt;删除&lt;/b&gt; 该&lt;b&gt;{0}&lt;/b&gt;此页面的翻译 ' 。 您确定要继续吗?</value></data><data name="IconFile.Help" xml:space="preserve"><value>页面图标是主题或菜单系统在每个页面上使用的图像。</value></data><data name="IconFile.Text" xml:space="preserve"><value>小型图标</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>页面图标是主题或菜单系统在每个页面上使用的图像。</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>大型图标</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>点击以启用本模块的本地化</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>单击以禁用此模块的本地化</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>检查标志模块作为翻译</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>取消选中标记模块为待翻译</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>选中标记所有模块为翻译</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>取消选中标记所有模块为待翻译</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>点击本地化所有模块</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>单击以禁用所有模块的本地化</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>检查以标记此页面为翻译到此语言</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>取消选择以标记此页面为该语言的待翻译页面</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>选中标记此页面为已发布的语言</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>取消选中以标记此页面为该语言的待发布页面</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>这是一个本地化的共享模块</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>没有父页面</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>按出版日期筛选</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>按工作流程过滤</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>工作流程</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>工作流设置</value></data><data name="EnabledVersioning" xml:space="preserve"><value>启用版本控制</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>启用后,DNN 将在编辑过程中创建发布页面的新版本,并在历史记录中保留多个旧版本。</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>启用内容工作流</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>启用后,DNN 将在页面编辑的发布过程中强制执行选定的内容工作流。</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>查看</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>允许查看页面。</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>加</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>允许添加子页面。</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>内容</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>允许编辑页面的内容。</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>复制</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>允许复制页面。</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>删除</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>允许删除页面。</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>出口</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>允许导出页面。</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>进口</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>允许导入页面。</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>管理</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>允许管理除权限外的页面设置。</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>导航</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>允许在导航菜单中查看页面。</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>编辑</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>允许全面控制,包括添加模块和更改权限。</value></data></root>

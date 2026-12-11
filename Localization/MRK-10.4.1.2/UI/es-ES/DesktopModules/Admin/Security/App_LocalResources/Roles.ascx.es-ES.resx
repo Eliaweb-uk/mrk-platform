@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>Nombre</value></data><data name="Description.Header" xml:space="preserve"><value>Descripción</value></data><data name="Fee.Header" xml:space="preserve"><value>Tasa</value></data><data name="Every.Header" xml:space="preserve"><value>Cada</value></data><data name="Period.Header" xml:space="preserve"><value>Período</value></data><data name="Trial.Header" xml:space="preserve"><value>Trial</value></data><data name="Public.Header" xml:space="preserve"><value>Público</value></data><data name="Auto.Header" xml:space="preserve"><value>Auto</value></data><data name="AddContent.Action" xml:space="preserve"><value>Agregar nuevo rol</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Roles de seguridad</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Acerca de roles&lt;/h1&gt;&lt;p&gt;Los administradores pueden gestionar los roles de seguridad definidos para su sitio web. El módulo le permite agregar nuevos roles de seguridad, modificar los roles de seguridad existentes, eliminar roles de seguridad y administrar los usuarios asignados a roles de seguridad.&lt;/p&gt;</value></data><data name="plRoleGroups.Text" xml:space="preserve"><value>Filtrar por Grupo de Función:</value></data><data name="plRoleGroups.Help" xml:space="preserve"><value>Seleccione un grupo de roles para ver los roles dentro de ese grupo.</value></data><data name="AddGroup.Action" xml:space="preserve"><value>Agregar nuevo grupo de roles</value></data><data name="UserRoles.Text" xml:space="preserve"><value>Administrar usuarios</value></data><data name="UserSettings.Action" xml:space="preserve"><value>Configuración de usuario</value></data><data name="UserCount.Header" xml:space="preserve"><value>Usuarios</value></data></root>

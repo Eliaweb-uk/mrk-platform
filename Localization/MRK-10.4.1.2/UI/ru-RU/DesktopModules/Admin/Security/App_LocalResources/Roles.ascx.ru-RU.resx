@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>Имя</value></data><data name="Description.Header" xml:space="preserve"><value>Описание</value></data><data name="Fee.Header" xml:space="preserve"><value>Плата</value></data><data name="Every.Header" xml:space="preserve"><value>Каждый</value></data><data name="Period.Header" xml:space="preserve"><value>Период</value></data><data name="Trial.Header" xml:space="preserve"><value>Судебный процесс</value></data><data name="Public.Header" xml:space="preserve"><value>Государственные</value></data><data name="Auto.Header" xml:space="preserve"><value>Авто</value></data><data name="AddContent.Action" xml:space="preserve"><value>Добавить новую роль</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Роли безопасности</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;О ролях&lt;/h1&gt;&lt;p&gt;Администраторы могут управлять ролями безопасности, определенными для их веб-сайта. Модуль позволяет добавлять новые роли безопасности, изменять существующие роли безопасности, удалять роли безопасности и управлять пользователями, назначенными для ролей безопасности.&lt;/p&gt;</value></data><data name="plRoleGroups.Text" xml:space="preserve"><value>Фильтр по ролевой группе:</value></data><data name="plRoleGroups.Help" xml:space="preserve"><value>Выберите группу ролей, чтобы просмотреть роли в этой группе.</value></data><data name="AddGroup.Action" xml:space="preserve"><value>Добавление новой группы ролей</value></data><data name="UserRoles.Text" xml:space="preserve"><value>Управление пользователями</value></data><data name="UserSettings.Action" xml:space="preserve"><value>Настройки пользователя</value></data><data name="UserCount.Header" xml:space="preserve"><value>Пользователи</value></data></root>

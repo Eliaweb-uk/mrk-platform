@@ -147,8 +147,27 @@ body {
     color: #000;
 }
 .editbar .right-section ul li.main-button button {
-    background-color: #0087C6;
-    border-color: #0087C6;
+    background-color: var(--dnn-color-primary, #4b36db);
+    border-color: var(--dnn-color-primary, #4b36db);
+}
+
+.editbar button {
+    transition: background-color 130ms ease, border-color 130ms ease, color 130ms ease, transform 130ms ease;
+}
+
+.editbar button:not(:disabled):hover {
+    transform: translateY(-1px);
+    background-color: var(--dnn-color-primary-light, #684de8);
+    border-color: var(--dnn-color-primary-light, #684de8);
+}
+
+.editbar button:focus-visible {
+    outline: 2px solid #a99fff;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .editbar button { transition: none; }
 }
 
 .editbar .right-section ul li:disabled,

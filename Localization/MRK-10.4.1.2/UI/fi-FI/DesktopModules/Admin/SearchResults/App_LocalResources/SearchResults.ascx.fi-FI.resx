@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Lisäasetukset</value></data><data name="Date.Text" xml:space="preserve"><value>Päivämäärä</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Rajoita hakutulosten muuttamista määritetyn ajan sisällä.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Viimeksi muokattu:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Rajoita hakutulokset määritetystä lähteestä.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Suodatin:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Rajoita hakutulokset määritetyillä tunnisteilla.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Suodata avainsanojen mukaan:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Ei tuloksia.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Kaikki</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 päivä</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 päivää</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 päivää</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 päivää</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 vuosi</value></data><data name="Relevance.Text" xml:space="preserve"><value>Relevanssi</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Tuloksia per sivu:</value></data><data name="Source.Text" xml:space="preserve"><value>Lähde:</value></data><data name="Tags.Text" xml:space="preserve"><value>Tunnisteet:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Tyhjennä Lisäasetukset</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Etsi</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Hakutuloksissa on oltava tarkka vastaavuus avainsanojen kanssa.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Tarkka haku:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Edistyneet vinkit</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Tyyppi&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Esimerkki&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Huomautukset&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Epäselvä&lt;/td&gt;
+                    &lt;td&gt;vedenkeitin&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Sisällytä termejä, jotka ovat lähellä sanaa &lt;i&gt;vedenkeitin&lt;/i&gt;, kuten &lt;i&gt;nauta&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Villi&lt;/td&gt;
+                    &lt;td&gt;kissa*&lt;/td&gt;
+                    &lt;td&gt;Sisältää termejä, jotka alkavat kirjaimella &lt;i&gt;kissa&lt;/i&gt;, kuten &lt;i&gt;kategoria&lt;/i&gt; ja tarkka termi &lt;i&gt;kissa&lt;/i&gt; itsessään&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Täsmäytys&lt;/td&gt;
+                    &lt;td&gt;oranssi&lt;/td&gt;
+                    &lt;td&gt;Sisältää termi &lt;i&gt;oranssi&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Tarkka lause&lt;/td&gt;
+                    &lt;td&gt;"DNN on mahtava"&lt;/td&gt;
+                    &lt;td&gt;Sisältää tarkan vaiheen &lt;i&gt;DNS on mahtava&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;Oranssi pyörä&lt;/td&gt;
+                    &lt;td&gt;Sisältää termi &lt;i&gt;oranssi&lt;/i&gt; tai &lt;i&gt;pyörä&lt;/i&gt;, tai molemmat. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, jos käytetään, on oltava isoilla kirjaimilla&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;oranssi &lt;b&gt;OR&lt;/b&gt; pyörä&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;oranssi &lt;b&gt;AND&lt;/b&gt; pyörä&lt;/td&gt;
+                    &lt;td&gt;Sisältää molemmat &lt;i&gt;oranssi&lt;/i&gt; ja &lt;i&gt;pyörä&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; Täytyy olla isoilla kirjaimilla&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Yhdistelmä&lt;/td&gt;
+                    &lt;td&gt;(ketterä &lt;b&gt;OR&lt;/b&gt; (äärimmäinen) &lt;b&gt;AND&lt;/b&gt; menetelmä&lt;/td&gt;
+                    &lt;td&gt;Sisältää &lt;i&gt;menetelmä&lt;/i&gt; ja sen on myös sisällettävä &lt;i&gt;Ketterä&lt;/i&gt; ja/tai &lt;i&gt;äärimmäinen&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Päivitetty:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Lisää tunniste</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Kaikki</value></data><data name="Author.Text" xml:space="preserve"><value>Tekijä:</value></data><data name="Comments.Text" xml:space="preserve"><value>Kommentit:</value></data><data name="Likes.Text" xml:space="preserve"><value>Tykkää:</value></data><data name="Views.Text" xml:space="preserve"><value>Näkymät:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Sivu:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Tietoja {0} Tulokset</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Syötä hakusana</value></data></root>

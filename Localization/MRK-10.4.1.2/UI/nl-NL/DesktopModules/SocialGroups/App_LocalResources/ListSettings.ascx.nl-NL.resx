@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Groepsmodule-instellingen</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Selecteer de rolgroep met de rollen die u wilt weergeven.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Standaard rolgroep</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Selecteer de pagina waar gebruikers naar toe gaan om nieuwe groepen te maken.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Vink dit vakje aan om gebruikers toe te staan groepen te filteren.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Zoeken in groep inschakelen</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Voer het aantal groepen in dat per pagina wordt weergegeven.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Paginagrootte van de groepslijst</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Kies de sorteerrichting voor de lijst met groepen.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Sorteerrichting</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Kies het veld dat zal worden gebruikt om de lijst met groepen te sorteren.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Sorteer lijst op</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>U kunt de standaard template aanpassen om de weergave van de groepslijst aan te passen.  Veelvoorkomende tokens zijn: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Groep lijst sjabloon</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Vink dit vakje aan om alleen groepen weer te geven waar de huidige gebruiker bij hoort.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Alleen gebruikersgroepen weergeven</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Vink dit vakje aan als je nieuwe groepen wilt laten goedkeuren door een Groepsmoderator.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Groep maken vereist goedkeuring</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Selecteer de pagina waar gebruikers naar toe gaan om een bepaalde groep te bekijken.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>U kunt de standaard template aanpassen om de weergave van de groepslijst aan te passen.  Veelvoorkomende tokens zijn: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Ongeldige paginagrootte opgegeven. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Selecteer de modus waarin de module moet worden weergegeven.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Moduleweergavemodus</value></data></root>

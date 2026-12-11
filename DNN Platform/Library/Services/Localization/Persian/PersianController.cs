@@ -41,7 +41,7 @@ namespace DotNetNuke.Services.Localization.Persian
             persianDateTimeFormatInfo.AbbreviatedMonthNames = persianDateTimeFormatInfo.MonthNames;
             persianDateTimeFormatInfo.AbbreviatedMonthGenitiveNames = persianDateTimeFormatInfo.MonthNames;
 
-            persianDateTimeFormatInfo.DayNames = new[] { "یکشنبه", "دوشنبه", "ﺳﻪشنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه" };
+            persianDateTimeFormatInfo.DayNames = new[] { "یکشنبه", "دوشنبه", "سه‌شنبه", "چهارشنبه", "پنجشنبه", "جمعه", "شنبه" };
             persianDateTimeFormatInfo.AbbreviatedDayNames = new[] { "ی", "د", "س", "چ", "پ", "ج", "ش" };
             persianDateTimeFormatInfo.ShortestDayNames = persianDateTimeFormatInfo.AbbreviatedDayNames;
             persianDateTimeFormatInfo.FirstDayOfWeek = DayOfWeek.Saturday;
@@ -52,15 +52,15 @@ namespace DotNetNuke.Services.Localization.Persian
             persianDateTimeFormatInfo.DateSeparator = "/";
             persianDateTimeFormatInfo.TimeSeparator = ":";
 
-            persianDateTimeFormatInfo.FullDateTimePattern = "tt hh:mm:ss yyyy mmmm dd dddd";
-            persianDateTimeFormatInfo.YearMonthPattern = "yyyy, MMMM";
-            persianDateTimeFormatInfo.MonthDayPattern = "dd MMMM";
+            persianDateTimeFormatInfo.FullDateTimePattern = "dddd d MMMM yyyy، HH:mm:ss";
+            persianDateTimeFormatInfo.YearMonthPattern = "MMMM yyyy";
+            persianDateTimeFormatInfo.MonthDayPattern = "d MMMM";
 
-            persianDateTimeFormatInfo.LongDatePattern = "dddd, dd MMMM,yyyy";
+            persianDateTimeFormatInfo.LongDatePattern = "dddd d MMMM yyyy";
             persianDateTimeFormatInfo.ShortDatePattern = "yyyy/MM/dd";
 
-            persianDateTimeFormatInfo.LongTimePattern = "hh:mm:ss tt";
-            persianDateTimeFormatInfo.ShortTimePattern = "hh:mm tt";
+            persianDateTimeFormatInfo.LongTimePattern = "HH:mm:ss";
+            persianDateTimeFormatInfo.ShortTimePattern = "HH:mm";
         }
 
         public static void SetNumberFormatInfo(NumberFormatInfo persianNumberFormatInfo)

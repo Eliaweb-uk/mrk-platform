@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Modificare il contenuto</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Il modulo Testo/HTML renderizza testo normale, testo ricco o HTML. Sono disponibili cinque diverse viste di modifica: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Casella di testo di base / Testo&lt;/strong&gt;: Renderizza il testo di base e i tag HTML.  Il testo inserito su una nuova riga viene reso come un'interruzione di riga. Lo stile del testo è lo stile Normale, come impostato nel foglio di stile.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Casella di testo di base / HTML&lt;/strong&gt;: Visualizza il testo di base in formato HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Casella di testo di base / Raw&lt;/strong&gt;: Visualizza il testo di base in formato HTML. Il testo inserito su una nuova riga non viene reso come interruzione di riga.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Editor di testo ricco / HTML&lt;/strong&gt;: Consente di incollare HTML da altre fonti.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Editor di testo ricco / Design&lt;/strong&gt;: Un word processor completo o editor WYSIWYG (What You See is What You Get) con funzionalità come collegamenti ipertestuali, collegamenti email, galleria di immagini File Manager, punti puntati, controllo ortografico e altro ancora.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Inoltre il modulo supporta anche la gestione delle versioni e il flusso di lavoro.  Nella Community Edition sono disponibili due modalità di flusso di lavoro: pubblicazione diretta e staging dei contenuti.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Clicca qui per inserire il tuo contenuto</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Seleziona "Modifica contenuto" dal menu Azione Modifica (icona Matita).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Devi essere in Modalità Modifica per inserire contenuti, quindi puoi utilizzare il Menu Azione Modulo o i Pulsanti Azione Modulo per gestire i contenuti</value></data><data name="Workflow.Action" xml:space="preserve"><value>Flusso di lavoro</value></data><data name="MyWork.Action" xml:space="preserve"><value>Il mio lavoro</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Grassetto</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Rientro</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Corsivo</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Rientrata</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Sottolinea</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Annulla</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Crea un collegamento</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Modifica</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Giustificare il centro</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Giustifica a sinistra</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Giustificare a destra</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Lista ordinata</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Salva</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Lista non ordinata</value></data></root>

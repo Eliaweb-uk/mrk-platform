@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Visa schemastatus</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Visa schemahistorik</value></data><data name="plType.Text" xml:space="preserve"><value>Fullständigt klassnamn och sammansättning</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Aktivera schemaläggning</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Frekvens</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Ange tidsperioden för att avgöra hur ofta aktiviteten ska köras.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Protokoll</value></data><data name="Days.Text" xml:space="preserve"><value>Dagar</value></data><data name="Hours.Text" xml:space="preserve"><value>Timmar</value></data><data name="Weeks.Text" xml:space="preserve"><value>Veckor</value></data><data name="Months.Text" xml:space="preserve"><value>Månader</value></data><data name="Years.Text" xml:space="preserve"><value>År</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Försök igen Time Lapse</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Ange tidsperioden för att köra om aktiviteten efter ett fel.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Behåll schemahistorik</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Välj antalet objekt som ska behållas i schemahistoriken.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Kör på Event</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Välj "Programstart" för att köra den här händelsen när webbprogrammet startar. Observera att händelser som körs på APPLICATION_END kanske inte körs tillförlitligt på vissa värdar.</value></data><data name="None.Text" xml:space="preserve"><value>Ingen</value></data><data name="All.Text" xml:space="preserve"><value>Alla</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Fånga upp uppgifter</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Markera den här rutan om du vill köra händelsen en gång för varje frekvens som missades under serveravbrott.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Objektberoenden</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Ange tabellerna eller andra objekt som händelsen är beroende av.  T.ex. "Användare,AnvändareOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Dina ändringar har sparats.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Schemaobjektet har tagits bort.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Det gick inte att ta bort schemaobjektet. Försök igen senare.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Redigera uppgift</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Om Schemaläggning&lt;/h1&gt;&lt;p&gt;Gör att du kan schemalägga aktiviteter som ska köras med angivna intervall.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Detta är det fullständiga klassnamnet följt av sammansättningsnamnet.  Till exempel "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Servernamn:</value></data><data name="plServers.Help" xml:space="preserve"><value>Filtrera schemalagda aktiviteter efter en enda server eller välj Alla för att visa alla aktiviteter.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Sekunder</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Markera den här rutan för att aktivera schemat för det här jobbet.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Ange ett namn för det schemalagda jobbet.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Vänligt namn</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Kör nu</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Radera</value></data><data name="RunNow.Text" xml:space="preserve"><value>Objektet läggs till i schemat för omedelbar utförande.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Typ av schemaobjekt är obligatoriskt.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Frekvensområdet är från 1 till 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Du måste ange ett frekvensvärde från 1 till 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Frekvensområdet för försök är från 1 till 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Schemalägg startdatum/tid</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Ange startdatum/-tid för schemalagt jobb.  Obs! Om servern är nere vid den schemalagda tiden eller om andra jobb redan körs, körs jobbet så snart som servern är online igen.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Värdena för frekvens och försök är ogiltiga eftersom intervallet för försök överskrider frekvensintervallet.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Lägg till objekt i schemat</value></data><data name="Type.Header" xml:space="preserve"><value>Typ</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Aktiverad</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>ÅTERFÖRSÖK TID FÖRLUTNAD</value></data><data name="NextStart.Header" xml:space="preserve"><value>Nästa start</value></data><data name="NextStart.Label" xml:space="preserve"><value>Nästa start</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Historik</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Varje</value></data><data name="Minute.Text" xml:space="preserve"><value>minut</value></data><data name="Hour.Text" xml:space="preserve"><value>Timme</value></data><data name="Day.Text" xml:space="preserve"><value>Dag</value></data><data name="n/a.Text" xml:space="preserve"><value>ej tillämpligt</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Schema</value></data><data name="Name.Header" xml:space="preserve"><value>Uppgiftsnamn</value></data><data name="History.Text" xml:space="preserve"><value>Visa historik</value></data><data name="Status.Text" xml:space="preserve"><value>Visa status</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Logga</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Schemaläggarläge:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Timer-metoden upprätthåller en separat tråd för att utföra schemalagda aktiviteter medan arbetsprocessen är levande. Alternativt utför Request Method uppgifter när HTTP-begäranden görs.  Du kan också inaktivera schemaläggaren genom att välja Inaktiverad.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Inaktiverad</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Timer- metod</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Begäran om metod</value></data><data name="Settings.Text" xml:space="preserve"><value>Inställningar</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Schemalägg fördröjning:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Antal minuter som systemet ska vänta innan det kör schemalagda jobb efter en omstart. Standardvärdet är 1 min.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Värdet ska vara i minuter.</value></data><data name="Started.Header" xml:space="preserve"><value>Startat</value></data><data name="Ended.Header" xml:space="preserve"><value>Avslutad</value></data><data name="Duration.Header" xml:space="preserve"><value>Varaktighet (i sekunder)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Lyckades</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Start/Slut/Nästa start</value></data><data name="Notes.Header" xml:space="preserve"><value>Anmärkningar</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Aktivitetshistorik</value></data><data name="Description.Header" xml:space="preserve"><value>Beskrivning</value></data><data name="Start.Header" xml:space="preserve"><value>Start/avsluta/nästa</value></data><data name="Server.Header" xml:space="preserve"><value>Körde på server</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Status:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Max antal trådar:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Aktiva ämnen: 0</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Gratis trådar:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Kommando:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Bearbetning av objekt</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Objektberoenden: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Utlöst av: </value></data><data name="Thread.Header" xml:space="preserve"><value>Tråd: </value></data><data name="Servers.Header" xml:space="preserve"><value>Servrar: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Artiklar i kö</value></data><data name="Overdue.Header" xml:space="preserve"><value>Försenad (sekunder): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Tid kvar: 10 minuter </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Det finns inga uppgifter i kön</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>När du har uppgifter i kö eller bearbetning visas de här.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Schemaläggaren är för närvarande inaktiverad.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Stoppas manuellt från statussidan för schemaläggaren</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Start</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Stopp</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Spara</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Schemalägg status</value></data><data name="Stop.Header" xml:space="preserve"><value>Stopp</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>Aktivitetskö</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Schemalägg historik</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Uppgiftshistorik: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Avbryt</value></data><data name="Update.Text" xml:space="preserve"><value>Uppdatering</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>INTE STÄLLD</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>Väntar på öppen tråd</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>Running Event Schema</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>Running Timer Schema</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>RUNNING REQUEST SCHEMAL</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>Väntar på begäran</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>Stängning</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Schemaläggarinställningarna uppdaterades.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Det gick inte att uppdatera schemainställningarna. Försök igen senare.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Schemaläggaren startades.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Det gick inte att starta schemat. Försök igen senare.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Schemaläggaren stoppades utan problem.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Det gick inte att stoppa schemat. Försök igen senare.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Starta schema</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Stoppschema</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>För att undvika fel rekommenderas det starkt att ställa in denna scheduler för att köra på följande webbserver(s):&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Fortsätt ändå?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Schemalägg startfördröjning (min):</value></data><data name="processing.Text" xml:space="preserve"><value>Läs in mer...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Det gick inte att lägga till detta objekt i schemat. Försök igen senare.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Kör på server</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>VARAKTIGHET (SEKUNDER)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Schemaläggare</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Schemaobjektet uppdaterades.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Det gick inte att uppdatera schemalagda objekt. Försök igen senare.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Schemaobjektet skapades.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Det gick inte att skapa schemaobjektet. Försök igen senare.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Är du säker på att du vill radera detta schemaobjekt?</value></data><data name="Yes.Text" xml:space="preserve"><value>Ja</value></data><data name="No.Text" xml:space="preserve"><value>Nej</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Är du säker på att du vill avbryta dina ändringar?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Servertid: 10 minuter</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Lägg till uppgift</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} 1-20 av 30 resultat per sida</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Visar {0}-{1} av {2} resultat</value></data><data name="Servers.Text" xml:space="preserve"><value>Servrar</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>mindre än en minut</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>minuter</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>minuter</value></data><data name="HourSingular.Text" xml:space="preserve"><value>timme</value></data><data name="HourPlural.Text" xml:space="preserve"><value>timmar</value></data><data name="DaySingular.Text" xml:space="preserve"><value>dag</value></data><data name="DayPlural.Text" xml:space="preserve"><value>dagar</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Det gick inte att hämta aktivitetsinformationen. Se händelseloggen för mer information.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>När det anges, --{0} Flagga kan inte vara tom.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>När det anges, --{0} flagga måste vara ett tal.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>När det anges, --{0} flagga måste vara Sant eller Falskt.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>- Det...{0} flagga krävs.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Du måste ange det schemalagda objektets ID med hjälp av --{0} flagga eller genom att skicka numret som det första argumentet.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Aktiviteten är redan inaktiverad.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Aktiviteten är redan aktiverad.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Ingen uppgift hittades med id {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Uppgift {0} Sidan har hittats.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Inga uppgifter hittades.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Uppgiften uppdaterades.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Det gick inte att uppdatera aktiviteten.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Hämtar information för den angivna Schemaläggaraktiviteten. DNN hänvisar till dessa som scheman eller schemaläggarobjekt. Prompt hänvisar till dem som uppgifter.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Schema-ID för det objekt som du vill hämta. Om du skickar ID som det första värdet efter kommandonamnet behöver du inte uttryckligen använda &lt;span class="mono"&gt;-- id&lt;/span&gt; flaggans namn.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Få en uppgift&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultat&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;SchemaID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Vänlig&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Avsända meddelanden&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Typ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Detta är en del av tjänsten DotNteNuke.Services.Social.Messaging.Scheduler.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;NästaStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aktiverad&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Skapad&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Startdatum&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Hämtar en lista över schemalagda aktiviteter baserat på de angivna villkoren. DNN hänvisar till dessa som scheman eller schemaläggarobjekt. Prompt hänvisar till dem som uppgifter.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>När den anges returnerar Fråga aktiviteter som är aktiverade (om flaggan är sann) eller inaktiverade (om flaggan är falsk). Om flaggan inte anges returnerar Fråga aktiviteter oavsett om de är aktiverade eller inte.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>När det anges returnerar Prompt aktiviteter vars vänliga namn matchar uttrycket. Detta stöder jokertecken matchning via asterisken ( &lt;span class="mono"&gt;*&lt;/span&gt; ) för att representera noll (0) eller fler tecken.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Lista alla uppgifter&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultat&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;SchemaID&lt;/th&gt;
+      &lt;th&gt;Vänlig&lt;/th&gt;
+      &lt;th&gt;NästaStart&lt;/th&gt;
+      &lt;th&gt;Aktiverad&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagingDispatch&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Rensa cacheminnet&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Rensa klientberoendefiler&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Rensa loggbuffert&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Rensa modulcache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 uppgifter hittades&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Lista alla aktiverade aktiviteter&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultat&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;SchemaID&lt;/th&gt;
+      &lt;th&gt;Vänlig&lt;/th&gt;
+      &lt;th&gt;NästaStart&lt;/th&gt;
+      &lt;th&gt;Aktiverad&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagingDispatch&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Rensa modulcache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Rensa schemahistorik&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Sök: Sökmotoroptimering&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 uppgifter hittades&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Lista alla uppgifter vars namn börjar med &amp;quot;rensa&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultat&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;SchemaID&lt;/th&gt;
+      &lt;th&gt;Vänlig&lt;/th&gt;
+      &lt;th&gt;NästaStart&lt;/th&gt;
+      &lt;th&gt;Aktiverad&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa cacheminnet&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa klientberoendefiler&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa loggbuffert&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa modulcache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa utdatacache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa schemahistorik&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa användare online&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 uppgifter hittades&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Visa alla aktiverade aktiviteter vars namn börjar med &amp;quot;rensa&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultat&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;SchemaID&lt;/th&gt;
+      &lt;th&gt;Vänlig&lt;/th&gt;
+      &lt;th&gt;NästaStart&lt;/th&gt;
+      &lt;th&gt;Aktiverad&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa modulcache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rensa schemahistorik&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 uppgifter hittades&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Ange eller uppdatera egenskaper för den angivna Schemalagda aktiviteten.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Om den är sann aktiveras den angivna aktiviteten. Om den är falsk inaktiveras den angivna aktiviteten.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Schema-ID för den aktivitet som du vill uppdatera. Du kan undvika att uttryckligen skriva in &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga genom att bara skicka Schema ID som det första argumentet.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Inaktivera &amp;quot;Rensa schemahistorik&amp;quot; Uppgift&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultat&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;SchemaID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Vänlig&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Rensa schemahistorik&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Typ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;För att använda DotNetNuke.Services.Scheduling.PurgeScheduleHistory, följ dessa steg:&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;NästaStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aktiverad&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Skapad&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Startdatum&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 uppgift uppdaterad
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Kommandon för Scheduler</value></data></root>

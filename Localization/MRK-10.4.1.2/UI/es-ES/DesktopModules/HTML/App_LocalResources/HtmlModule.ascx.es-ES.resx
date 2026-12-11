@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Editar contenido</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;El módulo Texto/HTML procesa texto plano, texto enriquecido o HTML. Hay cinco vistas de edición diferentes disponibles: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Cuadro de texto básico / Texto&lt;/strong&gt;: Renderiza texto básico y etiquetas HTML.  El texto introducido en una nueva línea se representa como un salto de línea. El estilo de texto es el estilo Normal, tal como se establece en la hoja de estilos.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Cuadro de texto básico / HTML&lt;/strong&gt;: Muestra el texto básico en formato HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Cuadro de texto básico / Raw&lt;/strong&gt;: Muestra el texto básico en formato HTML. El texto introducido en una nueva línea no se representa como un salto de línea.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Editor de texto enriquecido / HTML&lt;/strong&gt;: Permite pegar HTML de otras fuentes.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Editor de texto enriquecido / Diseño&lt;/strong&gt;: Un procesador de textos completo o editor WYSIWYG (Lo que ves es lo que obtienes) con funcionalidades como hipervínculos, enlaces de correo electrónico, galería de imágenes del Administrador de archivos, viñetas, corrección ortográfica y más.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Además, el módulo también soporta la gestión de versiones y flujo de trabajo.  En Community Edition hay dos modos de flujo de trabajo disponibles: Publicación directa y Preparación de contenido.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Haga clic aquí para ingresar su contenido</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Seleccione "Editar contenido" en el menú de acción Editar (Icono de lápiz).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Debe estar en modo de edición para ingresar contenido, y luego puede usar el menú de acción del módulo o los botones de acción del módulo para administrar el contenido</value></data><data name="Workflow.Action" xml:space="preserve"><value>Flujo de trabajo</value></data><data name="MyWork.Action" xml:space="preserve"><value>Mi trabajo en línea</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Negrita</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Sangrado</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Cursive</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Outdent</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Subrayado</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Cancelar</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Crear enlace</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Editar</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Centro de Justificación</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Justifique a la izquierda</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Justificar el derecho</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Lista ordenada</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Guardar</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Lista no ordenada</value></data></root>

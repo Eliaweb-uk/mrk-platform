@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>ژور</value></data><data name="Date.Text" xml:space="preserve"><value>نېټه</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>د پلټون پایلې په ټاکل شوي وخت کې بدلې کړي.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>: وروستۍ بدلونه</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>.د ټاکل شوي سرچينې نه پلټون پايلې محدودول</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>چاڼ</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>.د پلټون پایلې په ټاکل شويو نښانو سره محدودول</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>: په نښانو چاڼ</value></data><data name="NoResults.Text" xml:space="preserve"><value>. هېڅ پایلې ونه موندل شوې</value></data><data name="optionAll.Text" xml:space="preserve"><value>ټول</value></data><data name="optionDay.Text" xml:space="preserve"><value>۱ ورځ</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 ورځې</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>٩٠ ورځې</value></data><data name="optionWeek.Text" xml:space="preserve"><value>۷ ورځې</value></data><data name="optionYear.Text" xml:space="preserve"><value>۱ کال</value></data><data name="Relevance.Text" xml:space="preserve"><value>اړيکه</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>:د هر مخ پایلې</value></data><data name="Source.Text" xml:space="preserve"><value>: سرچينه</value></data><data name="Tags.Text" xml:space="preserve"><value>: نښکې</value></data><data name="btnClear.Text" xml:space="preserve"><value>پرمختللی پاکول</value></data><data name="btnSearch.Text" xml:space="preserve"><value>پلټون</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>د لټون پایلې باید د کلیدي کلمو لپاره یو دقیق مطابقت وي.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>: سم پلټون</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>ژورې نکتونه</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;ډول&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;بېلګه&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;يادښتونه&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;:بې مانا&lt;/td&gt;
+                    &lt;td&gt;اوبه&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;هغه ويېونه لري چې ويې ته نږدې دي &lt;i&gt;اوبه&lt;/i&gt;لکه &lt;i&gt;غوا&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;وحشي&lt;/td&gt;
+                    &lt;td&gt;* غوا&lt;/td&gt;
+                    &lt;td&gt;هغه ويېونه لري چې په سره پېليږي &lt;i&gt;:پټ&lt;/i&gt;لکه &lt;i&gt;:د&lt;/i&gt; او د دقیقو مودې &lt;i&gt;:پټ&lt;/i&gt; ځان&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;يو-نوي&lt;/td&gt;
+                    &lt;td&gt;نارنجي&lt;/td&gt;
+                    &lt;td&gt;ويې لري &lt;i&gt;نارنجي&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;سمه-اوښه&lt;/td&gt;
+                    &lt;td&gt;"د د ن دی حیرانتیا"&lt;/td&gt;
+                    &lt;td&gt;د ټاکلې پېړۍ لړ لري &lt;i&gt;د dnn ده عالي&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;نارنجي بايسکل&lt;/td&gt;
+                    &lt;td&gt;ويې لري &lt;i&gt;نارنجي&lt;/i&gt; يا &lt;i&gt;موټر&lt;/i&gt;. يا دواړه &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;. که کارول کيږي، بايد په لويه ليکنه وي&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;نارنجي &lt;b&gt;OR&lt;/b&gt; موټر&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;نارنجي &lt;b&gt;AND&lt;/b&gt; موټر&lt;/td&gt;
+                    &lt;td&gt;دواړه لري &lt;i&gt;نارنجي&lt;/i&gt; او &lt;i&gt;موټر&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; بايد په لويه ليکبڼه وي&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;:د ټاکنې نوم&lt;/td&gt;
+                    &lt;td&gt;(ګړندی &lt;b&gt;OR&lt;/b&gt; ډېره &lt;b&gt;AND&lt;/b&gt; کړنلاره&lt;/td&gt;
+                    &lt;td&gt;لري &lt;i&gt;کړنلاره&lt;/i&gt; او بايد هم ولري &lt;i&gt;ګړندی&lt;/i&gt; او/يا &lt;i&gt;ډېره&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>اوسمهالول:</value></data><data name="AddTag.Text" xml:space="preserve"><value>نښکه زياتول</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>ټول</value></data><data name="Author.Text" xml:space="preserve"><value>ليکوال:</value></data><data name="Comments.Text" xml:space="preserve"><value>څرګندونونه:</value></data><data name="Likes.Text" xml:space="preserve"><value>: خوښول</value></data><data name="Views.Text" xml:space="preserve"><value>: کتنې</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>مخونه</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>په اړه {0} پایلې</value></data><data name="DefaultText.Text" xml:space="preserve"><value>پلټون نوم وليکﺉ</value></data></root>

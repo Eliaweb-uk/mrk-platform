@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Ryhmän moduuliasetukset</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Valitse rooliryhmä, joka sisältää roolit, jotka haluat näyttää.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Oletusrooliryhmä</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Valitse sivu, jolle käyttäjät siirtyvät luodakseen uusia ryhmiä.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat sallia käyttäjien suodattaa ryhmiä.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Ryhmähaun ottaminen käyttöön</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Kirjoita sivua kohden näytettävien ryhmien määrä.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Ryhmäluettelon sivun koko</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Valitse ryhmien luettelon lajittelusuunta.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Lajittele suunta</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Valitse kenttä, jota käytetään ryhmien luettelon lajitteluun.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Lajittele lista</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Voit muokata oletusmallia, jotta voit mukauttaa ryhmäluettelon näyttöä.  Yleisiä merkkejä ovat: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Ryhmäluettelon malli</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat näyttää vain ryhmät, joihin nykyinen käyttäjä kuuluu.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Näytä vain käyttäjän ryhmät</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat, että uudet ryhmät vaativat valvojan hyväksynnän.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Ryhmän luominen vaatii hyväksynnän</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Valitse sivu, jolle käyttäjät siirtyvät tietyn ryhmän tarkastelemista varten.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Voit muokata oletusmallia, jotta voit mukauttaa ryhmäluettelon näyttöä.  Yleisiä merkkejä ovat: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Virheellinen sivukoko määritetty. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Valitse tila, jossa moduuli tulee näyttää.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Moduulinäkymätila</value></data></root>

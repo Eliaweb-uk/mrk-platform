@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Sindacato</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Esportazione del contenuto</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Importa il contenuto</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>Aiuto online</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Aiuto</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Impostazioni</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>Cancella</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Stampa</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Aggiorna</value></data><data name="MoveTop.Action" xml:space="preserve"><value>Top</value></data><data name="MoveUp.Action" xml:space="preserve"><value>Su</value></data><data name="MoveDown.Action" xml:space="preserve"><value>Giù</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>In basso</value></data><data name="MovePane.Action" xml:space="preserve"><value>- E' un po'...</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>Sposta</value></data><data name="//Admin.String" xml:space="preserve"><value>Amministratore</value></data><data name="//Host.String" xml:space="preserve"><value>Host</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Banner</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>MicroButton</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>Pulsante</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Blocco</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Grattacielo</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Testo</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Script</value></data><data name="View.Permission" xml:space="preserve"><value>Visualizza il modulo</value></data><data name="Edit.Permission" xml:space="preserve"><value>Modifica modulo</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Visualizza la pagina</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Modifica pagina</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Aprire i file nella cartella</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Scrivere alla cartella</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Sfoglia i file nella cartella</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Test di configurazione SMTP da [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] Ci impegniamo a proteggere la tua privacy e a sviluppare tecnologie all'avanguardia.
+        Il nostro sito web ti offre la più potente e sicura esperienza online. Questa dichiarazione sulla privacy
+        Si applica al [Portal:PortalName] Questa informativa sulla privacy regola la raccolta e l'uso dei dati.
+        Utilizzando il [Portal:PortalName] Usando il sito web, tu acconsenti alle pratiche dei dati descritte in questa istruzione.
+        in questa dichiarazione.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Raccolta dei tuoi dati personali&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI raccoglie dati personali, come ad esempio il tuo indirizzo e-mail.
+        Indirizzo, nome, indirizzo di casa o di lavoro o numero di telefono. [Portal:PortalName] anche
+        A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI raccoglie dati demografici anonimi, non riservati, come il tuo indirizzo IP.
+        Il tuo codice postale, età, sesso, preferenze, interessi e preferiti.&lt;/p&gt;
+        &lt;p&gt;Ci sono anche informazioni riguardo all'hardware e software del tuo computer che vengono automaticamente inserite sul nostro sito.
+        Dati raccolti da [Portal:PortalName]. Queste informazioni possono includere: il tuo indirizzo IP,
+        Tipo di browser, nomi di dominio, tempi di accesso e indirizzi dei siti web di riferimento. Questo
+        Le informazioni sono utilizzate da [Portal:PortalName] per il funzionamento del servizio, a
+        Mantenere la qualità del servizio e fornire statistiche generali sull'utilizzo
+        Il giorno della [Portal:PortalName] sito.&lt;/p&gt;
+        &lt;p&gt;Si prega di tenere presente che se si divulgano direttamente informazioni personali identificabili
+        Dati sensibili o personali attraverso [Portal:PortalName] bacheche pubbliche,
+        Queste informazioni possono essere raccolte e utilizzate da altri. Nota: [Portal:PortalName]
+        A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI non legge nessuna delle vostre comunicazioni private online.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] La incoraggiamo a leggere le dichiarazioni sulla privacy dei siti web che visita.
+        Scegli di collegarti a da [Portal:PortalName] In modo che si può capire come quei
+        I siti web raccolgono, usano e condividono le tue informazioni. [Portal:PortalName] Non è responsabile
+        Il Proprietario/Rappresentante Legale non è responsabile per le normative sulla privacy o altri contenuti su siti web esterni dal Proprietario/Rappresentante Legale. [Portal:PortalName]
+        e [Portal:PortalName] Una famiglia di siti Web.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Utilizzo dei dati personali&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI raccoglie e usa i tuoi dati personali per operare il sito web A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI. [Portal:PortalName]
+        Utilizziamo i cookie per migliorare il nostro sito e fornire i servizi che hai richiesto. [Portal:PortalName] Anche usato da
+        A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI utilizza i tuoi dati personali per informarti di altri prodotti o servizi disponibili da A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI
+        Disponibile da [Portal:PortalName] e le sue affiliate. [Portal:PortalName] Può anche interessarti
+        Contattarti tramite sondaggi per condurre ricerche sulla tua opinione sui servizi attuali
+        o di potenziali nuovi servizi che potrebbero essere offerti.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Non vendiamo, affittiamo o affittiamo i nostri elenchi clienti a terzi.
+        [Portal:PortalName] Il nostro sito può, di tanto in tanto, contattarti per conto di aziende esterne
+        Possiamo inviare comunicazioni ai nostri partner commerciali su una particolare offerta che potrebbe interessarti. In questi casi,
+        Le tue informazioni personali identificabili (e-mail, nome, indirizzo, telefono
+        Il numero di telefono non viene ceduto a terzi. In aggiunta, [Portal:PortalName]
+        Inoltre, può condividere dati con soci di fiducia per aiutarci ad effettuare analisi statistiche, inviare messaggi e-mail o inviare messaggi chat.
+        Per inviarti e-mail o posta, fornire assistenza clienti o organizzare consegne. Tutti
+        A tali terzi è vietato utilizzare le informazioni personali, tranne che per
+        Fornire questi servizi a [Portal:PortalName], e sono tenuti a mantenere
+        La riservatezza delle tue informazioni.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Non utilizziamo né divulghiamo informazioni personali sensibili, quali
+        Come razza, religione o affiliazioni politiche, senza il tuo esplicito consenso.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI registra i siti web e le pagine visitate dai nostri clienti all’interno di A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI .
+        [Portal:PortalName], al fine di determinare ciò che [Portal:PortalName] I servizi sono
+        I più popolari. Questi dati vengono utilizzati per fornire contenuti personalizzati e pubblicità.
+        entro [Portal:PortalName] Ai clienti il cui comportamento indica che sono interessati
+        in una particolare area tematica.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] I siti web divulgheranno le tue informazioni personali, senza preavviso,
+        Solo se richiesto dalla legge o nella buona fede che tale azione è necessaria per la sicurezza di noi e dei nostri clienti.
+        (a) conformarsi agli editti della legge o rispettare i procedimenti legali;
+        Servito su [Portal:PortalName] (b) proteggere e difendere i diritti o la proprietà di 3M;
+        Proprietà di [Portal:PortalName]; e, (c) agire in circostanze urgenti per proteggere
+        La sicurezza personale degli utenti del sito [Portal:PortalName], o il pubblico.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Utilizzo dei cookie&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Il [Portal:PortalName] Il sito web A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI usa "cookies" per aiutarti a personalizzare la tua esperienza online.
+        Esperienza. Un cookie è un file di testo che viene inserito sul disco rigido da una pagina Web
+        server. I cookie non possono essere utilizzati per eseguire programmi o inviare virus al computer.
+        I cookie sono assegnati in modo univoco all'utente e possono essere letti solo da un server web nel browser dell'utente.
+        Il dominio che ha emesso il cookie.&lt;/p&gt;
+        &lt;p&gt;Uno degli scopi principali dei cookie è quello di fornire una funzione di convenienza per salvare
+        - Hai tempo. Lo scopo di un cookie è quello di dire al server Web che hai restituito
+        Vai a una pagina specifica. Ad esempio, se personalizzi [Portal:PortalName] pagine, o
+        Registrati con Facebook [Portal:PortalName] Per migliorare la navigazione del sito o dei servizi, un cookie aiuta [Portal:PortalName]
+        Per ricordare le tue informazioni specifiche nelle visite successive. Questo semplifica il processo
+        Registrazione delle informazioni personali, come indirizzi di fatturazione, indirizzi di spedizione,
+        E così via. Quando ritorni allo stesso [Portal:PortalName] Sito web, le informazioni
+        I dati personali forniti in precedenza possono essere recuperati, quindi è possibile utilizzare facilmente il sito web. [Portal:PortalName]
+        Caratteristiche che hai personalizzato.&lt;/p&gt;
+        &lt;p&gt;Hai la possibilità di accettare o rifiutare i cookie. La maggior parte dei browser Web automaticamente
+        Accetta i cookie, ma di solito è possibile modificare le impostazioni del browser per rifiutare i cookie
+        Se preferisci. Se scegli di rifiutare i cookie, potresti non essere in grado di sperimentare pienamente le funzionalità del nostro sito.
+        Le caratteristiche interattive del sito [Portal:PortalName] Servizi o siti Web che visiti.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Sicurezza delle informazioni personali&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Protegge le tue informazioni personali da accessi non autorizzati,
+        Uso o divulgazione. [Portal:PortalName] Protegge le informazioni personali identificabili
+        I dati personali forniti dall’utente sono memorizzati su server informatici in un ambiente controllato e sicuro, protetto da
+        Accesso, uso o divulgazione non autorizzati. Quando le informazioni personali (come un credito
+        Quando i dati personali (numero di carta) vengono trasmessi ad altri siti Web, sono protetti
+        Il nostro sito utilizza un sistema di crittografia, come il protocollo Secure Socket Layer (SSL).&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Modifiche alla presente Informativa&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A volte aggiorneremo questa Informativa sulla Privacy per riflettere le modifiche.
+Azienda e feedback dei clienti. [Portal:PortalName] Vi incoraggia a visitare periodicamente
+        Si consiglia di rivedere questa Informativa per essere informati su come [Portal:PortalName] Protegge il tuo benessere
+        Informazioni.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Informazioni di contatto&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI accetta volentieri i tuoi commenti riguardo a questa Normativa sulla Privacy.
+        Se credi che [Portal:PortalName] Il sito non ha aderito a questa dichiarazione, per favore
+        Contatto [Portal:PortalName] al &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Utilizzeremo sforzi commercialmente ragionevoli per determinare e rimediare prontamente al
+        - Un problema.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Registrazione al portale</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Il tuo sito è stato creato. Leggere attentamente le seguenti informazioni e assicurarsi di salvare questo messaggio in un luogo sicuro per riferimenti futuri.
+
+Indirizzo del sito: [Portal:URL]
+Nome utente: [User:UserName]
+Codice di verifica: [User:VerificationCode]
+
+Si prega di cogliere l'occasione per visitare il sito web per rivedere il suo contenuto e sfruttare le sue numerose funzionalità.
+
+Grazie, apprezziamo il vostro supporto...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ACCORDO TRA UTENTE E Associazione Segugi &amp; Segugisti [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;Il [Portal:PortalName] Il Sito Web Associazione Segugi &amp; Segugisti è composto da varie pagine Web operate da Associazione Segugi &amp; Segugisti. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Il [Portal:PortalName] Il sito web è offerto a condizione della vostra accettazione
+        senza modificare i termini, le condizioni, e le comunicazioni contenute nel presente documento. Il tuo
+        Uso del sito [Portal:PortalName] L'utilizzo del Sito Web costituisce l'accettazione di tutti tali termini, condizioni e comunicazioni.
+        Condizioni e avvisi.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;MODIFICA DELLE PRESENTI CONDIZIONI DI UTILIZZO&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI si riserva il diritto di modificare i termini, le condizioni, e le comunicazioni
+        Sotto il quale la [Portal:PortalName] Il sito web è offerto, compreso ma non limitato a
+        alle spese connesse all'utilizzo del servizio [Portal:PortalName] Sito web.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Collegamenti a siti di terze parti&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Il [Portal:PortalName] Il Sito Web A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI può contenere dei link ad altri siti web("Linked Sites" - "Siti Collegati").
+        I siti collegati non sono sotto il controllo di Associazione Segugi &amp; Segugisti. [Portal:PortalName] e [Portal:PortalName]
+        A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI non è responsabile per i contenuti dei Linked Sites/Siti Collegati, compreso senza limitazione qualunque link contenuto nei Linked Sites/Siti Collegati.
+        qualsiasi collegamento contenuto in un Sito Collegato, o qualsiasi modifica o aggiornamento a un Sito Collegato.
+        [Portal:PortalName] Il Consorzio non è responsabile per webcasting o qualsiasi altra forma di trasmissione di informazioni.
+        ricevuti da qualsiasi Sito Collegato. [Portal:PortalName] Il nostro sito fornisce questi link a voi
+        Il sito è fornito solo come una convenienza, e l'inclusione di qualsiasi link non implica alcun avallo da parte nostra.
+        da [Portal:PortalName] Il sito non rappresenta alcuna associazione con i suoi gestori.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;NESSUN USO ILLEGALE O PROIBITO&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Come condizione per l'utilizzo del sito [Portal:PortalName] Sito Web, garantisci di [Portal:PortalName]
+        Non utilizzare il sito web se: [Portal:PortalName] Sito Web per qualsiasi scopo che è illegale
+        o proibito da questi termini, condizioni e comunicazioni. Non potete utilizzare il [Portal:PortalName]
+        Utilizzare il Sito Web A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI in modo da danneggiare, disabilitare, sovraccaricare, o mettere in pericolo il Sito Web A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI [Portal:PortalName]
+        interferire con l'utilizzo e il godimento da parte di terzi del Sito Web [Portal:PortalName]
+        Sito web. L’utente non può ottenere o tentare di ottenere qualunque materiale o informazione tramite qualunque mezzo che sia elettronico, cartaceo o telematico.
+        qualsiasi mezzo non intenzionalmente reso disponibile o previsto attraverso il sito web. [Portal:PortalName]
+        Siti web.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Uso dei servizi di comunicazione&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Il [Portal:PortalName] Il Sito Web A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI può contenere servizi di bacheca elettronica, aree chat,
+        Newsgroup, forum, community, pagine web personali, calendari e/o altri messaggi
+        Servizi di comunicazione progettati per consentire all'utente di comunicare con il pubblico
+        Servizi di Comunicazione che consentono all’utente di comunicare con altri soggetti o con un gruppo (collettivamente, "Servizi di Comunicazione"), l’utente accetta di non utilizzare
+        Utilizzare i Servizi di Comunicazione solo per pubblicare, inviare e ricevere messaggi e materiale
+        che siano appropriati e correlati al particolare Servizio di Comunicazione. A titolo di esempio,
+        L’utente accetta che quando si utilizza un Servizio di Comunicazione, l’utente accetta di essere soggetto alle seguenti condizioni:
+        Non potrà:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;Diffamare, abusare, molestare, perseguitare, minacciare o violare in altro modo i diritti legali (come
+                come i diritti di privacy e pubblicità) di altri.&lt;/li&gt;
+            &lt;li&gt;Pubblicare, pubblicare, caricare, distribuire o diffondere qualsiasi materiale inappropriato, profano, diffamatorio,
+                violare, osceno, indecente o illecito argomento, nome, materiale o informazioni.&lt;/li&gt;
+            &lt;li&gt;Caricare file che contengono software o altro materiale protetto da proprietà intellettuale
+                (o dai diritti di privacy o pubblicità) a meno che non possieda o controlli i diritti
+                o hanno ricevuto tutti i necessari consensi.&lt;/li&gt;
+            &lt;li&gt;Caricare file che contengono virus, file corrotti o qualsiasi altro software simile
+                o programmi che possono danneggiare il funzionamento del computer di un altro.&lt;/li&gt;
+            &lt;li&gt;Pubblicizzare o offrire di vendere o acquistare beni o servizi per qualsiasi scopo commerciale,
+                a meno che il Servizio di Comunicazione non consenta specificamente tali messaggi.&lt;/li&gt;
+            &lt;li&gt;Condurre o inoltrare sondaggi, concorsi, schemi piramidali o catene di Sant'Antonio.&lt;/li&gt;
+            &lt;li&gt;Scaricare qualsiasi file pubblicato da un altro utente di un Servizio di Comunicazione che l'utente conosce,
+                o che si dovrebbe ragionevolmente sapere, non può essere legalmente distribuito in tale modo.&lt;/li&gt;
+            &lt;li&gt;Falsificare o cancellare attribuzioni di autore, avvisi legali o altri adeguati o proprietà
+                designazioni o etichette dell'origine o della fonte del software o di altro materiale contenuto
+                In un file che viene caricato.&lt;/li&gt;
+            &lt;li&gt;Limitare o impedire a qualsiasi altro utente di utilizzare e godere dei Servizi di Comunicazione.&lt;/li&gt;
+            &lt;li&gt;Violare qualsiasi codice di condotta o altre linee guida che possono essere applicabili per un particolare Servizio di Comunicazione.&lt;/li&gt;
+            &lt;li&gt;Raccogliere o raccogliere in altro modo informazioni su altri, inclusi indirizzi e-mail, senza il loro consenso.&lt;/li&gt;
+            &lt;li&gt;Violare leggi o regolamenti applicabili.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI non ha l’obbligo di monitorare i Servizi di Comunicazione. Tuttavia,
+        [Portal:PortalName] Ci riserviamo il diritto di rivedere i materiali pubblicati su un sito web.
+        Il Sito si riserva il diritto di modificare, modificare o rimuovere qualsiasi materiale a sua unica discrezione. [Portal:PortalName]
+        A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI si riserva il diritto di interrompere l’accesso dell’utente a qualunque o tutti i Servizi di Comunicazione a sua unica discrezione.
+        Il sito può essere modificato in qualsiasi momento senza preavviso per qualsiasi motivo.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Ci riserviamo il diritto di divulgare qualsiasi informazione in qualsiasi momento.
+        come necessario per soddisfare qualsiasi legge, regolamento, processo legale o richiesta governativa applicabile;
+        Abbiamo il diritto di modificare, rifiutare di pubblicare o rimuovere qualsiasi informazione o materiale, a nostra esclusiva discrezione.
+        In tutto o in parte, in [Portal:PortalName]'s esclusiva discrezione.&lt;/p&gt;
+        &lt;p&gt;Usa sempre cautela quando fornisci informazioni personali su te stesso.
+        Non inserire contenuti personali o dei propri figli in qualsiasi Servizio di Comunicazione. [Portal:PortalName] fa
+        Non controlliamo né approviamo il contenuto, i messaggi o le informazioni presenti in qualsiasi Comunicazione.
+        Servizio e, quindi, [Portal:PortalName] Declina espressamente ogni responsabilità
+        Con riferimento ai Servizi di Comunicazione e a qualsiasi azione derivante dalla partecipazione dell'utente
+        in qualsiasi Servizio di Comunicazione. I gestori e gli host non sono autorizzati [Portal:PortalName]
+        Le loro opinioni non riflettono necessariamente quelle di questo sito. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;I materiali caricati su un Servizio di Comunicazione possono essere soggetti a limitazioni pubblicate.
+        sull'utilizzo, riproduzione e/o diffusione. Sei responsabile di aderire a
+        Tali limitazioni non si applicano se si scarica il materiale.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;MATERIALI FORNITI A [Portal:PortalName] O POSTATO A QUALSIASI [Portal:PortalName]
+            SITO WEB&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Non rivendichiamo la proprietà dei materiali che fornisci a [Portal:PortalName]
+        (incluso commenti e suggerimenti) o inviare, caricare, inserire o presentare a qualsiasi sito web o servizio di Associazione Segugi &amp; Segugisti. [Portal:PortalName]
+        Il Sito Web o i suoi servizi associati (collettivamente "Materiale Presentato"). Tuttavia, pubblicando,
+        Caricando, inserendo, fornendo o presentando il Materiale Presentato l’utente garantisce a Associazione Segugi &amp; Segugisti che: [Portal:PortalName],
+        Permesso alle sue società affiliate e ai sublicenziatari necessari di utilizzare il Materiale inviato
+        in relazione al funzionamento delle loro attività su Internet, compresi, senza limitazione,
+        Limitazione, i diritti di: copiare, distribuire, trasmettere, visualizzare pubblicamente, pubblicamente
+        eseguire, riprodurre, modificare, tradurre e riformattare il Materiale inviato; e pubblicare
+        Il tuo nome in relazione al tuo Invio.&lt;/p&gt;
+        &lt;p&gt;Non verrà corrisposto alcun compenso per l'utilizzo del Materiale inviato, come previsto
+        - Entra. [Portal:PortalName] A.S.D. CIRCOLO ATTIVITA' SUBACQUEE CHIERI non ha l’obbligo di inviare o utilizzare alcun Materiale Presentato.
+        L’utente può fornire e cancellare qualunque Materiale Presentato in qualsiasi momento a sua unica discrezione. [Portal:PortalName]10 mg
+        A sua esclusiva discrezione.&lt;/p&gt;
+        &lt;p&gt;Inviando, caricando, inserendo, fornendo o presentando il Materiale Presentato l’utente garantisce a Associazione Segugi &amp; Segugisti che:
+        e dichiarare di possedere o controllare tutti i diritti del proprio Materiale inviato
+        come descritto in questa sezione, inclusi, senza limitazioni, tutti i diritti necessari
+        Per l'utente fornire, pubblicare, caricare, inserire o inviare il Materiale Presentato.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ESCLUSIONE DI RESPONSABILITÀ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;LE INFORMAZIONI, IL SOFTWARE, I PRODOTTI, ED I SERVIZI INCLUSI O DISPONIBILI TRAMITE IL SITO WEB
+        THE [Portal:PortalName] Il sito web può contenere inesattezze o errori tipografici.
+        LE INFORMAZIONI PRESENTI IN QUESTO DOCUMENTO SONO MODIFICATE PERIODICAMENTE. [Portal:PortalName] AND/OR
+        I SUOI RISPETTIVI FORNITORI POSSONO EFFETTUARE MIGLIORAMENTI E/O MODIFICHE AL SITO WEB [Portal:PortalName] WEB
+        SITO IN QUALSIASI MOMENTO. CONSIGLI RICEVUTI TRAMITE IL [Portal:PortalName] SITO WEB NON DEVE
+        Le informazioni fornite sul sito web Parrocchia Madonna delle Rose non devono essere considerate attendibili per decisioni di natura personale, medica, legale o finanziaria.
+        CONSULTARE UN PROFESSIONISTA APPROPRIATO PER UN CONSIGLIO SPECIFICO SU MISURA DELLA TUA SITUAZIONE.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] E/O I SUOI RISPETTIVI FORNITORI NON RILASCIANO ALCUNA GARANZIA O DICHIARAZIONE RIGUARDO LA DISPONIBILITA’,
+        AFFIDABILITÀ, DISPONIBILITÀ, TEMPESTIVITÀ E PRECISIONE DELLE INFORMAZIONI, DEL SOFTWARE,
+        PRODOTTI, SERVIZI E RELATIVA GRAFICA CONTENUTI SUL SITO [Portal:PortalName] WEB
+        SITO PER QUALSIASI SCOPO. NELLA MISURA MASSIMA CONSENTITA DALLA LEGGE APPLICABILE, TUTTE TALI
+        TUTTE LE INFORMAZIONI, IL SOFTWARE, I PRODOTTI, I SERVIZI E LA RELATIVA GRAFICA SONO FORNITI "COSÌ COME SONO" SENZA GARANZIE O CONDIZIONI DI ALCUN TIPO.
+        È" SENZA GARANZIA O CONDIZIONE DI ALCUN TIPO. [Portal:PortalName] E/O I SUOI FORNITORI
+        CON LA PRESENTE DECLINIAMO TUTTE LE GARANZIE E CONDIZIONI RELATIVE A QUESTE INFORMAZIONI, SOFTWARE,
+        PRODOTTI, SERVIZI E RELATIVA GRAFICA, COMPRESE TUTTE LE GARANZIE O CONDIZIONI IMPLICITE
+        DI COMMERCIABILITÀ, IDONEITÀ PER UNO SCOPO PARTICOLARE, TITOLO E NON VIOLAZIONE.&lt;/p&gt;
+        &lt;p&gt;NELLA MISURA MASSIMA CONSENTITA DALLA LEGGE APPLICABILE, IN NESSUN CASO [Portal:PortalName]
+        E/O I SUOI FORNITORI SARANNO RESPONSABILI DI QUALSIASI DANNO DIRETTO, INDIRETTO, PUNITIVO, INCIDENTALE, SPECIALE,
+        DANNI CONSEQUENZIALI O QUALSIASI DANNO INCLUSI, SENZA LIMITAZIONI, DANNI
+        PER LA PERDITA DI USO, DATI O PROFITTI DERIVANTI DA O IN QUALSIASI MODO CONNESSO AL SERVIZIO
+        USO O ESECUZIONE DELLA [Portal:PortalName] SITO WEB, CON IL RITARDO O L'IMPOSSIBILITÀ
+        PER USARE IL [Portal:PortalName] SITO WEB O SERVIZI CONNESSI, LA FORNITURA DI O
+        MANCATA FORNITURA DI SERVIZI O DI QUALSIASI INFORMAZIONE, SOFTWARE, PRODOTTO, SERVIZIO
+        E RELATIVA GRAFICA OTTENUTA ATTRAVERSO IL [Portal:PortalName] SITO WEB, O ALTRO
+        DERIVANTI DALL’USO DEL SITO [Portal:PortalName] SITO WEB, SIA SULLA BASE DI CONTRATTO,
+        TORTO, NEGLIGENZA, RESPONSABILITÀ OGGETTIVA O ALTRO, ANCHE SE [Portal:PortalName] OR
+        QUALUNQUE DEI SUOI FORNITORI È STATO INFORMATO DELLA POSSIBILITÀ DI DANNI. PERCHÉ ALCUNI
+        Alcuni stati/giurisdizioni non consentono l'esclusione o la limitazione della responsabilità per danni consequenziali o incidentali.
+        O DANNI INCIDENTALI, LA LIMITAZIONE DI CUI SOPRA POTREBBE NON APPLICARSI ALL'UTENTE. SE SEI INSODDISFATO
+        CON QUALSIASI PARTE DEL SITO [Portal:PortalName] SITO WEB, O CON UNA DI QUESTE CONDIZIONI
+        IN CASO DI NESSUN CONSENSO DELL'UTENTE, IL SUO UNICO ED ESCLUSIVO RIMEDIO È DI CESSARLO DI UTILIZZARE IL SITO. [Portal:PortalName]
+        Il sito web.&lt;/p&gt;
+        &lt;p&gt;CONTATTO DEL SERVIZIO: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;CESSIONE/RESTRICZIONE DELL'ACCESSO&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Ci riserviamo il diritto, a nostra esclusiva discrezione, di terminare il tuo account.
+        Accesso al sito [Portal:PortalName] Il Sito Web e i relativi servizi o qualsiasi parte
+        Il sito può modificare i contenuti in qualsiasi momento, senza preavviso. GENERALE Nella misura massima consentita dalla legge
+        Il presente accordo è regolato dalle leggi dello Stato di Washington, U.S.A. e
+        Con la presente acconsenti alla giurisdizione esclusiva e alla sede dei tribunali della Contea di San Mateo,
+        California, U.S.A. in tutte le controversie derivanti da o relative all'utilizzo del sito web
+        [Portal:PortalName] Sito web. Uso del sito [Portal:PortalName] Il sito è in manutenzione.
+        in qualsiasi giurisdizione che non dia effetto a tutte le disposizioni di questi termini e condizioni;
+        condizioni, compreso senza limitazione questo paragrafo. L'utente accetta che nessuna joint
+        (b) esiste un rapporto di impresa, partnership, impiego o agenzia tra l'utente e noi;
+        [Portal:PortalName] come conseguenza di questo accordo o dell'utilizzo del Sito Web [Portal:PortalName]
+        Sito web. [Portal:PortalName]L'esecuzione del presente accordo da parte di
+        Le leggi e i procedimenti legali applicabili, e nessuna parte di questo accordo è in deroga dei diritti di proprietà intellettuale.
+        di [Portal:PortalName]Il diritto di rispettare le richieste governative, giudiziarie e di applicazione della legge
+        Richieste o requisiti relativi all'utilizzo del sito [Portal:PortalName] Sito web
+        Informazioni fornite o raccolte da [Portal:PortalName] Rispetto a tali
+        uso. Se una qualsiasi parte del presente accordo è ritenuta non valida o inapplicabile
+        ai sensi della legge applicabile, comprese, a titolo esemplificativo, le esclusioni di garanzia
+        e limitazioni di responsabilità sopra indicate, quindi la disposizione non valida o inapplicabile
+        Sarà considerato sostituito da una disposizione valida e applicabile che corrisponde più strettamente
+        L'intento della disposizione originale e il resto dell'accordo continueranno a essere validi.
+        In effetti. Salvo diversamente specificato nel presente documento, il presente accordo costituisce l'intero
+        Accordo tra l'utente e il gestore del sito [Portal:PortalName] Rispetto al rispetto [Portal:PortalName]
+        Sito Web e sostituisce tutte le comunicazioni e proposte precedenti o contemporanee,
+        sia elettronico, orale o scritto, tra l'utente e [Portal:PortalName] con
+        Rispetto al rispetto [Portal:PortalName] Sito web. Una versione stampata di questo accordo
+        e di qualsiasi comunicazione in forma elettronica sarà ammissibile in giudizio o amministrativo
+        procedimenti basati su o relativi al presente accordo nella stessa misura in cui un soggetto
+        alle stesse condizioni di altri documenti e registri aziendali originariamente generati
+        e mantenuto in forma stampata. È espressa la volontà delle parti che questo
+        Il contratto e tutti i documenti correlati saranno redatti in inglese.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;COPYRIGHT E MARCHI COMMERCIALI:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Tutti i contenuti del sito [Portal:PortalName] I siti web sono: [Portal:FooterText] e/o
+        I suoi fornitori. Tutti i diritti riservati.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;I nomi delle aziende e dei prodotti menzionati possono essere marchi registrati di terzi.
+        Tutti i marchi sono di proprietà dei rispettivi proprietari.&lt;/p&gt;
+        &lt;p&gt;Le aziende, le organizzazioni, i prodotti, le persone e gli eventi illustrati nel presente documento sono
+        Tutti i contenuti sono fittizi. Nessuna associazione con qualsiasi azienda reale, organizzazione, prodotto, persona,
+        o evento è inteso o dovrebbe essere dedotto.&lt;/p&gt;
+        &lt;p&gt;Tutti i diritti non espressamente concessi nel presente documento sono riservati.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;NOTIFICHE E PROCEDURA PER PRESENTARE RICHIESTE DI VIOLAZIONE DEL COPYRIGHT&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Ai sensi del Titolo 17, Codice degli Stati Uniti, Sezione 512(c)(2), le notifiche di reclami
+        Le notifiche di violazione del copyright secondo la legge sul copyright degli Stati Uniti devono essere inviate a Service
+        Agente designato del Fornitore. TUTTE LE RICHIESTE NON RELATIVE ALLA SEGUENTE PROCEDURA
+        NON RICEVERÀ ALCUNA RISPOSTA. Vedere Avviso e procedura per la richiesta di risarcimento del copyright
+        Violazione.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrazione nuovo utente</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Data: [Date:Current]
+Nome: Nome del prodotto [User:DisplayName]
+Email: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrazione nuovo utente</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Grazie per aver visitato il nostro sito! [Portal:PortalName]. Leggere attentamente le seguenti informazioni e assicurarsi di salvare questo messaggio in un luogo sicuro per riferimenti futuri.
+
+Indirizzo del sito: [Portal:URL]
+Nome utente: [User:UserName]
+
+I dettagli del tuo account saranno esaminati dall'amministratore del sito e riceverai una notifica all'attivazione dell'account.
+
+Grazie, apprezziamo il vostro supporto...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Aggiornamento dell'account utente</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Il tuo account utente [Portal:PortalName] Il software è stato recentemente aggiornato per includere l'accesso al seguente ruolo di sicurezza:
+
+Ruolo: [Custom:0]
+Descrizione: 100% cotone [Custom:1]
+Data di entrata in vigore: [Custom:2]
+Data di scadenza: [Custom:3]
+
+Grazie, apprezziamo il vostro supporto...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Aggiornamento dell'account utente</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Il tuo account utente [Portal:PortalName] Il ruolo di sicurezza è stato aggiornato per limitare l'accesso al seguente ruolo di sicurezza:
+
+Ruolo: [Custom:0]
+Descrizione: 100% cotone [Custom:1]
+
+Grazie, apprezziamo il vostro supporto...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>Per recuperare la password, dovrai fornire il tuo nome utente e l'indirizzo email.
+			Rispondi alla domanda sulla password.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Promemoria della password</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Hai richiesto un Token di Reset della Password da [Portal:PortalName].
+
+Si prega di effettuare il login utilizzando le seguenti informazioni:
+
+Indirizzo del sito: [Portal:URL]
+Nome utente:   [User:Username]
+
+Link per reimpostare la password: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+
+Cordiali saluti,
+[Portal:PortalName]
+
+*Nota: Se non hai richiesto un Token di reimpostazione della password, ignora questo messaggio.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>La registrazione è stata approvata per [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Grazie per aver visitato il nostro sito! [Portal:PortalName]. La tua registrazione è stata approvata e il tuo account è ora attivo.
+
+Indirizzo del sito: [Portal:URL]
+Nome utente: [User:UserName]
+
+Grazie, apprezziamo il vostro sostegno.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Avviso di aggiornamento del profilo</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Il tuo profilo su [Portal:PortalName] Il tuo account è stato aggiornato.
+
+Cordiali saluti,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Annullare la registrazione utente</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Data: [Date:Current]
+Nome: Il tuo nome [Profile:FirstName]
+Nome e Cognome: [Profile:LastName]
+Unità: [Profile:Unit]
+Via: [Profile:Street]
+Città: [Profile:City]
+Regione: [Profile:Region]
+Paese: [Profile:Country]
+Codice postale: [Profile:PostalCode]
+Numero di telefono: [Profile:Telephone]
+Email: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrazione nuovo utente</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Siamo lieti di informarti che sei stato aggiunto come utente registrato a [Portal:PortalName]. Leggere attentamente le seguenti informazioni e assicurarsi di salvare questo messaggio in un luogo sicuro per riferimenti futuri.
+
+Indirizzo del sito web: [Portal:URL]
+Nome utente: [User:UserName]
+
+Puoi utilizzare il seguente link per completare la registrazione verificata:
+
+[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]Codice di verifica[Custom:1]
+
+Grazie, apprezziamo il vostro supporto...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrazione nuovo utente</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Siamo lieti di informarti che sei stato aggiunto come utente registrato a [Portal:PortalName]. Leggere attentamente le seguenti informazioni e assicurarsi di salvare questo messaggio in un luogo sicuro per riferimenti futuri.
+
+Indirizzo del sito web: [Portal:URL]
+Nome utente: [User:UserName]
+
+Se non conosci o non ricordi la tua password, vai a [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] Per ripristinarlo.
+Grazie, apprezziamo il vostro supporto...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Notifica di affiliazione</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Caro [Custom:0],
+
+Il tuo account per il [Portal:PortalName] Il programma di affiliazione è stato creato.
+
+Per iniziare a guadagnare premi, si prega di utilizzare il seguente URL per collegarsi al nostro sito:
+
+[Custom:1]
+
+Grazie per il tuo commento.
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Banner: [Custom:0]
+Descrizione: 100% cotone [Custom:1]
+Immagine: [Custom:2]
+CPM / Costo: [Custom:3]
+Impressioni: [Custom:4]
+Data di inizio: [Custom:5]
+Data di fine: [Custom:6]
+Visualizzazioni: [Custom:7]
+Fare clic attraverso: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Data: [Custom:0]
+Nome del fornitore: [Custom:1]
+Nome: Il tuo nome [Custom:2]
+Nome e Cognome: [Custom:3]
+Unità: [Custom:4]
+Via: [Custom:5]
+Città: [Custom:6]
+Regione: [Custom:7]
+Paese: [Custom:8]
+Codice postale: [Custom:9]
+Numero di telefono: [Custom:10]
+Fax: [Custom:11]
+Cella: [Custom:12]
+Email: [Custom:13]
+Sito web: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Applicazione del fornitore</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>Caro [Custom:0] [Custom:1],
+
+ [Custom:2]Il tuo dominio è stato registrato con successo. [Portal:PortalName].
+
+ Grazie per il tuo commento.
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Applicazione del fornitore</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Avviso di blocco dell'account utente</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>È stato effettuato un tentativo di accesso a un account utente bloccato (nome utente: [Custom:0] ) su [Date:Current]. Potresti voler indagare ulteriormente su questo argomento...
+
+Grazie per il tuo commento.
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Nome di dominio {0} Non esiste nel database&lt;/p&gt;
+   &lt;p&gt;Questo sistema supporta più siti web da un unico database / codebase. Questo viene fatto convertendo l'URL della richiesta del browser client in una riga Portal valida nella tabella di database Portals. I seguenti passaggi descrivono il processo:&lt;/p&gt;
+    &lt;ol style="text-align: left; list-style-type: decimale; list-style-position: fuori;"&gt;
+        &lt;li&gt;&lt;strong&gt;Elaborazione del server Web&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Quando un server Web riceve una richiesta da un browser client, confronta l'estensione del nome file nella risorsa URL di destinazione con i relativi mapping delle estensioni applicazioni definiti in IIS.&lt;/li&gt;
+                &lt;li&gt;In base alla corrispondenza, IIS invia la richiesta al percorso eseguibile definito (aspnet_isapi.dll nel caso di richieste ASP.NET).&lt;/li&gt;
+                &lt;li&gt;Il motore aspnet_isapi.dll elabora la richiesta in una serie ordinata di eventi a partire da Application_BeginRequest.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb)&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;L'URL della richiesta viene analizzato in base al carattere "/"&lt;/li&gt;
+                &lt;li&gt;Un nome di dominio viene costruito utilizzando ciascuno dei segmenti URL analizzati pertinenti.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Esempi:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Nome del dominio: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx Nome del dominio: 209.75.24.131&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Nome del dominio: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Nome del dominio: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Nome del dominio: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Utilizzando il nome di dominio, l'applicazione interroga il database (tabella PortalAlias - colonna HTTPAlias) per individuare un record corrispondente.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Nota: Se si sta installando l'applicazione su un server remoto è necessario modificare il valore del campo HTTPAlias nella tabella PortalAlias per il record con PortalID corretto, secondo le regole definite sopra. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;Errore di configurazione DNN&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;La tua installazione DNN sembra avere un problema di impostazioni di sicurezza (probabilmente permessi). DNN ha ampie funzionalità di upload di file per contenuti, moduli e temi. Queste funzionalità richiedono impostazioni di sicurezza personalizzate in modo che l'applicazione sia in grado di creare e rimuovere file nel tuo sito web.&lt;/p&gt;     &lt;p&gt;Sul server web, cercare la cartella principale del sito web (C:\DotNetNuke per impostazione predefinita) utilizzando Windows Explorer. Fai clic con il pulsante destro del mouse sulla cartella e seleziona "Condivisione e sicurezza" dal menu a comparsa. Selezionare la scheda "Sicurezza". Aggiungere l'account utente appropriato e impostare le autorizzazioni appropriate per l'utente ASP.Net, specificato nelle impostazioni avanzate del pool di applicazioni IIS che ospita il sito Web.&lt;/p&gt;     &lt;ul style="text-align: left; list-style-type: nessuno; list-style-position: fuori;"&gt;         &lt;li&gt;&lt;strong&gt;Se si utilizza un account denominato come built-in "NT AUTHORITY\N"SERVIZIO DI LAVORO"&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: cerchio;"&gt;                 &lt;li&gt;L'account utente deve avere l'autorizzazione di lettura, scrittura, lettura ed esecuzione e modifica.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;Se si utilizza "ApplicationPoolIdentity" (consigliato)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: cerchio;"&gt;                 &lt;li&gt;Account utente IIS AppPool\[AppPool Name] (sostituisce [AppPool Name] A un pool di applicazioni IIS (indicato dal nome reale del pool di applicazioni IIS) devono essere concesse le autorizzazioni Lettura, Scrittura, Lettura ed esecuzione e Modifica.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Si è verificato un errore.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>Bulk Email Report per '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Bulkmail Report&lt;/h1&gt;
+    Operazione iniziata a: [Custom:0]&lt;br /&gt;
+    EmailRecipients: [Custom:1]&lt;br /&gt;
+    EmailMessages: [Custom:2]&lt;br /&gt;
+    Operazione completata: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Rapporto di stato: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>Operazione iniziata a: [Custom:0]
+EmailRecipients:      [Custom:1]
+EmailMessages:        [Custom:2]
+Operazione completata:  [Custom:3]
+
+[Custom:4|Numero di errori:     {0}
+]Status Report:
+[Custom:5]
+--------------------------------
+[Personalizzato: 6|Contenitori:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Nessun errore durante l'invio.</value></data><data name="Return.Text" xml:space="preserve"><value>Ritorno al sito</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>Si è verificato un errore.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Errore nell'accesso [{0}:{1}], {0} È un token di origine dell'oggetto sconosciuto.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Errore nell'accesso [{0}:{1}], accesso a {1} Il contenuto è limitato per datasource {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Errore nell'accesso [{0}:{1}], {1} Il valore è sconosciuto per datasource {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Modulo di distribuzione</value></data><data name="Authentication.String" xml:space="preserve"><value>Autenticazione</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;La licenza MIT (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;Copyright (c) .NET Foundation e collaboratori&lt;/h3&gt;
+&lt;p&gt;Tutti i diritti riservati.&lt;/p&gt;
+
+&lt;p&gt;Il permesso è concesso, gratuitamente, a chiunque ottenga una copia del presente documento.
+di questo software e dei file di documentazione associati (il "Software"), per
+nel Software senza restrizioni, inclusi, a titolo esemplificativo, i diritti
+Utilizzare, copiare, modificare, fondere, pubblicare, distribuire, concedere in sublicenza e/o vendere
+copie del Software e di consentire alle persone a cui il Software è stato
+fornito per farlo, fatte salve le seguenti condizioni.&lt;/p&gt;
+
+&lt;p&gt;La suddetta nota sul copyright e questa nota di autorizzazione devono essere incluse in tutti i
+copie o parti sostanziali del Software.&lt;/p&gt;
+
+&lt;p&gt;IL SOFTWARE VIENE FORNITO "COSÌ COME È", SENZA GARANZIA DI ALCUN TIPO, ESPLICITA O IMPLICITA.
+IMPLICITE, INCLUSE, MA NON LIMITATE A, LE GARANZIE DI COMMERCIABILITÀ,
+IDONEITÀ PER UNO SCOPO PARTICOLARE E NON VIOLAZIONE. IN NESSUN CASO IL
+AUTORI O DETENTORI DI COPYRIGHT SARANNO RESPONSABILI PER QUALSIASI RICHIESTA, DANNI O ALTRO
+RESPONSABILITÀ, SIA IN UN'AZIONE DI CONTRATTO, DELITO O ALTRO, DERIVANTE DA,
+DERIVANTI DA O IN CONNESSIONE CON IL SOFTWARE O L'USO O ALTRE INTERVENTI NELLA
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Impossibile caricare il tema: {0}Errore: 404 - Articolo non trovato {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Aggiornamento dell'account utente</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Il tuo account utente [Portal:PortalName] Il file è stato aggiornato di recente per modificare l'accesso al seguente ruolo di sicurezza:
+
+Ruolo: [Custom:0]
+Descrizione: 100% cotone [Custom:1]
+Data di entrata in vigore: [Custom:2]
+Data di scadenza: [Custom:3]
+
+Grazie, apprezziamo il vostro supporto...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Questo provider di memorizzazione nella cache non richiede la funzionalità PurgeCache.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Sei stato reindirizzato a questa pagina di accesso predefinita perché la pagina di accesso impostata per questo sito web non contiene un modulo di accesso valido per l'account DNN o i permessi non sono stati impostati correttamente.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Hai cambiato la tua password su [Portal:PortalName].
+
+Si prega di effettuare il login utilizzando le seguenti informazioni:
+
+Indirizzo del sito: [Portal:URL]
+Nome utente:   [User:Username]
+
+Cordiali saluti,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Password aggiornata</value></data><data name="ViewSource.Action" xml:space="preserve"><value>Sviluppo</value></data><data name="EnglishName.Text" xml:space="preserve"><value>Nome inglese</value></data><data name="NativeName.Text" xml:space="preserve"><value>Nome nativo</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Cultura neutra</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>Delocalizza</value></data><data name="Localize.Action" xml:space="preserve"><value>Localizza</value></data><data name="Translate.Action" xml:space="preserve"><value>Mark Tradotto in Italiano</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Segna non tradotto</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler Admin Recensioni</value></data><data name="Manage.Text" xml:space="preserve"><value>Gestisci</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>Amministratore</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Modifica</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Chi siamo</value></data><data name="//Home.String" xml:space="preserve"><value>Home</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML Editor Manager</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Risultati della ricerca</value></data><data name="//UserProfile.String" xml:space="preserve"><value>Profilo utente</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>Utente {1} Bulkmail '{0}10 mg/ ml {2} destinatari. Si prega di rivedere il rapporto di spedizione per trasmissioni non riuscite e la casella di posta del mittente per i resi.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail{0}' sottoposto</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>News &amp; promozioni</value></data><data name="//OurProducts.String" xml:space="preserve"><value>I nostri prodotti</value></data><data name="//Modules.Text" xml:space="preserve"><value>Moduli</value></data><data name="//Pages.Text" xml:space="preserve"><value>Pagine</value></data><data name="//Tools.Text" xml:space="preserve"><value>Strumenti</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>Aggiunto RelationshipType {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>Deleted RelationshipType {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Aggiornato RelationshipType {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Aggiunta relazione {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Relazione eliminata {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Aggiornato il rapporto {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>Aggiunto UserRelationshipPreference ID {0} Richiedi User ID {1} ID e relazione {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>ID UserRelationshipPreference eliminato {0} Richiedi User ID {1} ID e relazione {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>ID UserRelationshipPreference aggiornato {0} Richiedi User ID {1} ID e relazione {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>Aggiunto UserRelationship ID {0} Ricerca per UserID {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>ID UserRelationship eliminato {0} Ricerca per UserID {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>ID UserRelationship aggiornato {0} Ricerca per UserID {1}, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} Vuole essere amici</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} Vuole essere amico con te</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} Adesso ti sta seguendo</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Ora sei seguito da {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Feed di attività</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Amici</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>Messaggi</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Il mio profilo</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Nuovo messaggio da {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Oggetto: {0}
+
+{1}
+
+Si prega di non rispondere a questa e-mail.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Link al portale</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Registra l'utente, la data e l'ora per ogni clic</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Monitorare il numero di volte in cui questo link viene cliccato</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>Aggiornamenti delle applicazioni</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Esecuzione di aggiornamenti generali</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Esecuzione dello script</value></data><data name="LogStart.Text" xml:space="preserve"><value>Inizio </value></data><data name="LogEnd.Text" xml:space="preserve"><value>Fine </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>Autorizzazioni</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>- E' un po'... {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Rilasciare il modulo qui</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Trascinare questo modulo in una nuova posizione</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Spostare il mouse su una zona di drop.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Rilasciare il pulsante del mouse per rilasciare Modulo qui.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Guida allo stile</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Contattaci per informazioni</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Gestione dei file</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>L'URL della pagina inserito contiene caratteri che non possono essere utilizzati in un URL o sono caratteri illegali per un URL.   Questi caratteri sono stati rimossi.  Clicca nuovamente sul pulsante 'Aggiorna' per accettare l'URL modificato.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>L'URL inviato non è disponibile.  Se si desidera accettare l'alternativa suggerita, fare clic su Salva.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Problemi con la visualizzazione dell'email? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Clicca qui per visualizzare online.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Notifiche&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Gestisci i tuoi abbonamenti&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Vedi online&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Diritto d'autore [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Tutti i diritti riservati.&lt;/p&gt;
+                                    &lt;p&gt;Se non desideri più ricevere e-mail in futuro, ti preghiamo di contattarci. &lt;a href="[UNSUBSCRIBEURL]"&gt;Unsubscribe&lt;/a&gt; - Ecco.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+La tua password su [Portal:PortalName] Il tuo indirizzo email è stato modificato.
+
+Contatta l'amministratore del sito per ulteriori informazioni. [Portal:Email]
+
+Cordiali saluti,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Password aggiornata</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Gestione dei file</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Questa estensione richiede Full Trust.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Questa estensione richiede l'autorizzazione Reflection.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Questa estensione richiede l'autorizzazione Web.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Accetta&lt;/a&gt; | &lt;a href="{1}"&gt;Visualizza il profilo&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Segui indietro&lt;/a&gt; | &lt;a href="{1}"&gt;Visualizza il profilo&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Verifica il tuo indirizzo e-mail reinserendo la tua password.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Hai richiesto un Token di Reset della Password da [Portal:PortalName], ma il tuo account è in attesa di approvazione.
+L'amministratore per [Portal:PortalName] Il tuo account è stato notificato per la revisione e rilascerà un'altra email di reimpostazione della password se il tuo account è approvato.
+
+Cordiali saluti,
+[Portal:PortalName]
+
+*Nota: Se non hai richiesto un Token di reimpostazione della password, ignora questo messaggio.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Promemoria della password</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Il seguente utente ha richiesto un Token di Reset della Password da [Portal:PortalName], ma l'account utente è in attesa di approvazione.
+Nome utente: [User:UserName]
+Nome: Nome del prodotto [User:DisplayName]
+
+Dopo aver esaminato l'utente, se l'account è autorizzato, inviare nuovamente all'utente un'e-mail di reimpostazione della password.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Promemoria password richiesto per utente non approvato [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Servizio non disponibile</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Non esistono siti per questa installazione.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Il sito è stato visitato mentre era in corso un'installazione/aggiornamento.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>C'è un'installazione in corso. Si prega di riprovare più tardi.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>Caro [User:DisplayName],
+
+Il tuo account per [Portal:PortalName] Questa pagina non è stata trovata.
+
+Indirizzo del sito: [Portal:URL]
+Nome utente: [User:UserName]
+
+Se avete domande, non esitate a contattare l'amministratore al [Portal:Email]
+
+Cordiali saluti,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Il tuo account è stato bloccato. [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>e,sono,ma,per,in,non,tale,che,il,loro,allora,ci,questi,essi,questo,era,sarà,con</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>- Dnn, dotnetnuke.</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>- Ho capito!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Scopri di più</value></data><data name="cc_message.Text" xml:space="preserve"><value>Questo sito web utilizza cookies di profilazione di terze parti per migliorare la tua navigazione.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Pagina inviata</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Pagina '{0}' è nel '{1}' stato e in attesa di essere inviato.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Approvazione della pagina</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Pagina '{0}' è nel '{1}' stato e in attesa di revisione e approvazione.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Pagina rifiutata</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Le modifiche per la pagina '{0}' sono stati respinti, ed è ora in '{1}- Lo stato.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Pagina pubblicata</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Pagina '{0}' è stato pubblicato ed è ora live.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Pagina scartata</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Modifiche per la pagina '{0}' sono stati scartati.</value></data><data name="Administrators.Role" xml:space="preserve"><value>Amministratori</value></data><data name="All Users.Role" xml:space="preserve"><value>Tutti</value></data><data name="Superuser.Role" xml:space="preserve"><value>SuperUsers</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Utenti non autenticati</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Utenti registrati e non</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Utenti non verificati</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Abbonati</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Redattori di contenuti</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Content Managers</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>Gli amministratori possono accedere e modificare tutti i contenuti di questo sito e controllare tutte le impostazioni del sito. Possono gestire l'accesso degli utenti al sito e gestire anche altri amministratori.  Questo tipo di utente non può apportare modifiche a livello di sistema o eseguire attività di amministrazione privilegiate che i Superuser possono fare.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Questo è un ruolo gestito dalla piattaforma (ovvero non puoi aggiungere o rimuovere utenti da questo ruolo). Questo ruolo rappresenta QUALSIASI visitatore del sito web indipendentemente dal loro stato di login/account.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Gli editori di contenuti sono autorizzati ad aggiungere e modificare i contenuti su questo sito. La funzionalità esatta dipende da ciò che i moduli utilizzati su questo sito supportano.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>I gestori dei contenuti possono decidere cosa viene visualizzato sul sito web. Possono cambiare i contenuti che gli editor hanno contribuito e decidere se vengono pubblicati o meno. La funzionalità esatta dipende da ciò che i moduli utilizzati su questo sito supportano.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Gli iscritti consentono di essere contattati via e-mail da questo sito. Gli utenti possono rimuoversi da questo ruolo in modo da poter controllare questo.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>I superutenti (a volte indicati come utenti host) hanno accesso "host" al sito, il che significa che possono accedere e modificare qualsiasi contenuto da qualsiasi sito di questa installazione. Incluso l'aggiunta e la rimozione di amministratori e altri superuser. Possono anche eseguire attività a livello di sistema come la cancellazione della cache, il riavvio dell'applicazione, la gestione dei file di configurazione e la configurazione delle impostazioni globali.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Questo è un ruolo gestito dalla piattaforma (ovvero non puoi assegnare utenti a questo ruolo). È inteso per indicare gli utenti che non sono loggati.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Se questo sito utilizza la verifica dell'account, allora qualsiasi utente che si registra è prima parte di questo ruolo e non "utenti registrati". Non appena sono stati verificati (a seconda delle impostazioni sia cliccando su un link e-mail o da un amministratore) allora l'utente non è più un membro di questo ruolo e diventa un normale "utente registrato".</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Tutti gli utenti che hanno un account su questo sito e (nel caso in cui la verifica sia stata attivata) sono stati verificati.</value></data></root>

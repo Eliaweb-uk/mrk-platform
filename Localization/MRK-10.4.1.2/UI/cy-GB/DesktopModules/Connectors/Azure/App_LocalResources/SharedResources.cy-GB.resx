@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>Enw Cyfrif Storfa:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>Allwedd Cyfrif Storfa:</value></data><data name="Container.Text" xml:space="preserve"><value>Enw' r Cynhwysydd:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>Digwyddodd gwall dilysiant.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>Gwaharddwyd mynediad.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>Ni chanfuwyd y cyfrif penodedig.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>Nid yw' r Enw Cynhwysydd a roddwyd yn ddilys.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>Dewiswch Gynnwys</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>Mae angen allwedd gyrchu storfa a'r enw cyfrif storfa.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>Mae' r enw cysylltiad yn bodoli eisoes.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>Nid yw'r mewnbwn yn Allwedd Cyfrif Storfa ddilys.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>Nid yw'r mewnbwn yn enw cyfrif storio dilys.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Ni all Enw Cyfrif Storfa fod yn wag.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Ni all yr Allwedd Cyfrif Storfa fod yn wag.</value></data></root>

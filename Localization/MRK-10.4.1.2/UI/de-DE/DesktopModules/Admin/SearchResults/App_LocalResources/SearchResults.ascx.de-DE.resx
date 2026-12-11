@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Advanced</value></data><data name="Date.Text" xml:space="preserve"><value>Date</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Beschränken Sie die Suchergebnisse, die innerhalb der angegebenen Zeit geändert wurden.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Zuletzt geändert:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Beschränken Sie die Suchergebnisse aus der angegebenen Quelle.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Filter:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Beschränken Sie die Suchergebnisse mit den angegebenen Tags.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Filtern nach Schlagwörtern:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Keine Ergebnisse gefunden.</value></data><data name="optionAll.Text" xml:space="preserve"><value>All</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 Tag</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 Tage</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 Tage</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 Tage</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 Jahr</value></data><data name="Relevance.Text" xml:space="preserve"><value>Relevanz</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Ergebnisse pro Seite:</value></data><data name="Source.Text" xml:space="preserve"><value>Quelle:</value></data><data name="Tags.Text" xml:space="preserve"><value>Tags:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Erweiterte Einstellungen löschen</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Suche</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Die Suchergebnisse müssen eine genaue Übereinstimmung mit den Keywords aufweisen.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Exakte Suche:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Tipps für Fortgeschrittene</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Typ&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Beispiel&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Anmerkungen&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Fuzzy&lt;/td&gt;
+                    &lt;td&gt;Wasserkocher&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Begriffe enthalten, die dem Wort nahe kommen &lt;i&gt;Wasserkocher&lt;/i&gt;, wie z.B. &lt;i&gt;Rinder&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Wild&lt;/td&gt;
+                    &lt;td&gt;Katze*&lt;/td&gt;
+                    &lt;td&gt;Begriffe enthalten, die mit beginnen &lt;i&gt;Katze&lt;/i&gt;, wie z.B. &lt;i&gt;Kategorie&lt;/i&gt; und der genaue Begriff &lt;i&gt;Katze&lt;/i&gt; sich selbst&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Exact-Single&lt;/td&gt;
+                    &lt;td&gt;orange&lt;/td&gt;
+                    &lt;td&gt;Enthalten Sie den Begriff &lt;i&gt;orange&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Exact-Phrase&lt;/td&gt;
+                    &lt;td&gt;"Dnn ist genial"&lt;/td&gt;
+                    &lt;td&gt;Enthalten Sie die genaue Phase &lt;i&gt;DNS ist genial&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;Orange Fahrrad fahren&lt;/td&gt;
+                    &lt;td&gt;Enthalten Sie den Begriff &lt;i&gt;orange&lt;/i&gt; oder &lt;i&gt;Fahrrad&lt;/i&gt;, oder beides. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, wenn verwendet, muss in Großbuchstaben geschrieben werden&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;orange &lt;b&gt;OR&lt;/b&gt; Fahrrad&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;orange &lt;b&gt;AND&lt;/b&gt; Fahrrad&lt;/td&gt;
+                    &lt;td&gt;Enthalten Sie beides &lt;i&gt;orange&lt;/i&gt; und &lt;i&gt;Fahrrad&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; Muss in Großbuchstaben angegeben werden&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Combo&lt;/td&gt;
+                    &lt;td&gt;(agile &lt;b&gt;OR&lt;/b&gt; Extreme) &lt;b&gt;AND&lt;/b&gt; Methodik&lt;/td&gt;
+                    &lt;td&gt;Contain &lt;i&gt;Methodik&lt;/i&gt; und muss auch enthalten &lt;i&gt;Agile&lt;/i&gt; und/oder &lt;i&gt;Extrem&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Aktualisiert:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Einen Tag hinzufügen</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>All</value></data><data name="Author.Text" xml:space="preserve"><value>Autor:</value></data><data name="Comments.Text" xml:space="preserve"><value>Kommentare:</value></data><data name="Likes.Text" xml:space="preserve"><value>Likes:</value></data><data name="Views.Text" xml:space="preserve"><value>Ansichten:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Seite:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>About {0} Ergebnisse</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Suchbegriff eingeben</value></data></root>

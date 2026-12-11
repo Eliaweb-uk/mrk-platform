@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFirstName.Text" xml:space="preserve"><value>Adı:</value></data><data name="plLastName.Text" xml:space="preserve"><value>Soyadı:</value></data><data name="plUserName.Text" xml:space="preserve"><value>Kullanıcı Adı:</value></data><data name="plUserName.Help" xml:space="preserve"><value>Bir kullanıcı adı seçin.  Eğer kullanıcı adı zaten mevcutsa, alternatif bir isim seçme fırsatı size sunulacak.</value></data><data name="plPassword.Text" xml:space="preserve"><value>Şifre:</value></data><data name="plPassword.Help" xml:space="preserve"><value>Şifre seçin.</value></data><data name="plConfirm.Text" xml:space="preserve"><value>Doğrula:</value></data><data name="plConfirm.Help" xml:space="preserve"><value>Güvencelemek için parolanızı tekrar giriniz.</value></data><data name="plEmail.Text" xml:space="preserve"><value>E-posta Adresi:</value></data><data name="valFirstName.Text" xml:space="preserve"><value>&lt;br&gt;İlk ad gereklidir.</value></data><data name="valLastName.Text" xml:space="preserve"><value>&lt;br&gt;Soyadı gereklidir.</value></data><data name="valUsername.Text" xml:space="preserve"><value>&lt;br&gt;Kullanıcı adı gereklidir.</value></data><data name="valPassword.Text" xml:space="preserve"><value>&lt;br&gt;Şifre gereklidir.</value></data><data name="valConfirm1.Text" xml:space="preserve"><value>&lt;br&gt;Şifre doğrulaması gerekiyor.</value></data><data name="valConfirm2.Text" xml:space="preserve"><value>&lt;br&gt;Girilen şifre değerleri eşleşmedi.</value></data><data name="valEmail1.Text" xml:space="preserve"><value>&lt;br&gt;E-posta gereklidir.</value></data><data name="valEmail2.Text" xml:space="preserve"><value>&lt;br&gt;E-posta geçerli olmalı.</value></data><data name="plFirstName.Help" xml:space="preserve"><value>İlk adınızı girin.</value></data><data name="plLastName.Help" xml:space="preserve"><value>Soyadın gir.</value></data><data name="plEmail.Help" xml:space="preserve"><value>E-posta adresinizi girin.</value></data><data name="plWebsite.Text" xml:space="preserve"><value>Web sitesi:</value></data><data name="plWebsite.Help" xml:space="preserve"><value>İnternet siteniz adresini girin.</value></data><data name="plIM.Text" xml:space="preserve"><value>Anlık Mesajlaşma</value></data><data name="plIM.Help" xml:space="preserve"><value>Anlık mesajlaşma (Skype, Yahoo, Google vb.) kimliğinizi girin.</value></data></root>

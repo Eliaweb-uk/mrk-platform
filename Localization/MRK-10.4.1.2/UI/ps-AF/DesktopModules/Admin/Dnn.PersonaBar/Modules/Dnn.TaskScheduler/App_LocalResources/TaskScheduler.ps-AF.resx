@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>مهالوېش انکړ ښودل</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>مهالوېش مخينه ښودل</value></data><data name="plType.Text" xml:space="preserve"><value>بشپړ ټولګي نوم او Assembler</value></data><data name="plEnabled.Text" xml:space="preserve"><value>مهالوېش توانول</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>:تردد</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>د دې لپاره چې ټاکﺉ چې دا دنده به څومره ځله ځغلول کيږي، مهال مهال وټاکﺉ.</value></data><data name="Minutes.Text" xml:space="preserve"><value>:مېنټونه</value></data><data name="Days.Text" xml:space="preserve"><value>ورځې</value></data><data name="Hours.Text" xml:space="preserve"><value>ګېنټې</value></data><data name="Weeks.Text" xml:space="preserve"><value>اونۍ</value></data><data name="Months.Text" xml:space="preserve"><value>مياشتې</value></data><data name="Years.Text" xml:space="preserve"><value>کالونه</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>مهال تېروتنه بيا هڅه کول</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>د دې دندې د بيا ځغلولو لپاره د وخت مهال ټاکل</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>مهالوېش مخينه ساتل</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>د توکو شمېر وټاکﺉ چې په مهالوېش مخينه کې وساتل شي.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>په پېښه کې ځغلول</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>.ټاکئ "کاريال پېل" چې دا پېښه ځغلوي کله چې ګورت کاريال پېل شي يادونه چې پېښې پر APPLICATION_END چلول کېدای شي په باور سره په ځينو کوربه نه چلول.</value></data><data name="None.Text" xml:space="preserve"><value>هېڅ</value></data><data name="All.Text" xml:space="preserve"><value>ټول</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>دندې نيول</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>. دا بکس وټاکﺉ چې دا پېښه يو ځل د هرې پېښې لپاره ځغلول شي چې د پالنګر د بندېدو په مهال کې پرېښودل شوې وه</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>څيز اړيکې</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>د لښتيالونو يا نورو شيانو چې دا پېښه پر پورې اړه لري ننوتل.  د بېلګې په توګه "کاروونکي، کاروونکي آنلاین"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>.تاسو بدلونونه ساتل شوي دي</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>.د مهالوېش توکی ړنګ شو</value></data><data name="DeleteError.Text" xml:space="preserve"><value>.د مهالوېش توکی نه شي ړنګولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>دنده سمول</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;د مهالوېش په اړه&lt;/h1&gt;&lt;p&gt;. تاسو ته دنده مهالوېش درکوي چې په ټاکل شويو منځپانګو کې ځغلول شي&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>دا د ټولګي نوم دی چې د assembler نوم وروسته.  د مثال په توګه "DotNetNuke.Entities.Users.PurgeUsersOnline، DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>پالنګر نوم:</value></data><data name="plServers.Help" xml:space="preserve"><value>د يو واحد پالنګر له خوا مهالوېش دندې چاڼ يا ټول وټاکئ چې ټولې دندې وګورئ.</value></data><data name="Seconds.Text" xml:space="preserve"><value>سېکېنډه</value></data><data name="plEnabled.Help" xml:space="preserve"><value>د دې دندې لپاره د مهالوېش توانولو لپاره دا بکس وټاکﺉ.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>د مهالوېش دندې لپاره نوم وليکﺉ.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>دوستانه نوم</value></data><data name="cmdRun.Text" xml:space="preserve"><value>اوس ځغلول</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>ړنګول</value></data><data name="RunNow.Text" xml:space="preserve"><value>.د سمدستي چلولو لپاره مهالوېش ته توکی زيات شو</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>د مهالوېش توکی ډول اړين دی.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>د فریکونسۍ لړۍ له 1 څخه تر 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>تاسو بايد د 1 څخه 999999 ته د فریکونسۍ ارزښت تنظیم کړئ.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>بيا هڅه د فریکونسۍ لړ له 1 څخه 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>د پېل نېټه/مهال مهالوېش</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>د مهالوېش دندې لپاره پېل نېټه/مهال وليکﺉ.  یادونه: که د سرور په ټاکل شوي وخت کې ښکته ده يا نور کارونه دي په دې وروستیو کې روان، نو د کار به دومره ژر چې د سرور په آنلاین بېرته راځي چلول.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>د تکرار او بيا هڅې لپاره ارزښتونه ناسم دي ځکه چې بيا هڅه د وخت تر منځ د تکرار د وخت تر منځ څخه زيات دی.</value></data><data name="AddContent.Action" xml:space="preserve"><value>توکی مهالوېش ته زياتول</value></data><data name="Type.Header" xml:space="preserve"><value>ډول</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>توانول شوی</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>بيا هڅې مهال تېر شو</value></data><data name="NextStart.Header" xml:space="preserve"><value>راتلونکی پېل</value></data><data name="NextStart.Label" xml:space="preserve"><value>راتلونکی پېل</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>مخينه</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>هر</value></data><data name="Minute.Text" xml:space="preserve"><value>:مېنټه</value></data><data name="Hour.Text" xml:space="preserve"><value>ګېنټه</value></data><data name="Day.Text" xml:space="preserve"><value>ورځ</value></data><data name="n/a.Text" xml:space="preserve"><value>نه</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>مهالوېش</value></data><data name="Name.Header" xml:space="preserve"><value>دنده نوم</value></data><data name="History.Text" xml:space="preserve"><value>مخينه ښودل</value></data><data name="Status.Text" xml:space="preserve"><value>انکړ ښودل</value></data><data name="ViewLog.Header" xml:space="preserve"><value>خبرال</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>:د مهالنويونکي اکر</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>د Timer طریقه ساتي يو جلا تار ته د مهالوېش د دندو په اجرا کولو سره، په داسې حال کې چې د کارګر د بهير ژوندی دی. په بل ډول، د غوښتنې طریقه دنده اجرا کله چې HTTP غوښتنو دي.  تاسو هم کولای شي د ټاکل ناتوانول.</value></data><data name="Disabled.Text" xml:space="preserve"><value>ناتوانول شوی</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>د مهال اکر</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>د غوښتنې اکر</value></data><data name="Settings.Text" xml:space="preserve"><value>امستنې</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>: مهالوېش ځنډ</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>د مېنټو شمېر چې غونډال بايد د بيا پېلولو نه وروسته د کومې مهالوېش شوې دندې د ځغلولو مخکې تمه وکړي. تلواله ده 1 د منټ.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>ارزښت بايد په منټو کې وي.</value></data><data name="Started.Header" xml:space="preserve"><value>پېل شوی</value></data><data name="Ended.Header" xml:space="preserve"><value>پای</value></data><data name="Duration.Header" xml:space="preserve"><value>مهال (سېکېنډونه)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>بریالی شو</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>پېل/پای/ راتلونکی پېل</value></data><data name="Notes.Header" xml:space="preserve"><value>يادښتونه</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>دنده مخينه</value></data><data name="Description.Header" xml:space="preserve"><value>سپړاوی</value></data><data name="Start.Header" xml:space="preserve"><value>پېل/پای/ورکتل</value></data><data name="Server.Header" xml:space="preserve"><value>په پالنګر کې ځغلول</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>انکړ:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>: ټولوجګه مزي</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>چارند مزي</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>: وړيا مزي</value></data><data name="lblCommand.Text" xml:space="preserve"><value>بولۍ:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>توکې بهير</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>:د څيز اړيکې </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>: د </value></data><data name="Thread.Header" xml:space="preserve"><value>: مزي </value></data><data name="Servers.Header" xml:space="preserve"><value>پالنګر </value></data><data name="lblQueue.Text" xml:space="preserve"><value>توکي په لړ کې</value></data><data name="Overdue.Header" xml:space="preserve"><value>:تېر شوی (سېکېنډونه) </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>پاتې مهال: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>په لړ کې کومې دندې نشته</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>.کله چې تاسو دندې په لړ کې يا په بهير کې ولرئ، دوی به دلته ښکاره شي</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>.مهالونه اوس ناتوانول شوی دی</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>د مهالوېش انکړ مخ نه لاسي تم شوی</value></data><data name="cmdStart.Text" xml:space="preserve"><value>پېل</value></data><data name="cmdStop.Text" xml:space="preserve"><value>تمول</value></data><data name="cmdSave.Text" xml:space="preserve"><value>ساتل</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>مهالوېش انکړ</value></data><data name="Stop.Header" xml:space="preserve"><value>تمول</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>دنده لړ</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>مهالوېش مخينه</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>دنده مخينه </value></data><data name="Cancel.Text" xml:space="preserve"><value>بندول</value></data><data name="Update.Text" xml:space="preserve"><value>اوسمهالول</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>نه دی ټاکل شوی</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>د پرانيستې مزي لپاره تمه کيږي</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>د پېښې مهالوېش</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>ځغلېدونکی مهالوېش</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>د غوښتنې مهالوېش ځغلول</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>د غوښتنې لپاره تمه کيږي</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>بنديږي</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>.د مهالوېش امستنې په برياليتوب سره اوسمهالېدې</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>.د مهالوېش امستنې نه شي اوسمهالولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>. مهالوېش په برياليتوب سره پېل شو</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>. مهالوېش نه شي پېلولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>. مهالوېش په برياليتوب سره تم شو</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>. مهالوېش نه شي تمولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>مهالوېش پېلول</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>مهالوېش تمول</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>د ناکامۍ مخنيوي لپاره، دا په لوړه توګه سپارښتنه چې د دې scheduler جوړښت ته پر لاندې ویب سرور (s) چلول:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;پرمخبيول غواړﺉ ؟</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>: د پېل مهالوېش ځنډ (مېنټونه)</value></data><data name="processing.Text" xml:space="preserve"><value>...بوختول کيږي</value></data><data name="RunNowError.Text" xml:space="preserve"><value>.دا توکی مهالوېش ته نه شي زياتولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>په پالنګر کې ځغلول شوی</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>مهال (سېکېنډه)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>مهالوېش</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>. مهالوېش توکی په برياليتوب سره اوسمهال شو</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>.د مهالوېش توکی نه شي اوسمهالولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>. مهالوېش توکی په برياليتوب سره جوړ شو</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>.مهالليک توکی نه شي جوړولی لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>تاسو په ډاډمنه توګه دا مهالوېش توکی ړنګول غواړﺉ؟</value></data><data name="Yes.Text" xml:space="preserve"><value>هو</value></data><data name="No.Text" xml:space="preserve"><value>نه</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>تاسو په ډاډمنه توګه غواړﺉ چې خپل بدلونونه بند کړﺉ ؟</value></data><data name="ServerTime.Text" xml:space="preserve"><value>پالنګر مهال</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>دنده زياتول</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} پایلې پر مخ</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>ښودل کيږي {0}-{1} د {2} پایلې</value></data><data name="Servers.Text" xml:space="preserve"><value>پالنګر</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>د يوه مينټ نه کم</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>مېنټه</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>مېنټونه</value></data><data name="HourSingular.Text" xml:space="preserve"><value>ساعت</value></data><data name="HourPlural.Text" xml:space="preserve"><value>ګېنټې</value></data><data name="DaySingular.Text" xml:space="preserve"><value>ورځ</value></data><data name="DayPlural.Text" xml:space="preserve"><value>ورځې</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>.د دندې خبرتياوې په اخيستلو کې پاتې راغی .د نورو خبرتياو لپاره لورينه وکړﺉ پېښه خبرال وګورﺉ</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>کله چې ټاکل شوی، --{0} .جلۍ تش نه شي کېدی\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>کله چې ټاکل شوی، --{0} .جلۍ بايد يو شمېر وي\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>کله چې ټاکل شوی، --{0} .د بيرغ بايد سم يا ناسم وي\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>-- د{0} .جلۍ اړينه ده\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>تاسو بايد د مهالوېش توکی پېژند په کارولو سره وټاکئ --{0} د بيرغ يا د شمېر د تېرېدو په توګه د لومړي استدلال.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>.دنده د مخکې نه ناتوانول شوې ده</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>دنده د مخکې نه توانول شوې ده.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>دنده ونه موندل شوه {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>دنده {0} .موندل شو</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} دندې ونه موندل شوې.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>.دنده په برياليتوب سره اوسمهال شوه</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>دنده اوسمهالول پاتې راغی</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>د ټاکل شوي مهالوېش دنده لپاره خبرتياوې راګرځوي. DNN د مهالوېشونو یا scheduler توکو په توګه دا اشاره کوي. پرومټ هغوي ته د دندو په توګه اشاره کوي.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>.د هغه توکې لپاره چې تاسو يې غواړﺉ واخلئ مهالوېش پېژند که تاسو د امر نوم وروسته د لومړي ارزښت په توګه د ID تېر شي، تاسو نه غواړم چې په څرګنده توګه د کارولو &lt;span class="mono"&gt;پېژند --&lt;/span&gt; . د جنډر نوم</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دنده اخيستل&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;پایلې&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;مهال پېژند&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ملګری&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;استوزه لېږل&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;:ډول&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;د DotNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler،DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;راتلونکی پېل&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;توانول شوی&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;:نوي&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;جوړ شوی&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;پېل نېټه&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>د مهالوېش دنده يو لړ د ټاکل شويو معيارونو پر بنسټ ترلاسه کوي. DNN د مهالوېشونو یا scheduler توکو په توګه دا اشاره کوي. پرومټ هغوي ته د دندو په توګه اشاره کوي.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>.کله چې وټاکل شي، پرومټ به هغه دندې راولي چې توانول شوي وي (که چېرې دا جنډه سم وي) يا ناتوانول شوي وي (که چېرې ناسم وي) .که چېرې دا جنډه نه وي ټاکل شوې، پرومټ به دندې بېرته لېږلې شي که چېرې يې توانول شوی انکړ وي</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>کله چې ټاکل شوی، پرومټ به دندې بېرته لېږلې چې د هغوی دوستانه نوم څرګندونه سره برابر وي. دا د ستورې له لارې د ويډي کارډ مطابقت ملاتړ کوي ( &lt;span class="mono"&gt;*&lt;/span&gt; ) چې صفر (0) یا ډیرو شخصیتونو استازیتوب.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;ټولې دندې لړ&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;پایلې&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;مهال پېژند&lt;/th&gt;
+      &lt;th&gt;ملګری&lt;/th&gt;
+      &lt;th&gt;راتلونکی پېل&lt;/th&gt;
+      &lt;th&gt;توانول شوی&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;استوزه&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;پېرن د اړتياوو دوتنې پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;خبرال بوختی پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;رغبېلګې پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;.دنده موندل شوه&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;ټولې توانول شوې دندې لړ&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;پایلې&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;مهال پېژند&lt;/th&gt;
+      &lt;th&gt;ملګری&lt;/th&gt;
+      &lt;th&gt;راتلونکی پېل&lt;/th&gt;
+      &lt;th&gt;توانول شوی&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;استوزه&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;رغبېلګې پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;مهالوېش مخينه پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;پلټون: د سایټ کرول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;.دنده موندلې&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;هغه ټولې دندې لړ چې نوم يې په پېل کيږي &amp;quot;پاکول&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;پایلې&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;مهال پېژند&lt;/th&gt;
+      &lt;th&gt;ملګری&lt;/th&gt;
+      &lt;th&gt;راتلونکی پېل&lt;/th&gt;
+      &lt;th&gt;توانول شوی&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پېرن د اړتياوو دوتنې پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;خبرال بوختی پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;رغبېلګې پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;وتۍ پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;مهالوېش مخينه پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;کارنانو په نښتې پاکول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;.دنده موندل شوه&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;ټولې توانول شوې دندې لړ چې نوم يې له سره پېليږي &amp;quot;پاکول&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;پایلې&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;مهال پېژند&lt;/th&gt;
+      &lt;th&gt;ملګری&lt;/th&gt;
+      &lt;th&gt;راتلونکی پېل&lt;/th&gt;
+      &lt;th&gt;توانول شوی&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;رغبېلګې پټيالي پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;مهالوېش مخينه پاکول&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+      &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;دندې موندلې&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>د ټاکل شوې مهالوېش دندې ځانتياوې ټاکﺉ يا اوسمهال کړﺉ.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>.که سم وي، ټاکل شوې دنده به توانول شي .که ناسم وي، ټاکل شوې دنده به ناتوانول شي</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>.د هغه دندې مهالوېش پېژند چې تاسو يې اوسمهالول غواړﺉ تاسو کولای شي په څرګنده ډول د ليکلو مخنيوی &lt;span class="mono"&gt;پېژند --&lt;/span&gt; د پرچم په یوازې د مهالوېش ID د لومړي استدلال په توګه تېرېږي.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دوتنه ناتوانول &amp;quot;مهالوېش مخينه پاکول&amp;quot; دنده&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;پایلې&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;مهال پېژند&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ملګری&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;مهالوېش مخينه پاکول&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;:ډول&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;د ډوټنېټنوک&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;راتلونکی پېل&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;توانول شوی&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;:نوي&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ناسم&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;جوړ شوی&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;پېل نېټه&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;د ولسي جرګې غړي&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 دنده اوسمهالول شوه
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>مهالوېش بولۍ</value></data></root>

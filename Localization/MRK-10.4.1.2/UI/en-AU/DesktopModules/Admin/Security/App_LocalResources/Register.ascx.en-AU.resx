@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="cmdRegister.Text" xml:space="preserve"><value>Register</value></data><data name="RegisterWarning.Text" xml:space="preserve"><value> &lt;em&gt;(&lt;strong&gt;Note:&lt;/strong&gt; - Registration may take several seconds.  Once you click the Register button please wait until the system responds.)&lt;/em&gt;</value></data><data name="ControlTitle_register.Text" xml:space="preserve"><value>Register</value></data><data name="captchaLabel.Help" xml:space="preserve"><value>Enter the security code.</value></data><data name="captchaLabel.Text" xml:space="preserve"><value>Security Code:</value></data><data name="NoEmail.Text" xml:space="preserve"><value>The Authentication provider used to register did not provide an email address.  Please enter a valid email address and click the Register button to complete your registration.</value></data></root>

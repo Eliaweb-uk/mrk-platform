@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>جميع</value></data><data name="Deleted.Text" xml:space="preserve"><value>حذفت</value></data><data name="nav_Users.Text" xml:space="preserve"><value>المستعملون</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>المستعملون المسجلون</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>المستعملون الرئيسيون</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>غير مأذون بها</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>البحث عن المستخدمين</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>إعدادات الحساب</value></data><data name="Add.Text" xml:space="preserve"><value>إضافة</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>ابدأ بالكتابة لإضافة دور لهذا المستخدم.</value></data><data name="Approved.Help" xml:space="preserve"><value>يبين ما إذا كان هذا المستخدم مأذوناً له بالموقع.</value></data><data name="Approved.Text" xml:space="preserve"><value>المأذون به:</value></data><data name="Authorized.Header" xml:space="preserve"><value>الحالة</value></data><data name="Authorized.Text" xml:space="preserve"><value>المأذون بها</value></data><data name="btnApply.Text" xml:space="preserve"><value>تطبيق</value></data><data name="btnCancel.Text" xml:space="preserve"><value>إلغاء</value></data><data name="btnCreate.Text" xml:space="preserve"><value>إنشاء</value></data><data name="btnSave.Text" xml:space="preserve"><value>حفظ</value></data><data name="Cancel.Text" xml:space="preserve"><value>إلغاء</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>وقد تم تشكيل هذا الموقع بحيث يتطلب من المستخدمين إدخال سؤال وتلقي إجابة على تذكير بكلمة السر.  هذا التشكيل غير متوافق مع المديرين إضافة المستخدمين، لذلك تم تعطيل لهذا الموقع.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>تطلب تركيبتك من المستخدم إدخال سؤال وجواب لتذكير كلمة المرور.  عندما يتم تطبيق هذا الخيار، لا يستطيع المديرون تغيير كلمة المرور للمستخدم، لذلك تم تعطيل هذه الخاصية لهذا الموقع.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>تغيير كلمة السر</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>كلمة السر غيرت بنجاح</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>إجازة المستخدم</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>تغيير كلمة السر</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>عدم الإذن للمستخدم</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>فتح الحساب</value></data><data name="Created.Header" xml:space="preserve"><value>انضمت</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>التاريخ الذي تم فيه إنشاء حساب المستخدم هذا.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>تاريخ الإنشاء:</value></data><data name="Delete.Text" xml:space="preserve"><value>تحذف</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>هل أنت متأكد من أنك تريد إزالة '{0}'دور من'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>هل أنت متأكد من أنك تريد حذف هذا المستخدم؟</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>حذف المستخدم</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>جعل مستخدم عادي</value></data><data name="DisplayName.Help" xml:space="preserve"><value>أدخل اسماً للعرض.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>الاسم الظاهر:</value></data><data name="Email.Header" xml:space="preserve"><value>البريد الإلكتروني</value></data><data name="Email.Help" xml:space="preserve"><value>يرجى إدخال عنوان بريد إلكتروني صحيح.</value></data><data name="Email.Text" xml:space="preserve"><value>العنوان الإلكتروني:</value></data><data name="Expires.Header" xml:space="preserve"><value>تنتهي</value></data><data name="FirstName.Help" xml:space="preserve"><value>أدخل اسماً</value></data><data name="FirstName.Text" xml:space="preserve"><value>الاسم الأول:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>تغيير كلمة السر</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>يشير إلى ما إذا كان هذا المستخدم قد حذف.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>حذف:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>يشير إلى ما إذا كان المستخدم متصلا بالشبكة حاليا.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>المستخدم متصل:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>مالك</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>التاريخ الذي كان فيه هذا المستخدم نشطاً في الموقع.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>تاريخ آخر نشاط:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>التاريخ الذي تم فيه إغلاق هذا المستخدم آخر مرة من الموقع بسبب فشل الدخول المتكرر.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>تاريخ آخر إغلاق:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>التاريخ الذي دخل فيه هذا المستخدم آخر مرة إلى الموقع.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>تاريخ آخر دخول:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>التاريخ الذي غير فيه هذا المستخدم كلمة السر آخر مرة.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>آخر تغيير لكلمة السر:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>يشير إلى ما إذا كان المستخدم حاليا مغلقا خارج الموقع بسبب تكرار فشل الدخول.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>المغلقة:</value></data><data name="UserId.Text" xml:space="preserve"><value>اسم المستخدم:</value></data><data name="UserId.Help" xml:space="preserve"><value>هوية المستخدم الفريدة.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>إعدادات الصورة الشخصية</value></data><data name="ManageRoles.title" xml:space="preserve"><value>أدوار المستخدمين</value></data><data name="ManageSettings.title" xml:space="preserve"><value>إعدادات الحساب</value></data><data name="Name.Header" xml:space="preserve"><value>الاسم</value></data><data name="Never.Text" xml:space="preserve"><value>أبدا</value></data><data name="NoRoles.Text" xml:space="preserve"><value>لم يعثر على أدوار.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>خيار إرجاع كلمة السر غير متاح حالياً.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>يجب أن تدخل كلمة سر صحيحة.  يرجى الاتصال بمدير الموقع إذا لم تكن تعرف متطلبات كلمة السر.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>إدارة كلمات السر</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>لم يتم قبول كلمة السر الجديدة لأسباب أمنية.  يرجى إدخال كلمة مرور لم تستخدمها من قبل وتكون طويلة ومعقدة بما يكفي لتلبية متطلبات تعقيد كلمة المرور للموقع.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>لم يتم قبول كلمة السر الجديدة لأسباب أمنية. يرجى اختيار كلمة سر لم تستخدم من قبل.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>إذا كان اسم المستخدم الذي أدخلته صحيحا، ينبغي أن تتلقى بريداً إلكترونياً جديداً قريباً يتضمن وصلة لإعادة تعيين كلمة السر.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>يجب أن تتطابق كلمة السر الجديدة وكلمة السر للتأكيد.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>أدخل كلمة المرور الجديدة مرة أخرى للتأكيد.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>تأكيد كلمة المرور:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>أدخل كلمة المرور الجديدة</value></data><data name="NewPassword.Text" xml:space="preserve"><value>كلمة المرور الجديدة:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>جعل مستخدم رئيسي</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>هل أنت متأكد من أنك تريد إزالة هذا المستخدم بشكل دائم؟</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>إزالة المستخدم بشكل دائم</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>إرسال كلمة المرور</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>استعادة المستخدم</value></data><data name="Role.Header" xml:space="preserve"><value>الدور</value></data><data name="Roles.Title" xml:space="preserve"><value>الأدوار</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>الصفحة {0} من {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>عرض {0}-{1} من {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>إرسال البريد الإلكتروني</value></data><data name="Start.Header" xml:space="preserve"><value>البدء</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>يبين ما إذا كان هذا المستخدم مجبراً على تحديث كلمة السر الخاصة به.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>كلمة السر:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>تم إجازة المستخدم بنجاح.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>تم حذف المستخدم بنجاح.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>المجلد الذي يخزن ملفات هذا المستخدم.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>مجلد المستخدم:</value></data><data name="Username.Help" xml:space="preserve"><value>أدخل اسم المستخدم. ويجب أن يكون طوله على الأقل هو الحد الأدنى من الطول المحدد وأن تكون قيمته حرفية رقمية.</value></data><data name="Username.Text" xml:space="preserve"><value>اسم المستخدم:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>يجب على المستخدم تحديث كلمة السر عند الدخول التالي.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>استعادة المستخدم بنجاح</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} المستخدمون لكل صفحة</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>عرض {0}-{1} من {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>تم بنجاح إلغاء ترخيص المستخدم.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>تم تحديث المستخدم بنجاح.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>عرض الصورة</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>إضافة مستخدم</value></data><data name="Confirm.Help" xml:space="preserve"><value>أدخل كلمة السر مرة أخرى للتأكيد.</value></data><data name="Confirm.Text" xml:space="preserve"><value>تأكيد كلمة المرور:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>يجب أن تتطابق كلمة السر وكلمة السر للتأكيد.</value></data><data name="LastName.Help" xml:space="preserve"><value>أدخل اسماً عائليّا.</value></data><data name="LastName.Text" xml:space="preserve"><value>الاسم الأخير:</value></data><data name="Notify.Text" xml:space="preserve"><value>إرسال بريد إلكتروني إلى مستخدم جديد</value></data><data name="Password.Help" xml:space="preserve"><value>أدخل كلمة سر لهذا المستخدم.</value></data><data name="Password.Text" xml:space="preserve"><value>كلمة السر:</value></data><data name="Random.Help" xml:space="preserve"><value>حدد هذا المربع لإنتاج كلمة سر عشوائية.</value></data><data name="Random.Text" xml:space="preserve"><value>كلمة سر عشوائية</value></data><data name="UserCreated.Text" xml:space="preserve"><value>تم إنشاء المستخدم بنجاح.</value></data><data name="Confirm.Required" xml:space="preserve"><value>يجب أن تقدم تأكيداً لكلمة السر.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>الاسم الظاهر غير صحيح.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>الاسم المطلوب هو اسم مستعار.</value></data><data name="Email.RegExError" xml:space="preserve"><value>يجب أن تدخل عنوان بريد إلكتروني صحيح.</value></data><data name="Email.Required" xml:space="preserve"><value>البريد الإلكتروني مطلوب.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>الاسم الأول غير صحيح.</value></data><data name="FirstName.Required" xml:space="preserve"><value>الاسم الأول مطلوب.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>الاسم الأخير غير صحيح.</value></data><data name="LastName.Required" xml:space="preserve"><value>اسم العائلة مطلوب.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>يجب أن تقدم تأكيداً لكلمة السر.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>يجب أن تقوم بتوفير كلمة سر.</value></data><data name="Password.Required" xml:space="preserve"><value>يجب أن تقوم بتوفير كلمة سر.</value></data><data name="Username.RegExError" xml:space="preserve"><value>اسم المستخدم الذي أدخلته غير صحيح.</value></data><data name="Username.Required" xml:space="preserve"><value>اسم المستخدم مطلوب.</value></data><data name="noUsers.Text" xml:space="preserve"><value>لم يوجد مستخدمون.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>عرض: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>جعل مستخدم عادي</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>لا تملك الإذن الكافي لتنفيذ هذا الإجراء.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>الإجابة عن كلمة السر غير صحيحة.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>فشل التسجيل. يرجى محاولة لاحقاً.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>فشل حذف المستخدم.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>اسم المستخدم يجب أن يكون فريد.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>لم يتم العثور على المستخدم.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>لا يمكن إزالة المستخدم.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>لا يمكن استعادة المستخدم.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>لا يمكن إسناد دور غير معتمد.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>فشل في فتح المستخدم.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>فك قفل المستخدم</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>فتح حساب المستخدم بنجاح.</value></data><data name="AccountData.Text" xml:space="preserve"><value>بيانات الحساب</value></data><data name="False.Text" xml:space="preserve"><value>غير صحيح</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>قف</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>انه</value></data><data name="True.Text" xml:space="preserve"><value>صحيح</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>لا يمكن إزالة المستخدم الذي لم يتم حذفه أولاً. حاول delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>لا يمكن تحليل العنوان {0} التاريخ{1}'. حاول استخدام الشكل YYYY-MM-DD.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>أرسلت رسالة إلكترونية إلى المستعمل.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>إذا حددت...{0} إذا كان هناك علامة، يجب أن تكون صحيحة أو خاطئة.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>علامة غير صحيحة{0}'. هل تقصدين...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>لا شيء لتحديثه يرجى إرسال واحد أو أكثر من الرموز مع القيم لتحديث على المستخدم أو طبع 'مساعدة set-userلمزيد من المساعدة</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>لم يمر أي هوية مستخدم. لا شيء للقيام به</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>يجب أن تحدد علما واحدا فقط:{0}, --{1}أو -{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>تم إعادة تعيين كلمة السر للمستخدم.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>لم يتم حذف هذا المستخدم. لا شيء لإعادة.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles لا يمكن أن تكون فارغة.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>للبحث عن مستخدم، يجب أن تحدد إما --id (UserId)، --email (البريد الإلكتروني للمستخدم)، أو --name (اسم المستخدم).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>لا يمكن أن يكون تاريخ البدء أقل من تاريخ النهاية.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>المستخدم قد تم حذفه بالفعل. هل تريد أن تحذف بشكل دائم؟ استخدام "purge-user"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>تم العثور على المستعمل ولكن النظام غير قادر على حذفه.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>يجب عليك تحديد هوية مستخدم صحيحة إما كحجة أولى أو باستخدام الراية --id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>وقد أزيل المستخدم من الموقع بشكل دائم.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;إضافة دور للمستخدم&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;إضافة دور متعدد الكلمات إلى مستخدم&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;إضافة أدوار متعددة للمستخدم&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>إضافة دور أمني واحد أو أكثر من DNN للمستخدم.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>تاريخ انتهاء الدور.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>هوية المستخدم للمستخدم الذي ستضاف إليه الأدوار. إذا تم إرسال رقم كحجة أولى، لا تحتاج إلى
+            استخدام &lt;span class="mono"&gt;--id&lt;/span&gt; علامة صراحة</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>سلسلة من أسماء الأدوار DNN المفصلة بفاصلة لتطبيقها على المستخدم.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>تاريخ بدء نفاذ الدور.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>لا يمكن العثور على الدور{0} '{1}'. --roles parameter فقط يقبل الأدوار الموجودة.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>يحذف المستخدم المحدد من البوابة. وبعد حذف المستخدم، لا يزال من الممكن استعادته. لتحذف المستخدم بشكل دائم، اتبع هذا الأمر مع &lt;code&gt;purge-user&lt;/code&gt; القيادة.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>هوية المستخدم. إذا لم تستخدم الراية، عندئذ يجب أن يكون هوية المستخدم هي الحجة الأولى.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>إذا كان صحيحا، &amp;quot;إلغاء تسجيل المستخدم&amp;quot; سيتم إرسال إخطار بالبريد الإلكتروني (عادة إلى مدير الموقع)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;حذف مستخدم&lt;/h4&gt;
+    &lt;p&gt;هذا هو حذف المستخدم مع 345 هوية المستخدم. ولا يتم حذف المستخدم بشكل دائم في هذه المرحلة. إنها في نوع من سلة إعادة التدوير يمكنك استخدام &lt;code&gt;get-user 345&lt;/code&gt; لرؤية تفاصيل المستخدم و سترى أن &lt;code&gt;IsDeleted&lt;/code&gt; قيمة الخاصية الآن True.  لذا، يمكنك استخدام &lt;code&gt;restore-user&lt;/code&gt; أمر لاستعادة سجل المستخدم أو يمكنك استعادة المستخدم باستخدام واجهة المستخدم DNN. إذا كنت تريد حذف المستخدم بشكل دائم، فأنت بحاجة إلى تنفيذ أمر ثانٍ: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;وهذا هو الشكل الأكثر وضوحاً للمدونة المذكورة أعلاه.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;حذف مستخدم وإرسال إشعار&lt;/h4&gt;
+    &lt;p&gt;هذا يمحو المستخدم مع هوية المستخدم 345 ويرسل إشعار البريد الإلكتروني. كما هو مذكور أعلاه، لا يتم حذف المستخدم بشكل دائم في هذه المرحلة. إذا كنت تريد حذف المستخدم بشكل دائم، فأنت بحاجة إلى تنفيذ أمر ثانٍ: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;وهذا هو الشكل الأكثر وضوحاً للمدونة المذكورة أعلاه.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>عنوان البريد الإلكتروني للمستخدم الذي يتم استرجاعه. يمكنك استخدام النجمة (&lt;span class="mono"&gt; * &lt;/span&gt;) كرمز عام
+          لتمثيل صفر أو أكثر من الحروف.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>يحدد صراحة UserId للمستخدم الذي يتم استرجاعه.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>اسم المستخدم للمستخدم الذي يتم استرجاعه. يمكنك استخدام النجمة (&lt;span class="mono"&gt; * &lt;/span&gt;) كرمز عام
+          لتمثيل صفر أو أكثر من الحروف.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;احصل على المستخدم الحالي&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;احصل على المستخدم من خلال هوية المستخدم&lt;/h4&gt;
+
+    &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;--id&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا كان عدداً صحيحاً، سيفترض Prompt أنها هوية المستخدم&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;--id&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;يمكنك أن تستخدم صراحة &lt;span class="mono"&gt;--id&lt;/span&gt; )العلم( لتفادي أي لبس&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;هوية المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اسم المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جي سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;البريد الإلكتروني&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عرض&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم الأول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخر دخول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المأذون به&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;تلقّي المستخدم عن طريق البريد الإلكتروني&lt;/h4&gt;
+
+    &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا كان يحتوي على رمز at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      سيفترض الطلب أن هذا هو بريد إلكتروني&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;يمكنك أن تستخدم صراحة &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; )العلم( لتفادي أي لبس&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;هوية المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اسم المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جي سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;البريد الإلكتروني&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عرض&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم الأول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخر دخول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المأذون به&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;البحث عن مستخدم بواسطة البريد الإلكتروني باستخدام الحروف الشاملة&lt;/h4&gt;
+    &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;
+      عند تحديد قيمة واحدة بعد اسم الأمر، إذا كان يحتوي على رمز at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      سوف يفترض الطلب أن هذا هو بريد إلكتروني. ولن يُعاد سوى سجل المستخدم المطابق الأول. جرب استخدام &lt;span class="mono"&gt;list-users&lt;/span&gt;      إذا كنت تريد العثور على جميع المستخدمين المطابقين.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;هوية المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اسم المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جي سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;البريد الإلكتروني&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عرض&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم الأول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخر دخول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المأذون به&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;احصل على المستخدم من خلال اسم المستخدم&lt;/h4&gt;
+    &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا لم يكن عددا ولا يحتوي على رمز at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) ، سوف يفترض الطلب أن هذا هو اسم المستخدم&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;يمكنك أن تستخدم صراحة &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; )العلم( لتفادي أي لبس&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;هوية المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اسم المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جي سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;البريد الإلكتروني&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عرض&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم الأول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخر دخول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المأذون به&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;البحث عن مستخدم من خلال اسم المستخدم باستخدام الحروف الواسعة&lt;/h4&gt;
+    &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا لم يكن عددا ولا يحتوي على رمز at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) ، سوف يفترض الطلب أن هذا هو اسم المستخدم&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (لا يمكن أن تحتوي القيمة على رمز @ أو أن تفسر كعدد صحيح من أجل هذا الغرض)
+    (العمل)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;هوية المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اسم المستخدم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جي سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;البريد الإلكتروني&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عرض&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم الأول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جون&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;الاسم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سميث&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخر دخول&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;المأذون به&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحيح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>العثور على المستخدمين على أساس البريد الإلكتروني أو اسم المستخدم. يدعم التطابق الجزئي على البريد الإلكتروني أو اسم المستخدم. لا يمكنك البحث إلا عن طريق الراية في وقت واحد. ولا يجوز الجمع بين الأعلام.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>نمط البحث للبحث في عنوان البريد الإلكتروني للمستخدم. يمكنك استخدام النجمة (&lt;span class="mono"&gt; * &lt;/span&gt;) كرمز غيـر رسمي لﻻشارة الى صفر أو أكثر من اﻷحرف</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>حجم الصفحة. الحد الأقصى هو 500</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>رقم الصفحة لعرض السجلات.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>اسم الدور الأمني DNN الذي تريد قائمة أعضائه. مهم: البحث عن الحروف الواسعة غير متاح لهذه الراية في الوقت الحالي. أسماء الأدوار لا تختلف بين الحروف الكبيرة والصغيرة ولكن يجب أن تتطابق المسافات.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>نمط البحث للبحث في اسم المستخدم. يمكنك استخدام النجمة (&lt;span class="mono"&gt; * &lt;/span&gt;) كرمز غيـر رسمي لﻻشارة الى صفر أو أكثر من اﻷحرف</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;قائمة جميع المستخدمين في البوابة الحالية&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;البحث عن المستخدمين بواسطة البريد الإلكتروني&lt;/h4&gt;
+        &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا كان يحتوي على رمز at (&lt;span class="mono"&gt; @ &lt;/span&gt;) ، سوف يفترض الطلب أن هذا هو بريد إلكتروني&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;هوية المستخدم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;اسم المستخدم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جي سميث&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;البريد الإلكتروني&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;عرض&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جون سميث&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الاسم الأول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جون&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الاسم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سميث&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخر دخول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;البحث عن المستخدمين بواسطة البريد الإلكتروني باستخدام الحروف الشاملة&lt;/h4&gt;
+        &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا كان يحتوي على رمز at (&lt;span class="mono"&gt; @ &lt;/span&gt;) ، سوف يفترض الطلب أن هذا هو بريد إلكتروني&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;--email البريد الإلكتروني&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;هوية المستخدم&lt;/th&gt;
+                    &lt;th&gt;اسم المستخدم&lt;/th&gt;
+                    &lt;th&gt;البريد الإلكتروني&lt;/th&gt;
+                    &lt;th&gt;عرض&lt;/th&gt;
+                    &lt;th&gt;الاسم الأول&lt;/th&gt;
+                    &lt;th&gt;الاسم&lt;/th&gt;
+                    &lt;th&gt;آخر دخول&lt;/th&gt;
+                    &lt;th&gt;المأذون به&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;جي سميث&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;جون سميث&lt;/td&gt;
+                    &lt;td&gt;جون&lt;/td&gt;
+                    &lt;td&gt;سميث&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;(ج.س.ميثسون)&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;جيري سميثسون&lt;/td&gt;
+                    &lt;td&gt;(جيري)&lt;/td&gt;
+                    &lt;td&gt;سميثسون&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;البحث عن المستخدمين بواسطة اسم المستخدم&lt;/h4&gt;
+        &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا لم يكن عددا ولا يحتوي على رمز at (&lt;span class="mono"&gt; @ &lt;/span&gt;) ، سوف يفترض الطلب أن هذا هو اسم المستخدم&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;هوية المستخدم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;اسم المستخدم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جي سميث&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;البريد الإلكتروني&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;عرض&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جون سميث&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الاسم الأول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جون&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;الاسم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سميث&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخر دخول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;المأذون به&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحيح&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;أنشئت&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;محذوف&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;غير صحيح&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;البحث عن مستخدم من خلال اسم المستخدم باستخدام الحروف الواسعة&lt;/h4&gt;
+        &lt;h5&gt;الاستخدام الضمني &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;p&gt;عند تحديد قيمة واحدة بعد اسم الأمر، إذا لم يكن عددا ولا يحتوي على رمز at (&lt;span class="mono"&gt; @ &lt;/span&gt;) ، سوف يفترض الطلب أن هذا هو اسم المستخدم&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;الاستخدام الصريح &lt;span class="mono"&gt;اسم المستخدم&lt;/span&gt; العلم&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;هوية المستخدم&lt;/th&gt;
+                    &lt;th&gt;اسم المستخدم&lt;/th&gt;
+                    &lt;th&gt;البريد الإلكتروني&lt;/th&gt;
+                    &lt;th&gt;آخر دخول&lt;/th&gt;
+                    &lt;th&gt;محذوف&lt;/th&gt;
+                    &lt;th&gt;المأذون به&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;جي سميث&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;(ج.س.ميثسون)&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;قائمة المستخدمين في دور أمني DNN&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;هوية المستخدم&lt;/th&gt;
+                    &lt;th&gt;اسم المستخدم&lt;/th&gt;
+                    &lt;th&gt;البريد الإلكتروني&lt;/th&gt;
+                    &lt;th&gt;آخر دخول&lt;/th&gt;
+                    &lt;th&gt;محذوف&lt;/th&gt;
+                    &lt;th&gt;المأذون به&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;مدير&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;1 - الإدارة&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;جي سميث&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00 اللجنة الاقتصادية لأوروبا&lt;/td&gt;
+                    &lt;td&gt;غير صحيح&lt;/td&gt;
+                    &lt;td&gt;صحيح&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>يوجد سجلا جديدا للمستعمل في البوابة</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>ما إذا كان حساب المستخدم مأذوناً به. الافتراضية إلى صحيح إذا لم يتم تحديدها.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>عنوان البريد الإلكتروني للمستخدم</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>اسم المستخدم الأول</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>اسم المستعمل الأخير</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>إذا كان صحيحا، سيرسل البريد الإلكتروني للنظام إلى المستخدم في عنوان البريد الإلكتروني للمستخدم. تحديد نوع البريد الإلكتروني
+            حسب نوع التسجيل. وإذا لم يمر هذا، سيتم مراعاة الإعدادات الافتراضية للبوابة. إذا كان الموقع
+            إذا كان نموذج التسجيل محددا على لا شيء، لن يرسل أي بريد إلكتروني بغض النظر عن قيمة &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>كلمة السر لحساب المستخدم. إذا لم يتم تحديده، سيتم توليد كلمة سر عشوائية. لاحظ أن ما لم
+            إذا كنت تجبر المستخدم على إعادة تعيين كلمة السر، ينبغي أن تتأكد من &lt;em&gt;شخص ما&lt;/em&gt; يخطر بكلمة السر.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>اسم المستخدم</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;إنشاء مستخدم جديد مع القيم المطلوبة فقط&lt;/h4&gt;
+    &lt;p&gt;وهذا يولد كلمة سر عشوائية ويعطيها للمستخدم الذي أنشئ حديثا. الاسم الظاهري يولد عن طريق التسلسل
+      الاسم الأول واللقب لاحظ أنه لأن "فان دورن" تحتوي على مساحة، نحتاج إلى إغلاقها في اقتباسات مزدوجة. اللجنة
+      اسم العرض الناتج سيكون "إريك فان دورن".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>يحدد رمز كلمة السر لإعادة ضبط للمستخدم. &lt;em&gt;لا يعيد كلمة السر للمستخدم تلقائياً&lt;/em&gt;. بصورة افتراضية،
+    هذا الأمر سيرسل كلمة المرور لإعادة إرسال البريد الإلكتروني إلى المستخدم. يمكنك إبطال هذا السلوك بتحديد &lt;code&gt;--notify&lt;/code&gt;    علم بقيمة &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>هوية المستخدم للمستخدم الذي ترسل إليه رابط إعادة كلمة السر.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>إذا كان صحيحا، سيرسل البريد الإلكتروني للنظام إلى المستخدم في عنوان البريد الإلكتروني للمستخدم.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>يسمح لك بتحديد قيم مختلفة تتعلق بالمستخدم المحدد.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>حالة الموافقة على المستعمل.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>الاسم الذي سيظهر للمستخدم.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>عنوان البريد الإلكتروني الذي سيتم تعيينه للمستخدم.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>الاسم الأول للمستخدم.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>هوية المستخدم للمستخدم الذي يتم تحديثه. هذه القيمة مطلوبة، ولكن إذا مررت القيمة كحجة أولى بعد
+                    اسم الأمر، لا تحتاج إلى استخدام صراحة &lt;span class="mono"&gt;--id&lt;/span&gt; (انظر الأمثلة أدناه)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>الاسم الأخير للمستخدم.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>كلمة السر الجديدة التي ستسند إلى المستخدم. يجب أن تكون كلمة المرور صحيحة وفقا لقواعد كلمة المرور للموقع.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>اسم المستخدم الذي سيتم تحديده للمستخدم.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;الموافقة/عدم الموافقة على مستخدم&lt;/h4&gt;
+        &lt;p&gt;
+            يوافق/يسحب موافقته على المستخدم الذي يحمل هوية المستخدم 345. في هذا المثال، true يمر من أجل &lt;span class="mono"&gt;الموافقة&lt;/span&gt;            العلم.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;تغيير اسم المستخدم&lt;/h4&gt;
+        &lt;p&gt;يغير اسم المستخدم للمستخدم الذي له هوية مستخدم 345 إلى &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;تغيير خصائص اسم المستخدم&lt;/h4&gt;
+        &lt;p&gt;
+            يحدد الاسم الأول والأخير والعرضي للمستخدم الذي له هوية 345. لاحظ أن &lt;em&gt;جون&lt;/em&gt; و &lt;em&gt;سميث&lt;/em&gt;            لا تحتاج إلى أن تحيط بها اقتباسات ولكن &lt;em&gt;جوني سميث&lt;/em&gt; فهو أكثر من كلمة واحدة.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>يسمح لك بعرض معلومات المستخدم الحالي، أو استرجاع المستخدم من خلال هويته، اسم المستخدم أو عنوان البريد الإلكتروني.
+    يدعم البحث الجزئي. يعيد أول مستخدم عثر عليه.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>أوامر المستخدم</value></data><data name="Answer.Help" xml:space="preserve"><value>أدخل إجابة على سؤال كلمة المرور.</value></data><data name="Answer.Required" xml:space="preserve"><value>يجب أن تقدم إجابة بكلمة سر.</value></data><data name="Answer.Text" xml:space="preserve"><value>الإجابة:</value></data><data name="Question.Help" xml:space="preserve"><value>أدخل سؤال كلمة السر الذي سيستخدم عند استرجاع كلمة السر.</value></data><data name="Question.Required" xml:space="preserve"><value>يجب أن تقدم سؤال كلمة السر.</value></data><data name="Question.Text" xml:space="preserve"><value>سؤال كلمة المرور:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>الموافقة على الشروط</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>لم يوافق على الشروط</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>طلب الإزالة</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>وافق المستخدم على شروط الاستخدام</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>لم يوافق المستخدم على شروط الاستخدام</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>طلب المستخدم إزالته من الموقع</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>وافق المستخدم على شروط الاستخدام وبيان الخصوصية لهذا الموقع من خلال آلية الموافقة على البيانات</value></data><data name="LastConsented.Help" xml:space="preserve"><value>آخر مرة وافق فيها المستخدم على شروط هذا الموقع. وإذا تغيرت الشروط منذ ذلك الحين، يمكن أن يشار إلى المستعمل على أنه لم يوافق عليها</value></data><data name="LastConsented.Text" xml:space="preserve"><value>آخر موافقة في</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>إزالة المستخدمين المحذوفين</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>هل تريد إزالة المستخدمين المحذوفين بشكل دائم؟ لا يمكنك إلغاء هذه العملية.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>تم حذف جميع المستخدمين المحذوفين</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>لم يكن بالإمكان إزالة جميع المستخدمين</value></data></root>

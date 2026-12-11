@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} Mappetype</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>Rediger mappetilknytning</value></data><data name="Description.Text" xml:space="preserve"><value>Brug denne dialog til at definere en ny mappetype.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>Der findes allerede en tilknytning med samme navn.  Ændringerne er ikke blevet gemt.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>Indstillinger for mappeudbyder</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>Generelle indstillinger</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>Vælg den mappeprovider, der skal bruges.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>Mappeudbyder</value></data><data name="NameLabel.Help" xml:space="preserve"><value>Indtast navnet på denne mappetilknytning.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>Navn</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Angiver obligatoriske felter.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- Vælg en mappeudbyder -</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>Efter opdatering af mappetypen udføres der en synkronisering på de mapper, der bruger denne type.  Dette kan tage lidt tid, afhængigt af antallet af mapper, der opfylder kriterierne.</value></data><data name="Update.Text" xml:space="preserve"><value>Opdatering</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>Mappeudbyder er påkrævet.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>Navn er påkrævet.</value></data></root>

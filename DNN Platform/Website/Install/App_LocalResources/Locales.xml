@@ -1,6 +1,27 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <root>
   <language name="English" key="en-US" fallback="" />
+  <language name="English (United Kingdom)" key="en-GB" fallback="en-US" />
+  <language name="English (Australia)" key="en-AU" fallback="en-US" />
+  <language name="فارسی" key="fa-IR" fallback="en-US" />
+  <language name="العربية" key="ar-SA" fallback="en-US" />
+  <language name="עברית" key="he-IL" fallback="en-US" />
+  <language name="اردو" key="ur-PK" fallback="en-US" />
+  <language name="پښتو" key="ps-AF" fallback="en-US" />
+  <language name="Português" key="pt-PT" fallback="en-US" />
+  <language name="中文" key="zh-CN" fallback="en-US" />
+  <language name="日本語" key="ja-JP" fallback="en-US" />
+  <language name="한국어" key="ko-KR" fallback="en-US" />
+  <language name="Cymraeg" key="cy-GB" fallback="en-US" />
+  <language name="Norsk bokmål" key="nb-NO" fallback="en-US" />
+  <language name="Svenska" key="sv-SE" fallback="en-US" />
+  <language name="Suomi" key="fi-FI" fallback="en-US" />
+  <language name="Русский" key="ru-RU" fallback="en-US" />
+  <language name="Українська" key="uk-UA" fallback="en-US" />
+  <language name="Dansk" key="da-DK" fallback="en-US" />
+  <language name="हिन्दी" key="hi-IN" fallback="en-US" />
+  <language name="Azərbaycanca" key="az-Latn-AZ" fallback="en-US" />
+  <language name="O‘zbekcha" key="uz-Latn-UZ" fallback="en-US" />
   <language name="Français" key="fr-FR" fallback="en-US" />
   <language name="Deutsch" key="de-DE" fallback="en-US" />
   <language name="Español" key="es-ES" fallback="en-US" />

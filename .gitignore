@@ -153,3 +153,6 @@ yarn-error.log
 /DotNetNuke.Internal.SourceGenerators/bin/
 /DNN Platform/Tests/DotNetNuke.Tests.SourceGenerators/Snapshots/*.received.*
 /DNN Platform/Modules/BulkInstall/Scripts/
+
+# Localized resources shipped with MRK
+!Localization/MRK-*/**/*.resx

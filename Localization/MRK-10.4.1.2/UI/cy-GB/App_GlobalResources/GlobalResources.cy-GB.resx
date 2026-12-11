@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Syndicate</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Allforio Cynnwys</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Mewnforio Cynnwys</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>Cymorth ar-lein</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Cymorth</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Gosodiadau</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>&amp; Dileu</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Argraffu</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Adnewyddu</value></data><data name="MoveTop.Action" xml:space="preserve"><value>&amp; Pen</value></data><data name="MoveUp.Action" xml:space="preserve"><value>&amp; Uchaf</value></data><data name="MoveDown.Action" xml:space="preserve"><value>I Lawr</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>&amp; Gwaelod</value></data><data name="MovePane.Action" xml:space="preserve"><value>I</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>Symud</value></data><data name="//Admin.String" xml:space="preserve"><value>Rheolwr</value></data><data name="//Host.String" xml:space="preserve"><value>Gwesteiwr</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Baner</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>MicroButton</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>Botwm</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Bloc</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Skyscraper</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Testun</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Sgript</value></data><data name="View.Permission" xml:space="preserve"><value>Modiwl Golwg</value></data><data name="Edit.Permission" xml:space="preserve"><value>Modiwl Golygu</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Gweld Tudalen</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Golygu Tudalen</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Agor Ffeiliau mewn Plygell</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Ysgrifennu i Blygell</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Pori Ffeiliau mewn Plygell</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Arbrofi Cyfluniad SMTP o [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] yn ymrwymedig i ddiogelu eich preifatrwydd a datblygu technoleg
+        sy'n rhoi'r profiad ar-lein mwyaf pwerus a diogel i chi. Y Datganiad Preifatrwydd hwn
+        yn berthnasol i'r [Portal:PortalName] a rheola casglu a defnydd data.
+        Drwy ddefnyddio'r [Portal:PortalName] drwy'r safle, rydych yn cytuno i'r arferion data a ddisgrifir
+        yn y datganiad hwn.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Casglu eich gwybodaeth bersonol&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] yn casglu gwybodaeth bersonol adnabod, fel eich e-bost
+        cyfeiriad, enw, cyfeiriad cartref neu swyddfa neu rhif ffôn. [Portal:PortalName] hefyd
+        yn casglu gwybodaeth demograffig ddi-enw, nad yw'n unigryw i chi, megis
+        eich cod post, oedran, rhyw, dewisiadau, diddordebau a ffefrynnau.&lt;/p&gt;
+        &lt;p&gt;Mae yna hefyd wybodaeth am y caledwedd a'r meddalwedd ar eich cyfrifiadur sy'n cael ei anfon yn awtomatig i'r gweinydd.
+        wedi' i gasglu gan [Portal:PortalName]. Gall y wybodaeth hon gynnwys: eich cyfeiriad IP,
+        math porwr, enwau parth, amserau cyrchu a chyfeiriadau gwe gweinydd cyfeirio. Dyma
+        information is used by [Portal:PortalName] am weithredu'r gwasanaeth, i
+        cadw ansawdd y gwasanaeth, a darparu data am y defnydd o'r wefan
+        o' r [Portal:PortalName] safle.&lt;/p&gt;
+        &lt;p&gt;Cofiwch os ydych yn datgelu gwybodaeth bersonol adnabod yn uniongyrchol
+        neu ddata sensitif yn bersonol drwy [Portal:PortalName] bwrdd negeseuon cyhoeddus,
+        gall y wybodaeth hon gael ei chasglu a'i defnyddio gan eraill. Nodyn: [Portal:PortalName]
+        does not read any of your private online communications.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] yn eich annog i adolygu datganiadau preifatrwydd safleoedd gwe
+        dewiswch y cyswllt i' r cyfeiriad o [Portal:PortalName] fel y gallwch ddeall sut mae'r rhai
+        Mae gwefannau'n casglu, defnyddio a rhannu eich gwybodaeth. [Portal:PortalName] nid yw'n gyfrifol
+        am y datganiadau preifatrwydd neu gynnwys arall ar safleoedd gwe allan o'r [Portal:PortalName]
+        a [Portal:PortalName] teulu o safleoedd gwe.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Defnyddio eich gwybodaeth bersonol&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] yn casglu a defnyddio eich gwybodaeth bersonol i weithredu'r wefan hon [Portal:PortalName]
+        Defnyddio'r wefan hon a darparu'r gwasanaethau rydych wedi gofyn amdanynt. [Portal:PortalName] hefyd yn defnyddio
+        eich gwybodaeth bersonol adnabod i hysbysu chi am gynhyrchion neu wasanaethau eraill
+        ar gael o [Portal:PortalName] a'i bartneriaid. [Portal:PortalName] gall hefyd
+        cysylltu â chi drwy arolygon i wneud ymchwil am eich barn ar wasanaethau presennol
+        neu o wasanaethau newydd posibl y gellir eu cynnig.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] nid yw’n gwerthu, rhentu na chynnig ei restrau cwsmeriaid i drydydd partïon.
+        [Portal:PortalName] gall, o bryd i'w gilydd, gysylltu â chi ar ran busnes allanol
+        partneriaid am gynnig penodol a allai fod o ddiddordeb i chi. Yn y achosion hyn,
+        eich gwybodaeth unigryw a allai eich adnabod yn bersonol (e-bost, enw, cyfeiriad, ffôn
+        nid yw'r rhif) yn cael ei drosglwyddo i'r trydydd parti. Yn ychwanegol, [Portal:PortalName]
+        gall rhannu data â phartneriaid ymddiriedol i helpu ni i wneud dadansoddiad ystadegol, anfon
+        eich e-bost neu'ch post, darparu cymorth i gwsmeriaid, neu drefnu dosbarthiadau. &amp; Pob un
+        mae'r trydydd partïon hyn yn cael eu gwahardd rhag defnyddio eich gwybodaeth bersonol oni bai
+        darparu'r gwasanaethau hyn i [Portal:PortalName], ac mae'n rhaid iddynt gadw
+        y cyfrinachedd o'ch gwybodaeth.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] nid yw'n defnyddio na datgelu gwybodaeth bersonol sensitif, fel
+        fel rhyw, crefydd neu gysylltiadau gwleidyddol, heb eich caniatâd penodol.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] yn cadw cofnod o'r safleoedd a'r tudalennau gwe y mae ein cwsmeriaid yn ymweld â nhw
+        [Portal:PortalName], er mwyn penderfynu beth [Portal:PortalName] gwasanaethau yw
+        y mwyaf poblogaidd. Defnyddir y data hwn i ddarparu cynnwys addasedig a hysbysebu
+        o fewn [Portal:PortalName] i gwsmeriaid y mae eu hymddygiad yn dangos eu bod yn awyddus
+        mewn ardal pwnc benodol.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bydd gwefannau'n datgelu eich gwybodaeth bersonol, heb rybudd,
+        dim ond os yw'n ofynnol i ni wneud hynny gan y gyfraith neu yn y credo deallus fod y gweithred honno
+        angenrheidiol i: (a) gydymffurfio â deddfau'r gyfraith neu gydymffurfio â phrosesu cyfreithiol
+        gwasanaethwyd ar [Portal:PortalName] neu'r safle; b) amddiffyn a diogelu'r hawliau neu
+        &amp; Gwaredu Iaith [Portal:PortalName]; a, (c) gweithredu o dan amgylchiadau arwyddocaol i warchod
+        diogelwch personol defnyddwyr [Portal:PortalName], neu'r cyhoedd.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Defnyddio Bisgedi&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Y [Portal:PortalName] Defnyddia'r safle gwe "bisgedi" i helpu chi i bersonoli eich profiad ar-lein
+        profiad. Ffeil destun yw bisgïen sy' n cael ei gosod ar eich disg galed gan dudalen Wê
+        Gweinydd Ni ellir defnyddio bisgedi i redeg rhaglenni na rhoi firysau i' ch cyfrifiadur.
+        Mae bisgedi yn cael eu dyrannu' n unigryw i chi, a gellir eu darllen gan weinydd gwe yn y
+        y parth a gyhoeddodd y cwci i chi.&lt;/p&gt;
+        &lt;p&gt;Un o brif bwrpas y cwcis yw darparu nodwedd hawdd i gadw
+        Mae'n amser i chi. Mae pwrpas cwci yn dweud wrth y gweinydd gwe eich bod wedi dychwelyd
+        i dudalen benodol. Er enghraifft, os ydych yn personoli [Portal:PortalName] tudalennau, neu
+        cofrestru gyda [Portal:PortalName] ar gyfer gwefan neu wasanaeth, mae cwci yn helpu [Portal:PortalName]
+        i gofio eich gwybodaeth benodol ar ymweliadau dilynol. Mae hyn yn symleiddio'r broses
+        o gofnodi eich gwybodaeth bersonol, megis cyfeiriadau biliau, cyfeiriadau dosbarthu,
+        ac yn y blaen. Pan wnewch chi ddychwelyd i'r un peth [Portal:PortalName] Gwefan, y wybodaeth
+        Gall y data a roddwyd gennych yn flaenorol gael ei adfer, felly gallwch ddefnyddio'r [Portal:PortalName]
+        nodweddion y gwnaethoch eu haddasu.&lt;/p&gt;
+        &lt;p&gt;Mae gennych y gallu i dderbyn neu wrthod bisgedi. Y mwyafrif o borwyr gwe yn awtomatig
+        derbyn bisgedi, ond gallwch addasu'ch gosodiadau porwr i wrthod bisgedi fel arfer
+        os ydych yn dymuno. Os dewiswch wrthod bisgedi, efallai na fyddwch yn gallu defnyddio'r holl nodweddion
+        nodweddion rhyngweithiol y [Portal:PortalName] gwasanaethau neu safleoedd gwe yr ydych yn ymweld â nhw.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Diogelwch eich gwybodaeth bersonol&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] yn diogelu eich gwybodaeth bersonol rhag mynediad di-drwydded,
+        defnydd neu gyhoeddi. [Portal:PortalName] yn diogelu'r wybodaeth a all gael ei hadnabod yn bersonol
+        eich bod yn darparu ar weinyddwyr cyfrifiadurol mewn amgylchedd diogel a reolir, wedi'i amddiffyn rhag
+        mynediad, defnydd neu gyhoeddi heb ganiatâd. Pan fo gwybodaeth bersonol (fel cerdyn credyd)
+        card number) yn cael ei drosglwyddo i safleoedd gwe eraill, mae'n cael ei warchod drwy ddefnyddio
+        math o amgryptio, megis y protocol Haen Soced Diogel (SSL).&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Newidiadau i' r Datganiad hwn&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Byddwn yn diweddaru’r Datganiad Preifatrwydd hwn o bryd i’w gilydd i adlewyrchu
+adborth y cwmni a'r cwsmer. [Portal:PortalName] yn eich annog i wneud hyn yn rheolaidd
+        adolygu'r Datganiad hwn i gael gwybod sut [Portal:PortalName] yn diogelu eich
+        gwybodaeth.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Gwybodaeth Cyswllt&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Mae Cyngor Sir Powys yn croesawu eich sylwadau am y datganiad preifatrwydd hwn.
+        Os ydych yn credu bod [Portal:PortalName] nad yw wedi cydymffurfio â'r Datganiad hwn, os gwelwch yn dda
+        cyswllt [Portal:PortalName] at &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Byddwn yn defnyddio ymdrechion rhesymol yn fasnachol i benderfynu a datrys y broblem yn gyflym.
+        problem.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Cofrestru</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Creuwyd eich Gwefan. Darllenwch y wybodaeth ganlynol yn ofalus a gwnewch yn siŵr eich bod yn cadw' r neges yma mewn lleoliad diogel er mwyn ei defnyddio yn y dyfodol.
+
+Cyfeiriad Gwefan: [Portal:URL]
+Enw defnyddiwr: [User:UserName]
+Cod Gwirio: [User:VerificationCode]
+
+Defnyddiwch y cyfle i ymweld â'r wefan i adolygu ei chynnwys a mwynhau ei nodweddion.
+
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Cytundeb rhwng y defnyddiwr a [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;Y [Portal:PortalName] Mae'r safle gwe yn cynnwys tudalennau gwe amrywiol a weithredir gan [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Y [Portal:PortalName] Mae'r safle gwe yn cael ei gynnig i chi ar yr amod eich bod yn derbyn
+        heb newid y telerau, amodau a hysbysiadau sydd ynddo. Eich
+        &amp; # 160; Defnyddio [Portal:PortalName] Mae'r Wefan yn eich cytundeb i bob un o'r telerau hyn,
+        amodau, a hysbysiadau.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;NEWID Y TERMYNAU LLEOL HWN&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] cadw'r hawl i newid y telerau, amodau a hysbysiadau
+        dan y mae'r [Portal:PortalName] Mae'r wefan yn cael ei chynnig, gan gynnwys ond heb fod yn gyfyngedig i
+        i'r ffioedd sy'n gysylltiedig â defnydd y safle [Portal:PortalName] Safle Gwe&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Cysylltiadau i safleoedd trydydd parti&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Y [Portal:PortalName] Gall y Wefan gynnwys dolenni i Wefannau eraill ("Safweoedd Cyswllt").
+        Nid yw'r Safleoedd Cyswllt o dan reolaeth [Portal:PortalName] a [Portal:PortalName]
+        nid yw'n gyfrifol am gynnwys unrhyw Safle Cyswllt, gan gynnwys heb gyfyngiad
+        unrhyw gyswllt sydd mewn Safle Cyswllt, neu unrhyw newidiadau neu ddiweddariadau i Safle Cyswllt.
+        [Portal:PortalName] nid yw'n gyfrifol am ddarlledu ar-lein na unrhyw ffurf arall o drosglwyddo
+        derbyniwyd o unrhyw Safle Cyswllt. [Portal:PortalName] yn darparu'r cysylltiadau yma i chi
+        fel cyfleuster yn unig, ac nid yw cynnwys unrhyw gyswllt yn golygu cymeradwyaeth
+        gan [Portal:PortalName] y safle neu unrhyw gysylltiad â'i weithredwyr.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Dim defnydd anghyfreithlon neu waharddedig&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Fel amodau ar gyfer eich defnydd o'r [Portal:PortalName] Safle Gwe, rydych yn gwarantu [Portal:PortalName]
+        na fyddwch yn defnyddio'r [Portal:PortalName] Gwefan ar gyfer unrhyw bwrpas sy'n anghyfreithlon
+        neu’n cael ei wahardd gan y telerau, amodau a hysbysiadau hyn. Ni allwch ddefnyddio'r [Portal:PortalName]
+        Gwefan mewn unrhyw ffordd a allai ddifrodi, analluogi, gorlwytho neu waethygu'r [Portal:PortalName]
+        Gwefan neu rwystro unrhyw ddefnydd a mwynhad gan unrhyw parti arall o'r Wefan [Portal:PortalName]
+        Safle Gwe Ni allwch gael neu geisio cael unrhyw ddeunyddiau neu wybodaeth drwy
+        unrhyw ddull nad yw'n cael ei wneud ar gael neu ei ddarparu'n fwriadol drwy [Portal:PortalName]
+        Safleoedd Gwe&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Defnyddio Gwasanaethau Cyfathrebu&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Y [Portal:PortalName] Gall y Wefan gynnwys gwasanaethau bwrdd newyddion, ardaloedd sgwrsio,
+        grwpiau newyddion, fforau, cymunedau, tudalennau gwe personol, calendrau, a/neu negeseuon eraill
+        neu gyfleusterau cyfathrebu wedi eu dylunio i'ch galluogi i gyfathrebu â'r cyhoedd
+        yn gyffredinol neu gyda grŵp (yn gyffredin, "Gwasanaethau Cysylltiadau"), rydych yn cytuno i:
+        Defnyddio'r Gwasanaethau Cyfathrebu i bostio, anfon a derbyn negeseuon a deunydd yn unig
+        sy'n briodol ac yn gysylltiedig â'r Gwasanaeth Cysylltiadau penodol. Er enghraifft,
+        ac nid fel cyfyngiad, rydych yn cytuno bod pan fyddwch yn defnyddio Gwasanaeth Cysylltiadau,
+        ni fydd:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;Difaterwch, camddefnyddio, bygwth, dilyn, bygwth neu torri'r hawliau cyfreithiol (fel
+                fel hawliau preifatrwydd a phoblogrwydd) eraill.&lt;/li&gt;
+            &lt;li&gt;Cyhoeddi, postio, lawrlwytho, dosbarthu neu ledaenu unrhyw beth anghyfreithlon, profane, diffaeledig,
+                pwnc, enw, deunydd neu wybodaeth sy'n torri hawliau, yn ddiniwed, yn anweddus neu'n anghyfreithlon.&lt;/li&gt;
+            &lt;li&gt;Lanlwytho ffeiliau sy'n cynnwys meddalwedd neu ddeunydd arall sydd wedi ei warchod gan eiddo deallusol
+                (neu drwy hawliau preifatrwydd neu gyhoeddusrwydd) oni bai eich bod yn berchen ar y hawliau neu’n eu rheoli
+                neu wedi derbyn y holl gytundebau angenrheidiol.&lt;/li&gt;
+            &lt;li&gt;Lanlwytho ffeiliau sy'n cynnwys firysau, ffeiliau llygredig, neu unrhyw feddalwedd tebyg arall
+                neu raglenni sy'n gallu niweidio gweithrediad cyfrifiadur rhywun arall.&lt;/li&gt;
+            &lt;li&gt;hysbysebu neu gynnig gwerthu neu brynu unrhyw nwyddau neu wasanaethau at unrhyw ddiben busnes,
+                oni bai bod y Gwasanaeth Cyfathrebu yn caniatáu'r negeseuon hyn yn benodol.&lt;/li&gt;
+            &lt;li&gt;Cynnal neu flaenoriaethu arolygon, cystadlaethau, cynlluniau pyrth neu lythyron chain.&lt;/li&gt;
+            &lt;li&gt;Lawrlwytho unrhyw ffeil a gyhoeddwyd gan ddefnyddiwr arall o Wasanaeth Cyfathrebu rydych yn ei adnabod,
+                neu y dylai'r cyhoedd wybod yn rhesymol, na all gael ei rannu'n gyfreithiol mewn unrhyw ffordd.&lt;/li&gt;
+            &lt;li&gt;Ffalsio neu ddileu unrhyw enwau awduron, hysbysiadau cyfreithiol neu eraill, neu hysbysiadau perchnogaeth
+                enwau neu labeli'r ffynhonnell neu'r ffynhonnell meddalwedd neu ddeunydd arall sydd ynddo
+                mewn ffeil sy' n cael ei lanlwytho.&lt;/li&gt;
+            &lt;li&gt;Cylchdroi neu atal unrhyw ddefnyddiwr arall rhag defnyddio a mwynhau'r Gwasanaethau Cyfathrebu.&lt;/li&gt;
+            &lt;li&gt;Gwrthod unrhyw godau ymddygiad neu ganllawiau eraill a allai fod yn gymwys i unrhyw Wasanaeth Cyfathrebu penodol.&lt;/li&gt;
+            &lt;li&gt;Tyfu neu gasglu gwybodaeth am eraill, gan gynnwys cyfeiriadau e-bost, heb eu caniatâd.&lt;/li&gt;
+            &lt;li&gt;Gwrthod unrhyw ddeddfau neu reoliadau perthnasol.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] nid oes gan y Cyngor unrhyw ddyletswydd i fonitro'r Gwasanaethau Cyfathrebu. Er,
+        [Portal:PortalName] cadw'r hawl i adolygu deunyddiau a gyhoeddir i Gyfathrebu
+        Gwasanaeth a i dynnu unrhyw ddeunyddiau yn ei benderfyniad ei hun. [Portal:PortalName]
+        cadw'r hawl i orffen eich mynediad i unrhyw un neu bob un o'r Gwasanaethau Cyfathrebu
+        unrhyw adeg heb rybudd am unrhyw reswm.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] cadw'r hawl bob amser i gyhoeddi unrhyw wybodaeth
+        fel y bo’n angenrheidiol i fodloni unrhyw ddeddf, rheoliad, proses gyfreithiol neu ofyniad llywodraethol
+        i ofyn am, neu i addasu, gwrthod postio neu dynnu unrhyw wybodaeth neu ddeunyddiau, yn unol â
+        cyfan neu'n rhannol, yn [Portal:PortalName]yn unig.&lt;/p&gt;
+        &lt;p&gt;Defnyddio gofal bob amser wrth roi unrhyw wybodaeth sy'n dynodi'ch hun yn bersonol am
+        eich hun neu'ch plant mewn unrhyw Wasanaeth Cyfathrebu. [Portal:PortalName] yn gwneud
+        nid yw'n rheoli na chadarnhau'r cynnwys, negeseuon neu wybodaeth a geir mewn unrhyw Gyfathrebu
+        Gwasanaeth ac, felly, [Portal:PortalName] yn datgan yn benodol nad yw'n derbyn unrhyw gyfrifoldeb
+        o ran y Gwasanaethau Cysylltiadau a phob gweithred sy'n deillio o'ch cyfranogiad
+        mewn unrhyw Wasanaeth Cyfathrebu. Nid yw rheolwyr a gwesteiwyr wedi'u awdurdodi [Portal:PortalName]
+        siaradwyr, ac nid yw eu barn yn adlewyrchu’r un o [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Gall deunyddiau a lwythir i fyny i wasanaeth cyfathrebu fod o dan gyfyngiadau postio
+        ar ddefnyddio, ailgynhyrchu a/neu ddarlledu. Rydych yn gyfrifol am gydymffurfio â
+        os ydych yn lawrlwytho'r deunyddiau.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;MATERIAU A GYNNIGIR I [Portal:PortalName] YN DDYSGU [Portal:PortalName]
+            SAFN WEFAN&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] nid yw'n honni perchnogaeth y deunyddiau rydych yn eu darparu iddo [Portal:PortalName]
+        (gan gynnwys adborth a chynghorion) neu bostio, lawrlwytho, mewnosod neu gyflwyno i unrhyw [Portal:PortalName]
+        Safle Gwe neu ei wasanaethau cysylltiedig (yn gyffredinol "Ymholiadau"). Fodd bynnag, drwy bostio,
+        llwytho i fyny, mewnosod, darparu neu gyflwyno eich Ymholiad rydych yn ei roi [Portal:PortalName],
+        caniatâd ei gwmnïau cysylltiedig a'r is-drwyddedau angenrheidiol i ddefnyddio eich Cynnig
+        mewn cysylltiad â gweithrediad eu busnesau Rhyngrwyd, gan gynnwys, heb fod yn gyfyngedig i
+        cyfyngiad, y hawliau i: gopïo, dosbarthu, trosglwyddo, dangos yn gyhoeddus, cyhoeddi
+        i gyflawni, ailgynhyrchu, golygu, cyfieithu a fformatio eich Cynnig; ac i gyhoeddi
+        eich enw mewn cysylltiad â'ch Cynnig.&lt;/p&gt;
+        &lt;p&gt;Ni fydd unrhyw iawndal yn cael ei dalu am ddefnyddio eich Cynnig, fel y darperir
+        Mewnosod [Portal:PortalName] nid oes ganddo unrhyw ddyletswydd i bostio neu ddefnyddio unrhyw Gynigion
+        gallwch ddarparu a thynnu unrhyw Gynnig o'r wefan hon ar unrhyw adeg [Portal:PortalName]&amp; # 160; % 1 eiliad
+        dewis unigryw.&lt;/p&gt;
+        &lt;p&gt;Trwy bostio, lawrlwytho, mewnosod, darparu neu gyflwyno eich Ymholiad rydych yn gwarantu
+        a dywedwch eich bod chi'n berchen ar neu'n rheoli'r holl hawliau i'ch Cynnig
+        fel y disgrifir yn yr adran hon gan gynnwys, heb gyfyngiad, y holl hawliau angenrheidiol
+        i chi ddarparu, postio, lawrlwytho, mewnosod neu gyflwyno'r Cynigion.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Diddymu&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Y GWEFAN, CYHOEDDUS I'R CYMUNED A'R CYHOEDDUS I'R CYMUNED
+        THE [Portal:PortalName] Gall y wefan gynnwys camgymeriadau neu wallau typograffig.
+        Mae newidiadau yn cael eu hychwanegu'n rheolaidd i'r wybodaeth yma. [Portal:PortalName] AND/OR
+        GYDA'I GYFLENWYR YN GWEITHREDU YN Y CYHOEDDUS A/NEU YN Y [Portal:PortalName] WEB
+        Safleoedd CYFLWYNODD YN DDOD DRWY'R [Portal:PortalName] Ni ddylai'r safle gwe fod
+        YN GYFLWYNO ARNO AM BENDERFYNIAD PERSONOL, MEDYGOL, LLAWOL NEU ARFANOL A DYLLWCH
+        CYNHALIWCH GYFARFOD Â PROFESIONAL LLEOL AM GYMHORTHRWY SIR BENNAETH A DDYDDIR I'CH YSTYRIAD.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] A/NEU EI GYFLENWYR YN GWEITHREDU DIM DDYSGU AM Y CYFLEUSAETH,
+        GYDA'R CYFLWYNO, AR GAEL, YN GYFLWYNO, A CHRYNODDIADAU'R GWEFAN, Y BODLES,
+        PRODUCTS, SERVICES AND RELATED GRAPHICS CONTAINED ON THE [Portal:PortalName] WEB
+        Safle ar gyfer unrhyw bwrpas. I'R CYFARTAL UCHAF A GYFERIR GAN Y DDeddf GWEITHREDOL,
+        Mae'r wybodaeth, meddalwedd, cynhyrchion, gwasanaethau a graffeg gysylltiedig yn cael eu darparu fel y maent.
+        YN DDYDDIO" HEB WARANT NA CHYNDDIWEDD O GYFER CYFLWYNO. [Portal:PortalName] A/NEU EI GYFLENWYR
+        YN DIWYGIO'R CYNNWYSION A'R CYFARFODION IADEILADOL YN GYFER Y GWEITHREDU, Y BODLESAU A'R CYHOEDDUS
+        PRODUCTS, SERVICES AND RELATED GRAPHICS, INCLUDING ALL INCLUDED WARRANTIES OR CONDITIONS
+        GYDA'R CYFLWYNIAD O FFAITH, TEITL A DDIM CYMRU.&lt;/p&gt;
+        &lt;p&gt;I'R FATHWYLL UCHAF A GYFERIR GAN Y Deddf Gweithredol, NI FYDDYDD [Portal:PortalName]
+        A/NEU EI GYFLENWYR, YN GYFLWYNO AM DDANYLIAD CYFREITHIOL, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLWYNO, CYFLW
+        DDIM DYFODOL NEU DDAMOETH O FFWRDD YN UNRHYDDWY, YN GYNNIG, HEB GYFLEUNIAD, DDIM
+        I GORFFENNI CAEL LLE, DATA YN NHERBYN CYFLWYNO YN Y CYFARFOD YN GYFER CAEL LLE, DATA YN NHERBYN CYFLWYNO YN Y CYFARFOD
+        Defnyddio neu berfformio'r [Portal:PortalName] WEFAN, Â'R GYFLWYNO YN YSGOLION
+        I GYFLENWI [Portal:PortalName] WEFAN YN UNOL Â'R CYFLENWIAD O GYFLWYNO, CYSYLLTU A DYFEISIO
+        METHADAU I GYNNIG SERWISIAU, NEU AM GYFER POB GWYBODAETH, BODDIO, PRODUCTAU, SERWISIAU
+        A GRAFFIGAU CYSYLLTIEDIG A GAFELID DRWY'R [Portal:PortalName] WEFAN, NEI LLE LLEIAF
+        YN DEILIAD O'R GYFER Y [Portal:PortalName] WEBSITE, P'UN A YW'N SEILIED AR GYFARTHER,
+        TRWYDDED, GORFOD, CYFLWYNO DYFODOL YN GYFLWYNO YN GYFLWYNO YN GYFLWYNO [Portal:PortalName] OR
+        Mae unrhyw un o'i gyflenwyr wedi cael eu hysbysu am y posibilrwydd o ddifrod. OHEBYDD YN UNRHYD
+        Nid yw rhai gwledydd/dirprwyaethau yn caniatáu eithrio neu gyfyngu ar atebolrwydd am golledion neu ddifrod
+        Os yw'r cyfyngiad uchod yn berthnasol i chi, mae'n bosibl na fydd yn berthnasol i chi. Os ydych yn anfodlon
+        Â PHART O'R [Portal:PortalName] WEFAN, NEU ÂG UNRHYW UN O'R TERFYNNAU HWN
+        GYDA'R CYFLWYNO, YW EICH CYFLWYNO EINOL A GWEITHREDOL YN UNOL Â'R HYFFORDDIANT YN YSGOLIADAU I DDDIODD O GYFLENWI'R [Portal:PortalName]
+        Safle Gwe&lt;/p&gt;
+        &lt;p&gt;Cysylltiad [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TERFYN/CYNNWYS CYRCHU&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] cadw'r hawl, yn ei barn ei hun, i orffen eich
+        mynediad i'r [Portal:PortalName] Safle Gwe a'r gwasanaethau cysylltiedig neu unrhyw ran ohonynt
+        unrhyw adeg, heb rybudd. GENERAL I'r radd uchaf a ganiateir gan
+        yn y gyfraith, mae'r cytundeb hwn yn cael ei reoli gan ddeddfau State of Washington, U.S.A. a
+        chi'n cytuno yma i awdurdodaeth a lleoliad unigryw'r llysoedd yn San Mateo County,
+        California, U.S.A. mewn pob anghydfod sy'n codi o neu'n ymwneud â defnydd y wefan hon
+        [Portal:PortalName] Safle Gwe Defnyddio'r [Portal:PortalName] Nid yw'r safle gwe wedi ei awdurdodi
+        mewn unrhyw awdurdodaeth nad yw'n rhoi effaith i bob darpariaeth o'r telerau hyn a
+        amodau, gan gynnwys heb gyfyngiad y paragraff hwn. Rydych yn cytuno nad oes unrhyw gydweithrediad
+        bod perthynas busnes, partneriaeth, cyflogaeth neu asiantaeth rhwng chi a
+        [Portal:PortalName] fel canlyniad i'r cytundeb hwn neu ddefnyddio'r wefan [Portal:PortalName]
+        Safle Gwe [Portal:PortalName]Mae perfformiad 'r cytundeb hwn yn amodol ar fodolaeth
+        a'r broses gyfreithiol, ac nid yw dim yn y cytundeb hwn yn derfynu
+        o [Portal:PortalName]'s right to comply with governmental, court and law enforcement
+        gofynion neu ofynion sy'n ymwneud â'ch defnydd o'r wefan [Portal:PortalName] Safle Gwe
+        neu wybodaeth a ddarperir i neu a gasglwyd gan [Portal:PortalName] ynglŷn â' r fath
+        defnydd. Os caiff unrhyw ran o'r cytundeb hwn ei benderfynu'n annilys neu heb ei gorfodi
+        yn unol â'r gyfraith berthnasol, gan gynnwys, ond heb fod yn gyfyngedig i, y datganiadau gwarantu
+        a'r cyfyngiadau atebolrwydd a osodir uchod, yna'r darpariaeth annilys neu anorfodadwy
+        yn cael ei ystyried wedi ei ddisodli gan ddarpariaeth ddilys, gorfodiadwy sy'n cyd-fynd yn agos â
+        bydd bwriad y darpariaeth wreiddiol a gweddill y cytundeb yn parhau
+        yn weithredol. oni bai ei fod yn cael ei bennu’n wahanol yma, mae’r cytundeb hwn yn
+        cytundeb rhwng y defnyddiwr a [Portal:PortalName] gydag ymwneud â' r [Portal:PortalName]
+        Gwefan ac mae'n disodli pob cyflwyniad a chynnig blaenorol neu gyfoes,
+        boed yn electronig, yn ysgrifenedig neu'n adrodd, rhwng y defnyddiwr a [Portal:PortalName] gyda
+        yn ymwneud â' r [Portal:PortalName] Safle Gwe Fersiwn argraffedig o'r cytundeb hwn
+        a bydd unrhyw hysbysiad a roddir mewn ffurf electronig yn gymwys mewn achos llys neu bwyllgor llywodraethu.
+        weithredu'r cytundeb hwn, neu sy'n ymwneud ag ef, i'r un graddau â phwnc y cytundeb hwnnw.
+        i'r un amodau â dogfennau busnes a chofnodion eraill a gynhyrchwyd yn wreiddiol
+        a'i chadw mewn ffurf argraffedig. Mae'n dymuniad clir i'r partïon y dylai'r
+        y cytundeb a'r holl ddogfennau cysylltiedig yn Saesneg.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;HÓFNODAU COPRIWYRDD A THRAFODDEFNYDDIO:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Pob cynnwys y [Portal:PortalName] Mae'r safleoedd gwe yn: [Portal:FooterText] a/neu
+        ei gyflenwyr. Cadw pob hawl.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Mae'r enwadau o gwmnïau a chynhyrchion gwirioneddol a grybwyllir yma yn gallu bod yn farciau masnach
+        eu perchnogion priodol.&lt;/p&gt;
+        &lt;p&gt;Y cwmnïau, sefydliadau, cynhyrchion, pobl a digwyddiadau enghreifftiol a ddangosir yma
+        yn ffantasi. Dim cysylltiad â chwmni, sefydliad, cynnyrch, person gwirioneddol
+        neu digwyddiad yw' r bwriad neu dylai fod wedi ei ddeall.&lt;/p&gt;
+        &lt;p&gt;Cedwir unrhyw hawliau nad ydynt yn cael eu rhoi'n glir yma.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;HYSBYSU A PROSES AR GYFER GWEITHREDU CYMRU&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Yn unol â Theitl 17, Cod yr Unol Daleithiau, Adran 512(c)(2), hysbysiadau o hawliadau
+        dylai torri hawlfraint o dan gyfraith hawlfraint yr Unol Daleithiau gael ei anfon at Service
+        Gweithredwr Penodedig y Darparwr. POB CYSYLLTIAD DYDYCH CHI YN DDEFNYDDIO'R PROSES NESAF
+        Ni fydd yn derbyn ymateb. Gweler Hysbysiad a Phrosesu ar gyfer Gwneud Cais am Hawlfraint
+        Difrod.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Cofrestru Defnyddiwr Newydd</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Dyddiad: [Date:Current]
+Enw' r dangosydd: [User:DisplayName]
+Ebost: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Cofrestru Defnyddiwr Newydd</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Diolch am gofrestru ar [Portal:PortalName]. Darllenwch y wybodaeth ganlynol yn ofalus a gwnewch yn siŵr eich bod yn cadw' r neges yma mewn lleoliad diogel er mwyn ei defnyddio yn y dyfodol.
+
+Cyfeiriad Gwefan: [Portal:URL]
+Enw defnyddiwr: [User:UserName]
+
+Bydd y gweinyddwr gwefan yn adolygu manylion eich cyfrif a byddwch yn derbyn hysbysiad wrth weithredu'r cyfrif.
+
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Diweddariad Cyfrif Defnyddiwr</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Eich cyfrif defnyddiwr ar [Portal:PortalName] wedi ei ddiweddaru'n ddiweddar i gynnwys mynediad at y rôl ddiogelwch ganlynol:
+
+Role: [Custom:0]
+Disgrifiad: [Custom:1]
+Dyddiad Gweithredu: [Custom:2]
+Dyddiad Gorffen: [Custom:3]
+
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Diweddariad Cyfrif Defnyddiwr</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Eich cyfrif defnyddiwr ar [Portal:PortalName] wedi ei ddiweddaru'n ddiweddar i gyfyngu ar fynediad at y rôl ddiogelwch ganlynol:
+
+Role: [Custom:0]
+Disgrifiad: [Custom:1]
+
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>I adfer eich cyfrinair, bydd angen i chi ddarparu eich enw defnyddiwr a'r cyfrinair
+			ateb y cwestiwn cyfrinair.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Atgof Cyfrinair</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Rydych wedi gofyn am Tocyn Ailosod Cyfrinair oddiwrth [Portal:PortalName].
+
+Mewngofnodi gyda'r wybodaeth ganlynol:
+
+Cyfeiriad Gwefan: [Portal:URL]
+Enw defnyddiwr:   [User:Username]
+
+Cyswllt i adfer cyfrinair: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+
+Diolch yn fawr,
+[Portal:PortalName]
+
+*Nod: Os nad ydych wedi gofyn am Tocyn Ailosod Cyfrinair, anwybyddwch y Neges hon.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Cofrestru wedi'i gymeradwyo ar gyfer [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Diolch am gofrestru ar [Portal:PortalName]. Mae eich cofrestru wedi ei gymeradwyo, ac mae eich cyfrif yn weithredol nawr.
+
+Cyfeiriad Gwefan: [Portal:URL]
+Enw defnyddiwr: [User:UserName]
+
+Diolch am eich cefnogaeth.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Hysbysiad Diweddariad Proffil</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Eich proffil ar [Portal:PortalName] wedi' i ddiweddaru' n llwyddiannus.
+
+Diolch yn fawr,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Dadgofrestru Defnyddiwr</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Dyddiad: [Date:Current]
+Enw cyntaf: [Profile:FirstName]
+Enw' r ffeil: [Profile:LastName]
+Uned: [Profile:Unit]
+Stryd: [Profile:Street]
+Dinas: [Profile:City]
+Rhanbarth: [Profile:Region]
+&amp; Gwaredu Iaith [Profile:Country]
+Côd Post: [Profile:PostalCode]
+Ffôn: [Profile:Telephone]
+Ebost: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Cofrestru Defnyddiwr Newydd</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Mae gennym ddiddordeb mawr yn eich hysbysu eich bod wedi cael eich ychwanegu fel Defnyddiwr Cofrestru i [Portal:PortalName]. Darllenwch y wybodaeth ganlynol yn ofalus a gwnewch yn siŵr eich bod yn cadw' r neges yma mewn lleoliad diogel er mwyn ei defnyddio yn y dyfodol.
+
+Cyfeiriad Gwefan [Portal:URL]
+Enw defnyddiwr: [User:UserName]
+
+Gallwch ddefnyddio'r cysylltiad canlynol i gwblhau eich cofrestru gwiriedig:
+
+[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;Côd gwirio=[Custom:1]
+
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Cofrestru Defnyddiwr Newydd</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Mae gennym ddiddordeb mawr yn eich hysbysu eich bod wedi cael eich ychwanegu fel Defnyddiwr Cofrestru i [Portal:PortalName]. Darllenwch y wybodaeth ganlynol yn ofalus a gwnewch yn siŵr eich bod yn cadw' r neges yma mewn lleoliad diogel er mwyn ei defnyddio yn y dyfodol.
+
+Cyfeiriad Gwefan [Portal:URL]
+Enw defnyddiwr: [User:UserName]
+
+Os nad ydych yn gwybod, neu ddim yn cofio, eich cyfrinair, ewch i [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] i'w ailosod.
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Hysbysiad Cysylltu</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [Custom:0],
+
+Eich cyfrif ar gyfer y [Portal:PortalName] Creuwyd y rhaglen gydweithredu.
+
+I ddechrau ennill gwobrau, defnyddiwch y LAU canlynol i gysylltu â'n safle:
+
+[Custom:1]
+
+Diolch i chi,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Baner: [Custom:0]
+Disgrifiad: [Custom:1]
+Delwedd: [Custom:2]
+CPM/Cost: [Custom:3]
+Amlygu: [Custom:4]
+Dyddiad dechrau: [Custom:5]
+Dyddiad Gorffen: [Custom:6]
+Golygon: [Custom:7]
+Cliciwch drwy: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Dyddiad: [Custom:0]
+Enw' r gwerthwr: [Custom:1]
+Enw cyntaf: [Custom:2]
+Enw' r ffeil: [Custom:3]
+Uned: [Custom:4]
+Stryd: [Custom:5]
+Dinas: [Custom:6]
+Rhanbarth: [Custom:7]
+&amp; Gwaredu Iaith [Custom:8]
+Côd Post: [Custom:9]
+Ffôn: [Custom:10]
+Ffacs: [Custom:11]
+Cell: [Custom:12]
+Ebost: [Custom:13]
+Gwefan: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Cymhwysiad</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [Custom:0] [Custom:1],
+
+ [Custom:2], wedi' i gofrestru' n llwyddiannus yn [Portal:PortalName].
+
+ Diolch i chi,
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Cymhwysiad</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Rhybudd Cloi Cyfrif Defnyddiwr</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>Ceisiwyd cyrchu cyfrif defnyddiwr wedi' i gloi allan (enw defnyddiwr: [Custom:0] ) ar [Date:Current]. Efallai hoffech chi ymchwilio'r mater hwn ymhellach...
+
+Diolch i chi,
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Enw' r Parth {0} Nid yw' n bodoli yn y gronfa ddata&lt;/p&gt;
+   &lt;p&gt;Mae'r system yma yn cynnal nifer o wefannau o gronfa ddata/codfa unedig. Mae' n cyflawni hyn drwy drosi URL y cais porwr cleient i resi Porth dilys yn y tabl cronfa ddata Porthlau. Mae'r camau canlynol yn disgrifio'r broses:&lt;/p&gt;
+    &lt;ol style="text-align: left; list-style-type: degol; list-style-position: allanol;"&gt;
+        &lt;li&gt;&lt;strong&gt;Prosesu Gweinydd Gwê&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Pan dderbynnir cais gan weinydd gwe o borwr dibynnydd, mae' n cymharu estyniad enw ffeil ar adnodd URL targed â' i Mapiau Estyniad Cymhwysiad a ddiffinnir yn IIS.&lt;/li&gt;
+                &lt;li&gt;Yn seiliedig ar y cydweddiad cyfatebol, yna anfona IIS y cais i' r Llwybr Gweithredadwyn a ddiffiniwyd (aspnet_ isapi. dll mewn achos ceisiadau ASP. NET).&lt;/li&gt;
+                &lt;li&gt;Mae'r peiriant aspnet_isapi.dll yn prosesu'r cais mewn cyfres trefnus o ddigwyddiadau sy'n dechrau gyda Application_BeginRequest.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb)&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Dosrannur y LAU cais yn seiliedig ar y nod "/"&lt;/li&gt;
+                &lt;li&gt;Mae enw parth yn cael ei adeiladu gan ddefnyddio pob un o'r rhannau URL gramadegu perthnasol.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Enghraifft:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Enw' r parth: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx Enw Parth:&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Enw' r parth: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Enw' r parth: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Enw' r parth: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Defnyddio' r enw parth, gofynna' r cymhwysiad y gronfa ddata (tabl PortalAlias - colofn HTTPAlias) i ganfod cofnod sy' n cydweddu.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Noder: Os ydych yn gosod y cymhwysiad ar weinydd pell, rhaid i chi newid gwerth y maes HTTPAlias yn y tabl PortalAlias ar gyfer y cofnod gyda' r IDPortal cywir, yn ôl y rheolau a ddiffiniwyd uchod. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;Gwall Cyfluniad DNN&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;Mae'n debyg bod gan eich gosod DNN broblem gosodiadau diogelwch (permiadau yn fwyaf tebygol). Mae gan DNN alluoedd llwytho ffeiliau eang ar gyfer cynnwys, modiwlau, a themau. Mae angen gosodiadau diogel addasiedig ar y nodweddion yma er mwyn i' r cymhwysiad allu creu a gwaredu ffeiliau yn eich gwefan.&lt;/p&gt;     &lt;p&gt;Ar eich gweinydd gwe, pori i blygell wreiddiol y wefan (C:\DotNetNuke yn rhagosodedig) gan ddefnyddio Explorer Windows. Cliciwch dde ar y blygell a dewiswch "Rhannu a Diogelwch" o'r naidlen. Dewis tab "Diogelwch". Ychwanegu' r cyfrif defnyddiwr addas a gosod caniatadau addas ar gyfer y defnyddiwr ASP.Net, wedi ei benodi yn y gosodiad uwch o' r gronfa cymhwysiadau IIS sy' n gweinyddu eich gwefan.&lt;/p&gt;     &lt;ul style="text-align: left; list-style-type: dim un; list-style-position: allanol;"&gt;         &lt;li&gt;&lt;strong&gt;Os ydych yn defnyddio cyfrif a enwir fel "NT AUTHORITY" mewnbwn\NGwasanaeth ETWORK&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: circle;"&gt;                 &lt;li&gt;Rhaid i'r Cyfrif defnyddiwr gael caniatâd Darllen, Ysgrifennu, Darllen a Gweithredu, a Newid.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;Os yn defnyddio "ApplicationPoolIdentity" (argymhellwyd)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: circle;"&gt;                 &lt;li&gt;Cyfrif defnyddiwr AppPool IIS\[AppPool Name] (amnewid) [AppPool Name] rhaid i' r cymhwysiad (gan enw gwir y pool cymhwysiadau IIS) gael caniatadau Darllen, Ysgrifennu, Darllen a Gweithredu, a Newid.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Digwyddodd gwall.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>Adroddiad Bulk Email ar gyfer '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Adroddiad Bulkmail&lt;/h1&gt;
+    Dechreuodd y gweithrediad ar: [Custom:0]&lt;br /&gt;
+    Derbynwyr Ebost: [Custom:1]&lt;br /&gt;
+    Negeseuon Ebost: [Custom:2]&lt;br /&gt;
+    Gweithred wedi' i chwblhau: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Adroddiad Cyflwr: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>Dechreuodd y gweithrediad ar: [Custom:0]
+Derbynwyr Ebost:      [Custom:1]
+Negeseuon Ebost:        [Custom:2]
+Gweithred wedi' i gwblhau:  [Custom:3]
+
+Nifer o wallau:     {0}
+Adroddiad Cyflwr:
+[Custom:5]
+--------------------------------
+Derbynwyr:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Digwyddodd gwall wrth anfon.</value></data><data name="Return.Text" xml:space="preserve"><value>Dychwelyd i' r Safle</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>Digwyddodd gwall heb ei drin.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Gwall wrth gyrchu [{0}:{1}], {0} Mae'r gwrthrych yma yn tocyn ffynhonnell anhysbys.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Gwall wrth gyrchu [{0}:{1}], cyrchiad i {1} is restricted for datasource {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Gwall wrth gyrchu [{0}:{1}], {1} anhysbys {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Modiwl Gosod</value></data><data name="Authentication.String" xml:space="preserve"><value>Dilysiant</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;Trwydded MIT (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;Hawlfraint (c) .NET Foundation a’r cyfranwyr&lt;/h3&gt;
+&lt;p&gt;Cadw' r Hawliau&lt;/p&gt;
+
+&lt;p&gt;Caiff caniatâd ei roi yma, am ddim, i unrhyw un sy'n cael copi
+o'r meddalwedd hwn a ffeiliau dogfennaeth cysylltiedig (y "Meddalwedd"), i ddelio
+yn y Meddalwedd heb gyfyngiad, gan gynnwys heb gyfyngiad y hawliau
+i ddefnyddio, copïo, newid, cydosod, cyhoeddi, dosbarthu, is-drwyddedu a/neu werthu
+copi o'r Meddalwedd, a chaniatáu i bobl y mae'r Meddalwedd yn cael ei
+yn cael ei ddarparu i wneud hynny, dan y amodau canlynol:&lt;/p&gt;
+
+&lt;p&gt;Rhaid cynnwys y neges hawlfraint uchod a'r neges caniatâd hon mewn pob
+copïau neu rannau sylweddol o'r Meddalwedd.&lt;/p&gt;
+
+&lt;p&gt;CYFLENWIR Y BODLEN "Fel y Mae", HEB WARANDWYR O DDAU FFWRDD, YN LLEITHIOL NEU
+YN GYFLWYNO, YN GYMDEITHAS Â'R WARANTIAETHAU MERCHANTABILITY YN DDYDDIO,
+FFITNESS I BWRPAS ARBENNIG A NON-INFRINGEMENT. Yn unrhyw achos, ni ddylai'r
+YN GYFLWYNO I'R CYHOEDDUS YN Y DYFODOL YN Y CYFARFOD
+CYFLWYNO, P'UN A YW'N GWEITHREDU O GYFARFOD, TYRFA YN NHERBYN YN LLEOL YN EI GYFER YN GYFER CYFLWYNO, TYRFA YN LLEOL YN EI GYFER YN LLEOL
+YN Y CYSYLLTIAD Â'R BOGESIWN NEU'R DEFNYDDIO NEU DDEILBYNION ERAILL YN Y
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Methu llwytho thema: {0}Gwall: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Diweddariad Cyfrif Defnyddiwr</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Eich cyfrif defnyddiwr ar [Portal:PortalName] wedi ei ddiweddaru'n ddiweddar i newid mynediad at y rôl ddiogelwch ganlynol:
+
+Role: [Custom:0]
+Disgrifiad: [Custom:1]
+Dyddiad Gweithredu: [Custom:2]
+Dyddiad Gorffen: [Custom:3]
+
+Diolch, rydym yn gwerthfawrogi eich cefnogaeth...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Nid yw' r Darparwr Celc hwn yn gofyn am y nodwedd PurgeCache.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Ail- gyfeiriwyd chi at y dudalen mewngofnodi rhagosodedig hon oherwydd nad yw' r dudalen mewngofnodi a osodwyd ar gyfer y gwefan yma yn cynnwys modiwl mewngofnodi cyfrif DNN dilys, neu nid yw' r caniatadau wedi eu gosod yn gywir.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Rydych wedi newid eich Cyfrinair ar [Portal:PortalName].
+
+Mewngofnodi gyda'r wybodaeth ganlynol:
+
+Cyfeiriad Gwefan: [Portal:URL]
+Enw defnyddiwr:   [User:Username]
+
+Diolch yn fawr,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Diweddarwyd y Cyfrinair</value></data><data name="ViewSource.Action" xml:space="preserve"><value>Datblygu</value></data><data name="EnglishName.Text" xml:space="preserve"><value>Enw Saesneg</value></data><data name="NativeName.Text" xml:space="preserve"><value>Enw Gwreiddiol</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Cymunedau</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>DeLocalize</value></data><data name="Localize.Action" xml:space="preserve"><value>Lleoleiddio</value></data><data name="Translate.Action" xml:space="preserve"><value>Marcio' r Cyfieithiad fel wedi' i Gyfieithu</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Nodi heb ei gyfieithu</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>Rheolydd ChwilioName</value></data><data name="Manage.Text" xml:space="preserve"><value>Rheoli</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>Rheolwr</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Golygu</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Amdanom Ni</value></data><data name="//Home.String" xml:space="preserve"><value>Cartref</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>Rheolydd Golygydd HTML</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Canlyniadau Chwilio</value></data><data name="//UserProfile.String" xml:space="preserve"><value>Proffil Defnyddiwr</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>Defnyddiwr {1} &amp; Gwaredu Negeseuon{0}&amp; # 160; i {2} derbynwyr. Gwiriwch yr adroddiad anfon am drosglwyddiadau methu a' r blwch derbyn yr anfonwr am ddychweliadau.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail{0}' submitted</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>Newyddion a Digwyddiadau</value></data><data name="//OurProducts.String" xml:space="preserve"><value>Ein Cynhyrchion</value></data><data name="//Modules.Text" xml:space="preserve"><value>Modiwlau</value></data><data name="//Pages.Text" xml:space="preserve"><value>Tudalennau</value></data><data name="//Tools.Text" xml:space="preserve"><value>Offer</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>Ychwanegwyd Math Perthynas {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>Dileuwyd y Math Perthynas {0} Dynodiad: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Diweddarwyd {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Ychwanegu Cyswllt {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Dileuwyd y Cyswllt {0} Dynodiad: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Diweddarwyd {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>Ychwanegwyd ID UserRelationshipPreference {0} am ID Defnyddiwr {1} ID a Chyswllt {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>Dileuwyd ID UserRelationshipPreference {0} am ID Defnyddiwr {1} ID a Chyswllt {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>Diweddarwyd {0} am ID Defnyddiwr {1} ID a Chyswllt {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>Ychwanegwyd ID UserRelationship {0} am ID Defnyddiwr {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>Dileuwyd ID UserRelationship {0} am ID Defnyddiwr {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>Diweddarwyd ID UserRelationship {0} am ID Defnyddiwr {1}, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} eisiau bod yn ffrindiau</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} eisiau bod yn ffrind i chi</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} yn dilyn chi nawr</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Rydych yn cael eich dilyn gan {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Troedyn Gweithred</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Cyfeillion</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>Negeseuon</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Fy Proffil</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Neges Newydd o {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Pwnc: {0}
+
+{1}
+
+Peidiwch ag ymateb i' r ebost hwn.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Cyswllt</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Cofnodi'r defnyddiwr, dyddiad ac amser am bob clic</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Dilyn y nifer o weithiau mae'r cysylltiad yma wedi ei glicio</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>CymhwysiadComment</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Gweithredu uwchraddiadau cyffredinol</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Gweithredu Sgript</value></data><data name="LogStart.Text" xml:space="preserve"><value>Cychwyn </value></data><data name="LogEnd.Text" xml:space="preserve"><value>Diwedd </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>Caniatadau</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>I {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Tynnu' r Modiwl Yma</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Llusgwch y modiwl yma i leoliad newydd</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Symudwch y llygoden dros ardal gollwng.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Rhyddhau botwm y llygoden i daflu modiwl yma.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Canllaw Arddull</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Cysylltwch â ni</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Rheoli FfeiliauName</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Mae' r URL tudalen a fewnosodwyd yn cynnwys nodau na ellir eu defnyddio mewn URL neu sy' n nodau anghyfreithlon ar gyfer URL.   Gwaredwyd y nodau yma.  Cliciwch y botwm 'Diweddaru' eto i dderbyn y LAU newidiedig.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Nid yw' r URL a gyflwynwyd ar gael.  Os ydych am dderbyn yr opsiwn a awgrymir, cliciwch Cadw.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Problem wrth weld e-bost? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Cliciwch yma i weld ar-lein.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Hysbysiadau&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Rheoli eich Tanysgrifiadau&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Gweld ar-lein&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Hawlfraint [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Cadw pob hawl.&lt;/p&gt;
+                                    &lt;p&gt;Os ydych am beidio â derbyn e-byst yn y dyfodol, os gwelwch yn dda &lt;a href="[UNSUBSCRIBEURL]"&gt;dat- danysgrifio&lt;/a&gt; yma.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Eich Cyfrinair [Portal:PortalName] wedi newid.
+
+Cysylltwch â gweinyddwr y safle yn y cyfeiriad ebost canlynol - [Portal:Email]
+
+Diolch yn fawr,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Diweddarwyd y Cyfrinair</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Rheoli FfeiliauName</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Mae angen Ymddiriedolaeth Dwbl ar yr estyniad yma.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Mae angen caniatâd Adlewyrchu ar yr estyniad yma.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Mae angen caniatâd gwe ar yr estyniad yma.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Derbyn&lt;/a&gt; | &lt;a href="{1}"&gt;Gweld Proffil&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Dilyn yn ôl&lt;/a&gt; | &lt;a href="{1}"&gt;Gweld Proffil&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Gwirio newid eich cyfeiriad e-bost drwy ailgyflwyno'ch cyfrinair.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Rydych wedi gofyn am Tocyn Ailosod Cyfrinair oddiwrth [Portal:PortalName], ond mae eich cyfrif yn aros am gymeradwyaeth.
+Y gweinyddwr ar gyfer [Portal:PortalName] wedi cael ei hysbysu am adolygiad a bydd yn cyhoeddi ebost ailosod cyfrinair arall os caiff eich cyfrif ei gymeradwyo.
+
+Diolch yn fawr,
+[Portal:PortalName]
+
+*Nod: Os nad ydych wedi gofyn am Tocyn Ailosod Cyfrinair, anwybyddwch y Neges hon.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Atgof Cyfrinair</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Mae' r defnyddiwr canlynol wedi gofyn am Tocyn Ailosod Cyfrinair oddi wrth [Portal:PortalName], ond mae' r cyfrif defnyddiwr yn aros am gymeradwyaeth.
+Enw Defnyddiwr: [User:UserName]
+Enw' r dangosydd: [User:DisplayName]
+
+Ar ôl adolygu'r defnyddiwr hwn, os yw'r cyfrif yn cael ei awdurdodi, ail-anfon ebost adfer cyfrinair at y defnyddiwr.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Atgof am gyfrinair wedi'i ofyn am ddefnyddiwr heb ei gymeradwyo [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Gwasanaeth Dim ar Gael</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Nid oes safleoedd ar gael ar hyn o bryd ar gyfer y gosod hwn.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Cyrrwyd y safle tra roedd gosod/uwchraddio ar y gweill.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>Mae gosod yn digwydd ar hyn o bryd. Ceisiwch eto yn ddiweddarach.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>&amp; Gwaredu Iaith [User:DisplayName],
+
+Eich cyfrif ar gyfer [Portal:PortalName] wedi'i wahardd.
+
+Cyfeiriad Gwefan: [Portal:URL]
+Enw defnyddiwr: [User:UserName]
+
+Os oes gennych unrhyw gwestiynau, cysylltwch â'r gweinyddwr ar [Portal:Email]
+
+Diolch yn fawr,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Mae eich cyfrif wedi ei wahardd [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>a,mae,ond,am,yn,nid,fel,y,mae,eu,yna,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,mae,ma</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>dnn,dotnetnuke</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>Derbyniwyd!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Dysgu mwy</value></data><data name="cc_message.Text" xml:space="preserve"><value>Mae'r wefan hon yn defnyddio cwcis i sicrhau eich bod yn cael y profiad gorau ar ein gwefan.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Tudalen wedi' i hanfon</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Tudalen{0}'yn y'{1}'state' a disgwyl i gael ei gyflwyno.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Caniatâd Tudalen</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Tudalen{0}'yn y'{1}'state' ac yn aros am adolygiad a chaniatáu.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Gwrthodwyd y Dudalen</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Y newidiadau ar gyfer y dudalen '{0}Gwrthodwyd ', ac mae' n 'nawr{1}'state'.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Cyhoeddwyd y dudalen</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Tudalen{0}' wedi ei gyhoeddi ac mae' n fyw nawr.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Tudalen wedi' i Diddymu</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Golygu' r dudalen '% 1'{0}' wedi' u taflu.</value></data><data name="Administrators.Role" xml:space="preserve"><value>Gweinyddwyr</value></data><data name="All Users.Role" xml:space="preserve"><value>Pob un</value></data><data name="Superuser.Role" xml:space="preserve"><value>SuperUsers</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Defnyddwyr heb eu Dilysu</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Defnyddwyr wedi Cofrestru</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Defnyddwyr heb eu Gwirio</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Tanysgrifwyr</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Golygyddion Cynnwys</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Rheolydd Cynnwys</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>Gall gweinyddwyr gyrchu a newid pob cynnwys y safle yma a rheoli pob gosodiadau safwe. Gallant reoli mynediad defnyddwyr i'r safle a rheoli gweinyddwyr eraill hefyd.  Ni all y defnyddiwr hwn wneud newidiadau ar lefel y system na gwneud tasgau rheoli priodoleddau y gall Superusers eu gwneud.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Mae hwn yn rôl a reolir gan y platfform (h.y. ni allwch ychwanegu neu dynnu defnyddwyr o'r rôl hon). Mae'r rôl yma yn cynrychioli pob ymwelydd â'r wefan, waeth beth yw eu statws mewngofnodi/cyfrif.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Caniateir i olygyddion cynnwys ychwanegu a newid cynnwys ar y safle yma. Mae' r swyddogaeth gwir yn dibynnu ar beth mae' r modiwlau a ddefnyddir ar y safle yma yn ei gynnal.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>Gall rheolwyr cynnwys benderfynu beth sy'n cael ei ddangos ar y wefan. Gallent newid beth mae golygyddion cynnwys wedi cyfrannu ato a phenderfynu a ddylid cyhoeddi hyn ai peidio. Mae' r swyddogaeth gwir yn dibynnu ar beth mae' r modiwlau a ddefnyddir ar y safle yma yn ei gynnal.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Mae tanysgrifwyr yn caniatáu i' w hunain gael eu cysylltu drwy ebost o' r wefan hon. Gall defnyddwyr dynnu eu hunain o'r rôl hon er mwyn iddyn nhw allu rheoli hyn.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>Mae gan y superusers (a elwir yn aml yn ddefnyddwyr gwesteiwr) fynediad "gwesteiwr" i'r safle, sy'n golygu eu bod nhw'n gallu cyrchu a newid unrhyw gynnwys o unrhyw un o safleoedd y gosod hwn. Yn cynnwys ychwanegu a gwaredu gweinyddwyr a superusers eraill. Gallant hefyd wneud tasgau lefel cysawd fel clirio'r storfa, ailgychwyn y cymhwysiad, rheoli ffeiliau cyfluniad, a chyflunio gosodiadau eang.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Mae hwn yn rôl a redir gan y platfform (h.y. ni allwch neilltuo defnyddwyr i'r rôl hon). Mae'n cael ei osod i arwydd defnyddwyr nad ydynt wedi mewngofnodi.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Os mae'r safle hwn yn defnyddio gwirio cyfrifon, yna unrhyw ddefnyddiwr sy'n cofrestru yw rhan gyntaf y rôl hon ac nid "defnyddwyr wedi cofrestru". Gyda'r amser maent wedi eu gwirio (yn dibynnu ar y gosodiad, naill ai drwy glicio ar gyswllt ebost neu gan weinyddwr) nid yw'r defnyddiwr yn aelod o'r rôl yma bellach ac mae'n dod yn "defnyddiwr cofrestru" arferol.</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Pob defnyddiwr sydd â chyfrif ar y safle hwn ac (os mae dilysu wedi ei alluogi) wedi' i ddilysu.</value></data></root>

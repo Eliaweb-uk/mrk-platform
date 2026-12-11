@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>Мобиллик</value></data><data name="Cancel.Text" xml:space="preserve"><value>Бекор қилиш</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>Гурух яратиш</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>Гурух яратиш</value></data><data name="Description.Text" xml:space="preserve"><value>Тасвирлаш</value></data><data name="documents.Text" xml:space="preserve"><value>ҳужжат</value></data><data name="GroupName.Required" xml:space="preserve"><value>Гурух номи керак. </value></data><data name="GroupName.Text" xml:space="preserve"><value>Гурух номи</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>Компьютерингиздан расмни танланг, файлнинг максимал ҳажми 2.5MB</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>Гурух сурати</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;Қўшилиш кутилмоқда&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>Қўшилиш</value></data><data name="members.Text" xml:space="preserve"><value>аъзолар</value></data><data name="photos.Text" xml:space="preserve"><value>фотосуратлар</value></data><data name="posts.Text" xml:space="preserve"><value>мақолалар</value></data><data name="Private.Help" xml:space="preserve"><value>(Улардан фақат аъзоларгина кўришлари мумкин.)</value></data><data name="Private.Text" xml:space="preserve"><value>Шахсий</value></data><data name="Public.Help" xml:space="preserve"><value>(Ҳар ким кўриб ва қўшилиб)</value></data><data name="Public.Text" xml:space="preserve"><value>Жамият</value></data><data name="Remove.Text" xml:space="preserve"><value>Олиб ташлаш</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Кўрсатиладиган майдонлар</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>Сиз киритган ном аллақачон фойдаланилмоқда.</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;Гурух номи:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Тасвирлаш:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Гурух тури: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Гурух яратувчиси:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>У [groupitem:GroupName] гуруҳ тасдиқланмоқда.</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>Табриклар!  Сизнинг гуруҳингиз қабул қилинди! Сизнинг гуруҳингизга кириш учун қуйидаги ҳаволаларни босинг.&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>У [groupitem:GroupName] гуруҳи тасдиқланди.</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;Гурух номи:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Тасвирлаш:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Гурух тури: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Гурух яратувчиси:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>У [groupitem:GroupName] гуруҳ яратилди.</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>Сиз буни яратишни сўрадингиз &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; гуруҳ.  Биз сизга сизнинг гуруҳ талабингизни ҳозирча тасдиқлай олмаслигимиз ҳақида хабар берамиз.</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>Янги гуруҳ талабингиз рад этилди.</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>Янги гуруҳ яратиш</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>Биз сиз сўраган қавмни топа олмадик.  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>Гурухлар топилмади.</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>Бу намуна гуруҳи учун тавсифдир.  Бу гуруҳ ҳақиқатан мавжуд эмас.  Буни сиз модулни биринчи марта мослашингиз ёки администратор бўлиб бу саҳифага гуруҳ IDсиз борганингиз учун кўряпсиз.</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>Намунали ижтимоий гуруҳ</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>Ижтимоий гуруҳларни ўрнатиш</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>Ижтимоий гуруҳлар модули фойдаланувчиларга гуруҳларни кўриш, кўриш ва яратишга имкон беради.  Модулни созлашнинг энг яхши йўли гуруҳлар рўйхати учун саҳифа яратиш ва гуруҳ тафсилотларини кўриш учун бошқа саҳифа яратишдир.  Модулни ўзингиз танлаш учун модул параметрларига киришингиз ёки қуйидаги автоматик танлаш тугмасини босишингиз мумкин.  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;Агар сиз модул билан таниш бўлмасангиз, Авто-таъминлаш параметрини қўллашни тавсия қиламиз.&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>Бу гуруҳни рад этиш</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;Янги аъзоларни кўриб чиқиш:&lt;/b&gt; Фойдаланувчилар бу гуруҳга қўшилишни сўрашлари ва гуруҳ бошқарувчиси томонидан тасдиқланиши керак.</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>Сизнинг қўшилишни сўрашингиз &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; тасдиқланди.</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>Ҳуш келибсиз [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; қўшилишни сўради [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] қўшилишни хоҳлайди [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>Сизнинг қўшилишни сўрашингиз рад этилганини хабар қилишдан афсусдамиз &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; У ёлғонга чиқарилди.</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>Сизнинг қўшилишни сўрашингизга жавоб [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>Гурухдан чиқиш</value></data><data name="Pending.Text" xml:space="preserve"><value>Қўшилиш кутилмоқда</value></data><data name="RejectMember.Text" xml:space="preserve"><value>Рад этиш</value></data><data name="EditGroup.Text" xml:space="preserve"><value>Гурухни ўзгартириш</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;Гурухни ўзгартириш&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>Гурухга қўшил</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>Авто-созлаш</value></data><data name="SearchButton.Text" xml:space="preserve"><value>Қидириш</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>Қидириш сўзи керак.</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>Ном нодуруст - роллар қуйидаги белгиларни сақлаши мумкин эмас: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Кўпроқ</value></data><data name="Date.Text" xml:space="preserve"><value>Сана</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Маълум вақт ичида ўзгартирилган қидирув натижаларини чеклаш.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Ўғирланган сана:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Кўрсатилган манбадан қидириш натижаларини чеклаш.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Филтр:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Қидириш натижаларини кўрсатилган теги билан чеклаш.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Теглар бўйича филтрлаш:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Натижа топилмади.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Ҳаммаси</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 кун</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 кун</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 кун</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 кун</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 йил</value></data><data name="Relevance.Text" xml:space="preserve"><value>Асосий</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Саҳифа учун натижалар:</value></data><data name="Source.Text" xml:space="preserve"><value>Манба:</value></data><data name="Tags.Text" xml:space="preserve"><value>Теглар:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Олдингисини тозалаш</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Қидириш</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Қидириш натижалари калит сўзларга аниқ мос келиши керак.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Тўғри қидириш:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Кўпроқ маслаҳатлар</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Тури&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Мисол&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Ёдлаш&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Оғир&lt;/td&gt;
+                    &lt;td&gt;чойнак&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Калимага яқин сўзлар мавжуд &lt;i&gt;чойнак&lt;/i&gt;, мисол учун &lt;i&gt;мол&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Уялтирувчи&lt;/td&gt;
+                    &lt;td&gt;қуш*&lt;/td&gt;
+                    &lt;td&gt;Бу билан бошланган сўзлар мавжуд &lt;i&gt;қуш&lt;/i&gt;, мисол учун &lt;i&gt;Категория&lt;/i&gt; Ва маълум вақт билан қасам. &lt;i&gt;қуш&lt;/i&gt; ўзи&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Тўғри-ягона&lt;/td&gt;
+                    &lt;td&gt;наъматак&lt;/td&gt;
+                    &lt;td&gt;Мазкур ибора мавжуд &lt;i&gt;наъматак&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Тўғри-фраза&lt;/td&gt;
+                    &lt;td&gt;"dnn ажойиб"&lt;/td&gt;
+                    &lt;td&gt;Тўғри фазани сақлайди &lt;i&gt;dnn ажойиб&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;наъматак велосипед&lt;/td&gt;
+                    &lt;td&gt;Мазкур ибора мавжуд &lt;i&gt;наъматак&lt;/i&gt; ёки &lt;i&gt;велосипед&lt;/i&gt;Ёки иккаласини ҳам. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, агар фойдаланилса, катта ҳарфларда бўлиши керак&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;наъматак &lt;b&gt;OR&lt;/b&gt; велосипед&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;наъматак &lt;b&gt;AND&lt;/b&gt; велосипед&lt;/td&gt;
+                    &lt;td&gt;Иккаласини ҳам сақлаш &lt;i&gt;наъматак&lt;/i&gt; ва &lt;i&gt;велосипед&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; катта ҳарфда бўлиши керак&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Комбо&lt;/td&gt;
+                    &lt;td&gt;(тезкор &lt;b&gt;OR&lt;/b&gt; жуда кўп) &lt;b&gt;AND&lt;/b&gt; усул&lt;/td&gt;
+                    &lt;td&gt;Кичик &lt;i&gt;усул&lt;/i&gt; ва ҳам ичида бўлиши керак &lt;i&gt;тезкор&lt;/i&gt; ва/ёки &lt;i&gt;жуда катта&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Янгиланди:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Тег қўшиш</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Ҳаммаси</value></data><data name="Author.Text" xml:space="preserve"><value>Муаллиф:</value></data><data name="Comments.Text" xml:space="preserve"><value>Шарҳлар:</value></data><data name="Likes.Text" xml:space="preserve"><value>Ёқди:</value></data><data name="Views.Text" xml:space="preserve"><value>Кўриниши:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Саҳифа:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Маълумот {0} Натижалар</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Қидириш сўзини киритинг</value></data></root>

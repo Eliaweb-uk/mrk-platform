@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<dotnetnuke type="Package" version="5.0">
+  <packages>
+    <package name="Platform.Core.fa-IR" type="CoreLanguagePack" version="10.4.1">
+      <friendlyName>فارسی (ایران) — Eliaweb</friendlyName>
+      <description>بستهٔ زبان فارسی DNN 10.4.1، توسعه و بازبینی محسن امیری فخر و محمد کیانی</description>
+      <owner>
+        <name>Eliaweb — Mohsen Amirifakhr, Mohammad Kiani</name>
+        <organization>Eliaweb</organization>
+        <email>eliawebco@gmail.com</email>
+      </owner>
+      <license>منابع ترجمهٔ به‌کاررفته از بستهٔ فارسی 10.4.0 گرفته شده‌اند. استفاده از آن منابع با ذکر منبع بلامانع است. منبع: https://github.com/Persian-DnnSoftware/Dnn.Platform/releases/tag/v10.4.0-persian</license>
+      <releaseNotes>بازبینی و یکدست‌سازی فارسی، اصلاح منابع و به‌روزرسانی برای DNN 10.4.1</releaseNotes>
+      <components>
+        <component type="CoreLanguage">
+          <languageFiles>
+            <code>fa-IR</code>
+            <displayName>فارسی (ایران)</displayName>
+            <fallback>en-US</fallback>
+          </languageFiles>
+        </component>
+      </components>
+    </package>
+  </packages>
+</dotnetnuke>

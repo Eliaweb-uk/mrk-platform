@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Group Module Settings</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Select the Role Group that contains the roles you want to display.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Default Role Group</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Select the page where users will go to create new groups.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Check this box to allow users to filter groups.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Enable Group Search</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Enter the number of groups displayed per page.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Group List Page Size</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Choose the sort direction for the list of groups.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Sort Direction</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Choose the field that will be used to sort the list of groups.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Sort List By</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>You can modify the default template in order to customize the group list display.  Common tokens are: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Group List Template</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Check this box to only display groups that the current user belongs to.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Display User's Groups Only</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Check this box if new groups to require the approval by a Group Moderator.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Group Creation Requires Approval</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Select the page where users will go to view a particular group.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>You can modify the default template in order to customize the group list display.  Common tokens are: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Invalid page size specified. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Select the mode in which the module should display.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Module View Mode</value></data></root>

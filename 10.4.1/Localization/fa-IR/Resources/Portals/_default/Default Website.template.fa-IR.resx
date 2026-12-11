@@ -1,0 +1,507 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="PortalDescription.Text" xml:space="preserve">
+    <value>قالب وب سایت پیشفرض</value>
+  </data>
+  <data name="Setting.DefaultLanguage.Text" xml:space="preserve">
+    <value>fa-IR</value>
+  </data>
+  <data name="Setting.FooterText.Text" xml:space="preserve">
+    <value>© [year] — همهٔ حقوق وب‌سایت محفوظ است.</value>
+  </data>
+  <data name="Tab.Home.Content.Text" xml:space="preserve">
+    <value>خانه</value>
+  </data>
+  <data name="Tab.Home.Name.Text" xml:space="preserve">
+    <value>خانه</value>
+  </data>
+  <data name="Tab.Home.Title.Text" xml:space="preserve">
+    <value>خانه</value>
+  </data>
+  <data name="Tab.Home.BannerPane.Module.HomeBanner.Title.Text" xml:space="preserve">
+    <value>بنر صفحه اصلی</value>
+  </data>
+  <data name="Tab.Home.BannerPane.Module.HomeBanner.Content.H2.Text" xml:space="preserve">
+    <value>نصب با موفقیت انجام شد!</value>
+  </data>
+  <data name="Tab.Home.BannerPane.Module.HomeBanner.Content.H5.Text" xml:space="preserve">
+    <value>کد باز * مقیاس پذیر * توسعه پذیر * ایمن</value>
+  </data>
+  <data name="Tab.Home.BannerPane.Module.HomeBanner.Content.Lead.Text" xml:space="preserve">
+    <value>به نصب جدید دی ان ان فارسی خود خوش آمدید! دی ان ان فارسی به شما کمک می‌کند تا به‌سادگی راهکار وب دلخواه‌تان را بسازید. از دسترسی متن‌باز گرفته تا معماری مقیاس‌پذیر و چارچوبی قابل توسعه، می‌توانید در تمام مراحل روی امنیت آن حساب کنید. دی ان ان انتخابی مناسب برای کسب‌وکارهای کوچک، متوسط، بزرگ و سازمانی است!</value>
+  </data>
+  <data name="Tab.Home.BannerPane.Module.HomeBanner.Content.Image.Alt.Text" xml:space="preserve">
+    <value>لوگوی دی ان ان</value>
+  </data>
+  <data name="Tab.Home.BannerPane.Module.HomeBanner.Content.Image.Title.Text" xml:space="preserve">
+    <value>لوگوی دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Title.Text" xml:space="preserve">
+    <value>محتوای صفحه اصلی</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Build.DivId.Text" xml:space="preserve">
+    <value>build</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Build.H2.Text" xml:space="preserve">
+    <value>شروع ساخت</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Build.Lead.Text" xml:space="preserve">
+    <value>در سمت راست، نوار ابزار "Persona Bar" را خواهید دید؛ جایی که می‌توانید صفحات، کاربران، نقش‌ها، فایل‌ها، قالب‌ها، سایت‌ها و بسیاری موارد دیگر را مدیریت کنید.کافی‌ست نشانگر ماوس را روی گزینه‌های «محتوا»، «مدیریت» و «تنظیمات» ببرید تا بیشتر با امکانات آشنا شوید.</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.DivId.Text" xml:space="preserve">
+    <value>learn</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.H2.Text" xml:space="preserve">
+    <value>یادگیری دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Lead.Text" xml:space="preserve">
+    <value>فرقی نمی‌کنه تازه یک سایت دی ان ان به شما سپرده شده یا سال‌هاست با اون کار می‌کنید؛ همیشه چیزهای بیشتری برای یادگیری وجود داره. دی ان ان دهه‌هاست که وجود داره و بسیار قدرتمند و قابل اطمینانه.بیشتر یاد بگیرید. بیشتر انجام بدید.</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Administrators.Image.Alt.Text" xml:space="preserve">
+    <value>آیکون مدیریت</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Administrators.Image.Title.Text" xml:space="preserve">
+    <value>آیکون مدیریت</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Administrators.H4.Text" xml:space="preserve">
+    <value>مدیران</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Administrators.Div.Text" xml:space="preserve">
+    <value>مستندات مربوط به مدیران و کاربران سطح بالا (Host Users) را اینجا خواهید یافت. مدیران و کاربران سطح بالا وظایفی مثل نصب و ارتقا DNN، تنظیم دسترسی‌ها و نقش‌های امنیتی، به‌روزرسانی تنظیمات سایت، نصب و ارتقا افزونه‌ها، و بسیاری کارهای دیگر را انجام می‌دهند.</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Administrators.Button.Text" xml:space="preserve">
+    <value>بیشتر بدانید</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Developers.Image.Alt.Text" xml:space="preserve">
+    <value>آیکون توسعه دهنده</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Developers.Image.Title.Text" xml:space="preserve">
+    <value>آیکون توسعه دهنده</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Developers.H4.Text" xml:space="preserve">
+    <value>توسعه دهندگان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Developers.Div.Text" xml:space="preserve">
+    <value>DNN دارای یک API کد باز و نقاط توسعه‌ی متعددی است. توسعه‌دهندگان می‌توانند با استفاده از روش‌های مختلف برنامه‌نویسی، افزونه‌های اختصاصی خودشان را برای دی ان ان بسازند.محتوای این بخش به شما کمک می‌کند تا کار خود را آغاز کنید و بیشتر با مدل توسعه‌پذیری دی ان ان و الگوهای مناسب برنامه‌نویسی آن آشنا شوید.</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Developers.Button.Text" xml:space="preserve">
+    <value>بیشتر بدانید</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Designers.Image.Alt.Text" xml:space="preserve">
+    <value>آیکون طراحان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Designers.Image.Title.Text" xml:space="preserve">
+    <value>آیکون طراحان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Designers.H4.Text" xml:space="preserve">
+    <value>طراحان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Designers.Div.Text" xml:space="preserve">
+    <value>طراحان می‌توانند هر ظاهر دلخواهی را در دی ان ان پیاده‌سازی کنند و با محتوای این بخش، روند ساخت قالب‌های دی ان ان را به‌خوبی یاد بگیرند.اگر بتوانید آن را در فتوشاپ طراحی کنید، می‌توانید آن را به قالب دی ان ان تبدیل کنید!</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Learn.Designers.Button.Text" xml:space="preserve">
+    <value>بیشتر بدانید</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.DivId.Text" xml:space="preserve">
+    <value>extend</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.Image.Alt.Text" xml:space="preserve">
+    <value>لوگوی ابزار دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.Image.Title.Text" xml:space="preserve">
+    <value>لوگوی ابزار دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.H2.Text" xml:space="preserve">
+    <value>دی ان ان خود را گسترش دهید</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.H4.Text" xml:space="preserve">
+    <value>قالب ها و افزونه ها</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.Lead.Text" xml:space="preserve">
+    <value>صدها افزونه متن‌باز و تجاری برای دی ان ان وجود داره که فقط منتظرن تو کشفشون کنی و توی پروژه‌ی بعدی فوق‌العاده‌ات ازشون استفاده کنی! حتماً یه نگاهی بنداز و ببین کدومشون مناسب نیازهای پروژه‌ت هستن. همچنین فراموش نکن که می‌تونی خیلی راحت افزونه‌های اختصاصی خودت رو بسازی، یا با یکی از ارائه‌دهنده‌های قابل اعتماد توی اکوسیستم دی ان ان همکاری کنی تا این کار رو برات انجام بده.</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.PrimaryButton.Text" xml:space="preserve">
+    <value>افزونه های کد باز</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Extend.SecondaryButton.Text" xml:space="preserve">
+    <value>مشاهده فروشگاه دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DivId.Text" xml:space="preserve">
+    <value>participate</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.H2.Text" xml:space="preserve">
+    <value>در انجمن های دی ان ان مشارکت کنید</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.Lead.Text" xml:space="preserve">
+    <value>فارغ از اینکه چه نقشی دارید، جامعه ما از حضور شما استقبال می‌کند و شما را به مشارکت دعوت می‌کند. نه‌تنها می‌توانید کمک دریافت یا ارائه کنید، بلکه ممکن است در این مسیر دوستانی پیدا کنید که تا همیشه همراه‌تان بمانند.</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.SlackImage.Alt.Text" xml:space="preserve">
+    <value>لوگوی اسلک</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.SlackImage.Title.Text" xml:space="preserve">
+    <value>لوگوی اسلک</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DiscordImage.Alt.Text" xml:space="preserve">
+    <value>لوگوی دیسکورد</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DiscordImage.Title.Text" xml:space="preserve">
+    <value>لوگوی دیسکورد</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.GitHubImage.Alt.Text" xml:space="preserve">
+    <value>لوگوی گیت ها</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.GitHubImage.Title.Text" xml:space="preserve">
+    <value>لوگوی گیت ها</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnCommunityImage.Alt.Text" xml:space="preserve">
+    <value>لوگوی انجمن دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnCommunityImage.Title.Text" xml:space="preserve">
+    <value>لوگوی انجمن دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnForumsImage.Alt.Text" xml:space="preserve">
+    <value>انجمن دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnForumsImage.Title.Text" xml:space="preserve">
+    <value>انجمن دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnBlogsImage.Alt.Text" xml:space="preserve">
+    <value>بلاگ دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnBlogsImage.Title.Text" xml:space="preserve">
+    <value>بلاگ دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnDocsImage.Alt.Text" xml:space="preserve">
+    <value>مستندات دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnDocsImage.Title.Text" xml:space="preserve">
+    <value>مستندات دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnCommunityAltImage.Alt.Text" xml:space="preserve">
+    <value>انجمن دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnCommunityAltImage.Title.Text" xml:space="preserve">
+    <value>انجمن دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.EventsImage.Alt.Text" xml:space="preserve">
+    <value>رویدادها</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.EventsImage.Title.Text" xml:space="preserve">
+    <value>رویدادها</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnConnectGroupPhotoImage.Alt.Text" xml:space="preserve">
+    <value>عکس گروه دی ان ان Connect</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnConnectGroupPhotoImage.Title.Text" xml:space="preserve">
+    <value>عکس گروه دی ان ان Connect</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnSummitGroupPhotoImage.Alt.Text" xml:space="preserve">
+    <value>عکس گروه دی ان ان Summit</value>
+  </data>
+  <data name="Tab.Home.FluidPane.Module.HomeContent.Content.Participate.DnnSummitGroupPhotoImage.Title.Text" xml:space="preserve">
+    <value>عکس گروه دی ان ان Summit</value>
+  </data>
+  <data name="Tab.Home.FooterPane.Module.FooterContent.Title.Text" xml:space="preserve">
+    <value>محتوای فوتر</value>
+  </data>
+  <data name="Tab.Home.FooterPane.Module.FooterContent.Content.DnnFooterLogoImage.Alt.Text" xml:space="preserve">
+    <value>لوگوی فوتر دی ان ان</value>
+  </data>
+  <data name="Tab.Home.FooterPane.Module.FooterContent.Content.DnnFooterLogoImage.Title.Text" xml:space="preserve">
+    <value>لوگوی فوتر دی ان ان</value>
+  </data>
+  <data name="Tab.Build.Content.Text" xml:space="preserve">
+    <value>بسازید</value>
+  </data>
+  <data name="Tab.Build.Name.Text" xml:space="preserve">
+    <value>بسازید</value>
+  </data>
+  <data name="Tab.Build.Title.Text" xml:space="preserve">
+    <value>بسازید</value>
+  </data>
+  <data name="Tab.Build.Url.Text" xml:space="preserve">
+    <value>/#build</value>
+  </data>
+  <data name="Tab.Learn.Content.Text" xml:space="preserve">
+    <value>یاد بگیرید</value>
+  </data>
+  <data name="Tab.Learn.Name.Text" xml:space="preserve">
+    <value>یاد بگیرید</value>
+  </data>
+  <data name="Tab.Learn.Title.Text" xml:space="preserve">
+    <value>یاد بگیرید</value>
+  </data>
+  <data name="Tab.Learn.Url.Text" xml:space="preserve">
+    <value>/#learn</value>
+  </data>
+  <data name="Tab.Extend.Content.Text" xml:space="preserve">
+    <value>گسترس قابلیت</value>
+  </data>
+  <data name="Tab.Extend.Name.Text" xml:space="preserve">
+    <value>گسترس قابلیت</value>
+  </data>
+  <data name="Tab.Extend.Title.Text" xml:space="preserve">
+    <value>گسترس قابلیت</value>
+  </data>
+  <data name="Tab.Extend.Url.Text" xml:space="preserve">
+    <value>/#extend</value>
+  </data>
+  <data name="Tab.Participate.Content.Text" xml:space="preserve">
+    <value>مشارکت!</value>
+  </data>
+  <data name="Tab.Participate.Name.Text" xml:space="preserve">
+    <value>مشارکت!</value>
+  </data>
+  <data name="Tab.Participate.Title.Text" xml:space="preserve">
+    <value>مشارکت!</value>
+  </data>
+  <data name="Tab.Participate.Url.Text" xml:space="preserve">
+    <value>/#participate</value>
+  </data>
+  <data name="Tab.ActivityFeed.Content.Text" xml:space="preserve">
+    <value>فعالیت ها</value>
+  </data>
+  <data name="Tab.ActivityFeed.Name.Text" xml:space="preserve">
+    <value>فعالیت ها</value>
+  </data>
+  <data name="Tab.ActivityFeed.Title.Text" xml:space="preserve">
+    <value>فعالیت ها</value>
+  </data>
+  <data name="Tab.ActivityFeed.ContentPane.Module.MemberDirectory.Title.Text" xml:space="preserve">
+    <value>فهرست اعضا</value>
+  </data>
+  <data name="Tab.ActivityFeed.ContentPane.Module.Navigation.Title.Text" xml:space="preserve">
+    <value>دسترسی سریع</value>
+  </data>
+  <data name="Tab.ActivityFeed.ContentPane.Module.ViewProfile.Title.Text" xml:space="preserve">
+    <value>مشاهده پروفایل</value>
+  </data>
+  <data name="Tab.ActivityFeed.ContentPane.Module.Journal.Title.Text" xml:space="preserve">
+    <value>شبکه اجتماعی</value>
+  </data>
+  <data name="Tab.SearchResults.Content.Text" xml:space="preserve">
+    <value>نتایج جستجو</value>
+  </data>
+  <data name="Tab.SearchResults.Name.Text" xml:space="preserve">
+    <value>نتایج جستجو</value>
+  </data>
+  <data name="Tab.SearchResults.Title.Text" xml:space="preserve">
+    <value>نتایج جستجو</value>
+  </data>
+  <data name="Tab.SearchResults.ContentPane.Module.SearchResults.Title.Text" xml:space="preserve">
+    <value>نتایج جستجو</value>
+  </data>
+  <data name="Tab.404ErrorPage.Content.Text" xml:space="preserve">
+    <value>خطای 404</value>
+  </data>
+  <data name="Tab.404ErrorPage.Name.Text" xml:space="preserve">
+    <value>خطای 404</value>
+  </data>
+  <data name="Tab.404ErrorPage.Title.Text" xml:space="preserve">
+    <value>خطای 404</value>
+  </data>
+  <data name="Tab.404ErrorPage.Module.Title.Text" xml:space="preserve">
+    <value>صفحه یافت نشد</value>
+  </data>
+  <data name="Tab.404ErrorPage.Module.Content.Text" xml:space="preserve">
+    <value>با عرض پوزش، صفحه ای که به دنبال آن هستید یافت نمی شود و ممکن است حذف شده باشد یا نام آن تغییر کرده باشد، یا به طور موقت در دسترس نیست. توصیه می شود دوباره از صفحه اصلی شروع کنید. اگر مشکل ادامه داشت یا نمی توانید آنچه را که به دنبال آن هستید پیدا کنید، با ما تماس بگیرید.</value>
+  </data>
+  <data name="Tab.MyProfile.Content.Text" xml:space="preserve">
+    <value>پروفایل من</value>
+  </data>
+  <data name="Tab.MyProfile.Name.Text" xml:space="preserve">
+    <value>پروفایل من</value>
+  </data>
+  <data name="Tab.MyProfile.Title.Text" xml:space="preserve">
+    <value>پروفایل من</value>
+  </data>
+  <data name="Tab.MyProfile.ContentPane.Module.MemberDirectory.Title.Text" xml:space="preserve">
+    <value>فهرست اعضا</value>
+  </data>
+  <data name="Tab.MyProfile.ContentPane.Module.Navigation.Title.Text" xml:space="preserve">
+    <value>دسترسی سریع</value>
+  </data>
+  <data name="Tab.MyProfile.ContentPane.Module.ViewProfile.Title.Text" xml:space="preserve">
+    <value>مشاهده پروفایل</value>
+  </data>
+  <data name="Tab.MyFriends.Content.Text" xml:space="preserve">
+    <value>دوستان من</value>
+  </data>
+  <data name="Tab.MyFriends.Name.Text" xml:space="preserve">
+    <value>دوستان</value>
+  </data>
+  <data name="Tab.MyFriends.Title.Text" xml:space="preserve">
+    <value>دوستان من</value>
+  </data>
+  <data name="Tab.MyFriends.ContentPane.Module.MemberDirectory.Title.Text" xml:space="preserve">
+    <value>فهرست اعضا</value>
+  </data>
+  <data name="Tab.MyFriends.ContentPane.Module.Navigation.Title.Text" xml:space="preserve">
+    <value>دسترسی سریع</value>
+  </data>
+  <data name="Tab.MyFriends.ContentPane.Module.ViewProfile.Title.Text" xml:space="preserve">
+    <value>مشاهده پروفایل</value>
+  </data>
+  <data name="Tab.MyMessages.Content.Text" xml:space="preserve">
+    <value>پیام های من</value>
+  </data>
+  <data name="Tab.MyMessages.Name.Text" xml:space="preserve">
+    <value>پیام ها</value>
+  </data>
+  <data name="Tab.MyMessages.Title.Text" xml:space="preserve">
+    <value>پیام های من</value>
+  </data>
+  <data name="Tab.MyMessages.ContentPane.Module.MemberDirectory.Title.Text" xml:space="preserve">
+    <value>فهرست اعضا</value>
+  </data>
+  <data name="Tab.MyMessages.ContentPane.Module.Navigation.Title.Text" xml:space="preserve">
+    <value>دسترسی سریع</value>
+  </data>
+  <data name="Tab.MyMessages.ContentPane.Module.ViewProfile.Title.Text" xml:space="preserve">
+    <value>مشاهده پروفایل</value>
+  </data>
+  <data name="Tab.MyMessages.ContentPane.Module.MessageCenter.Title.Text" xml:space="preserve">
+    <value>مرکز پیام</value>
+  </data>
+  <data name="Tab.WebsiteAdministration.Content.Text" xml:space="preserve">
+    <value>مدیریت وب سایت</value>
+  </data>
+  <data name="Tab.WebsiteAdministration.Name.Text" xml:space="preserve">
+    <value>مدیر</value>
+  </data>
+  <data name="Tab.WebsiteAdministration.Title.Text" xml:space="preserve">
+    <value>مدیریت وب سایت</value>
+  </data>
+  <data name="Tab.WebsiteAdministration.ContentPane.Module.BasicFeatures.Title.Text" xml:space="preserve">
+    <value>ویژگی های پایه</value>
+  </data>
+  <data name="Tab.FileManagement.Content.Text" xml:space="preserve">
+    <value>File Management</value>
+  </data>
+  <data name="Tab.FileManagement.Name.Text" xml:space="preserve">
+    <value>File Management</value>
+  </data>
+  <data name="Tab.FileManagement.Title.Text" xml:space="preserve">
+    <value>مدیریت وب سایت</value>
+  </data>
+  <data name="Tab.FileManagement.ContentPane.Module.ResourceManager.Title.Text" xml:space="preserve">
+    <value>Resource Manager</value>
+  </data>
+</root>

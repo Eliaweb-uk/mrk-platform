@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plFolder.Text" xml:space="preserve"><value>Mappe</value></data><data name="plFolder.Help" xml:space="preserve"><value>Velg mappen du vil eksportere filen til.</value></data><data name="plFile.Text" xml:space="preserve"><value>Fil</value></data><data name="plFile.Help" xml:space="preserve"><value>Skriv inn et navn for eksportfilen.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Eksporter</value></data><data name="ControlTitle_exportmodule.Text" xml:space="preserve"><value>Eksportmodul</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Eksportmodul&lt;/h1&gt;&lt;p&gt;Administratorer kan eksportere innhold for den angitte modulen.&lt;/p&gt;</value></data><data name="NoContent.Text" xml:space="preserve"><value>Modulen som er oppgitt har ikke noe innhold.</value></data><data name="ExportNotSupported.Text" xml:space="preserve"><value>Modulen som er oppgitt støtter ikke eksport av innhold.</value></data><data name="Error.Text" xml:space="preserve"><value>Det oppsto en feil under eksporten.</value></data><data name="Validation.Text" xml:space="preserve"><value>Du må angi en mappe og fil for eksport.</value></data><data name="Root.Text" xml:space="preserve"><value>Rot</value></data></root>

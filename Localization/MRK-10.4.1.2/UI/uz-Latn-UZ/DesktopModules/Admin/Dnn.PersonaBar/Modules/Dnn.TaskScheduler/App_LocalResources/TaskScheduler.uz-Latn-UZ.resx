@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Ядровий ҳолатни кўриш</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Тақвим тарихини кўриш</value></data><data name="plType.Text" xml:space="preserve"><value>Барча синф номи ва йиғилиш</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Схемага киритиш</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Давомийлиги</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Бу вазифа қанча тез бажарилишини аниқлаш учун вақт оралиғини белгиланг.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Дақиқалар</value></data><data name="Days.Text" xml:space="preserve"><value>Кунлар</value></data><data name="Hours.Text" xml:space="preserve"><value>Соат</value></data><data name="Weeks.Text" xml:space="preserve"><value>Ҳафталар</value></data><data name="Months.Text" xml:space="preserve"><value>ой</value></data><data name="Years.Text" xml:space="preserve"><value>Ўйин</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Вақт ўтиши</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Бу вазифани хатодан кейин қайта бажариш учун вақт оралиғини белгиланг.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Тақвим тарихини сақлаш</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Яқинда бажарилган ишларни сақлаш учун тегишли вақтни танланг.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Оқибатда ишга тушириш</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Веб дастур ишга тушганда бу ҳодисани амалга ошириш учун "Дастурий дастурни бошлаш"ни танланг. APPLICATION_ENDда ишлатиладиган ҳодисалар баъзи хостларда ишончли ишлатилмаган бўлиши мумкинлигини эсда тутинг.</value></data><data name="None.Text" xml:space="preserve"><value>Йўқ</value></data><data name="All.Text" xml:space="preserve"><value>Ҳаммаси</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Ишларни ортга қайтариш</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Бу қутини ушбу ҳодисани сервер ўчиши вақтида ҳар бир ўчирилган тезликда бир марта бажариш учун танланг.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Объект боғлиқликлари</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Ушбу воқеага боғлиқ бўлган жадвал ёки бошқа объектларни киритинг.  Мисол учун "Фойдаланувчилар,ФойдаланувчиларОнлайн"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Ўзгартиришларингиз сақланди.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Тақвим элементи ўчирилди.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Сценарий элементи ўчирилмади. Илтимос, кейинроқ урининг.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Ишни ўзгартириш</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Схемаси ҳақида&lt;/h1&gt;&lt;p&gt;Сизга белгиланган оралиқларда бажариладиган вазифаларни режалаштиришга имкон беради.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Бу тўлиқ синф номи ва ундан кейин йиғма номдир.  Мисол учун "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Сервер номи:</value></data><data name="plServers.Help" xml:space="preserve"><value>Ягона сервер бўйича режалаштирилган вазифаларни филтрланг ёки барча вазифаларни кўриш учун Ҳаммасини танланг.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Сониялар</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Ушбу вазифа учун вақт жадвалини ишга тушириш учун бу қутини танланг.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Яқинда бажарилган иш учун ном киритинг.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Ёрдамчи ном</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Энди ишга тушириш</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Олиб ташлаш</value></data><data name="RunNow.Text" xml:space="preserve"><value>Буюм тезкор амалга ошириш учун жадвалга қўшилган.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Яқинда ўтказилган тадбирлар ҳақида маълумот бериш керак.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Соат тезлиги диапазони 1 дан 999999 гача.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Сиз тезкорлик қийматини 1 дан 999999 гача белгилашингиз керак.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Қайта уриниш тезлиги 1 дан 999999 гача.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Ягона бошланиш санаси/вақти</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Яқинда бажарилган иш учун бошланиш санаси/вақтини киритинг.  Эслатиб ўтамиз: Агар сервер белгиланган вақтда тўхтаб қолса ёки бошқа ишлар аллақачон бажарилаётган бўлса, бу иш сервер қайта интернетга уланган заҳоти бажарилади.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Фреквенса ва қайта уриниш қийматлари нодуруст, чунки қайта уриниш интервали фреквенса интервалидан ошиб кетган.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Мазкур элементни режага қўшиш</value></data><data name="Type.Header" xml:space="preserve"><value>Тури</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Фаоллаштирилган</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>ҚАЙТАРИШ ВАҚТИ ЎТДИ</value></data><data name="NextStart.Header" xml:space="preserve"><value>Кейинги бошланиш</value></data><data name="NextStart.Label" xml:space="preserve"><value>Кейинги бошланиш</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Тарих</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Ҳар</value></data><data name="Minute.Text" xml:space="preserve"><value>дақиқа</value></data><data name="Hour.Text" xml:space="preserve"><value>Соат</value></data><data name="Day.Text" xml:space="preserve"><value>Кун</value></data><data name="n/a.Text" xml:space="preserve"><value>м/н</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Тақвим</value></data><data name="Name.Header" xml:space="preserve"><value>Иш номи</value></data><data name="History.Text" xml:space="preserve"><value>Тарихни кўриш</value></data><data name="Status.Text" xml:space="preserve"><value>Ҳолатни кўриш</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Журнал</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Тақвимчи режими:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Таймер усули иш жараёни ишга тушганида, тақвимдаги вазифаларни бажариш учун алоҳида занжирни сақлаб туради. Бошқача қилиб айтганда, HTTP сўровлари қилинганда сўров усули вазифаларни бажаради.  Сиз "Ожиз"ни танлаб, вақт жадвалини ҳам ўчириб қўйишингиз мумкин.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Ожизлаштирилган</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Таймер усули</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Талаб усули</value></data><data name="Settings.Text" xml:space="preserve"><value>Параметрлар</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Схемага киритиш кечикиши:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Система қайта ишга туширилгандан кейин, барча режалаштирилган ишларни бажаришдан олдин кутиши керак бўлган дақиқалар сони. Дефолт 1 дақиқа.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Қиммат дақиқаларда бўлиши керак.</value></data><data name="Started.Header" xml:space="preserve"><value>Бошланган</value></data><data name="Ended.Header" xml:space="preserve"><value>Тугатилди</value></data><data name="Duration.Header" xml:space="preserve"><value>Давомийлиги (сонияларда)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Муваффақиятли</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Бошлаш/Охирга етказиш/Кейинги бошланиш</value></data><data name="Notes.Header" xml:space="preserve"><value>Ёдлаш</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Ишлар тарихи</value></data><data name="Description.Header" xml:space="preserve"><value>Тасвирлаш</value></data><data name="Start.Header" xml:space="preserve"><value>Бошлаш/Охир/Кейинги</value></data><data name="Server.Header" xml:space="preserve"><value>Серверда ишга туширилди</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Ҳолат:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Максимал занжирлар:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Фаол занжирлар:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Бошланган:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Буйруқ:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Мавзулар ишланмоқда</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Объект боғлиқликлари: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Қўлланувчи: </value></data><data name="Thread.Header" xml:space="preserve"><value>Тана: </value></data><data name="Servers.Header" xml:space="preserve"><value>Серверлар: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Қатордаги нарсалар</value></data><data name="Overdue.Header" xml:space="preserve"><value>Ўтказиб юборилган (секундларда): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Қолган вақт: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Қаторда иш йўқ</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Қачонки навбатда ёки ишлаётган вазифалар бўлса, улар бу ерда пайдо бўлади.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Тақвимчи ҳозирда ўчирилган.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Яқинда ишга туширилган</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Бошлаш</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Тухтатиш</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Захиралаш</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Тақвим ҳолати</value></data><data name="Stop.Header" xml:space="preserve"><value>Тухтатиш</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>МАҚСАД ҚАДАМИ</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Тақвим тарихи</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Ишлар тарихи: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Бекор қилиш</value></data><data name="Update.Text" xml:space="preserve"><value>Янгилаш</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>ЎРНАТИЛМАДИ</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>ТАҚДИМНИ ОЧИШНИ КУТИШ</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>ЮКЛАНИШДАГИ ОҚИБАТИ СКЕЙЛ</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>ЮРИТИШ ВАҚТ ТАҚВИМИ</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>РАҚАМЛИ САВОЛ СКЕЙЛИНГИ</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>СЎРОВ ҚАТНАШИБ ТУРАДИ</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>ЎЧИРИЛМОҚДА</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Схемалар параметрлари муваффақиятли янгиланди.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Яқинда янгиланган Илтимос, кейинроқ урининг.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Тақвимчи муваффақиятли ишга туширилди.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Схемага киритилмади. Илтимос, кейинроқ урининг.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Тақвимчи муваффақиятли тўхтатилди.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Схемага киритиш тўхтатилди. Илтимос, кейинроқ урининг.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Схемаси</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Сценарийни тўхтатиш</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Хатолардан сақланиш учун, бу вақт жадвалини қуйидаги веб-серверларда ишлаш учун созлашни тавсия қиламиз:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Лекин давом эттирасизми?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Схемага киритиш бошланиши кечиктирилиши (мин):</value></data><data name="processing.Text" xml:space="preserve"><value>Ишлаб чиқилмоқда...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Ушбу элементни режага қўшиб бўлмади. Илтимос, кейинроқ урининг.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Серверда ишлайди</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>УЗОҚЛИГИ (сек)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Тақвим</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Тақвим элементи муваффақиятли янгиланди.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Яқиндагина янгиланган Илтимос, кейинроқ урининг.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Яқинда яратилган</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Яқинда яратилган файлни очиш учун қулфни очишга уриниш. Илтимос, кейинроқ урининг.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Бу вақт жадвали элементини йўқ қилишни хоҳлайсизми?</value></data><data name="Yes.Text" xml:space="preserve"><value>Ҳа</value></data><data name="No.Text" xml:space="preserve"><value>Йўқ</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Сиз ўзгаришларни бекор қилишни хоҳлайсизми?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Сервер вақти:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Вазифани қўшиш</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} саҳифа учун натижалар</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Кўрсатиш {0}-{1} дан {2} натижалар</value></data><data name="Servers.Text" xml:space="preserve"><value>Серверлар</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>бир дақиқадан камроқ</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>дақиқа</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>дақиқа</value></data><data name="HourSingular.Text" xml:space="preserve"><value>соат</value></data><data name="HourPlural.Text" xml:space="preserve"><value>соат</value></data><data name="DaySingular.Text" xml:space="preserve"><value>кун</value></data><data name="DayPlural.Text" xml:space="preserve"><value>кун</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Иш тафсилотларини олиш муваффақиятсиз якунланди. Илтимос, воқеа журналини тўлиқ маълумот учун кўринг.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Маълум қилинганда, --{0} Байроқ бўш бўлмаслиги керак.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Маълум қилинганда, --{0} байроқ рақам бўлиши керак.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Маълум қилинганда, --{0} байроқ True ёки False бўлиши керак.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>Бу...{0} байроқ керак.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Сиз -- ни қўллаб, режалаштирилган элементнинг ID'сини кўрсатишингиз керак{0} Файлни биринчи аргумент сифатида ўтказиш орқали ёки ундан олдинги аргумент сифатида рақамни ўтказиш орқали қайтариш мумкин.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Вазифа аллақачон ўчирилган.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Вазифа аллақачон ишга туширилган.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>ID билан иш топилмади {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Иш {0} топилди.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Ишлар топилмади.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Мақсад муваффақиятли янгиланди.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Ишни янгилаш муваффақиятсиз якунланди.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Маълум қилинган тақвим вазифаси учун маълумотларни олиш. DNN буларни жадваллар ёки тақвим элементлари деб аташади. Уларни ишга айлантир.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Қайта олишни истаган нарсанинг тақвим ID'си. Агар сиз ID'ни буйруқ номидан кейинги биринчи қиймат сифатида ўтказсангиз, сиз буни очиқчасига ишлатишингизга ҳожат йўқ &lt;span class="mono"&gt;--id&lt;/span&gt; байроқ номи.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Мақсадни олиш&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Натижалар&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Схемаси&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дўстона&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Хабарлар жўнатиш&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Тури&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Кейинги&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Фаоллаштирилган&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Қаттиқ диск&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Яратилган&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Бошлаш санаси&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Маълум қилинган мезонларга асосланган тақвимдаги вазифалар рўйхатини олади. DNN буларни жадваллар ёки тақвим элементлари деб аташади. Уларни ишга айлантир.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Агар кўрсатилган бўлса, Prompt ишга туширилган (агар бу байроқ true деб ўрнатилган бўлса) ёки ўчирилган (агар бу байроқ false деб ўрнатилган бўлса) вазифаларни қайтаради. Агар бу байроқ кўрсатилмаган бўлса, Prompt ишларни уларнинг ишга туширилган ҳолатига қарамай қайтаради.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Агар кўрсатилган бўлса, Prompt ифодага мос келадиган Friendly Name'ли вазифаларни қайтаради. Бу юлдузча ( &lt;span class="mono"&gt;*&lt;/span&gt; ) нуқсонсиз (0) ёки кўпроқ белгиларни ифодалаш учун.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Барча вазифаларни рўйхатга олиш&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Натижалар&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Схемаси&lt;/th&gt;
+      &lt;th&gt;Дўстона&lt;/th&gt;
+      &lt;th&gt;Кейинги&lt;/th&gt;
+      &lt;th&gt;Фаоллаштирилган&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Хабарлар&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Кэшни тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Клиентнинг боғлиқ файлларини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Журнал буферини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Модуль кешини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10та вазифа топилди&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Барча ишга туширилган вазифаларни рўйхатга олиш&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Натижалар&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Схемаси&lt;/th&gt;
+      &lt;th&gt;Дўстона&lt;/th&gt;
+      &lt;th&gt;Кейинги&lt;/th&gt;
+      &lt;th&gt;Фаоллаштирилган&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Хабарлар&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Модуль кешини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Схемалар тарихини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Қидириш: Сайт қидиргичи&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4та вазифа топилди&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Асосий вазифалар рўйхатини кўрсатинг &amp;quot;тозалаш&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Натижалар&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Схемаси&lt;/th&gt;
+      &lt;th&gt;Дўстона&lt;/th&gt;
+      &lt;th&gt;Кейинги&lt;/th&gt;
+      &lt;th&gt;Фаоллаштирилган&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Кэшни тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Клиентнинг боғлиқ файлларини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Журнал буферини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Модуль кешини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Чиқиш кешини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Схемалар тарихини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Онлайн фойдаланувчиларни тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7та вазифа топилди&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Асосий вазифалар рўйхатини кўрсатинг &amp;quot;тозалаш&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Натижалар&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Схемаси&lt;/th&gt;
+      &lt;th&gt;Дўстона&lt;/th&gt;
+      &lt;th&gt;Кейинги&lt;/th&gt;
+      &lt;th&gt;Фаоллаштирилган&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Модуль кешини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Схемалар тарихини тозалаш&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2та вазифа топилди&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Маълум қилинган режалаштирилган вазифанинг хоссаларини ўрнатиш ёки янгилаш.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Агар тўғри бўлса, кўрсатилган вазифа ишга туширилади. Агар бу False бўлса, кўрсатилган вазифа ишга туширилмайди.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Янгилашингиз керак бўлган вазифанинг тақвим ID'си. Сиз буни очиқ ёзишдан сақланишингиз мумкин &lt;span class="mono"&gt;--id&lt;/span&gt; Фақат биринчи аргумент сифатида режа ID'ни ўтказиш билан белгини кўрсатинг.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;_Очиқ &amp;quot;Схемалар тарихини тозалаш&amp;quot; Иш&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Натижалар&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Схемаси&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дўстона&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Схемалар тарихини тозалаш&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Тури&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Кейинги&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Фаоллаштирилган&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Қаттиқ диск&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ёлғон&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Яратилган&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Бошлаш санаси&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 вазифа янгиланди
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Схемалар буйруқлари</value></data></root>

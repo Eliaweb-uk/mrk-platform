@@ -1,0 +1,187 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="comment.Text" xml:space="preserve"><value>Yorum</value></data><data name="Comments.Text" xml:space="preserve"><value>Yorumlar</value></data><data name="journal_status.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;
+</value></data><data name="{resx:like}.Text" xml:space="preserve"><value>- Benim gibi.</value></data><data name="{resx:unlike}.Text" xml:space="preserve"><value>Farklı.</value></data><data name="{resx:and}.Text" xml:space="preserve"><value>ve</value></data><data name="{resx:likesthis}.Text" xml:space="preserve"><value>bunu beğeniyor</value></data><data name="{resx:likethis}.Text" xml:space="preserve"><value>Bu şekilde</value></data><data name="{resx:other}.Text" xml:space="preserve"><value>diğeri</value></data><data name="{resx:others}.Text" xml:space="preserve"><value>diğerleri</value></data><data name="{resx:you}.Text" xml:space="preserve"><value>Sen</value></data><data name="{resx:youlikethis}.Text" xml:space="preserve"><value>Bunu sevdin mi?</value></data><data name="{resx:comment}.Text" xml:space="preserve"><value>Yorum</value></data><data name="{resx:leavecomment}.Text" xml:space="preserve"><value>Bir şeyler...</value></data><data name="journal_link.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jlink dnnClear"&gt;
+			&lt;a href="[journaldata:Url]" target="_blank"&gt;&lt;img src="[journaldata:ImageUrl]" /&gt;&lt;/a&gt;
+			&lt;div&gt;&lt;a href="[journaldata:Url]" target="_blank"&gt;[journaldata:Title]&lt;/a&gt;&lt;br /&gt;[journaldata:Description]&lt;/div&gt;
+			
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="journal_photo.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jphoto dnnClear"&gt;
+			&lt;a href="[journaldata:ImageUrl]" target="_blank"&gt;&lt;img src="[journaldata:ImageUrl]" style="width:250px;" /&gt;&lt;/a&gt;
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="UserFolderTitle.Text" xml:space="preserve"><value>Dosyalarım</value></data><data name="journal_file.Text" xml:space="preserve"><value>&lt;div class="author"&gt;
+	&lt;img src="[JournalProfile:relativeurl|32]" /&gt;
+&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;[JournalItem:Summary]
+		&lt;div class="jfile dnnClear"&gt;
+			&lt;img src="[journaldata:ImageUrl]" /&gt;
+			&lt;div&gt;&lt;a href="[journaldata:Url]" target="_blank"&gt;[journaldata:Title]&lt;/a&gt;&lt;br /&gt;[journaldata:Description]&lt;/div&gt;
+			
+		&lt;/div&gt;
+	&lt;/p&gt;
+
+	&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+	[JOURNALCONTROL:COMMENTAREA]
+&lt;/div&gt;</value></data><data name="file.Text" xml:space="preserve"><value>Dosyalar</value></data><data name="link.Text" xml:space="preserve"><value>Sol</value></data><data name="photo.Text" xml:space="preserve"><value>Fotoğraflar</value></data><data name="status.Text" xml:space="preserve"><value>Mesajlar</value></data><data name="forum_reply.Text" xml:space="preserve"><value>Forum Cevapları</value></data><data name="forum_topic.Text" xml:space="preserve"><value>Forum Konuları</value></data><data name="journal_forum_reply.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;cevapladı: &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="journal_forum_topic.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;Konu yaratıldı: &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="blog.Text" xml:space="preserve"><value>Bloglar</value></data><data name="journal_blog.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;&lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+	
+	&lt;/div&gt;</value></data><data name="groupcreate.Text" xml:space="preserve"><value>Gruplar Yapılandırıldı</value></data><data name="groupjoin.Text" xml:space="preserve"><value>Gruplara Katıldı</value></data><data name="journal_groupcreate.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;grubu yarattı &lt;a href="[journaldata:Url]"&gt;[JournalItem:Title]&lt;/a&gt;&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;</value></data><data name="journal_groupjoin.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt;Gruptan ayrıldım. &lt;a href="[journaldata:Url]"&gt;[JournalItem:Title]&lt;/a&gt;&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:COMMENTLINK]{/CanComment}
+	&lt;/p&gt;
+		[JOURNALCONTROL:LIKELIST]
+		[JOURNALCONTROL:COMMENTAREA]
+	&lt;/div&gt;</value></data><data name="achievement.Action" xml:space="preserve"><value>Başarıya ulaşmış.</value></data><data name="achievement.Text" xml:space="preserve"><value>Kazanılan Başarı</value></data><data name="answer.Action" xml:space="preserve"><value>Soruyu cevapladın.</value></data><data name="answer.Text" xml:space="preserve"><value>Cevaplar</value></data><data name="articleadd.Action" xml:space="preserve"><value>bir makale ekledi</value></data><data name="articleadd.Text" xml:space="preserve"><value>Makaleler</value></data><data name="comment.Action" xml:space="preserve"><value>yorumlandı</value></data><data name="documentadd.Action" xml:space="preserve"><value>belge eklendi</value></data><data name="documentadd.Text" xml:space="preserve"><value>Belgeler</value></data><data name="documentupdate.Action" xml:space="preserve"><value>belge güncellendi</value></data><data name="documentupdate.Text" xml:space="preserve"><value>Belgeler Güncellendi</value></data><data name="eventattend.Action" xml:space="preserve"><value>Etkinliğe katılıyor</value></data><data name="eventattend.Text" xml:space="preserve"><value>Katılımcı Olayları</value></data><data name="eventcreate.Action" xml:space="preserve"><value>olayı yarattı</value></data><data name="eventcreate.Text" xml:space="preserve"><value>Olay</value></data><data name="friend.Text" xml:space="preserve"><value>Arkadaş.</value></data><data name="ideaadd.Action" xml:space="preserve"><value>fikir ekledi</value></data><data name="ideaadd.Text" xml:space="preserve"><value>Fikirler</value></data><data name="ideaupdate.Action" xml:space="preserve"><value>Fikir güncellendi</value></data><data name="ideaupdate.Text" xml:space="preserve"><value>Güncellenmiş Fikirler</value></data><data name="journal_generic.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="privilege.Action" xml:space="preserve"><value>Bu ayrıcalığı kazanmış.</value></data><data name="privilege.Text" xml:space="preserve"><value>Kazanılan ayrıcalıklar</value></data><data name="projectcreated.Action" xml:space="preserve"><value>yeni proje yarattı</value></data><data name="projectcreated.Text" xml:space="preserve"><value>Proje Yapılandırıldı</value></data><data name="projectupdate.Action" xml:space="preserve"><value>projeyi güncelledi</value></data><data name="projectupdated.Text" xml:space="preserve"><value>Proje Güncellendi</value></data><data name="question.Action" xml:space="preserve"><value>Soru sordum.</value></data><data name="question.Text" xml:space="preserve"><value>Sorular</value></data><data name="reviewadd.Action" xml:space="preserve"><value>için inceleme eklendi</value></data><data name="reviewadd.Text" xml:space="preserve"><value>İnceleme</value></data><data name="reviewupdate.Action" xml:space="preserve"><value>için güncellenmiş inceleme</value></data><data name="reviewupdate.Text" xml:space="preserve"><value>Güncellenmiş incelemeler</value></data><data name="survey.Action" xml:space="preserve"><value>anket tamamlandı</value></data><data name="survey.Text" xml:space="preserve"><value>Anket tamamlandı</value></data><data name="taskadd.Action" xml:space="preserve"><value>yeni bir görev oluşturdu</value></data><data name="taskadd.Text" xml:space="preserve"><value>Görevler</value></data><data name="taskupdate.Action" xml:space="preserve"><value>görevi güncelledi</value></data><data name="taskupdate.Text" xml:space="preserve"><value>Güncellenmiş Görevler</value></data><data name="videoadd.Action" xml:space="preserve"><value>video eklendi</value></data><data name="videoadd.Text" xml:space="preserve"><value>Videolar</value></data><data name="vote.Action" xml:space="preserve"><value>için oylandı</value></data><data name="vote.Text" xml:space="preserve"><value>Oy</value></data><data name="wikiadd.Action" xml:space="preserve"><value>wiki öğesini ekledi</value></data><data name="wikiadd.Text" xml:space="preserve"><value>Wiki</value></data><data name="wikiupdate.Action" xml:space="preserve"><value>wiki maddesini güncelledi</value></data><data name="wikiupdate.Text" xml:space="preserve"><value>Güncellenmiş Wiki</value></data><data name="badge.Action" xml:space="preserve"><value>- Bağlama aldım.</value></data><data name="badge.Text" xml:space="preserve"><value>Badges Received</value></data><data name="journal_badge.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_comment.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_ideaadd.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_ideaupdate.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="journal_vote.Text" xml:space="preserve"><value>&lt;div class="author"&gt;&lt;img src="[JournalProfile:relativeurl|32]" /&gt;&lt;/div&gt;
+&lt;div class="journalitem"&gt;
+	&lt;p&gt;
+		&lt;span class="authorname"&gt;[JournalControl:AUTHORNAMELINK]&lt;/span&gt; [journalitem:action] &lt;a href="[journaldata:Url]"&gt;[journalitem:Title]&lt;/a&gt;
+&lt;div class="dnnClear"&gt;&lt;i&gt;[journalitem:Summary]&lt;/i&gt;&lt;/div&gt;
+&lt;/p&gt;
+		&lt;p class="journalfooter"&gt;
+		&lt;abbr title="[journalItem:DateCreated]"&gt;[journalitem:TimeFrame]&lt;/abbr&gt; {CanComment}&lt;span&gt;&amp;#149;&lt;/span&gt; [JOURNALCONTROL:LIKELINK] &lt;span&gt;&amp;#149;&lt;/span&gt; &lt;a href="[journaldata:Url]"&gt;Daha Fazlasını Oku&lt;/a&gt;{/CanComment}
+	&lt;/p&gt;
+	[JOURNALCONTROL:LIKELIST]
+&lt;/div&gt;</value></data><data name="Notification_Mention.Body" xml:space="preserve"><value>{0}</value></data><data name="Notification_Mention.Subject" xml:space="preserve"><value>{0} Bir yazıda senden bahsetmiştim. {1}</value></data><data name="Notification_MentionType_Comment.Text" xml:space="preserve"><value>Yorum</value></data><data name="Notification_MentionType_Post.Text" xml:space="preserve"><value>Posta</value></data><data name="product.Text" xml:space="preserve"><value>Ürünler</value></data><data name="challengeadded.Action" xml:space="preserve"><value>Bu meydan okumayı yayınladım.</value></data><data name="challengeadded.Text" xml:space="preserve"><value>Zorluklar eklendi</value></data><data name="challengecompleted.Action" xml:space="preserve"><value>Zorlu görevi tamamladım.</value></data><data name="challengecompleted.Text" xml:space="preserve"><value>Zorluklar tamamlandı</value></data></root>

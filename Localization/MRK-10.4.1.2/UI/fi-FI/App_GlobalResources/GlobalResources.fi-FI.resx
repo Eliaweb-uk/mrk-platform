@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Syndikaatti</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Vie sisältöä</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Tuo sisältöä</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>Online-ohje</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Ohje</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Asetukset</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>Poista</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Tulosta</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Päivitä</value></data><data name="MoveTop.Action" xml:space="preserve"><value>Yläosa</value></data><data name="MoveUp.Action" xml:space="preserve"><value>Ylös</value></data><data name="MoveDown.Action" xml:space="preserve"><value>Alas</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>Alaosassa</value></data><data name="MovePane.Action" xml:space="preserve"><value>- Toinen.</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>Siirrä</value></data><data name="//Admin.String" xml:space="preserve"><value>Järjestelmänvalvoja</value></data><data name="//Host.String" xml:space="preserve"><value>Isäntä</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Banneri</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>Mikropainike</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>Painike</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Lohko</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Pilvenpiirtäjä</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Teksti</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Komentosarja</value></data><data name="View.Permission" xml:space="preserve"><value>Näytä moduuli</value></data><data name="Edit.Permission" xml:space="preserve"><value>Muokkaa moduulia</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Näytä sivu</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Muokkaa sivua</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Avaa tiedostot kansiossa</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Kirjoita kansioon</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Selaa tiedostoja kansiossa</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP-määritystesti alkaen [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] Olemme sitoutuneet suojaamaan yksityisyyttäsi ja kehittämään teknologiaa, joka on turvallista ja luotettavaa.
+        Dating To Love tarjoaa sinulle tehokkaimman ja turvallisimman verkkokokemukselin. Tämä tietosuojalausunto
+        Koskee seuraavia: [Portal:PortalName] Tämä käytäntö koskee sivustoa ja ohjaa tietojen keräämistä ja käyttöä.
+        Käyttämällä [Portal:PortalName] Käyttämällä sivustoa hyväksyt edellä kuvatut tietokäytännöt.
+        Tässä lausunnossa.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Henkilötietojen kerääminen&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Verkkosivusto kerää henkilökohtaisia tunnistetietoja, kuten sähköpostiosoitteesi.
+        Osoite, nimi, koti- tai työosoite tai puhelinnumero. [Portal:PortalName] myös
+        Aalto-yliopisto kerää anonyymejä demografisia tietoja, joita ei ole yksilöity sinulle, kuten
+        Postinumerosi, ikäsi, sukupuolesi, mieltymyksesi, kiinnostuksen kohteesi ja suosikkisi.&lt;/p&gt;
+        &lt;p&gt;Tietoja tietokoneesi laitteistosta ja ohjelmistosta kerätään myös automaattisesti sivustolta www.technolog.fi.
+        Tietoja kerää [Portal:PortalName]. Nämä tiedot voivat sisältää: IP-osoitteesi,
+        Selaimen tyyppi, verkkotunnukset, käyttöajat ja viittaavien sivustojen osoitteet. Tämä
+        Tietoja käytetään seuraavissa tarkoituksissa: [Portal:PortalName] Palvelun toimintaa varten,
+        Palvelun laadun ylläpitäminen ja yleisten tilastotietojen tuottaminen sen käytöstä
+        100 mg [Portal:PortalName] - Siellä.&lt;/p&gt;
+        &lt;p&gt;Muistathan, että jos annat suoraan henkilökohtaisia tietojasi meille,
+        tai henkilökohtaisesti arkaluonteisia tietoja [Portal:PortalName] julkiset viestitaulut,
+        Muut voivat kerätä ja käyttää näitä tietoja. Huomautus: [Portal:PortalName]
+        sivusto ei lue yksityistä online-viestintääsi.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Kehotamme sinua lukemaan muiden sivustojen tietosuojalausunnot.
+        Valitset linkin sivustolta [Portal:PortalName] Joten voit ymmärtää, miten ne
+        Verkkosivustot keräävät, käyttävät ja jakavat tietojasi. [Portal:PortalName] Ei ole vastuussa
+        Microsoft ei ole vastuussa yksityisyyden suojasta tai muusta sisällöstä sivustoilla, jotka sijaitsevat Microsoftin ulkopuolella. [Portal:PortalName]
+        ja [Portal:PortalName] Web-sivustojen perhe.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Henkilötietojen käyttö&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Aalto-yliopisto kerää ja käyttää henkilötietojasi operaatioonsa Aalto-yliopisto -sivustolla. [Portal:PortalName]
+        Käytämme evästeitä, jotta voimme käyttää verkkosivustoamme ja tarjota pyytämiäsi palveluita. [Portal:PortalName] Käyttäjä käyttää myös
+        Käytämme henkilökohtaisia tietojasi kertoaksemme sinulle muista tuotteista tai palveluista.
+        Saatavilla alkaen [Portal:PortalName] ja sen tytäryhtiöt. [Portal:PortalName] saattaa myös
+        ottaaksemme sinuun yhteyttä kyselytutkimusten avulla, jotta voimme selvittää mielipiteesi nykyisistä palveluista;
+        tai mahdollisista uusista palveluista, joita voidaan tarjota.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 123peak ei myy, vuokraa tai liisaa asiakaslistaansa kolmansille osapuolille.
+        [Portal:PortalName] 10.2.3 Voimme ajoittain ottaa sinuun yhteyttä ulkopuolisten yritysten puolesta.
+        Voimme lähettää sinulle sähköpostia yhteistyökumppaneiltamme tietyistä tarjouksista, jotka saattavat kiinnostaa sinua. Näissä tapauksissa,
+        Henkilökohtaiset tunnistetiedot (sähköpostiosoite, nimi, osoite, puhelinnumero)
+        Asiakasnumeroa ei luovuteta kolmannelle osapuolelle. Lisäksi [Portal:PortalName]
+        Voimme jakaa tietoja luotettavien kumppaneiden kanssa, jotka auttavat meitä tekemään tilastollista analyysia, lähettämään sähköpostia ja tarjoamaan muita palveluita.
+        Lähetämme sinulle sähköpostia tai postia, tarjoamme asiakaspalvelua tai järjestämme toimituksia. Kaikki
+        Tällaiset kolmannet osapuolet eivät saa käyttää henkilötietojasi muuhun kuin edellä mainittuihin tarkoituksiin.
+        Tarjoamme näitä palveluita [Portal:PortalName], ja niiden on pidettävä
+        Tietojesi luottamuksellisuus.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Emme käytä tai luovuta arkaluonteisia henkilötietoja, kuten
+        Emme käytä rotuun, uskontoon tai poliittisiin mielipiteisiin perustuvia tietoja ilman nimenomaista suostumustasi.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Microsoft seuraa asiakkaidemme vierailuja Microsoftin sivustoissa ja sivuilla.
+        [Portal:PortalName], jotta voidaan määrittää, mitä [Portal:PortalName] Palvelut ovat maksullisia.
+        Suosituimmat. Näitä tietoja käytetään räätälöidyn sisällön ja mainonnan tarjoamiseen.
+        sisällä [Portal:PortalName] Asiakkaille, joiden käyttäytyminen osoittaa heidän olevan kiinnostuneita
+        Tietyllä aihealueella.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Verkkosivustot voivat luovuttaa henkilökohtaisia tietojasi ilman erillistä ilmoitusta,
+        Voimme luovuttaa tietojasi kolmansille osapuolille vain, jos laki niin vaatii tai hyvässä uskossa, että tällainen toiminta on laillista.
+        Tarpeellinen: (a) noudattaa lakia tai noudattaa oikeudellista prosessia, joka koskee sinua tai sinua koskevia henkilötietoja
+        Tarjoillaan [Portal:PortalName] (b) suojata ja puolustaa oikeuksiamme tai sivustomme tai sen omistajien oikeuksia;
+        Omistaja: [Portal:PortalName]; ja, (c) toimia kiireellisissä olosuhteissa suojatakseen
+        Käyttäjien henkilökohtainen turvallisuus [Portal:PortalName], tai yleisö.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Evästeiden käyttö&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;- Mitä? [Portal:PortalName] Verkkosivusto käyttää evästeitä auttaakseen sinua mukauttamaan online-kokemuksesi.
+        - Kokemusta. Eväste on tekstitiedosto, joka tallennetaan tietokoneellesi ja jonka avulla verkkosivusto voi tunnistaa laitteesi.
+        Palvelin. Evästeitä ei voi käyttää ohjelmien suorittamiseen tai virusten siirtämiseen tietokoneellesi.
+        Evästeet on määritetty yksilöllisesti sinulle, ja vain verkkopalvelin voi lukea niitä.
+        Verkkotunnus, joka on antanut evästeen sinulle.&lt;/p&gt;
+        &lt;p&gt;Yksi evästeiden ensisijaisista tarkoituksista on tarjota mukavuusominaisuus, joka tallentaa käyttäjän valinnat ja tiedot.
+        - Aikaa. Evästeen tarkoitus on kertoa verkkopalvelimelle, että olet palannut sivustollemme ja että olet hyväksynyt evästeet.
+        Siirry tietylle sivulle. Jos esimerkiksi mukautat [Portal:PortalName] sivut, tai
+        Rekisteröidy käyttäjäksi [Portal:PortalName] Eväste auttaa meitä parantamaan sivustoamme ja palveluitamme. [Portal:PortalName]
+        Evästeet auttavat meitä muistamaan tiettyjä tietojasi seuraavilla käynneillä. Tämä yksinkertaistaa prosessia
+        Henkilökohtaisten tietojen tallentaminen, kuten laskutusosoitteet, toimitusosoitteet, sähköpostiosoitteet ja puhelinnumerot.
+        Ja niin edelleen. Kun palaat samaan [Portal:PortalName] Verkkosivusto, tiedot
+        Voit helposti käyttää tätä sivustoa ilman, että sinun täytyy rekisteröityä. [Portal:PortalName]
+        Muokkaamasi ominaisuudet.&lt;/p&gt;
+        &lt;p&gt;Sinulla on mahdollisuus hyväksyä tai hylätä evästeet. Useimmat verkkoselaimet automaattisesti
+        Voit muuttaa selaimesi asetuksia niin, että se estää evästeiden käytön.
+        Jos haluat. Jos päätät estää evästeet, et ehkä voi kokea kaikkia sivuston ominaisuuksia.
+        Käytä vuorovaikutteisia ominaisuuksia [Portal:PortalName] Käyttämäsi palvelut tai sivustot.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Henkilötietojen suojaaminen&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] suojaa henkilötietosi luvattomalta käytöltä,
+        Käyttö tai luovuttaminen. [Portal:PortalName] Turvaa henkilökohtaisesti tunnistettavat tiedot
+        Tietoa säilytetään tietokonepalvelimilla valvotuissa ja turvallisissa ympäristöissä, jotka on suojattu
+        Luvattomalta pääsyltä, käytöltä tai luovuttamiselta. Kun henkilökohtaisia tietoja (kuten luottokorttitietoja)
+        Kun luottokortin numeroa (luottokortin numero) siirretään muille verkkosivustoille, se suojataan käyttämällä
+        Käytämme salausta, kuten Secure Socket Layer (SSL) -protokollaa.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Muutokset tähän lausuntoon&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Päivitämme tätä tietosuojalausuntoa ajoittain.
+Yritys- ja asiakaspalautetta. [Portal:PortalName] Kannustaa sinua säännöllisesti
+        Lue tämä lauseke, jotta saat tietoa siitä, miten [Portal:PortalName] Suojaa tietokoneesi
+        Tietoa.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Yhteystiedot ja yhteystiedot&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Aalto-yliopisto ottaa mielellämme vastaan kommenttejasi tästä tietosuojalausunnosta.
+        Jos uskot, että [Portal:PortalName] Jos joku verkkosivusto ei noudata tätä lausuntoa, ole hyvä ja ota yhteyttä
+        Yhteystiedot [Portal:PortalName] 10 mg/ vrk &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Käytämme kaupallisesti kohtuullisia toimia määrittääksemme ja korjataksemme viipymättä virheen.
+        - Ongelmia.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Portal Signup -portaali</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Verkkosivustosi on luotu. Lue seuraavat tiedot huolellisesti ja varmista, että tallennat tämän viestin turvalliseen paikkaan tulevaa käyttöä varten.
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: * [User:UserName]
+Vahvistuskoodi: * [User:VerificationCode]
+
+Käytä hyväksesi tilaisuus vierailla verkkosivustolla, tutustua sen sisältöön ja hyödyntää sen monia ominaisuuksia.
+
+Kiitos, arvostamme tukeasi...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Käyttäjän ja Palveluntarjoajan välinen sopimus [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;- Mitä? [Portal:PortalName] Sivusto koostuu useista verkkosivuista, joita ylläpitää sivuston ylläpitäjä. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;- Mitä? [Portal:PortalName] Verkkosivusto tarjotaan sinulle edellyttäen, että hyväksyt nämä käyttöehdot.
+        Palvelu voidaan tarjota ilman muutoksia tässä mainittuihin ehtoihin, edellytyksiin ja ilmoituksiin. Sinun
+        Käyttöehdot [Portal:PortalName] Verkkosivuston käyttö merkitsee, että hyväksyt kaikki tällaiset ehdot,
+        Ehdot ja ilmoitukset.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Näiden käyttöehtojen muuttaminen&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Pidätämme oikeuden muuttaa ehtoja ja ilmoituksia milloin tahansa.
+        jonka nojalla [Portal:PortalName] Verkkosivusto on tarjolla, mukaan lukien mutta ei rajoittuen
+        Palvelun käyttöön liittyvät maksut [Portal:PortalName] Verkkosivusto.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Linkit kolmansien osapuolten sivustoihin&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;- Mitä? [Portal:PortalName] Verkkosivusto voi sisältää linkkejä muihin verkkosivustoihin ("Linkitetyt sivustot").
+        Linkitetyt sivustot eivät ole Microsoftin valvonnassa. [Portal:PortalName] ja [Portal:PortalName]
+        Microsoft ei ole vastuussa minkään Linkitetyn sivuston sisällöstä, mukaan lukien rajoituksetta Linkitettyjen sivustojen sisältö.
+        Linkitetyssä sivustossa oleva linkki tai linkitetyn sivuston muutokset tai päivitykset.
+        [Portal:PortalName] 1.2.3.3. ei ole vastuussa webcasting-lähetyksistä tai muista lähetysmuodoista, jotka
+        Linkitetyltä sivustolta saatuihin tietoihin. [Portal:PortalName] tarjoaa nämä linkit sinulle
+        Linkit on tarjottu vain mukavuussyistä, eikä linkin sisällyttäminen tarkoita sitä, että sivuston omistajat hyväksyvät sen.
+        by [Portal:PortalName] Tämä ei tarkoita, että sivustolla olisi mitään yhteyttä sen operaattoreihin.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;EI LAITONTA TAI KIELLETTYÄ KÄYTTÖÄ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Sivustomme käytön ehdoksi asetetaan, että [Portal:PortalName] Verkkosivusto, jonka takaat [Portal:PortalName]
+        Älä käytä tätä laitetta [Portal:PortalName] Verkkosivuston käyttö mihinkään tarkoitukseen, joka on laitonta
+        tai kielletty näillä ehdoilla, edellytyksillä ja ilmoituksilla. Et voi käyttää [Portal:PortalName]
+        Käytä sivustoa millään tavalla, joka voi vahingoittaa, estää, ylikuormittaa tai heikentää sivustoa. [Portal:PortalName]
+        Verkkosivuston tai sen sisällön häiritseminen tai muiden osapuolten verkkosivuston tai sen sisällön käyttö ja nauttiminen [Portal:PortalName]
+        Verkkosivusto. Et saa hankkia tai yrittää hankkia mitään materiaalia tai tietoja verkkosivuston kautta.
+        kaikki keinot, joita ei ole tarkoituksellisesti asetettu saataville tai tarjottu [Portal:PortalName]
+        Verkkosivustot.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;VIESTINTÄPALVELUJEN KÄYTTÖ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;- Mitä? [Portal:PortalName] Sivusto voi sisältää ilmoitustaulupalveluita, chat-alueita,
+        Uutisryhmät, foorumit, yhteisöt, henkilökohtaiset verkkosivut, kalenterit ja/tai muut viestipalvelut
+        Tietokone tai viestintävälineet, jotka on suunniteltu mahdollistamaan kommunikointi yleisön kanssa
+        Viestintäpalvelut tarjoavat sinulle mahdollisuuden kommunikoida suuren yleisön tai ryhmän kanssa (yhdessä "Viestintäpalvelut").
+        Käytä viestintäpalveluita vain viestien ja materiaalin julkaisemiseen, lähettämiseen ja vastaanottamiseen.
+        - jotka ovat asianmukaisia ja liittyvät tiettyyn viestintäpalveluun. Esimerkiksi,
+        Hyväksyt, että käyttäessäsi viestintäpalveluita olet vastuussa kaikista mahdollisista seuraamuksista, jotka aiheutuvat viestintäpalveluiden käytöstä.
+        Et voi:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;Herjata, loukata, häiritä, vainoaa, uhkailla tai muuten rikkoa laillisia oikeuksia (kuten
+                Muiden henkilöiden yksityisyyden suojaa ja julkisuutta koskevia oikeuksia.&lt;/li&gt;
+            &lt;li&gt;Julkaise, lähetä, lataa, jaa tai levitä mitään sopimatonta, häväisevää, herjaavaa,
+                loukkaavaa, säädytöntä, epäsiveellistä tai laitonta aihetta, nimeä, materiaalia tai tietoa.&lt;/li&gt;
+            &lt;li&gt;Lataa tiedostoja, jotka sisältävät ohjelmistoja tai muuta immateriaalioikeuksin suojattua materiaalia
+                Lakien (tai yksityisyyden tai julkisuuden oikeuksien) mukaan, ellei omista tai hallitse oikeuksia
+                tai ovat saaneet kaikki tarvittavat suostumukset.&lt;/li&gt;
+            &lt;li&gt;Lataa tiedostoja, jotka sisältävät viruksia, vioittuneita tiedostoja tai muita vastaavia ohjelmistoja
+                tai ohjelmia, jotka voivat vahingoittaa toisen tietokoneen toimintaa.&lt;/li&gt;
+            &lt;li&gt;Mainosta tai tarjoa myydä tai ostaa mitään tavaroita tai palveluita mihinkään liiketoimintatarkoitukseen.
+                ellei viestintäpalvelu erityisesti salli tällaisia viestejä.&lt;/li&gt;
+            &lt;li&gt;Suorittaa tai välittää kyselyitä, kilpailuja, pyramidijärjestelyjä tai ketjukirjeitä.&lt;/li&gt;
+            &lt;li&gt;Lataa kaikki tiedostot, jotka toinen viestintäpalvelun käyttäjä on julkaissut ja joiden tiedät olevan sinun luomiasi.
+                tai jonka kohtuudella pitäisi tietää, ei voida laillisesti levittää tällä tavalla.&lt;/li&gt;
+            &lt;li&gt;Väärentää tai poistaa tekijänoikeusmerkintöjä, oikeudellisia tai muita asianmukaisia ilmoituksia tai omistusoikeutta koskevia tietoja.
+                ohjelmiston tai muun materiaalin alkuperää tai lähdettä koskevat merkinnät tai etiketit, jotka
+                Tiedosto, joka on ladattu.&lt;/li&gt;
+            &lt;li&gt;Rajoita tai estä ketään muuta käyttäjää käyttämästä viestintäpalveluja tai nauttimasta niistä.&lt;/li&gt;
+            &lt;li&gt;Rikkoa mitään käytännesääntöjä tai muita ohjeita, joita voidaan soveltaa tiettyyn viestintäpalveluun.&lt;/li&gt;
+            &lt;li&gt;Kerää tai muuten kerää tietoja muista, mukaan lukien sähköpostiosoitteet, ilman heidän lupaansa.&lt;/li&gt;
+            &lt;li&gt;Rikkoa sovellettavia lakeja tai määräyksiä.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] Microsoftilla ei ole velvollisuutta valvoa viestintäpalveluita. Kuitenkin
+        [Portal:PortalName] Pidätämme oikeuden tarkistaa sivustolle lähetettyä materiaalia ilman ennakkoilmoitusta.
+        Palveluntarjoaja voi muuttaa tai poistaa materiaaleja oman harkintansa mukaan. [Portal:PortalName]
+        Microsoft pidättää oikeuden päättää käyttäjän pääsy mihin tahansa tai kaikkiin viestintäpalveluihin oman harkintansa mukaan.
+        Tämän sivuston sisältöä voidaan muuttaa milloin tahansa ilman erillistä ilmoitusta.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Pidätämme oikeuden paljastaa mitä tahansa tietoa milloin tahansa.
+        Tarvittaessa sovellettavan lain, säädöksen, oikeusprosessin tai viranomaisen pyynnön täyttämiseksi.
+        Pyytää tai muokata, kieltäytyä julkaisemasta tai poistaa mitä tahansa tietoja tai materiaalia, milloin tahansa.
+        Kokonaan tai osittain, [Portal:PortalName]- Yksinomaan harkintansa mukaan.&lt;/p&gt;
+        &lt;p&gt;Ole aina varovainen, kun annat henkilökohtaisia tietoja muista käyttäjistä.
+        Älä käytä itseäsi tai lapsiasi missään viestintäpalvelussa. [Portal:PortalName] ei
+        Emme valvo tai tue missään viestinnässä olevia sisältöjä, viestejä tai tietoja.
+        Palvelu ja siksi [Portal:PortalName] Erityisesti sanoutuu irti kaikesta vastuusta
+        Viestintäpalveluihin ja mihin tahansa osallistumisestasi johtuviin toimiin liittyen
+        Mikä tahansa viestintäpalvelu. Managerit ja isännät eivät ole valtuutettuja [Portal:PortalName]
+        Heidän näkemyksensä eivät välttämättä vastaa sivuston omistajan tai ylläpitäjän näkemyksiä. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Viestintäpalveluun ladattuihin materiaaleihin saattaa liittyä julkaisurajoituksia.
+        Käyttö, kopiointi ja/tai levittäminen. Olet vastuussa seuraavista:
+        Tällaiset rajoitukset eivät koske materiaalien lataamista.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ASIAKASLÄHTEET [Portal:PortalName] Tai lähetetty missä tahansa [Portal:PortalName]
+            Verkkosivusto&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] • Emme vaadi omistusoikeutta materiaaleihin, jotka annat meille. [Portal:PortalName]
+        (mukaan lukien palaute ja ehdotukset) tai julkaista, ladata, syöttää tai toimittaa mille tahansa [Portal:PortalName]
+        Käyttäjä voi lähettää tai vastaanottaa materiaalia tai muita tietoja Palvelusta tai siihen liittyvistä palveluista (yhteisesti "Lähetykset"). Kuitenkin lähettämällä,
+        Lataamalla, syöttämällä, tarjoamalla tai lähettämällä Lähetyksen, annat meille oikeuden: [Portal:PortalName],
+        Adoben ja sen tytäryhtiöiden sekä tarvittavien alilisenssinhaltijoiden lupa käyttää lähettämääsi materiaalia
+        Internet-liiketoimintansa toiminnan yhteydessä, mukaan lukien ilman rajoituksia
+        Oikeudet kopioida, levittää, välittää, julkisesti näyttää, julkisesti esittää ja julkaista
+        suorittaa, jäljentää, muokata, kääntää ja uudelleenmuotoilla Lähetystäsi; ja julkaista
+        (c) nimesi lähetyksen yhteydessä.&lt;/p&gt;
+        &lt;p&gt;Mitään korvausta ei makseta lähettämäsi materiaalin käytöstä, kuten on määritelty alla.
+        - Tule sisään. [Portal:PortalName] Microsoftilla ei ole velvollisuutta julkaista tai käyttää mitään Lähetystä.
+        Voit antaa ja poistaa minkä tahansa Lähetyksen milloin tahansa. [Portal:PortalName]10 mg
+        Yksinomaan harkintansa mukaan.&lt;/p&gt;
+        &lt;p&gt;Lähettämällä, lataamalla, syöttämällä, tarjoamalla tai lähettämällä Lähetyksen takaat, että
+        ja vakuutat, että omistat tai muuten hallitset kaikkia lähettämäsi materiaalin oikeuksia
+        Tämän kohdan mukaisesti, mukaan lukien rajoituksetta kaikki tarvittavat oikeudet
+        Käyttäjä voi käyttää Palvelua toimittaakseen, julkaistakseen, ladatakseen, syöttääkseen tai lähettääkseen Lähetyksiä.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Vastuuvapautuslauseke&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Tietoja, ohjelmistoja, tuotteita ja palveluja, jotka sisältyvät tai ovat saatavilla
+        THE [Portal:PortalName] Verkkosivusto voi sisältää epätarkkuuksia tai kirjoitusvirheitä.
+        Muutokset tehdään ajoittain tässä olevien tietojen perusteella. [Portal:PortalName] AND/OR
+        Sen toimittajat voivat tehdä parannuksia ja/tai muutoksia sivustoon. [Portal:PortalName] WEB
+        SIVUSTOON MILLOIN TAHANSA. OHJEITA, JOTKA ON SAATU [Portal:PortalName] Verkkosivuston käyttöehdot
+        Tähän tietoon ei voida luottaa henkilökohtaisten, lääketieteellisten, oikeudellisten tai taloudellisten päätösten yhteydessä.
+        KÄYTÄ ASIANTUNTIJAA, JOTTA SAAT TILANNETESI MUKAISIA ERITYISNEUVOJIA.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Microsoft ja/tai sen toimittajat eivät anna mitään takuita sivuston soveltuvuudesta,
+        TIETOJEN, OHJELMISTON, SISÄLTÖN JA PALVELUIDEN LUOTETTAVUUS, SAATAVUUS, AJANKOHTAISUUS JA TARKKUUS
+        Tuotteet, palvelut ja niihin liittyvät grafiikat, jotka sisältyvät [Portal:PortalName] WEB
+        Sivuston käyttö mihin tahansa tarkoitukseen. Sovellettavan lain sallimassa enimmäislaajuudessa kaikki tällaiset takuut,
+        Kaikki tiedot, ohjelmistot, tuotteet, palvelut ja niihin liittyvä grafiikka tarjotaan "sellaisenaan".
+        SISÄLTÖ ON "SELLAISENAAN" ILMAN TAKUUTA TAI MINKÄÄNLAISTA EHDOA. [Portal:PortalName] HYPERLINK JA/TAI SEN TOIMITTAJAT
+        TÄTEN KIELLÄÄMME KAIKKI TÄHÄN TIETOON, OHJELMISTOON, PALVELUIHIN JA MUIHIN SISÄLTÖIHIN LIITTYVÄT TAKUUT JA EHDOT.
+        Tuotteet, palvelut ja niihin liittyvä grafiikka, mukaan lukien kaikki epäsuorat takuut tai ehdot
+        Kaupankäyntikelpoisuus, sopivuus tiettyyn tarkoitukseen, omistusoikeus ja oikeuksien loukkaamattomuus.&lt;/p&gt;
+        &lt;p&gt;Sovellettavan lain sallimassa enimmäislaajuudessa, missään tapauksessa ei saa [Portal:PortalName]
+        HYPERLINK INC. JA/TAI SEN TOIMITTAJAT EIVÄT OLE VASTUUSSA MISTÄÄN SUORISTA, EPÄSUORISTA, RANGAISTUS-,
+        VÄLILLISET VAHINGOT TAI MITÄ TAHANSA VAHINGOITA, MUKAAN LUKIEN RAJOITUKSETTA VAHINGOT, JOTKA
+        Käyttöoikeuden menettämisestä, tietojen menetyksestä tai voiton menetyksestä, joka johtuu tai liittyy millään tavalla Palveluun tai Palvelun sisältöön.
+        Palvelun käyttö tai suoritus [Portal:PortalName] WEB-SIVUSTO, VIIVÄSTYMINEN TAI KÄYTTÖÖNOTTO
+        OHJEITA KÄYTTÖÖN [Portal:PortalName] Verkkosivuston tai siihen liittyvien palveluiden, niiden tarjoamisen tai
+        PALVELUJEN TARJOAMISEN EPÄONNISTUMINEN TAI TIETOJEN, OHJELMISTON, TUOTTEIDEN TAI PALVELUIDEN EPÄONNISTUMINEN
+        JA NIIHIN LIITTYVÄT GRAFIIKKA SAATU KAUTA [Portal:PortalName] Verkkosivusto tai muu
+        Palvelun käyttö [Portal:PortalName] Verkkosivuston käyttö, perustuipa se sopimukseen,
+        RIKKOMUS, LAIMETTOMUUS, TIUKKA VASTUU TAI MUU, VAIKKA [Portal:PortalName] OR
+        MITÄÄN SEN TOIMITTAJISTA EI OLE ILMOITETTU VAHINGON MAHDOLLISUUDESTA. Koska jotkut
+        Osavaltioissa tai lainkäyttöalueilla ei sallita välillisten vahinkojen poissulkemista tai rajoittamista.
+        Koska jotkin valtiot eivät salli vastuun rajoittamista, edellä mainittu rajoitus ei välttämättä koske sinua. Jos olet tyytymätön
+        MIKÄÄN OSA TÄSTÄ SOPIMUKSESTA [Portal:PortalName] Verkkosivuston käyttö tai näiden ehtojen noudattaminen
+        Jos olet eri mieltä jonkin kohdan kanssa, ainoa ja yksinomainen oikeussuojasi on lopettaa Palvelun käyttö. [Portal:PortalName]
+        Verkkosivusto.&lt;/p&gt;
+        &lt;p&gt;Yhteystiedot: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;10.2 PÄÄTTÄMINEN/PÄÄSYN RAJOITUS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Pidätämme oikeuden muuttaa tai lopettaa Palvelun tarjoamisen milloin tahansa.
+        Pääsy sivustolle [Portal:PortalName] Verkkosivusto ja siihen liittyvät palvelut tai niiden osa
+        Voimme muuttaa tätä tietosuojakäytäntöä milloin tahansa ilman erillistä ilmoitusta. YLEISET TIEDOT Lain sallimassa laajuudessa
+        Tähän sopimukseen sovelletaan Yhdysvaltain Washingtonin osavaltion lakeja ja sen ulkopuolisia lakeja, jotka voivat olla voimassa.
+        Suostut täten San Mateo Countyn tuomioistuinten yksinomaiseen toimivaltaan ja paikkaan,
+        Kalifornian osavaltion tuomioistuimet ovat yksinomaisia kaikkien riitojen ratkaisijoita, jotka johtuvat tai liittyvät verkkosivuston käyttöön.
+        [Portal:PortalName] Verkkosivusto. Palvelun käyttö [Portal:PortalName] Sivusto on suljettu.
+        millä tahansa lainkäyttöalueella, joka ei anna voimaa kaikille näiden ehtojen määräyksille ja
+        Ehdot, mukaan lukien rajoituksetta tämä kappale. Hyväksyt, että mikään yhteinen
+        Sinun ja meidän välillämme ei ole yrityssuhteita, kumppanuuksia, työsuhteita tai edustussuhteita.
+        [Portal:PortalName] Tämän sopimuksen tai verkkosivuston käytön seurauksena [Portal:PortalName]
+        Verkkosivusto. [Portal:PortalName]Tämän sopimuksen täytäntöönpano riippuu olemassa olevista
+        Lait ja oikeusprosessit ovat voimassa, eikä mikään tässä sopimuksessa ole poikkeus
+        tai [Portal:PortalName]Oikeus noudattaa viranomaisten, tuomioistuinten ja lainvalvontaviranomaisten vaatimuksia
+        Palvelun käyttöä koskevat pyynnöt tai vaatimukset [Portal:PortalName] Web-sivusto
+        tai tietoja, jotka on annettu tai kerätty [Portal:PortalName] Tällaisten tietojen osalta
+        Käyttöönotto. Jos jokin tämän sopimuksen osa todetaan pätemättömäksi tai täytäntöönpanokelvottomaksi,
+        sovellettavan lain mukaisesti, mukaan lukien takuuvapauslauseke, mutta ei rajoittuen siihen.
+        Jos jokin yllä mainituista vastuun rajoituksista on pätemätön tai täytäntöönpanokelvoton,
+        katsotaan korvattavan voimassa olevalla, täytäntöönpanokelpoisella säännöksellä, joka vastaa lähimmin
+        Jos jokin osa sopimuksesta on pätemätön, alkuperäisen määräyksen tarkoitus ja sopimus jatkuvat.
+        Toimii. Ellei tässä ole toisin mainittu, tämä sopimus muodostaa koko
+        Käyttäjän ja Palveluntarjoajan välinen sopimus [Portal:PortalName] Kunnioittaen [Portal:PortalName]
+        Verkkosivusto ja se korvaa kaikki aiemmat tai samanaikaiset viestit ja ehdotukset,
+        Käyttäjän ja Palveluntarjoajan välinen sopimus, sähköinen, suullinen tai kirjallinen. [Portal:PortalName] johon sisältyy
+        Kunnioitusta kulttuurille [Portal:PortalName] Verkkosivusto. Tämän sopimuksen painettu versio
+        Sähköisessä muodossa annettu ilmoitus on hyväksyttävä oikeudellisissa tai hallinnollisissa menettelyissä.
+        Tämän sopimuksen perusteella tai siihen liittyen käydyt oikeudenkäynnit ovat samassa laajuudessa kuin asianomaisen
+        Samalla tavalla kuin muutkin liiketoimintaan liittyvät asiakirjat ja tiedot, jotka on alun perin luotu
+        ja ylläpidetään painetussa muodossa. Osapuolten nimenomainen toive on, että tämä sopimus
+        Sopimus ja kaikki siihen liittyvät asiakirjat on laadittava englanniksi.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Tekijänoikeus- ja tavaramerkkiilmoitukset:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Kaikki sisältö [Portal:PortalName] Verkkosivusto on: [Portal:FooterText] ja/tai
+        sen alihankkijoille. Kaikki oikeudet pidätetään.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Tässä mainittujen yritysten ja tuotteiden nimet voivat olla tavaramerkkejä tai rekisteröityjä tavaramerkkejä.
+        Kaikki tavaramerkit ovat omistajiensa omaisuutta.&lt;/p&gt;
+        &lt;p&gt;Esimerkkiyritykset, organisaatiot, tuotteet, ihmiset ja tapahtumat, joita tässä kuvataan
+        Kaikki tiedot ovat kuvitteellisia. Ei yhteyttä mihinkään todelliseen yritykseen, organisaatioon, tuotteeseen, henkilöön,
+        tai tapahtuma on tarkoitettu tai olisi pääteltävä.&lt;/p&gt;
+        &lt;p&gt;Kaikki oikeudet, joita ei nimenomaisesti myönnetä tässä sopimuksessa, pidätetään.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ilmoitukset ja menettely tekijänoikeusrikkomuksia koskevien vaatimusten tekemiseksi&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Yhdysvaltain lainsäädännön 17. otsikon, kohdan 512(c)(2) mukaisesti ilmoitukset vaatimuksista
+        Yhdysvaltain tekijänoikeuslain mukaiset ilmoitukset tekijänoikeuden rikkomisesta tulee lähettää osoitteeseen Service
+        Palveluntarjoajan nimeämä edustaja. KAIKKI TIEDONKYSYMYKSET, JOTKA EIVÄT LIITY SEURAAVAAN MENETELMÄÄN
+        Ei saa vastausta. Katso Ilmoitus ja menettely tekijänoikeusvaateiden tekemiseksi
+        - Rikkomus.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uuden käyttäjän rekisteröinti</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Päivämäärä: [Date:Current]
+Nimi: * [User:DisplayName]
+Sähköposti: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uuden käyttäjän rekisteröinti</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Kiitos rekisteröitymisestä osoitteessa [Portal:PortalName]. Lue seuraavat tiedot huolellisesti ja varmista, että tallennat tämän viestin turvalliseen paikkaan tulevaa käyttöä varten.
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: * [User:UserName]
+
+Tilitietosi tarkistetaan sivuston ylläpitäjän toimesta ja saat ilmoituksen, kun tili on aktivoitu.
+
+Kiitos, arvostamme tukeasi...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Käyttäjätilin päivitys</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Käyttäjätilisi osoitteessa [Portal:PortalName] Microsoftin Office 365 -käyttöoikeus on päivitetty hiljattain siten, että se sisältää seuraavan suojausroolin käyttöoikeudet:
+
+Rooli: [Custom:0]
+Kuvaus: [Custom:1]
+Voimassa oleva päivämäärä: [Custom:2]
+Viimeinen käyttöpäivä: [Custom:3]
+
+Kiitos, arvostamme tukeasi...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Käyttäjätilin päivitys</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Käyttäjätilisi osoitteessa [Portal:PortalName] on viimeisimmän päivittäminen rajoittaa käyttöoikeutta seuraavaan turvallisuusrooliin:
+
+Rooli: [Custom:0]
+Kuvaus: [Custom:1]
+
+Kiitos, arvostamme tukeasi...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>Jos olet unohtanut salasanasi, voit pyytää sitä sähköpostitse käyttäjätunnuksesi ja salasanasi avulla.
+			Vastaa salasanakysymykseen.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Salasanan muistutus</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Olet pyytänyt salasanan palautustokenttiä osoitteesta [Portal:PortalName].
+
+Kirjaudu sisään käyttämällä seuraavia tietoja:
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: *   [User:Username]
+
+Linkki salasanan vaihtamiseen: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+
+Vilpittömästi,
+[Portal:PortalName]
+
+*Huomautus: Jos et pyytänyt salasanan palautusmerkkiä, jätä tämä viesti huomiotta.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Rekisteröinti on hyväksytty [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Kiitos rekisteröitymisestä osoitteessa [Portal:PortalName]. Rekisteröintisi on hyväksytty ja tilisi on nyt aktiivinen.
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: * [User:UserName]
+
+Kiitos, arvostamme tukeasi.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Profiilipäivitysilmoitus</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Profiilisi Facebookissa [Portal:PortalName] Sivusto on päivitetty onnistuneesti.
+
+Vilpittömästi,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Poista käyttäjän rekisteröinti</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Päivämäärä: [Date:Current]
+Etunimi: * [Profile:FirstName]
+Etu- ja sukunimi: [Profile:LastName]
+Yksikkö: [Profile:Unit]
+Katu: [Profile:Street]
+Kaupunki: [Profile:City]
+Alue: [Profile:Region]
+Maa: [Profile:Country]
+Postinumero: [Profile:PostalCode]
+Puhelin: [Profile:Telephone]
+Sähköposti: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uuden käyttäjän rekisteröinti</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Meillä on ilo ilmoittaa, että olet lisätty rekisteröity käyttäjä sivustolle www.e-opas.fi. [Portal:PortalName]. Lue seuraavat tiedot huolellisesti ja varmista, että tallennat tämän viestin turvalliseen paikkaan tulevaa käyttöä varten.
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: * [User:UserName]
+
+Voit käyttää seuraavaa linkkiä vahvistetun rekisteröitymisen viimeistelemiseksi:
+
+[Portal:FULLURL]Kirjaudu sisään tai rekisteröidy.[Custom:0]&amp;varmistuskoodi=[Custom:1]
+
+Kiitos, arvostamme tukeasi...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uuden käyttäjän rekisteröinti</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Meillä on ilo ilmoittaa, että olet lisätty rekisteröity käyttäjä sivustolle www.e-opas.fi. [Portal:PortalName]. Lue seuraavat tiedot huolellisesti ja varmista, että tallennat tämän viestin turvalliseen paikkaan tulevaa käyttöä varten.
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: * [User:UserName]
+
+Jos et tiedä tai muista salasanaasi, mene osoitteeseen [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] Nollaa se.
+Kiitos, arvostamme tukeasi...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Affiliate-ilmoitus</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Rakas. [Custom:0],
+
+Oma tili - Kirjaudu sisään [Portal:PortalName] Kumppanuusohjelma on luotu.
+
+Jotta voit aloittaa palkintojen ansaitsemisen, käytä seuraavaa URL-osoitetta linkittääksesi sivustollemme:
+
+[Custom:1]
+
+Kiitos, että olet täällä.
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Banneri: [Custom:0]
+Kuvaus: [Custom:1]
+Kuva: [Custom:2]
+Tuotteen hinta: [Custom:3]
+Näytökset: [Custom:4]
+Aloituspäivä: [Custom:5]
+Päättymispäivä: [Custom:6]
+Näkymät: [Custom:7]
+Napsauta läpi: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Päivämäärä: [Custom:0]
+Toimittajan nimi: [Custom:1]
+Etunimi: * [Custom:2]
+Etu- ja sukunimi: [Custom:3]
+Yksikkö: [Custom:4]
+Katu: [Custom:5]
+Kaupunki: [Custom:6]
+Alue: [Custom:7]
+Maa: [Custom:8]
+Postinumero: [Custom:9]
+Puhelin: [Custom:10]
+Faksi: [Custom:11]
+Solu: [Custom:12]
+Sähköposti: [Custom:13]
+Verkkosivusto: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Toimittajan hakemus</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>Rakas. [Custom:0] [Custom:1],
+
+ [Custom:2]Tämä domain on onnistuneesti rekisteröity. [Portal:PortalName].
+
+ Kiitos, että olet täällä.
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Toimittajan hakemus</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Käyttäjätilin lukitushälytys</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>Yritettiin päästä lukitulle käyttäjätilille (käyttäjätunnus: [Custom:0] ) on [Date:Current]. Voit halutessasi tutkia tätä asiaa tarkemmin...
+
+Kiitos, että olet täällä.
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Verkkotunnuksen nimi {0} Sivua ei ole olemassa tai se on poistettu.&lt;/p&gt;
+   &lt;p&gt;Tämä järjestelmä tukee useita verkkosivustoja yhdestä tietokannasta / koodipohjasta. Se tekee tämän muuntamalla asiakasselaimen pyynnön URL-osoitteen kelvolliseksi Portals-tietokantataulukon Portals-riviksi. Seuraavat vaiheet kuvaavat prosessia:&lt;/p&gt;
+    &lt;ol style="text-align: left; list-style-type: desimaali; list-style-position: ulkopuolella;"&gt;
+        &lt;li&gt;&lt;strong&gt;Web-palvelimen käsittely&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Kun WWW-palvelin vastaanottaa pyynnön asiakasselaimelta, se vertaa kohde-URL-resurssin tiedostotunnistetta siihen sovelluslaajennuksen yhdistämiseen, joka on määritetty IIS:ssä.&lt;/li&gt;
+                &lt;li&gt;Vastaavan vastaavuuden perusteella IIS lähettää pyynnön määritettyyn suoritettavaan polkuun (aspnet_isapi.dll, jos kyseessä on ASP.NET-pyyntö).&lt;/li&gt;
+                &lt;li&gt;Aspnet_isapi.dll-moottori käsittelee pyynnön järjestetyssä tapahtumasarjassa, joka alkaa Application_BeginRequest-tapahtuman kanssa.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;URLRewrite OnBeginRequest (UrlRewriteModule.vb) -toiminnon määrittäminen&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Pyynnön URL-osoite jäsennetään /-merkin perusteella&lt;/li&gt;
+                &lt;li&gt;Verkkotunnus on muodostettu käyttämällä kutakin asiaankuuluvaa jäsennettyä URL-segmenttiä.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Esimerkkejä:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Verkkotunnuksen nimi: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx Verkkotunnuksen nimi: 209.75.24.131&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Verkkotunnuksen nimi: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Verkkotunnuksen nimi: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Verkkotunnuksen nimi: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Verkkotunnuksen nimeä käyttämällä sovellus kyselee tietokannasta (PortalAlias-taulukko - sarake HTTPAlias) löytääkseen vastaavan tietueen.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Huomautus: Jos asennat sovelluksen etäkäyttöpalvelimelle, sinun on muutettava HTTPAlias-kentän arvoa taulukossa PortalAlias tietueelle, jolla on oikea PortalID, edellä määriteltyjen sääntöjen mukaisesti. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN-määritysvirhe&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;DNN-asennuksessasi näyttää olevan ongelmia turvallisuusasetusten kanssa (todennäköisesti oikeuksien kanssa). DNN:llä on laajat tiedostojen latausmahdollisuudet sisällölle, moduuleille ja teemoille. Nämä ominaisuudet edellyttävät mukautettuja suojausasetuksia, jotta sovellus voi luoda ja poistaa tiedostoja verkkosivustossasi.&lt;/p&gt;     &lt;p&gt;Selaa verkkopalvelimellasi Windowsin Resurssienhallinnan avulla sivuston juurikansioon (oletuksena C:\DotNetNuke). Napsauta hiiren kakkospainikkeella kansiota ja valitse ponnahdusvalikosta "Jakaminen ja suojaus". Valitse välilehti "Suojaus". Lisää sopiva käyttäjätili ja määritä ASP.Net-käyttäjälle asianmukaiset käyttöoikeudet, jotka on määritetty sivustoasi isännöivän IIS-sovellussarjan lisäasetuksissa.&lt;/p&gt;     &lt;ul style="text-align: left; list-style-type: ei mitään; list-style-position: ulkopuolella;"&gt;         &lt;li&gt;&lt;strong&gt;Jos käytät nimettyä tiliä, kuten sisäänrakennettua "NT AUTHORITY\NETWORK SERVICE"&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: ympyrä;"&gt;                 &lt;li&gt;Käyttäjätilille on myönnettävä luku-, kirjoitus-, lukeminen ja suorittaminen- ja muokkausoikeudet.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;Jos käytät ApplicationPoolIdentity-ominaisuutta (suositus)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: ympyrä;"&gt;                 &lt;li&gt;Käyttäjätili IIS AppPool\[AppPool Name] (korvaa [AppPool Name] IIS-sovellusarjan oikea nimi) on annettava luku-, kirjoitus-, lukeminen ja suorittaminen- ja muokkausoikeudet.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Tapahtui virhe.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>Bulk Email Report for 'Yhteystiedot'{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Bulkmail Report -raportti&lt;/h1&gt;
+    Toiminta alkoi: [Custom:0]&lt;br /&gt;
+    Sähköpostiosoite: [Custom:1]&lt;br /&gt;
+    Sähköpostiviestit: [Custom:2]&lt;br /&gt;
+    Toiminto on suoritettu: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Tilaraportti: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>Toiminta alkoi: [Custom:0]
+Sähköpostiosoite:      [Custom:1]
+Sähköpostiviestit:        [Custom:2]
+Toiminto on suoritettu:  [Custom:3]
+
+[Custom:4|Virheiden määrä:     {0}
+]Tilaraportti:
+[Custom:5]
+--------------------------------
+[Mukautetut asetukset: 6|Vastaanottajat:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Lähettämisen aikana ei tapahtunut virheitä.</value></data><data name="Return.Text" xml:space="preserve"><value>Palaa etusivulle</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>Tapahtui virhe.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Virhe kirjautuessa [{0}:{1}], {0} Tuntematon objektilähdetunnus.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Virhe kirjautuessa [{0}:{1}], access to {1} Tämä tietolähde on rajoitettu {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Virhe kirjautuessa [{0}:{1}], {1} Datalähteelle on tuntematon {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Käyttöönottomoduuli</value></data><data name="Authentication.String" xml:space="preserve"><value>Todentaminen</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MIT-lisenssi (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;Tekijänoikeudet (c) .NET Foundation ja avustajat&lt;/h3&gt;
+&lt;p&gt;Kaikki oikeudet pidätetään.&lt;/p&gt;
+
+&lt;p&gt;Lupa myönnetään maksutta kenelle tahansa henkilölle, joka saa kopion tästä julkaisusta.
+Tämän ohjelmiston ja siihen liittyvien dokumentaatiotiedostojen (”Ohjelmisto”) käyttöoikeus,
+Ohjelmistossa rajoituksetta, mukaan lukien rajoituksetta oikeudet
+Käyttää, kopioida, muokata, yhdistää, julkaista, jakaa, alilisensoida ja/tai myydä
+Ohjelmiston kopioita ja sallia henkilöiden, joille ohjelmisto on toimitettu,
+1. Jäsenvaltiot voivat myöntää luvan seuraavien ehtojen mukaisesti:&lt;/p&gt;
+
+&lt;p&gt;Edellä mainittu tekijänoikeusilmoitus ja tämä lupailmoitus on sisällytettävä kaikkiin
+Ohjelmiston kopioita tai olennaisia osia.&lt;/p&gt;
+
+&lt;p&gt;OHJELMISTO TOIMITETAAN "SELLAISENAAN", ILMAN MITÄÄN TAKUUTA, NIMENOMAISTA TAI OLETETTUA, TAI MUITA TAKUITA.
+OLETETTUJA TAKUITA, MUKAAN LUKIEN MUTTA NIIHIN RAJOITTUMATTUMATTA KAUPANKÄYNTIKELPOISUUDEN TAKUUT,
+Soveltuvuus tiettyyn tarkoitukseen ja oikeuksien loukkaamattomuus. Mikäli asiakas ei ole
+Tekijät tai tekijänoikeuksien haltijat eivät ole vastuussa mistään vaateista, vahingoista tai muista
+Vastuu, olipa kyse sopimuskanteesta, rikkomuksesta tai muusta, joka johtuu seuraavista:
+OHJELMISTON TAI KÄYTÖN TAI MUIDEN TILAUKSIEN OSALTA TAI NIIDEN YHTEYDESSÄ OHJELMISTOON TAI KÄYTTÖÖN TAI MUIHIN
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Teema: Ei voitu ladata {0}, Virhe: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Käyttäjätilin päivitys</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Käyttäjätilisi osoitteessa [Portal:PortalName] Windowsin suojausrooli on päivitetty hiljattain, jotta seuraavan suojausroolin käyttöoikeudet voidaan muuttaa:
+
+Rooli: [Custom:0]
+Kuvaus: [Custom:1]
+Voimassa oleva päivämäärä: [Custom:2]
+Viimeinen käyttöpäivä: [Custom:3]
+
+Kiitos, arvostamme tukeasi...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Tämä välimuistin palvelu ei vaadi PurgeCache-ominaisuutta.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Olet ohjattu tälle oletuskirjautumissivulle, koska tämän sivuston kirjautumissivu ei sisällä kelvollista DNN-tilin kirjautumismoduulia tai käyttöoikeudet eivät ole asetettu oikein.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Olet vaihtanut salasanasi [Portal:PortalName].
+
+Kirjaudu sisään käyttämällä seuraavia tietoja:
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: *   [User:Username]
+
+Vilpittömästi,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Salasana päivitetty</value></data><data name="ViewSource.Action" xml:space="preserve"><value>Kehitä</value></data><data name="EnglishName.Text" xml:space="preserve"><value>Englanninkielinen nimi</value></data><data name="NativeName.Text" xml:space="preserve"><value>Alkuperäinen nimi</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Neutraali kulttuuri -sivusto</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>DeLocalize</value></data><data name="Localize.Action" xml:space="preserve"><value>Paikallista</value></data><data name="Translate.Action" xml:space="preserve"><value>Mark Käännetty</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Merkitse ei käännetty</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler Admin -ohjelma</value></data><data name="Manage.Text" xml:space="preserve"><value>Hallinta</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>Järjestelmänvalvoja</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Muokkaa</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Tietoa meistä</value></data><data name="//Home.String" xml:space="preserve"><value>Koti</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML Editor Manager</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Hakutulokset - 1</value></data><data name="//UserProfile.String" xml:space="preserve"><value>Käyttäjäprofiili - 100%</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>Käyttäjä {1} Lähetetty Bulkmail '{0}100 mg {2} vastaanottajien. Tarkista lähetysraportti epäonnistuneiden lähetysten varalta ja lähettäjän postilaatikko palautettujen lähetysten varalta.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail '{0}' lähetetty</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>Uutiset &amp; tarjoukset</value></data><data name="//OurProducts.String" xml:space="preserve"><value>Tutustu tuotteisiimme</value></data><data name="//Modules.Text" xml:space="preserve"><value>Moduulit</value></data><data name="//Pages.Text" xml:space="preserve"><value>Sivut</value></data><data name="//Tools.Text" xml:space="preserve"><value>Työkalut</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>Lisätty RelationshipType {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>Poistetut suhteet {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Päivitetty RelationshipType {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Lisätty suhde {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Poistetut suhteet {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Päivitetty suhde {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>Lisätty UserRelationshipPreference ID {0} Käyttäjätunnus: {1} Sukupuoli ja suhdetunnus {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>Poistetut UserRelationshipPreference-tunnukset {0} Käyttäjätunnus: {1} Sukupuoli ja suhdetunnus {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>Päivitetty UserRelationshipPreference ID {0} Käyttäjätunnus: {1} Sukupuoli ja suhdetunnus {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>Lisätty UserRelationship ID {0} Käyttäjätunnuksen vaihto {1}, Tuntematon kieli, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>Poistetut UserRelationship-tunnukset {0} Käyttäjätunnuksen vaihto {1}, Tuntematon kieli, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>Päivitetty UserRelationship-tunnus {0} Käyttäjätunnuksen vaihto {1}, Tuntematon kieli, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} Hän haluaa olla ystäviä</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} Hän haluaa olla ystäviä kanssasi</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} Seuraa sinua nyt</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Sinua seuraa nyt {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Tapahtumavirta</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Ystävät</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>Viestit</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Oma profiili »</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Uusi viesti käyttäjältä {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Aihe: {0}
+
+{1}
+
+Älä vastaa tähän sähköpostiin.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Portaalin linkit</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Kirjaa käyttäjä, päivämäärä ja aika jokaisen napsautuksen</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Seuraa kuinka monta kertaa tätä linkkiä on napsautettu</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>Sovelluksen päivitykset</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Yleisten päivitysten suorittaminen</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Komentosarjaa suoritetaan</value></data><data name="LogStart.Text" xml:space="preserve"><value>Aloitus </value></data><data name="LogEnd.Text" xml:space="preserve"><value>Loppu </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>Oikeudet</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>- Toinen. {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Pudota moduuli tähän</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Vedä tämä moduuli uuteen sijaintiin</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Siirrä hiiri pudotusalueen päälle.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Vapauta hiiren painiketta pudottaaksesi moduulin tähän.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Tyylioppaan tiedot</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Ota yhteyttä meihin</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Tiedostojen hallinta</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Syötetty sivun URL-osoite sisältää merkkejä, joita ei voi käyttää URL-osoitteessa tai jotka ovat URL-osoitteen laittomia merkkejä.   Nämä merkit on poistettu.  Hyväksy muokattu URL-osoite napsauttamalla uudelleen Päivitä-painiketta.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Lähetetty URL-osoite ei ole käytettävissä.  Jos haluat hyväksyä ehdotetun vaihtoehdon, klikkaa Tallenna.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Ongelmia sähköpostin näyttämisessä? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Klikkaa tästä nähdäksesi online.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Ilmoitukset&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Hallitse tilauksiasi&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Katso verkossa&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Tekijänoikeus [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Kaikki oikeudet pidätetään.&lt;/p&gt;
+                                    &lt;p&gt;Jos et halua enää saada sähköpostiviestejä tulevaisuudessa, ota yhteyttä osoitteeseen &lt;a href="[UNSUBSCRIBEURL]"&gt;Peruuta tilaus&lt;/a&gt; - Tässä.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Salasanasi on: [Portal:PortalName] Sivua ei ole muutettu.
+
+Ota yhteyttä sivuston ylläpitoon. [Portal:Email]
+
+Vilpittömästi,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Salasana päivitetty</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Tiedostojen hallinta</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Tämä laajennus vaatii täyden luottamuksen.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Tämä laajennus vaatii Reflection lupa.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Tämä laajennus vaatii Web lupa.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Hyväksy&lt;/a&gt; | &lt;a href="{1}"&gt;Katso profiilia »&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Seuraa takaisin&lt;/a&gt; | &lt;a href="{1}"&gt;Katso profiilia »&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Vahvista sähköpostiosoitteesi muutos antamalla salasanasi uudelleen.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Olet pyytänyt salasanan palautustokenttiä osoitteesta [Portal:PortalName], mutta tilisi odottaa hyväksyntää.
+Ylläpitäjän nimi [Portal:PortalName] Meille on ilmoitettu tarkistuksesta ja lähetämme sinulle uuden salasanan palautusviestin, jos tilisi hyväksytään.
+
+Vilpittömästi,
+[Portal:PortalName]
+
+*Huomautus: Jos et pyytänyt salasanan palautusmerkkiä, jätä tämä viesti huomiotta.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Salasanan muistutus</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Seuraava käyttäjä on pyytänyt salasanan palautustokentia käyttäjältä [Portal:PortalName], mutta käyttäjätili odottaa hyväksyntää.
+Käyttäjänimi: * [User:UserName]
+Nimi: * [User:DisplayName]
+
+Kun olet tarkistanut tämän käyttäjän ja jos tili on valtuutettu, lähetä käyttäjälle salasanan palauttamista koskeva sähköpostiviesti uudelleen.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Salasanamuistutus pyydetty hyväksymättömälle käyttäjälle [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Palvelu ei ole käytettävissä</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Tällä hetkellä tätä asennusta varten ei ole sivustoja.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Sivustoa käytettiin, kun asennus tai päivitys oli käynnissä.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>Asennus on käynnissä. Yritä myöhemmin uudelleen.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>Rakas. [User:DisplayName],
+
+Oma tilisi [Portal:PortalName] Tämä sivu on luvattomasti poistettu.
+
+Sähköpostiosoite: * [Portal:URL]
+Käyttäjätunnus: * [User:UserName]
+
+Jos sinulla on kysyttävää, ota yhteyttä ylläpitoon osoitteessa [Portal:Email]
+
+Vilpittömästi,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Tiliäsi ei ole valtuutettu [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>ja,olevat,mutta,koska,ei,niin,että,niiden,sitten,siellä,nämä,he,tämä,oli,on,ja</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>- Ei, ei.</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>- Selvä!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Lue lisää »</value></data><data name="cc_message.Text" xml:space="preserve"><value>Tämä sivusto käyttää evästeitä, jotta voimme tarjota sinulle parhaan mahdollisen käyttökokemuksen.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Sivu lähetetty</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Sivu{0}' on '{1}' tila ja odottaa lähettämistä.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Sivun hyväksyntä</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Sivu{0}' on '{1}' tila ja odottaa tarkastusta ja hyväksyntää.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Sivu hylätty</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Sivun 'Muokkausehdotukset' muokkaukset{0}" hylättiin, ja se on nyt "{1}- Valtio.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Sivu julkaistu</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Sivu{0}' on julkaistu ja on nyt live.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Sivu hylätty</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Muokkaukset sivulle '{0}' on hylätty.</value></data><data name="Administrators.Role" xml:space="preserve"><value>Hallinnoija</value></data><data name="All Users.Role" xml:space="preserve"><value>Kaikki</value></data><data name="Superuser.Role" xml:space="preserve"><value>Superkäyttäjät</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Todentamattomat käyttäjät</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Rekisteröityneet käyttäjät</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Varmentamattomat käyttäjät</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Tilaajat</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Sisällön toimittajat</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Sisällön hallinnan työkalut</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>Ylläpitäjät voivat käyttää ja muuttaa tämän sivuston kaikkea sisältöä ja hallita kaikkia sivuston asetuksia. He voivat hallita käyttäjien pääsyä sivustoon ja hallita myös muita järjestelmänvalvojia.  Tämä käyttäjätyyppi ei voi tehdä järjestelmätason muutoksia tai suorittaa etuoikeutettuja hallintatoimia, joita pääkäyttäjät voivat.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Tämä on alustan hallitsema rooli (eli et voi lisätä tai poistaa käyttäjiä tästä roolista). Tämä rooli edustaa KAIKKI verkkosivuston kävijä riippumatta heidän kirjautumis-/tilin tilastaan.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Sisällön toimittajat voivat lisätä ja muuttaa sisältöä tällä sivustolla. Tarkka toimivuus riippuu siitä, mitä tällä sivustolla käytetyt moduulit tukevat.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>Sisällöntuottaja voi päättää, mitä verkkosivuilla näytetään. He voivat muuttaa mitä sisältöä toimittajat ovat lisänneet ja päättää, julkaistaanko se vai ei. Tarkka toimivuus riippuu siitä, mitä tällä sivustolla käytetyt moduulit tukevat.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Tilaajat sallivat, että heihin otetaan yhteyttä sähköpostitse tältä sivustolta. Käyttäjät voivat poistaa itsensä tästä roolista, jotta he voivat hallita tätä.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>Pääkäyttäjillä (joita kutsutaan joskus isäntäkäyttäjiksi) on sivuston isäntäoikeudet, mikä tarkoittaa, että he voivat käyttää ja muuttaa mitä tahansa sisältöä missä tahansa tämän asennuksen sivustossa. Sisältää ylläpitäjien ja muiden superkäyttäjien lisäämisen ja poistamisen. Ne voivat myös suorittaa järjestelmätason tehtäviä, kuten välimuistin tyhjentämistä, sovelluksen uudelleenkäynnistämistä, määritystiedostojen hallintaa ja yleisten asetusten määrittämistä.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Tämä on alustan hallitsema rooli (eli et voi määrittää käyttäjiä tähän rooliin). Se on tarkoitettu käyttäjille, jotka eivät ole kirjautuneet sisään.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Jos tämä sivusto käyttää tilien vahvistamista, niin kaikki rekisteröityvät käyttäjät ovat ensimmäinen osa tätä roolia eivätkä "rekisteröidyt käyttäjät". Heti kun käyttäjä on vahvistettu (riippuen asetuksista joko sähköpostilinkin kautta tai ylläpitäjän toimesta), hän ei ole enää tämän roolin jäsen ja hänestä tulee tavallinen "rekisteröitynyt käyttäjä".</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Kaikki käyttäjät, joilla on tili tällä sivustolla ja (jos vahvistus on aktivoitu) on vahvistettu.</value></data></root>

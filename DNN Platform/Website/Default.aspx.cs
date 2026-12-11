@@ -879,10 +879,16 @@ namespace DotNetNuke.Framework
         {
             string headerLink = FavIcon.GetHeaderLink(this.hostSettings, this.PortalSettings.PortalId);
 
-            if (!string.IsNullOrEmpty(headerLink))
+            if (string.IsNullOrEmpty(headerLink))
             {
-                this.Page.Header.Controls.Add(new Literal { Text = headerLink });
+                // MRK Platform uses the Eliaweb mark until a portal-specific icon is selected.
+                // The version query also prevents browsers retaining DNN's previous favicon.
+                headerLink = $"<link rel='icon' href='{this.ResolveUrl("~/images/eliaweb-site.ico?v=10.4.1.2")}' type='image/x-icon' />"
+                    + $"<link rel='icon' href='{this.ResolveUrl("~/favicon-32x32.png?v=mrk-2")}' sizes='32x32' type='image/png' />"
+                    + $"<link rel='apple-touch-icon' href='{this.ResolveUrl("~/apple-touch-icon.png?v=mrk-2")}' sizes='180x180' />";
             }
+
+            this.Page.Header.Controls.Add(new Literal { Text = headerLink });
         }
 
         // I realize the parsing of this is rather primitive.  A better solution would be to use json serialization

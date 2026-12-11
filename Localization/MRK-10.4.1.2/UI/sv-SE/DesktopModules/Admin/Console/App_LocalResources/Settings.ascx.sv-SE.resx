@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Konsolinställningar</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Konsolmodulen visar underordnade sidor som ikoner och länkar eller kategorier för att underlätta navigering.  Konsolmodulen har 4 olika visningslägen:
+&lt;ul&gt;&lt;li&gt;små ikoner med detaljer som verktygstips (Små ikoner, enkel vy)&lt;/li&gt;
+&lt;li&gt;stora ikoner detaljer som verktygstips (Stora ikoner, enkel vy)&lt;/li&gt;
+&lt;li&gt;små ikoner lista med detaljer (Små ikoner, Detaljerad vy)&lt;/li&gt;
+&lt;li&gt;stor ikonlista med detaljer (Stora ikoner, Detaljerad vy)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;Sidinställningar konsolmodulen beror på:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Sidnamn&lt;/td&gt;&lt;td&gt;Sidnamnet visas som länktitel.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Sidbeskrivning&lt;/td&gt;&lt;td&gt;Sidbeskrivningen visas som verktygstips eller detalj.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Inaktiverad&lt;/td&gt;&lt;td&gt;Kategorititlar visas om sidan har 'Inaktiverad' markerat. Underordnade sidor till den inaktiverade sidan kommer att visas under titeln.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Ikonfil&lt;/td&gt;&lt;td&gt;Denna ikon används i små ikonvyer.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Stor ikonfil&lt;/td&gt;&lt;td&gt;Den här ikonen används i stora ikonvyer.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;Tips: Inställningen "Inkludera i menyn" döljer sidor från menyn men inte konsolen.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;Inställningar för konsolmodul&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Visa barn till&lt;/td&gt;&lt;td&gt;Om du väljer en sida visas alla underordnade sidor till den sidan. Lämna detta fält tomt för att visa alla underordnade sidor för den aktuella sidan.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Standard ikonstorlek&lt;/td&gt;&lt;td&gt;Avgör ikonens storlek.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Tillåt ikonstorlek&lt;/td&gt;&lt;td&gt;Tillåt användaren att ändra storlek på ikonerna.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Standardvy&lt;/td&gt;&lt;td&gt;Anger standardvyn. Enkel vy visar ikoner med sidbeskrivningar som verktygstips. Detaljerad vy visar en lista med beskrivningar för varje objekt.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Tillåt vyändring&lt;/td&gt;&lt;td&gt;Låt användaren växla mellan detaljerade och enkla vyer.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Visa verktygstips&lt;/td&gt;&lt;td&gt;Visa ett verktygstips med detaljerad beskrivning när du håller muspekaren över ikoner i enkel vy.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Bredd&lt;/td&gt;&lt;td&gt;Lämna det här fältet tomt om du vill att ikonerna ska expandera horisontellt eller ange ett pixelvärde för att minimera konsolbredden.  Exempel: Ställ in detta värde på 400 för 2 kolumner med ikoner.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;Tips: Du kan förhindra att användare ändrar layouten på sidan genom att avmarkera Tillåt ikonstorleksförändring och Tillåt vyförändring.&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>Markera den här rutan om du vill tillåta användare att ändra storlek på ikonerna.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>Tillåt ikonstorlek</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>Markera den här rutan om du vill tillåta användare att växla mellan detaljerade och enkla vyer.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>Tillåt vyändring</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>Avgör ikonens storlek.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>Standard ikonstorlek</value></data><data name="DefaultView.Help" xml:space="preserve"><value>Anger standardvyn. Enkel vy visar ikoner med sidbeskrivningar som verktygstips. Detaljerad vy visar en lista med beskrivningar för varje objekt.</value></data><data name="DefaultView.Text" xml:space="preserve"><value>Standardvy</value></data><data name="ParentTab.Help" xml:space="preserve"><value>Om du väljer en sida visas alla underordnade sidor för den sidan. Lämna detta fält tomt för att visa alla underordnade sidor för den aktuella sidan.</value></data><data name="ParentTab.Text" xml:space="preserve"><value>Barn av</value></data><data name="Hide.Text" xml:space="preserve"><value>Enkel vy</value></data><data name="IconFile.Text" xml:space="preserve"><value>Små ikoner (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Stora ikoner (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>Detaljerad vy</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>Markera den här rutan om du vill visa en detaljerad beskrivning när du håller muspekaren över ikoner i enkelvyn.</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>Visa verktygstips</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>Lämna tomt om du vill att ikonerna ska expandera horisontellt eller ange ett pixelvärde för att minimera konsolens bredd.  Exempel: Ange detta värde till 400 för 2 kolumner med ikoner.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>Bredd</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>Markera den här rutan för att inkludera den överordnade sidan.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>Inkludera överordnad</value></data><data name="Group.Text" xml:space="preserve"><value>Grupp</value></data><data name="Normal.Text" xml:space="preserve"><value>Normal</value></data><data name="Profile.Text" xml:space="preserve"><value>Profil</value></data><data name="Mode.Help" xml:space="preserve"><value>Välj modulens läge.</value></data><data name="Mode.Text" xml:space="preserve"><value>Läge</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>Du kan hantera synligheten för enskilda sidor.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>Inställningar för sidsynlighet:</value></data><data name="Friends.Text" xml:space="preserve"><value>Vänner</value></data><data name="User.Text" xml:space="preserve"><value>Användare</value></data><data name="IconNone.Text" xml:space="preserve"><value>Inga ikoner</value></data><data name="Members.Text" xml:space="preserve"><value>Ledamöter</value></data><data name="Owner.Text" xml:space="preserve"><value>Ägare</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>Markera den här rutan för att ändra ordningen på sidlistan så att överordnade sidor och deras underordnade sidor visas i slutet av listan.  Detta gör att överordnade och underordnade sidor kan visas i samma område i konsolen.  Alternativt kan du avmarkera den här rutan för att visa alla sidor i alfabetisk ordning.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>Beställ objekt efter hierarki</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>Markera den här rutan för att inkludera sidor som är dolda i menyn.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>Inkludera dolda sidor</value></data></root>

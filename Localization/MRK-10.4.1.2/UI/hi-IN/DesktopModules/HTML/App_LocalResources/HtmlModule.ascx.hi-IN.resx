@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>विषय- वस्तु संपादित करें</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;पाठ/एचटीएमएल मॉड्यूल सादा पाठ, समृद्ध पाठ या एचटीएमएल को प्रदर्शित करता है। पांच भिन्न संपादन दृश्य उपलब्ध हैं: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;मूल पाठ बक्सा / पाठ&lt;/strong&gt;: मूल पाठ तथा एचटीएमएल टैग रेंडरिंग करता है.  नए पंक्ति पर प्रविष्ट पाठ को लाइन ब्रेक के रूप में रेंडर्ड किया जाता है. पाठ शैली सामान्य शैली है, जैसा कि आपके स्टाइलशीट में सेट है.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;मूल पाठ बक्सा / एचटीएमएल&lt;/strong&gt;: एचटीएमएल फ़ॉर्मेट में मूल पाठ दिखाता है.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;मूल पाठ बक्सा / रॉ&lt;/strong&gt;: एचटीएमएल फ़ॉर्मेट में मूल पाठ दिखाता है. नए पंक्ति पर प्रविष्ट पाठ को लाइन ब्रेक के रूप में रेंडर्ड नहीं किया जाता है.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;रिच पाठ संपादक / एचटीएमएल&lt;/strong&gt;: आपको अन्य स्रोतों से एचटीएमएल चिपकाने देता है.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;रिच पाठ संपादक / डिजाइनName&lt;/strong&gt;: एक पूर्ण वर्ड प्रोसेसर या WYSIWYG (What You See is What You Get) संपादक, जिसमें हाइपरलिंक, ईमेल लिंक, फ़ाइल प्रबंधक छवि गैलरी, बुलेट पॉइंट, वर्तनी जाँच तथा अन्य कार्यक्षमताएँ हैं.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;इसके अलावा, मॉड्यूल संस्करण प्रबंधन और कार्यप्रवाह का समर्थन भी करता है।  इस प्रकार के दो प्रकार के यंत्र उपलब्ध हैं - यंत्र-संबंधी और यंत्र-विशिष्ट।&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>आपकी सामग्री प्रविष्ट करने के लिए यहाँ क्लिक करें</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>क्रिया मेन्यू से "संपादित करें विषयवस्तु" चुनें.</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>सामग्री प्रविष्ट करने के लिए आपको संपादन मोड में होना चाहिए, और फिर आप सामग्री प्रबंधन के लिए मॉड्यूल क्रिया मेन्यू या मॉड्यूल क्रिया बटन का उपयोग कर सकते हैं</value></data><data name="Workflow.Action" xml:space="preserve"><value>कार्यप्रवाह</value></data><data name="MyWork.Action" xml:space="preserve"><value>मेरा कार्य</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>गहरा</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>हाशिया</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>तिरछा</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>आउटडेंटेड</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>रेखांकित</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>रद्द करें</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>लिंक बनाएँ</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>संपादन</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>केंद्र में उचित स्थान</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>बायाँ जॉस्ट करें</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>दायाँ- सममित</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>अनुक्रमित सूची</value></data><data name="Save.ToolTip" xml:space="preserve"><value>सहेजें</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>अविन्यासित सूची</value></data></root>

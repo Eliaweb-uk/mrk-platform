@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Gelişmiş</value></data><data name="Date.Text" xml:space="preserve"><value>Tarih</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Belirlenen zaman içinde değiştirilen arama sonuçlarını sınırla.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Son Değiştirme:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Belirlenen kaynaktan arama sonuçlarını sınırla.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Filtre:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Arama sonuçlarını belirtilen etiketlerle sınırla.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Etiketler:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Sonuç bulunmadı.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Hepsi</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 gün</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 gün.</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 gün</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 gün</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 yıl</value></data><data name="Relevance.Text" xml:space="preserve"><value>İlgililik</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Sayfa başına sonuçlar:</value></data><data name="Source.Text" xml:space="preserve"><value>Kaynak:</value></data><data name="Tags.Text" xml:space="preserve"><value>Etiketler:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Gelişmiş'i Sil</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Ara</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Arama sonuçları anahtar kelimeler için tam bir eşleşme olmalı.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Kesin Arama:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Gelişmiş İpuçları</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Tipi&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Örnek&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Notlar&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Fuzzy&lt;/td&gt;
+                    &lt;td&gt;Kettle&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Kelimeye yakın terimler içersin &lt;i&gt;Kettle&lt;/i&gt;, örneğin &lt;i&gt;Sığırlar.&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Vahşi&lt;/td&gt;
+                    &lt;td&gt;Kedi!&lt;/td&gt;
+                    &lt;td&gt;Bu ile başlayan terimler içerir &lt;i&gt;Kedi&lt;/i&gt;, örneğin &lt;i&gt;kategori&lt;/i&gt; Ve vakte andolsun ki. &lt;i&gt;Kedi&lt;/i&gt; kendisi&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Tam tek&lt;/td&gt;
+                    &lt;td&gt;turuncucolor&lt;/td&gt;
+                    &lt;td&gt;Terimi içerir &lt;i&gt;turuncucolor&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Tam Tepki&lt;/td&gt;
+                    &lt;td&gt;"Dnn harika"&lt;/td&gt;
+                    &lt;td&gt;Tam fazı içeren &lt;i&gt;Dnn harika.&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;turuncu bisiklet&lt;/td&gt;
+                    &lt;td&gt;Terimi içerir &lt;i&gt;turuncucolor&lt;/i&gt; ya da &lt;i&gt;bisiklet&lt;/i&gt;Ya da ikisini de. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, kullanılırsa büyük harflerle yazılması gerekir&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;turuncucolor &lt;b&gt;OR&lt;/b&gt; bisiklet&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;turuncucolor &lt;b&gt;AND&lt;/b&gt; bisiklet&lt;/td&gt;
+                    &lt;td&gt;İkisini de içeren &lt;i&gt;turuncucolor&lt;/i&gt; ve &lt;i&gt;bisiklet&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; büyük harflerle yazılması gerekir&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Combo&lt;/td&gt;
+                    &lt;td&gt;(Agile) &lt;b&gt;OR&lt;/b&gt; Aşırı) &lt;b&gt;AND&lt;/b&gt; yöntem&lt;/td&gt;
+                    &lt;td&gt;İçerisinde &lt;i&gt;yöntem&lt;/i&gt; ve içerir &lt;i&gt;Agile&lt;/i&gt; ve/veya &lt;i&gt;aşırı&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Güncellendi:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Etiket ekle</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Hepsi</value></data><data name="Author.Text" xml:space="preserve"><value>Yazar:</value></data><data name="Comments.Text" xml:space="preserve"><value>Yorumlar:</value></data><data name="Likes.Text" xml:space="preserve"><value>Beğendiği:</value></data><data name="Views.Text" xml:space="preserve"><value>Görüntüler:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Sayfa:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Hakkında {0} Sonuçlar</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Arama Kelimesini Girin</value></data></root>

@@ -4,6 +4,9 @@
 <head>
     <meta name="revisit-after" content="1 days" />
     <meta name="robots" content="noindex,nofollow" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico?v=mrk-2" />
+    <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=mrk-2" />
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=mrk-2" />
     <title runat="server" id="Title">Error</title>
     <link id="DefaultStylesheet" runat="server" rel="stylesheet" type="text/css" href="~/Portals/_default/default.css" />
     <link id="InstallStylesheet" runat="server" rel="stylesheet" type="text/css" href="~/Install/install.css" />
@@ -12,7 +15,7 @@
     <form id="Form" runat="server">
         <table cellspacing="5" cellpadding="5" border="0" class="Error">
 	        <tr>
-		        <td><asp:Image ID="headerImage" runat="server" BorderStyle="None" AlternateText="DotNetNuke" /></td>
+		        <td><asp:Image ID="headerImage" runat="server" BorderStyle="None" AlternateText="MRK Platform (DNN)" /></td>
 	        </tr>
 	        <tr style="height:100%;">
 		        <td valign="top" style="width:650px;">

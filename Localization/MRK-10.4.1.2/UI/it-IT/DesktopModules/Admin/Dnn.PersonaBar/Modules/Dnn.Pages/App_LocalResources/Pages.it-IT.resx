@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>È necessario selezionare almeno una pagina da esportare.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Pagine</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Pagine</value></data><data name="Description.Label" xml:space="preserve"><value>Descrizione</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Home Directory di</value></data><data name="Title.Label" xml:space="preserve"><value>Titolo</value></data><data name="Delete.Text" xml:space="preserve"><value>Cancella</value></data><data name="Edit.Text" xml:space="preserve"><value>Modifica</value></data><data name="Settings.Text" xml:space="preserve"><value>Impostazioni</value></data><data name="View.Text" xml:space="preserve"><value>Visualizza</value></data><data name="Hidden.Text" xml:space="preserve"><value>Pagina nascosta nel menu</value></data><data name="Cancel.Text" xml:space="preserve"><value>Annulla</value></data><data name="Continue.Text" xml:space="preserve"><value>Continua</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Fatto aggiungere lingue mancanti. Sono state aggiunte solo le lingue appartenenti alla pagina principale.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>L'aggiornamento della localizzazione potrebbe richiedere alcuni minuti a seconda del numero di moduli. Attendere fino a quando il processo non è terminato completamente.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>Fatto!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Trascinare la pagina nella posizione</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Non è possibile trascinare una pagina come figlio di se stessa.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Si prega di confermare che si desidera eliminare questa pagina.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Trascinare la pagina nella posizione desiderata.</value></data><data name="Search.Text" xml:space="preserve"><value>Cerca</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Nome della pagina</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Titolo della pagina</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Si è verificato un errore.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Sei sicuro di voler eliminare il modulo "[MODULETITLE]" da questa pagina?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Mappa del sito Priorità</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>Inserire la priorità desiderata (tra 0 e 1.0). Questo aiuta a determinare il posizionamento di questa pagina su Google rispetto ad altre pagine del tuo sito (0,5 è l'impostazione predefinita).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Tag di intestazione della pagina</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Inserisci qualsiasi tag (ad es. Meta tag) che dovrebbero essere visualizzati nel tag "HEAD" del codice HTML di questa pagina.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Aggiungi tag</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>Nome</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Il nome è obbligatorio</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Nome già esistente</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Il nome deve contenere 30 caratteri o meno</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Contenuto</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Il contenuto è obbligatorio</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Sei sicuro di voler eliminare questo tag?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>Cancella</value></data><data name="AddUrl.Text" xml:space="preserve"><value>Aggiungi URL</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>URL per questa pagina</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>Tipo di URL</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Generato da</value></data><data name="None.Text" xml:space="preserve"><value>Nessuno</value></data><data name="Include.Text" xml:space="preserve"><value>Includi</value></data><data name="Exclude.Text" xml:space="preserve"><value>Escludi</value></data><data name="Security.Text" xml:space="preserve"><value>Sicurezza</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Connessione sicura</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Specifica se questa pagina deve essere forzata a utilizzare una connessione sicura (SSL). Questa opzione sarà attivata solo se l'amministratore ha abilitato SSL nelle impostazioni del sito.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>Consenti indicizzazione</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Questa impostazione controlla se una pagina deve essere indicizzata dai crawler di ricerca. Utilizza i valori INDEX/NOINDEX per il meta tag ROBOTS.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Impostazioni della cache</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Provider della cache di output</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Selezionare il provider da utilizzare per questa pagina.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Durata della cache (secondi)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Inserisci la durata (in secondi) per cui memorizzare la pagina nella cache. Deve essere un numero intero.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Includi / Escludi Params per impostazione predefinita</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Se impostato su INCLUDE, tutte le variazioni di valore del parametro querystring si tradurranno in un nuovo elemento nella cache di output. Se impostato su EXCLUDE, i parametri querystring non verranno utilizzati per variare la pagina nella cache.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Includi Params nella convalida della cache</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Un elenco di nomi dei parametri querystring (separati da virgole) da INCLUDERE nelle varianti delle pagine memorizzate nella cache. Questa impostazione è valida solo quando il valore predefinito sopra indicato è impostato su EXCLUDE parametri querystring dalle varianti di pagina memorizzate nella cache.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Escludere Params nella convalida della cache</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Un elenco di nomi dei parametri querystring (separati da virgole) da ESCLUDERE dalle varianti delle pagine memorizzate nella cache. Questa impostazione è valida solo quando il valore predefinito sopra indicato è impostato su INCLUDE parametri di stringa di query dalle varianti di pagina memorizzate nella cache.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Varia per limite</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Inserisci il numero massimo di varianti da memorizzare nella cache per questa pagina. Deve essere un numero intero (nota: questa funzionalità impedisce potenziali attacchi di tipo Denial of Service).</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Moduli su questa pagina</value></data><data name="NoModules.Text" xml:space="preserve"><value>Questa pagina non ha alcun modulo.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Avanzate</value></data><data name="Appearance.Text" xml:space="preserve"><value>Aspetto</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Copia Aspetto alle pagine discendenti</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Copia dei permessi alle pagine discendenti</value></data><data name="Layout.Text" xml:space="preserve"><value>Layout</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Contenitore di pagina</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Foglio di stile della pagina</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Tema della pagina</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Il tema selezionato verrà applicato a questa pagina.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Il layout selezionato verrà applicato a questa pagina.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Il contenitore selezionato verrà applicato a tutti i moduli in questa pagina.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Anteprima del layout e del contenitore del tema</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Questo campo è obbligatorio</value></data><data name="AddPage.Text" xml:space="preserve"><value>Aggiungi pagina</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Impostazioni della pagina</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Aggiungere più pagine</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Filtri avanzati</value></data><data name="Clear.Text" xml:space="preserve"><value>Cancella</value></data><data name="Apply.Text" xml:space="preserve"><value>Applica</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Questo è il nome della pagina. Il testo inserito verrà visualizzato nel sistema di menu.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Visualizzazione nel menu</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Hai la possibilità di scegliere se includere o meno la pagina nel menu di navigazione principale. Se una pagina non è inclusa nel menu, puoi comunque collegarti ad essa in base all'URL della pagina.</value></data><data name="Name.Text" xml:space="preserve"><value>Nome</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Abilita la pianificazione</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Abilita la pianificazione per questa pagina.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Data di inizio</value></data><data name="EndDate.Text" xml:space="preserve"><value>Data di fine</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Immettere un titolo per la pagina. Il titolo verrà visualizzato nel titolo della finestra del browser. Per SEO si consiglia di utilizzare 50 - 60 caratteri</value></data><data name="Keywords.Text" xml:space="preserve"><value>Parole chiave</value></data><data name="Tags.Text" xml:space="preserve"><value>Tag</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Pagina esistente</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Reindirizza a una pagina esistente sul tuo sito.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Reindirizza a un URL assoluto o relativo.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Reindirizzamento permanente</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Seleziona questa casella se vuoi notificare al client che questa pagina deve essere considerata come permanentemente spostata. Questo permetterebbe ai motori di ricerca di modificare i loro URL per collegarsi direttamente alla risorsa. Questo viene ignorato se il LinkType è None.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Apri il link in una nuova finestra</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Apri il link in una nuova finestra del browser</value></data><data name="Save.Text" xml:space="preserve"><value>Salva</value></data><data name="Details.Text" xml:space="preserve"><value>Dettagli</value></data><data name="Permissions.Text" xml:space="preserve"><value>Autorizzazioni</value></data><data name="Modules.Text" xml:space="preserve"><value>Moduli</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Più</value></data><data name="Created.Text" xml:space="preserve"><value>Creato</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] da [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Pagina Parente</value></data><data name="Status.Text" xml:space="preserve"><value>Stato</value></data><data name="PageType.Text" xml:space="preserve"><value>Tipo di pagina</value></data><data name="PageId.Text" xml:space="preserve"><value>ID della pagina</value></data><data name="Standard.Text" xml:space="preserve"><value>Standard</value></data><data name="Existing.Text" xml:space="preserve"><value>Esistente</value></data><data name="File.Text" xml:space="preserve"><value>File</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>Un foglio di stile che verrà caricato solo per questa pagina. Il file deve essere situato nella directory home o in una sottocartella del sito web corrente.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>Contenitore di set page</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>Impostare il layout della pagina</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>Impostare il tema della pagina</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Torna alla pagina</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Le modifiche non sono state salvate</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Automatico</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>L'aspetto è stato copiato correttamente nelle pagine discendenti</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>I permessi sono stati copiati correttamente nelle pagine discendenti</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Modulo "[MODULETITLE]" è stato eliminato con successo</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Impostazioni di pagina in blocco</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Pagine in blocco da aggiungere</value></data><data name="AddPages.Text" xml:space="preserve"><value>Aggiungi pagina (s)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Convalida pagina (s)</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Questo tema non ha alcun Contenitore</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Questo tema non ha alcun layout</value></data><data name="NoThemes.Text" xml:space="preserve"><value>Il tuo sito non ha ancora alcun contenuto.</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Seleziona un tema per caricare i contenitori</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Seleziona un tema per caricare i layout</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Per effettuare questa operazione, devi selezionare un layout e un contenitore.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Sei sicuro di voler chiudere? Le modifiche sono state apportate e andranno perse. Vuoi continuare? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Esiste già una pagina con lo stesso nome, {0} Nello stesso percorso URL {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Esiste già una pagina con lo stesso percorso URL {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Il nome della pagina scelto è già in uso per un'altra pagina allo stesso livello della gerarchia delle pagine.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>Una pagina con questo nome esiste nel Cestino.  Per ripristinare questa pagina utilizzare il Cestino.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>Una pagina per riga, preceduta da "&gt;" per creare gerarchia</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] di [PAGES_TOTAL] Sono state create 10 pagine.</value></data><data name="System.Text" xml:space="preserve"><value>Sistema</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Il nome della scheda è vuoto</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} Questo è un titolo di pagina non valido.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>L'URL della pagina inserito contiene caratteri che non possono essere utilizzati in un URL o sono caratteri illegali per un URL.   Questi caratteri sono stati rimossi.  Fare nuovamente clic sul pulsante Aggiorna per accettare l'URL modificato.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Seleziona un alias di sito valido per questo URL personalizzato.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>L'URL è un duplicato di un URL esistente.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>La richiesta non è valida</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Aggiungi una Querystring facoltativa all'URL di reindirizzamento per trovare corrispondenza su un URL con un Path e qualsiasi parametro Querystring corrispondente. La Querystring è il segmento dell'URL a destra del primo ? nell'URL. ad esempio example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Stringa di query</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Se l'alias del sito selezionato è diverso dall'alias del sito principale, selezionare l'opzione di utilizzo.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Utilizzo dell'alias del sito selezionato</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Pagina e pagine figlie</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>Stesso come la pagina principale</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Solo questa pagina</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Selezionare l'alias per la pagina per utilizzare un alias specifico.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Alias del sito</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>Specificare il percorso per l'URL. Non inserire http:// o l'alias del sito.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>Percorso URL</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>Seleziona 'Attiva' o 'Reindirizza'. Attivo significa che l'URL verrà utilizzato come URL per la pagina e restituirà un codice di stato HTTP pari a 200. 'Reindirizzamento' significa che l'URL inserito verrà reindirizzato all'URL attivo per la pagina corrente.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>Tipo di URL</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>L'URL inviato non è disponibile.  Se si desidera accettare l'alternativa suggerita, fare clic su Salva.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Sei sicuro di voler rimuovere questo URL?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Nessuno specificato &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Non hai i permessi per copiare i permessi alle pagine discendenti</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>Salva come modello</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Torna alle impostazioni della pagina</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Duplica pagina</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Ramo Parente</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Impostazioni del modulo</value></data><data name="TopPage.Text" xml:space="preserve"><value>Top Page</value></data><data name="Folder.Text" xml:space="preserve"><value>Cartella</value></data><data name="TemplateName.Text" xml:space="preserve"><value>Nome del modello</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Includi il contenuto</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Selezionare la cartella di esportazione in cui verrà salvato il modello.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Immettere un nome per il modello di pagina.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Inserisci una descrizione di questo modello.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Seleziona questa casella per includere il contenuto del modulo.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Cerca nelle cartelle</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Il template della pagina è stato creato per {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>La pagina non può essere convertita in una cultura neutra, perché ci sono pagine figlie.</value></data><data name="Detached.Text" xml:space="preserve"><value>Distaccabile {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Questo modulo viene eliminato ed esiste nel cestino.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Modulo: {0}&lt;br/&gt;Modulo {1}&lt;br/&gt;Signore: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>Non hai i permessi necessari per modificare il titolo di questo modulo.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Non tradotto in italiano {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Riferimento {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Lingua di riferimento predefinita {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Tradotto {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Qualcosa è andato storto nel notificare i traduttori.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>I traduttori sono stati notificati con successo.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>La pagina seguente ha nuovi contenuti pronti per la traduzione&lt;br/&gt;Pagina: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Nuovi contenuti pronti per la traduzione</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Rendere la pagina traducibile</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Rendi la pagina neutra</value></data><data name="Site.Text" xml:space="preserve"><value>Sito</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Il modello di pagina non è un documento xml valido.  Seleziona un template diverso e riprova.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Aggiungi lingue mancanti</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Notifica ai traduttori</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Aggiornamento della localizzazione</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Questa è una pagina "Lingua Neutrale", il che significa che la pagina sarà visibile in ogni lingua del sito. Le pagine neutrali non possono essere tradotte.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>Per cambiare questa pagina in una traduzione, clicca qui.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Condiviso: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Condiviso: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Invia una notifica ai traduttori</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Inserisci un messaggio da inviare ai traduttori</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Copia modulo</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Tradotto</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Pubblicato</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Questo eliminerà tutte le versioni tradotte della pagina. Solo la versione di default della pagina rimarrà. Sei sicuro di voler fare questo?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Pagina aggiornata con successo</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Pagina cancellata con successo</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Disabilita pagina</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Se la pagina è disabilitata non può essere cliccata in nessun menu di navigazione. Questa opzione viene utilizzata per fornire segnaposto per le voci di menu figlie.</value></data><data name="Description.Text" xml:space="preserve"><value>Descrizione</value></data><data name="Title.Text" xml:space="preserve"><value>Titolo</value></data><data name="AddRole.Text" xml:space="preserve"><value>Aggiungi</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Iniziare a digitare per aggiungere un ruolo</value></data><data name="AddUser.Text" xml:space="preserve"><value>Aggiungi</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>Iniziare a digitare per aggiungere un utente</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Modifica</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Aggiungere un ruolo per impostare le autorizzazioni per ruolo</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>Aggiungere un utente per impostare le autorizzazioni per utente</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Filtra per gruppo:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>PERMESSI PER RUOLO</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>PERMESSI DA PARTE DELL'UTENTE</value></data><data name="Role.Text" xml:space="preserve"><value>Ruolo</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Nascosto</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Visibile</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>Disabilitato</value></data><data name="User.Text" xml:space="preserve"><value>Utente</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Default del sito</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Cancella la cache - Questa pagina</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Conteggio corrente della cache: {0} Variazioni per questa pagina</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>La durata della cache deve essere un numero intero.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Varia per limite deve essere un numero intero.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Aggiungi tag</value></data><data name="On.Text" xml:space="preserve"><value>Acceso</value></data><data name="Off.Text" xml:space="preserve"><value>Spegnito</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Pagina principale</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>L'utente non è autorizzato ad accedere a questo metodo.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Pagina non trovata -</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Pagina non trovata.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Devi specificare un numero valido per ID pagina</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Nessun ID di pagina valido specificato</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Deve essere specificato sia l'ID della pagina che il nome della pagina con flag --name.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Se si specifica il --{0} Per impostare il flag, esso deve essere impostato su True o False.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>Quando si specifica --{0}, è necessario fornire un ID numerico valido della pagina (Tab)</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Nessuna pagina trovata.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>Il...{0} Il valore di flag deve essere un ID di pagina (Tab) valido;.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>La pagina non esiste.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>La pagina è stata creata</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Impossibile creare la nuova pagina</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} Il campo è obbligatorio.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Devi passare Vero o Falso per il --{0} bandiera.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>Impossibile trovare la pagina specificata per --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>Il...{0} Il valore del flag non può essere uguale alla pagina che stai cercando di aggiornare</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Niente da aggiornare! Indica cosa aggiornare con flag come --{0} --{1} --{2} --{3}, ecc.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Elimina una pagina all'interno del portale e la invia al Cestino. Per una maggiore sicurezza, questo metodo non consente di eliminare le pagine con i figli, le pagine Host o le pagine nel percorso //Admin.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Specifica esplicitamente l'ID della pagina da eliminare. L'uso del nome della bandiera non è richiesto. È possibile fornire semplicemente il valore ID come primo argomento. Obbligatorio se &lt;span class="mono"&gt;--parentid&lt;/span&gt; Il nome non è specificato.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Il nome (non il titolo) della pagina da eliminare.</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>L'ID della pagina/scheda del genitore della pagina nella gerarchia delle pagine. Richiesto solo se --name è specificato come parametro delete e la pagina non è a root.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Eliminare Page By Page ID&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Eliminare la pagina per nome sotto un altro genitore&lt;/h4&gt;
+    &lt;p&gt;NOTA: In questo momento, Prompt non ti permetterà di eliminare le pagine che hanno figli&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Fornisce informazioni sulla pagina specificata.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Pagine vs. Schede&lt;/strong&gt;: Per motivi storici, DNN
+        Internamente si riferisce alle pagine come &amp;quot;compresse&amp;quot;. Quindi, ogni volta che vedete un riferimento a &lt;em&gt;scheda&lt;/em&gt;
+        o &lt;em&gt;pagina&lt;/em&gt;, ricorda che sono equivalenti. I valori restituiti da Prompt solitamente
+        Utilizzare le convenzioni di denominazione interne di DNN (quindi &lt;em&gt;scheda&lt;/em&gt;), anche se la sintassi del Prompt di solito usa la parola &lt;em&gt;pagina&lt;/em&gt; Al posto di &lt;em&gt;scheda&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Specifica esplicitamente l'ID della pagina da recuperare. L'uso della bandiera non è richiesto. È possibile fornire semplicemente il valore ID come primo argomento.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Il nome (non il titolo) della pagina.</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>L'ID della pagina/scheda del genitore della pagina nella gerarchia delle pagine. Richiesto solo se --name è specificato come parametro get e la pagina non è a root.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Ottieni ID pagina per pagina (Tab)&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Ottenere pagina per nome di pagina&lt;/h4&gt;
+        &lt;p&gt;
+            NOTA: non è possibile recuperare le pagine Host utilizzando questo metodo in quanto recupera solo le pagine all'interno di un portale. Le pagine ospitanti tecnicamente vivono al di fuori del portale. È possibile, tuttavia, recuperarli utilizzando l'ID della pagina (TabID nel linguaggio DNN).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Home&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Titolo&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Il mio sito web&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Contenitore&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Percorso&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Home&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;vero&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Parole chiave&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, Prompt&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Descrizione&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Gnome, gnome sulla gamma....&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ottieni pagina per nome di pagina e genitore&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Pagina 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Titolo&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Pagina 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Contenitore&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Percorso&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Pagina1//Pagina1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;vero&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Parole chiave&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Descrizione&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Pagina 1 è il mio genitore. Pagina 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>Passa alla pagina specificata all'interno del portale DNN</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Specificare l'ID della pagina (Tab) della pagina a cui si desidera passare. Uso esplicito del &lt;span class="mono"&gt;--id&lt;/span&gt; La bandiera non è necessaria. Basta passare l'ID della pagina come primo argomento dopo il nome del comando</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Il nome (non il titolo) della pagina.</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>L'ID della pagina/scheda del genitore della pagina nella gerarchia delle pagine. Richiesto solo se --name è specificato come parametro goto e la pagina non è a root.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Passare a una pagina all'interno del sito&lt;/h4&gt;
+    &lt;p&gt;Questo comando sposta il browser su una pagina con l'ID della pagina di 74&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Recupera un elenco di pagine basato sui criteri specificati&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Pagine vs. Schede&lt;/strong&gt;: Per motivi storici, DNN
+        Internamente si riferisce alle pagine come &amp;quot;compresse&amp;quot;. Quindi, ogni volta che vedete un riferimento a &lt;em&gt;scheda&lt;/em&gt;
+        o &lt;em&gt;pagina&lt;/em&gt;, ricorda che sono equivalenti. I valori restituiti da Prompt solitamente
+        Utilizzare le convenzioni di denominazione interne di DNN (quindi &lt;em&gt;scheda&lt;/em&gt;), anche se la sintassi del Prompt di solito usa la parola &lt;em&gt;pagina&lt;/em&gt; Al posto di &lt;em&gt;scheda&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Se &lt;span class="mono"&gt;vero&lt;/span&gt;, solo le pagine che sono state cancellate (cioè nel Cestino di DNN) saranno restituite. Se &lt;span class="mono"&gt;false&lt;/span&gt; In questo caso verranno restituite solo le pagine che non sono state eliminate. Se il flag è specificato ma non ha alcun valore, allora &lt;span class="mono"&gt;vero&lt;/span&gt; Si presume. Se il flag non viene specificato, verranno restituite sia le pagine eliminate che quelle non eliminate.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Recupera solo le pagine il cui nome corrisponde all'espressione. Può usare il wildcard asterisco (&lt;span class="mono"&gt;*&lt;/span&gt;) per trovare 0 o più caratteri.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>L'ID della pagina (ID della scheda) della pagina principale di cui si desidera recuperare le pagine secondarie. Se il primo argomento è un ID di pagina valido, non è necessario utilizzare esplicitamente il flag --parentid</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Recupera solo le pagine il cui percorso corrisponde all'espressione. Può usare il wildcard asterisco (&lt;span class="mono"&gt;*&lt;/span&gt;) per trovare 0 o più caratteri.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Recupera solo le pagine la cui skin corrisponde all'espressione. Può usare il wildcard asterisco (&lt;span class="mono"&gt;*&lt;/span&gt;) per trovare 0 o più caratteri.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Recupera solo le pagine il cui titolo corrisponde all'espressione. Può usare il wildcard asterisco (&lt;span class="mono"&gt;*&lt;/span&gt;) per trovare 0 o più caratteri.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Elenco di tutte le pagine nel portale corrente&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nome&lt;/th&gt;
+                    &lt;th&gt;Titolo&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Percorso&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;È cancellato&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Home&lt;/td&gt;
+                    &lt;td&gt;Home 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;
+                    &lt;td&gt;//Home&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Pagina 1 di 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Pagina 1 di 1&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Feed di attività&lt;/td&gt;
+                    &lt;td&gt;Feed di attività&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Attività di Feed&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33 pagine trovate&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Elenco delle pagine figlie della pagina principale&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nome&lt;/th&gt;
+                    &lt;th&gt;Titolo&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Percorso&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;È cancellato&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Impostazioni del sito&lt;/td&gt;
+                    &lt;td&gt;Impostazioni del sito&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Amministrazione//Impostazioni del sito&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Estensioni&lt;/td&gt;
+                    &lt;td&gt;Estensioni&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Amministrazione//Estensioni&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Ruoli di sicurezza&lt;/td&gt;
+                    &lt;td&gt;Ruoli di sicurezza&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Amministratore//Ruoli di sicurezza&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 pagine trovate&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Elenco di tutte le pagine nel Cestino&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nome&lt;/th&gt;
+                    &lt;th&gt;Titolo&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Percorso&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;È cancellato&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Pagina 1 di 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Pagina 1 di 1&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 pagina trovata&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Elenca tutto &amp;quot;Gestione&amp;quot; Pagine sul menu Amministrazione&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nome&lt;/th&gt;
+                    &lt;th&gt;Titolo&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Percorso&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;È cancellato&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Gestione dei file&lt;/td&gt;
+                    &lt;td&gt;Gestione dei file&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;File&lt;span class="bg-info"&gt;Gestione&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Gestione del reindirizzamento del sito&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;SiteRedirection&lt;span class="bg-info"&gt;Gestione&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Gestione dell'anteprima del dispositivo&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;Anteprima dispositivo&lt;span class="bg-info"&gt;Gestione&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 pagine trovate&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Dimensione della pagina. Max è 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Numero di pagina per mostrare i record.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Se &lt;span class="mono"&gt;vero&lt;/span&gt;, verranno restituite solo le pagine visibili nel menu di navigazione. Se &lt;span class="mono"&gt;false&lt;/span&gt; Verranno restituite solo le pagine che sono nascoste. Se il flag è specificato ma non ha alcun valore, allora &lt;span class="mono"&gt;vero&lt;/span&gt; Si presume. Se il flag non viene specificato, verranno restituite sia le pagine visibili che quelle nascoste.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Crea una nuova pagina all'interno del portale</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>La descrizione da usare per la pagina</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Parole chiave da utilizzare per la pagina</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Il nome da usare per la pagina. Il &lt;code&gt;--name&lt;/code&gt; flag non deve essere dichiarato esplicitamente se il primo argomento è una stringa e non un flag.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Se vuoi che questa sia la figlia di una pagina, specifica l'ID della pagina come &lt;span class="mono"&gt;--parentid&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Il titolo visualizzato da utilizzare per la pagina</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>Un URL personalizzato da utilizzare per la pagina. Se non specificato, il &lt;span class="mono"&gt;--name&lt;/span&gt; È utilizzato da DNN quando crea l'URL</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Se true, la pagina sarà visibile nel menu di navigazione del sito</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Creare una nuova pagina (Sintassi minima)&lt;/h4&gt;
+    &lt;h5&gt;Utilizzo implicito &lt;span class="mono"&gt;--name&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Uso esplicito &lt;span class="mono"&gt;--name&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;La mia nuova pagina&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Titolo&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Contenitore&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Percorso&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Nuova pagina&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Parole chiave&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Descrizione&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Creare una pagina secondaria con opzioni aggiuntive&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;La mia Sub pagina&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Titolo&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Questo è il titolo della sottopagina&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Contenitore&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Percorso&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Nuova pagina//&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Parole chiave&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;campione, sottopagina, prompt, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Descrizione&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Imposta o aggiorna le proprietà della pagina specificata</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>La descrizione da usare per la pagina</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>L'ID della pagina che si desidera aggiornare.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Parole chiave da utilizzare per la pagina</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Il nome da usare per la pagina</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Se vuoi che questa sia la figlia di una pagina, specifica l'ID della pagina come &lt;span class="mono"&gt;--parentid&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Il titolo visualizzato da utilizzare per la pagina</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>Un URL personalizzato da utilizzare per la pagina. Se non specificato, il &lt;span class="mono"&gt;--name&lt;/span&gt; È utilizzato da DNN quando crea l'URL</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Se true, la pagina sarà visibile nel menu di navigazione del sito</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Aggiornare le proprietà di una pagina&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Nome&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Pagina 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Titolo&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;La mia nuova pagina&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ParentId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Contenitore&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Tema&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Percorso&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//Nuova pagina&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;vero&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Parole chiave&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Descrizione&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Modificare il genitore di una pagina&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Nome&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Pagina 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Titolo&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Pagina 2 di 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ParentId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Contenitore&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Tema&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Percorso&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;//Pagina3//Pagina2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;vero&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Parole chiave&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;campione, sottopagina, prompt, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Descrizione&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Comandi di pagina</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>Non hai i permessi per aggiungere una pagina.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>Non hai i permessi per modificare questa pagina</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>Non hai i permessi per copiare questa pagina.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>Non hai i permessi per gestire la pagina</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>Non hai i permessi per visualizzare questa pagina</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>Non hai i permessi per eliminare la pagina.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Non è possibile eliminare una pagina speciale.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Nuovo</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Copia</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Riferimento</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Filtra per Modificato Intervallo di date</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Filtra per Tipo di Pagina</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Filtra per Pubblicato</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Bozza</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>FILTRI GENERALI</value></data><data name="lblNone.Text" xml:space="preserve"><value>Nessuno</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>Nessuna pagina trovata.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Pubblicato</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>TAG FILTERS</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>Collapse All</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>ESPANDERE TUTTI I PRODOTTI</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>Nessuna pagina è attualmente selezionata.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Pagina creata con successo</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Intervallo di date</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>Dalla data</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Pagina non trovata</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Data di pubblicazione</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>Stato di pubblicazione</value></data><data name="lblAll.Text" xml:space="preserve"><value>Tutti</value></data><data name="lblFile.Text" xml:space="preserve"><value>File</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Standard</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Data di modifica</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Nessuna pagina trovata.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Risultati della ricerca</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Inizia a digitare per filtrare per tag.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Intervallo di date modificato</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>Stampa {save|[ENTER]} Per salvare, o {cancel|[ESC]} Clicca qui per annullare</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Sfoglia file system</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Immagine</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Trascinare e rilasciare un file o selezionare un'opzione</value></data><data name="DragOver.Text" xml:space="preserve"><value>Trascinare e rilasciare un file</value></data><data name="LinkButton.Text" xml:space="preserve"><value>Inserisci URL Link</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>Stampa {save|[ENTER]} Per salvare, o {cancel|[ESC]} Clicca qui per annullare</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL Link</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Cerca nei file...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Cerca nelle cartelle...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Carica un file</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Caricamento completato</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Caricamento non riuscito</value></data><data name="Uploading.Text" xml:space="preserve"><value>Caricamento in corso...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Formato errato</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>È richiesto un URL assoluto o relativo.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>Non hai i permessi per visualizzare questa pagina.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Pagina da reindirizzare è richiesta.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>È richiesto un file valido.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] Le pagine sono state convalidate.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Modificare il contenuto</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Stai per essere permanentemente &lt;b&gt;rimuovere&lt;/b&gt; il '&lt;b&gt;{0}&lt;/b&gt;' traduzione di questa pagina. Sei sicuro di voler continuare?</value></data><data name="IconFile.Help" xml:space="preserve"><value>L'icona della pagina è un'immagine che può essere utilizzata dal tema o dal sistema di menu per ogni pagina</value></data><data name="IconFile.Text" xml:space="preserve"><value>Piccola icona</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>L'icona della pagina è un'immagine che può essere utilizzata dal tema o dal sistema di menu per ogni pagina</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Icona grande</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Clicca per abilitare la localizzazione per questo modulo</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Clicca per disabilitare la localizzazione per questo modulo</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Controlla per contrassegnare il modulo come tradotto</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Deseleziona per contrassegnare il modulo come traduzione in attesa</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Seleziona per contrassegnare tutti i moduli come tradotti</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Deseleziona per contrassegnare tutti i moduli come in attesa di traduzione</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Clicca per localizzare tutti i moduli</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Fare clic per disabilitare la localizzazione per tutti i moduli</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Seleziona per contrassegnare questa pagina come tradotta per questa lingua</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Deseleziona per contrassegnare questa pagina come in attesa di traduzione per questa lingua</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Seleziona per contrassegnare questa pagina come pubblicata per questa lingua</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Deseleziona per contrassegnare questa pagina come in attesa di pubblicazione per questa lingua</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Questo è un modulo condiviso localizzato</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Nessuna pagina principale fornita</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Filtra per Data di pubblicazione</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>Filtra per Workflow</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>Flusso di lavoro</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>Impostazioni del flusso di lavoro</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Abilita il Versioning</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>Quando è abilitato, DNN creerà una nuova versione della pagina pubblicata durante la modifica e manterrà diverse versioni precedenti nella cronologia.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Abilita il flusso di lavoro dei contenuti</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>Quando è abilitato, DNN applicherà il flusso di lavoro del contenuto selezionato durante il processo di pubblicazione delle modifiche della pagina.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Visualizza</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Consente di visualizzare la pagina.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Aggiungi</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Consente di aggiungere pagine figlie.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Contenuto</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Consente di modificare il contenuto della pagina.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Copia</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Consente di copiare la pagina.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>Cancella</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Consente di eliminare la pagina.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>Esportazione</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Consente di esportare la pagina.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>Importazione</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Consente di importare la pagina.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>Gestisci</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Permette di gestire le impostazioni della pagina tranne i permessi.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>Navigare</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Consente di visualizzare la pagina nei menu di navigazione.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Modifica</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Consente il pieno controllo, compresa l'aggiunta di moduli e modificare le autorizzazioni.</value></data></root>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Päiväkirjan asetukset</value></data><data name="AllowFiles.Text" xml:space="preserve"><value>Ota tiedostoliitetiedostot käyttöön</value></data><data name="DefaultPageSize.Text" xml:space="preserve"><value>Sivun oletuskoko</value></data><data name="AllowPhotos.Text" xml:space="preserve"><value>Ota valokuvaliitteet käyttöön</value></data><data name="AllowFiles.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat sallia käyttäjien liittää tiedostoja päiväkirjamerkintöihin.</value></data><data name="AllowPhotos.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat sallia käyttäjien liittää kuvia päiväkirjamerkintöihin.</value></data><data name="DefaultPageSize.Help" xml:space="preserve"><value>Valitse sivua kohti näytettävien päiväkirjamerkintöjen määrä.</value></data><data name="MaxMessageLength.Help" xml:space="preserve"><value>Valitse merkkien enimmäismäärä päiväkirjamerkintää kohti.</value></data><data name="MaxMessageLength.Text" xml:space="preserve"><value>Merkkien enimmäismäärä viestiä kohti</value></data><data name="JournalFilters.Help" xml:space="preserve"><value>Valitse päiväkirjassa näytettävät kohdetyypit.</value></data><data name="JournalFilters.Text" xml:space="preserve"><value>Lehtityypit</value></data><data name="EnableEditor.Help" xml:space="preserve"><value>Tämän asetuksen avulla voit ottaa käyttöön tai poistaa käytöstä suoran päiväkirjasyötön päiväkirjaeditorilla.</value></data><data name="EnableEditor.Text" xml:space="preserve"><value>Ota päiväkirjaeditori käyttöön</value></data><data name="MessageLength_Unlimited.Text" xml:space="preserve"><value>Rajoittamaton</value></data><data name="AllowResize.Help" xml:space="preserve"><value>Valitse tämä ruutu muuttaaksesi sellaisten valokuvien kokoa, jotka ovat vähintään yhden koon suurempia kuin 400px.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>Muuta valokuvien kokoa</value></data></root>

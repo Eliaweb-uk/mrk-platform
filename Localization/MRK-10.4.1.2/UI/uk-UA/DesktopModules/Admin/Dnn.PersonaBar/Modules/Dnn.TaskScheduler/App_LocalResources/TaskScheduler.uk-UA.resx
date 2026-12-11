@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Перегляд стану розкладу</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Переглянути історію розкладу</value></data><data name="plType.Text" xml:space="preserve"><value>Повне ім’ я класу і збірка</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Увімкнути розклад</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Частота</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Встановіть період часу, щоб визначити, як часто буде виконуватися це завдання.</value></data><data name="Minutes.Text" xml:space="preserve"><value>хвилин</value></data><data name="Days.Text" xml:space="preserve"><value>Дні</value></data><data name="Hours.Text" xml:space="preserve"><value>Години</value></data><data name="Weeks.Text" xml:space="preserve"><value>Тижні</value></data><data name="Months.Text" xml:space="preserve"><value>Місяців</value></data><data name="Years.Text" xml:space="preserve"><value>роки</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Повторити затримку</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Встановіть період часу, протягом якого слід повторювати виконання цього завдання після помилки.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Зберегти історію розкладу</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Виберіть кількість елементів, які слід зберегти у історії розкладу.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Виконати при події</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Виберіть « Запуск програми », щоб виконати цю подію під час запуску веб- програми. Зауважте, що події, які виконуються за допомогою APPLICATION_ END, можуть не працювати надійно на деяких вузлах.</value></data><data name="None.Text" xml:space="preserve"><value>Не вдалося відкрити% 1</value></data><data name="All.Text" xml:space="preserve"><value>Всі</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Наздоганяти завдання</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Позначте цей пункт, щоб запустити цю подію один раз для кожної частоти, яка була пропусчена під час перерви у роботі сервера.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Залежності об’ єктів</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Введіть таблиці або інші об’ єкти, від яких залежить ця подія.  Наприклад, « Користувачі, Користувачі у мережі »</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Ваші зміни було збережено.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Елемент розкладу було вилучено.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Не вдалося вилучити елемент розкладу. Будь ласка, спробуйте пізніше.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Редагувати завдання</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Про розклад&lt;/h1&gt;&lt;p&gt;Надає вам змогу планувати завдання, які буде виконано за вказаними інтервалами.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Це повна назва класу, за якою слідує назва збіжки.  Наприклад, « DotNetNuke. Entities. Users. PurgeUsersOnline, DOTNETNUKE »</value></data><data name="plServers.Text" xml:space="preserve"><value>Назва сервера:</value></data><data name="plServers.Help" xml:space="preserve"><value>Фільтрувати заплановані завдання за одним сервером або скористатися пунктом Все, щоб переглянути всі завдання.</value></data><data name="Seconds.Text" xml:space="preserve"><value>секунд</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Позначте цей пункт, щоб увімкнути планування для цього завдання.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Введіть назву запланованого завдання.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Привітна назва</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Виконати зараз</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Вилучити</value></data><data name="RunNow.Text" xml:space="preserve"><value>Елемент додано до розкладу для негайного виконання.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Тип елемента розкладу є обов’ язковим.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Діапазон частот від 1 до 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Ви повинні вказати значення частоти від 1 до 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Діапазон частоти повторення — від 1 до 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Дата/ час початку розкладу</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Введіть дату/ час початку для запланованого завдання.  Примітка: Якщо сервер не працює у запланований час або вже запущено інші завдання, завдання буде виконано одразу після того, як сервер знову підключиться до мережі.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Значення частоти і повторення є некоректними, оскільки інтервал повторення перевищує інтервал частоти.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Додати елемент до розкладу</value></data><data name="Type.Header" xml:space="preserve"><value>Тип</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Ввімкнено</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>ПЕРЕСПЕРЕЧЕННЯ ТАЇНУ</value></data><data name="NextStart.Header" xml:space="preserve"><value>Наступний початок</value></data><data name="NextStart.Label" xml:space="preserve"><value>Наступний початок</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Журнал</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Кожні</value></data><data name="Minute.Text" xml:space="preserve"><value>хвилин</value></data><data name="Hour.Text" xml:space="preserve"><value>Годин</value></data><data name="Day.Text" xml:space="preserve"><value>День</value></data><data name="n/a.Text" xml:space="preserve"><value>недоступно</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Розклад</value></data><data name="Name.Header" xml:space="preserve"><value>Назва завдання</value></data><data name="History.Text" xml:space="preserve"><value>Перегляд історії</value></data><data name="Status.Text" xml:space="preserve"><value>Перегляд стану</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Журнал</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Режим планувальника:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Метод таймера підтримує окрему нитку для виконання запланованих завдань, коли робочий процес перебуває у стані роботи. Крім того, метод запитів виконує завдання під час надсилання HTTP- запитів.  Ви також можете вимкнути планувальник за допомогою пункту меню Вимкнено.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Вимкнено</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Метод таймера</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Метод запиту</value></data><data name="Settings.Text" xml:space="preserve"><value>Параметри</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Затримка розкладу:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Кількість хвилин, за які система має почекати перед виконанням запланованих завдань після перезапуску. Типове значення — 1 хв.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Значення має бути в хвилинах.</value></data><data name="Started.Header" xml:space="preserve"><value>Початкова</value></data><data name="Ended.Header" xml:space="preserve"><value>Завершено</value></data><data name="Duration.Header" xml:space="preserve"><value>Тривалість (секунди)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Успішно</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Почати/Кінець/Наступний початок</value></data><data name="Notes.Header" xml:space="preserve"><value>Нотатки</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Журнал завдань</value></data><data name="Description.Header" xml:space="preserve"><value>Опис</value></data><data name="Start.Header" xml:space="preserve"><value>Почати/Кінець/Наступний</value></data><data name="Server.Header" xml:space="preserve"><value>Запуск на сервері</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Стан:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Макс. гілок:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Активні гілки:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Вільні гілки:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Команда:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Обробка елементів</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Залежності об’ єктів: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Викликано: </value></data><data name="Thread.Header" xml:space="preserve"><value>Гілка: </value></data><data name="Servers.Header" xml:space="preserve"><value>Сервери: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Елементи в черзі</value></data><data name="Overdue.Header" xml:space="preserve"><value>Затримка (секунди): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Час, що залишився: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>У черзі немає жодного завдання</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Кожного разу, коли у вас будуть завдання у черзі або під час обробки, їх буде показано тут.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Планувальник зараз вимкнено.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Зупинено вручну з сторінки стану планувальника</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Почати</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Зупинити</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Зберегти</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Стан розкладу</value></data><data name="Stop.Header" xml:space="preserve"><value>Зупинити</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>ЧЕРГА ЗАДАЧ</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Журнал розкладу</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Журнал завдань: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Скасувати</value></data><data name="Update.Text" xml:space="preserve"><value>Оновити</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>НЕ ВСТАВЛЕНО</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>ЧЕКАННЯ НА ВІДКРИТТЯ ГІЛКИ</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>РАЗПЛАНУВАННЯ ЗАПУСКАНИХ ПОДІЙ</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>РАЗПЛАНУВАННЯ ТАЇММЕРА ВИКЛЮЧЕННЯ</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>РАЗПЛАНУВАННЯ ЗАПИСУ НА ВИКОНАННЯ</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>ЧЕКАННЯ НА ЗАПИСУ</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>ВИКЛЮЧЕННЯ</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Параметри планувальника успішно оновлено.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Не вдалося оновити параметри розкладу. Будь ласка, спробуйте пізніше.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Планувальник успішно запущено.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Не вдалося запустити планувальник. Будь ласка, спробуйте пізніше.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Планувальник успішно зупинено.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Не вдалося зупинити планувальник. Будь ласка, спробуйте пізніше.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Розклад початку</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Розклад зупинок</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Щоб уникнути помилок, настоятельно рекомендується налаштувати цей планувальник для запуску на таких веб- серверах:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Продовжити все одно?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Затримка початку розкладу (хв):</value></data><data name="processing.Text" xml:space="preserve"><value>Обробка...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Не вдалося додати цей елемент до розкладу. Будь ласка, спробуйте пізніше.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>ЗАПУСКАЛИ НА СЕРВЕРІ</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>ТРИМАНКА (сек.)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Планувальник</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Елемент розкладу успішно оновлено.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Не вдалося оновити елемент розкладу. Будь ласка, спробуйте пізніше.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Успішно створено елемент розкладу.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Не вдалося створити елемент розкладу. Будь ласка, спробуйте пізніше.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Ви справді бажаєте вилучити цей елемент розкладу? @ info: whatsthis</value></data><data name="Yes.Text" xml:space="preserve"><value>Так</value></data><data name="No.Text" xml:space="preserve"><value>Нет</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Ви справді хочете скасувати зміни?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Час сервера:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Додати завдання</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} результати на сторінку</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Показувати {0}-{1} з {2} результати</value></data><data name="Servers.Text" xml:space="preserve"><value>Сервери</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>менше ніж хвилина</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>хвилин</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>хвилин</value></data><data name="HourSingular.Text" xml:space="preserve"><value>годину</value></data><data name="HourPlural.Text" xml:space="preserve"><value>годин</value></data><data name="DaySingular.Text" xml:space="preserve"><value>день</value></data><data name="DayPlural.Text" xml:space="preserve"><value>днів</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Не вдалося отримати подробиці задачі. Будь ласка, дивіться журнал подій для отримання додаткових відомостей.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Якщо вказано, --{0} Прапорець не може бути порожнім.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Якщо вказано, --{0} прапорець має бути числом.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Якщо вказано, --{0} прапорець має мати значення « Так » або « Ні ».\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>- Це...{0} Потрібен прапорець.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Ви повинні вказати ідентифікатор запланованого елемента за допомогою --{0} або передавши число як перший аргумент.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Задача вже вимкнено.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Задача вже увімкнена.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Не знайдено завдання з ідентифікатором {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Завдання {0} було знайдено.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} знайдено завдання.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Завдання успішно оновлено.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Не вдалося оновити завдання.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Отримує подробиці для вказаного завдання планувальника. DNN називає їх розкладами або елементами планувальника. Пром називає їх завданнями.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>ІД розкладу для елемента, який ви бажаєте отримати. Якщо ви передали ідентифікатор як перше значення після назви команди, вам не потрібно явно використовувати цей параметр. &lt;span class="mono"&gt;-- id&lt;/span&gt; назва прапора.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Отримання завдання&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результати&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ідентифікатор розкладу&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ДружелюбнийName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Відправлення повідомлень&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Тип&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNteNuke. Services. Social. Messaging. Scheduler. CoreMessagingScheduler, DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;НаступнийПочаток&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ввімкнено&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Наздоганяю&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Створено&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дата початку&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Отримує список запланованих завдань, заснованих на вказаних критеріях. DNN називає їх розкладами або елементами планувальника. Пром називає їх завданнями.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Якщо буде позначено цей пункт, програма запитуватиме завдання, які було ввімкнено (якщо для цього прапора встановлено значення « true ») або вимкнено (якщо для цього прапора встановлено значення « false »). Якщо не вказано цей прапорець, програма запитуватиме завдання незалежно від їх стану.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Якщо буде вказано, програма « Підказка » поверне завдання, які мають назву, що відповідає виразу. Цей параметр підтримує збіги з шаблонами за допомогою зірочки ( &lt;span class="mono"&gt;*&lt;/span&gt; ) для позначення нуля (0) або більше символів.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Список всіх завдань&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результати&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Ідентифікатор розкладу&lt;/th&gt;
+      &lt;th&gt;ДружелюбнийName&lt;/th&gt;
+      &lt;th&gt;НаступнийПочаток&lt;/th&gt;
+      &lt;th&gt;Ввімкнено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagegingDispatch&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Очистити кеш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Очистити файли залежностей клієнта&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Буфер очищення журналу&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Очистити кеш модуля&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Знайдено 10 завдань&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Список всіх увімкнених завдань&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результати&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Ідентифікатор розкладу&lt;/th&gt;
+      &lt;th&gt;ДружелюбнийName&lt;/th&gt;
+      &lt;th&gt;НаступнийПочаток&lt;/th&gt;
+      &lt;th&gt;Ввімкнено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagegingDispatch&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Очистити кеш модуля&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Очистити історію розкладу&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Пошук: пошук сайтів&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Знайдено 4 завдання&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Список всіх завдань, назва яких починається з &amp;quot;очищення&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результати&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Ідентифікатор розкладу&lt;/th&gt;
+      &lt;th&gt;ДружелюбнийName&lt;/th&gt;
+      &lt;th&gt;НаступнийПочаток&lt;/th&gt;
+      &lt;th&gt;Ввімкнено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити кеш&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити файли залежностей клієнта&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Буфер очищення журналу&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити кеш модуля&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити кеш виводу&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити історію розкладу&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити користувачів у мережі&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Знайдено 7 завдань&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Список всіх увімкнених завдань, назва яких починається з &amp;quot;очищення&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результати&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Ідентифікатор розкладу&lt;/th&gt;
+      &lt;th&gt;ДружелюбнийName&lt;/th&gt;
+      &lt;th&gt;НаступнийПочаток&lt;/th&gt;
+      &lt;th&gt;Ввімкнено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити кеш модуля&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистити історію розкладу&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Знайдено 2 завдання&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Встановити або оновити властивості вказаного запланованого завдання.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Якщо позначено, вказане завдання буде увімкнено. Якщо значення буде невірним, вказане завдання буде вимкнено.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>ІД розкладу завдання, яке ви бажаєте оновити. Ви можете уникнути явного введення &lt;span class="mono"&gt;-- id&lt;/span&gt; Прапорець можна змінити, просто передаючи ІД розкладу як перший аргумент.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Вимкнути &amp;quot;Очистити історію розкладу&amp;quot; Завдання&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результати&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ідентифікатор розкладу&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ДружелюбнийName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Очистити історію розкладу&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Тип&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;НаступнийПочаток&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ввімкнено&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Наздоганяю&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ні&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Створено&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дата початку&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 завдання оновлюється
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Команди планувальника</value></data></root>

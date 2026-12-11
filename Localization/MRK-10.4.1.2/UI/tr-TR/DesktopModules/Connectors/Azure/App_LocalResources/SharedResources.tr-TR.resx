@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>Depolama Hesabı Adı:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>Depolama Hesabı Anahtarı:</value></data><data name="Container.Text" xml:space="preserve"><value>Konteyner Adı:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>Kimlik doğrulama hatası meydana geldi.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>Giriş reddedildi.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>Belirlenen hesap bulunamamıştır.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>Girilen Konteyner Adı geçersiz.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>- Bir konteyner seçin-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>Depolama Erişim anahtarı ve Depolama Hesap adı gereklidir.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>Bağlantı adı zaten mevcut.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>Giriş geçerli bir Depolama Hesabı Anahtarı değildir.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>Giriş geçerli bir Depolama Hesabı Adı değildir.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Depolama Hesabı Adı boş olamaz.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Depolama Hesabı Anahtarı boş olamaz.</value></data></root>

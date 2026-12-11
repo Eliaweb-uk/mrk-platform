@@ -314,7 +314,7 @@ namespace Dnn.PersonaBar.Recyclebin.Services
                 Name = tab.LocalizedTabName,
                 Url = tab.FullUrl,
                 ChildrenCount = portalTabs?.Count(ct => ct.ParentId == tab.TabID) ?? 0,
-                PublishDate = tab.CreatedOnDate.ToString("MM/dd/yyyy", CultureInfo.CurrentCulture),
+                PublishDate = tab.CreatedOnDate.ToString("d", CultureInfo.CurrentCulture),
                 Status = Components.RecyclebinController.Instance.GetTabStatus(tab),
                 ParentId = tab.ParentId,
                 Level = tab.Level,

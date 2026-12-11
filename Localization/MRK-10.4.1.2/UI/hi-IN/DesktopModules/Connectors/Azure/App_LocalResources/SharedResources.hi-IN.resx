@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>भंडारण खाता नाम:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>भंडारण खाता कुंजी:</value></data><data name="Container.Text" xml:space="preserve"><value>कंटेनर नाम:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>एक सत्यापन त्रुटि हुई.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>पहुँच अस्वीकृत.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>उल्लेखित खाता नहीं मिला.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>प्रविष्ट कंटेनर नाम वैध नहीं है.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>- एक कंटेनर चुनें-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>भंडारण पहुँच कुंजी तथा भंडारण खाता नाम आवश्यक है.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>कनेक्शन नाम पहले से ही मौज़ूद है.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>इनपुट वैध भंडारण खाता कुंजी नहीं है.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>इनपुट वैध भंडारण खाता नाम नहीं है.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>भंडारण खाता नाम खाली नहीं हो सकता.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>भंडारण खाता कुंजी खाली नहीं हो सकता है.</value></data></root>

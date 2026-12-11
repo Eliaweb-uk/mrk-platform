@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>Tipo de Autenticação:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>O tipo de sistema de autenticação (por exemplo, LiveID, OpenID etc)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>Marque para habilitar este sistema de autenticação.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>Ativado?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>A fonte do Controle de Login para este Sistema de Autenticação</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>Fonte de controle:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>A origem do Controle de Logoff para este Sistema de Autenticação</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>Fonte de controle:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>A fonte do Controle de Configurações para este Sistema de Autenticação</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>Fonte de controle:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>Configurações de autenticação</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>Atualizar configurações de autenticação</value></data><data name="HostHelp.Text" xml:space="preserve"><value>Este editor permite configurar o Provedor de autenticação.  Você pode configurar a localização dos arquivos de origem e você pode habilitar o provedor.  Os provedores habilitados estão disponíveis para administradores de sites, que podem configurar o provedor para seu site.</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>Este editor permite configurar o Provedor de autenticação. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>Este sistema de autenticação não tem configurações para configurar.</value></data></root>

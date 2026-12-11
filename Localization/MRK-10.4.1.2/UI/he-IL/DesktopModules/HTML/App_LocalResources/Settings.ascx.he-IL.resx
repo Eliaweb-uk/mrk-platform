@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>החלף סימנים:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>הפעל &lt;strong&gt;החלפה משופרת&lt;/strong&gt; כדי להחליף סמלים כמו "[object:property|format]"לעצמים Tab, Module, PortalSettings או User עם ערכי הסביבה המתאימים.&lt;br /&gt;
+        הערה: עריכה בתוך השורה ומאגרי מודול יתפסקו, אם יש להשתמש בהחלפת סימן.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>ניהול זרמי עבודה</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>זרימת עבודה</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>בחר זרם עבודה לפרסום תוכן</value></data><data name="chkReplace.Text" xml:space="preserve"><value>להחליף את ההגדרות הקיימות?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>הגדרות עזרה</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>הגדרות מודול HTML</value></data><data name="Module.Text" xml:space="preserve"><value>מודול</value></data><data name="Page.Text" xml:space="preserve"><value>דף</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>בחר את האובייקט שעל זרימה זו של עבודה חלה.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>יישום זרימת עבודה ל:</value></data><data name="Site.Text" xml:space="preserve"><value>אתר</value></data><data name="plDecorate.Help" xml:space="preserve"><value>האם לקשט את בקר ה- HTML בתוכן כדי לשמור על אותה תצוגה בכל האתר.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>השתמש בקיסוס טופס:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>הגדרת אורך מקסימלי של תיאור המשמש בחיפוש בלב.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>אורך מקסימלי של תיאור בחיפוש:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>אתה צריך להקליד מספר של אורך תיאור מקסימלי.</value></data></root>

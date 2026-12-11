@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>הגדרות קונסולה</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;מודול הקונסולה מראה דפי ילדים כסמלים וקישורים, או קטגוריות כדי לסייע בניווט.  למודול הקונסולה יש 4 מצבי תצוגה שונים:
+&lt;ul&gt;&lt;li&gt;סמלים קטנים עם פרטים כעזרה (סמלים קטנים, תצוגה פשוטה) Name&lt;/li&gt;
+&lt;li&gt;פרטים על סמלים גדולים כטיפים (סמלים גדולים, תצוגה פשוטה)&lt;/li&gt;
+&lt;li&gt;רשימת סמלים קטנים עם פרטים (סמלים קטנים, תצוגה מפורטת) Name&lt;/li&gt;
+&lt;li&gt;רשימת אייקונים גדולה עם פרטים (אייקונים גדולים, תצוגה מפורטת) Name&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;הגדרות דף שעליהם תלוי מודול הקונסולה:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;שם דף&lt;/td&gt;&lt;td&gt;שם הדף מופיע ככותרת הקישור.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;תיאור עמוד&lt;/td&gt;&lt;td&gt;תיאור הדף מופיע כעזרת כלי או פרטים.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;נכבה&lt;/td&gt;&lt;td&gt;כותרות הקטגוריות מופיעות אם בדף יש סימון 'מנוגד לחוק'. דפי ילד של הדף המופעל יראו תחת הכותרת.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;קובץ סמלים&lt;/td&gt;&lt;td&gt;האייקון הזה משמש בתצוגות אייקונים קטנות.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;קובץ סמלים גדול&lt;/td&gt;&lt;td&gt;האייקון הזה משמש בתצוגות אייקונים גדולות.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;טיפ: הגדרת 'השאיר בתפריט' תסתיר דפים מהתפריט, אך לא מהקונסולה.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;הגדרות מודול הקונסולה&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;הראה את ילדיו של&lt;/td&gt;&lt;td&gt;בחירת דף תראה את כל דפי הילדים של הדף הזה. השאר את השדה הזה ריקה כדי להציג את כל דפי הילדים של הדף הנוכחי.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;גודל התצוגה ברירת המחדל&lt;/td&gt;&lt;td&gt;קובע את גודל הסמל.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;הרשאת שינוי גודל של אייקונים&lt;/td&gt;&lt;td&gt;תן למשתמש לשנות את גודל הסמליות.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;תצוגה ברירת מחדל&lt;/td&gt;&lt;td&gt;קובע את התצוגה ברירת המחדל. תצוגה פשוטה תראה סמלים עם תיאור דף כטיפים. תצוגה מפורטת תראה רשימה עם תיאור של כל פריט.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;הרשאת שינוי תצוגה&lt;/td&gt;&lt;td&gt;ניתן להשתמש ב-% 1 כדי להחליף בין תצוגות מפורטות ופשוטות.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;הראה טיפים&lt;/td&gt;&lt;td&gt;הראה טיפים עם תיאור מפורט כשהעכבר עובר על אייקונים בתצוגה פשוטה.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;רוחב&lt;/td&gt;&lt;td&gt;תשאיר את השדה הזה ריקה כדי לאפשר לאייקונים להתרחב אופקית או להכניס ערך פיקסלים כדי למזער את רוחב הקונסולה.  א.ג. הגדירו את הערך הזה ל- 400 עבור 2 עמודות של אייקונים.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;טיפ: אתה יכול למנוע ממשתמשים לשנות את התצוגה של הדף על ידי ביטול הבחירה באפשרויות 'הרשאות שינוי גודל אייקונים' ו'הרשאות שינוי תצוגה'.&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>סמוך על התיבה הזו כדי לאפשר למשתמשים לשנות את גודל הסמליות.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>הרשאת שינוי גודל של אייקונים</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>סמוך על התיבה הזו כדי לאפשר למשתמשים להחליף בין תצוגות מפורטות ופשוטות.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>הרשאת שינוי תצוגה</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>קובע את גודל הסמל.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>גודל התצוגה ברירת המחדל</value></data><data name="DefaultView.Help" xml:space="preserve"><value>קובע את התצוגה ברירת המחדל. תצוגה פשוטה תראה סמלים עם תיאור דף כטיפים. תצוגה מפורטת תראה רשימה עם תיאור של כל פריט.</value></data><data name="DefaultView.Text" xml:space="preserve"><value>תצוגה ברירת מחדל</value></data><data name="ParentTab.Help" xml:space="preserve"><value>בחירת דף תראה את כל הדפים הילדים של הדף הזה. השאר את השדה הזה ריקה כדי להציג את כל דפי הילדים של הדף הנוכחי.</value></data><data name="ParentTab.Text" xml:space="preserve"><value>הראה ילדים של</value></data><data name="Hide.Text" xml:space="preserve"><value>תצוגה פשוטה</value></data><data name="IconFile.Text" xml:space="preserve"><value>סמלים קטנים (16 נקודות)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>סמלים גדולים (32 נקודות)</value></data><data name="Show.Text" xml:space="preserve"><value>תצוגה מפורטת</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי להציג תיאור מפורט כשהעכבר עובר על אייקונים בתצוגה פשוטה.</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>הראה טיפים</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>תשאירו את זה ריקה כדי לאפשר לסמלים להתרחב אופקי או הזן ערך פיקסלים כדי למזער את רוחב הקונסולה.  א.ג. Enter הגדרת ערך זה ל- 400 עבור 2 עמודות של אייקונים.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>רוחב</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי לכלול את דף ההוראה.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>כולל את ההורה</value></data><data name="Group.Text" xml:space="preserve"><value>קבוצה</value></data><data name="Normal.Text" xml:space="preserve"><value>נורמלי</value></data><data name="Profile.Text" xml:space="preserve"><value>פרופיל</value></data><data name="Mode.Help" xml:space="preserve"><value>בחר את המצב של המודול.</value></data><data name="Mode.Text" xml:space="preserve"><value>מצב</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>אתה יכול לנהל את הראייה של דפים בודדים.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>הגדרות ראות דף:</value></data><data name="Friends.Text" xml:space="preserve"><value>חברים.</value></data><data name="User.Text" xml:space="preserve"><value>משתמש</value></data><data name="IconNone.Text" xml:space="preserve"><value>ללא סמלים</value></data><data name="Members.Text" xml:space="preserve"><value>חברים</value></data><data name="Owner.Text" xml:space="preserve"><value>בעל</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי לשנות את סדר רשימת הדפים כך שתראה את דפי ההורה ואת דפי הילדים שלהם בסוף הרשימה.  זה מאפשר לדפים הורים וילדים להציג באותו אזור של הקונסולה.  או, ניתן להסיר את הסמיכה של התיבה כדי להציג את כל הדפים בסדר אלפביתי.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>סדר פריטים לפי היררכיה</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי לכלול דפים שנחבאים בתפריט.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>כולל דפים חבויים</value></data></root>

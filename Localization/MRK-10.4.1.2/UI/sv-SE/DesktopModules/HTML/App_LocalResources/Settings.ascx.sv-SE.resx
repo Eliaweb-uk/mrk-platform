@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>Ersätt tokens:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>Aktivera &lt;strong&gt;Förbättrad ersättning&lt;/strong&gt; för att ersätta symboler som "[object:property|format]" för objekten Tab, Module, PortalSettings eller User med lämpliga miljövärden.&lt;br /&gt;
+        Obs: Inline redigering och modul caching kommer att inaktiveras, om Token ersättning används.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>Hantera arbetsflöden</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>Arbetsflöde</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>Välj ett arbetsflöde för innehållspublicering</value></data><data name="chkReplace.Text" xml:space="preserve"><value>Ersätta befintliga inställningar?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>Hjälp för inställningar</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>HTML-modulinställningar</value></data><data name="Module.Text" xml:space="preserve"><value>Modul</value></data><data name="Page.Text" xml:space="preserve"><value>Sida</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>Välj vilket objekt som arbetsflödet gäller för.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>Använd arbetsflödet till:</value></data><data name="Site.Text" xml:space="preserve"><value>Plats</value></data><data name="plDecorate.Help" xml:space="preserve"><value>Om du vill dekorera HTML-kontrollerna i innehållet för att hålla samma vy i hela webbplatsen.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>Använd formulär dekoration:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>Definiera maxlängden på Beskrivning som används i kärnsökning.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>Beskrivning i sökningen:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>Du måste ange ett antal max beskrivning längd.</value></data></root>

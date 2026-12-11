@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>תיקיה:</value></data><data name="plFolder.Help" xml:space="preserve"><value>בחר את התיקיה שבה יישמר התבנית.</value></data><data name="plFile.Text" xml:space="preserve"><value>שם תבנית:</value></data><data name="plFile.Help" xml:space="preserve"><value>הזן שם לתבנית הדף.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>ייצוא</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>ייצוא דף</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;ייצוא דף&lt;/h1&gt;&lt;p&gt;מנהל יכול לייצא תוכן עבור הדף המוצג.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>קרה שגיאה במהלך היצוא.</value></data><data name="Validation.Text" xml:space="preserve"><value>עליך להזין תיקיה ושם תבנית עבור ייצור.</value></data><data name="Root.Text" xml:space="preserve"><value>שורש</value></data><data name="plDescription.Help" xml:space="preserve"><value>הזן תיאור של התבנית הזו.</value></data><data name="plDescription.Text" xml:space="preserve"><value>תיאור:</value></data><data name="plContent.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי לכלול את תוכן המודול.</value></data><data name="plContent.Text" xml:space="preserve"><value>כולל תוכן:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>תבנית הדף נוצר כדי &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>אתה חייב לספק תיאור של התבנית.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>אתה חייב לספק שם קובץ עבור התבנית.</value></data></root>

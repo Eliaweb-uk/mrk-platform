@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>خط فرمان</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>به کنسول خوش آمدید. برای دیدن فهرست فرمان‌ها، 'help' را وارد کنید.</value></data><data name="Prompt_FlagIsRequired.Text" xml:space="preserve"><value>گزینهٔ {0} الزامی است.</value></data><data name="Prompt_ModuleAdded.Text" xml:space="preserve"><value>{0} ماژول{1} با موفقیت اضافه شد.</value></data><data name="Prompt_GetPortal_NotFound.Text" xml:space="preserve"><value>سایتی با شناسهٔ {0} پیدا نشد.</value></data><data name="Prompt_ListModules_FlagDeleted.Text" xml:space="preserve"><value>با مقدار &lt;code&gt;true&lt;/code&gt;، فقط ماژول‌های سطل بازیافت نمایش داده می‌شوند. با مقدار &lt;code&gt;false&lt;/code&gt;، فقط ماژول‌های فعال نمایش داده می‌شوند. اگر مقدار را ننویسید، &lt;code&gt;true&lt;/code&gt; در نظر گرفته می‌شود.</value></data></root>

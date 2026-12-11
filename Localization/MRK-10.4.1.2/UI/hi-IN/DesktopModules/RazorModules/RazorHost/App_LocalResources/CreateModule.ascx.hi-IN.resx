@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleControlText.Text" xml:space="preserve"><value>&lt;%@ Control AutoEventWireup="false" Inherits="DotNetNuke.Web.Razor.RazorModuleBase" %&gt;</value></data><data name="ControlTitle_createmodule.Text" xml:space="preserve"><value>मॉड्यूल बनाएँ</value></data><data name="SourceFile.Text" xml:space="preserve"><value>स्रोत स्क्रिप्ट - {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>स्क्रिप्ट स्रोत:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>स्क्रिप्ट चुनें जिसे आप सूची में से उपयोग करना चाहते हैं.</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>स्क्रिप्ट चुनें:</value></data><data name="plAddPage.Help" xml:space="preserve"><value>अपने नए मॉड्यूल के लिए एक परीक्षण पृष्ठ बनाने के लिए इस बक्से को चेक करें.</value></data><data name="plAddPage.Text" xml:space="preserve"><value>जाँच पृष्ठ जोड़ें?</value></data><data name="plDescription.Help" xml:space="preserve"><value>मॉड्यूल के लिए वर्णन भरें.</value></data><data name="plDescription.Text" xml:space="preserve"><value>वर्णनः</value></data><data name="plFolder.Help" xml:space="preserve"><value>नए मॉड्यूल के लिए फ़ोल्डर का नाम भरें.  यह फ़ोल्डर "DesktopModules/RazorModules" का एक उप-फ़ोल्डर होगा</value></data><data name="plFolder.Text" xml:space="preserve"><value>फ़ोल्डर:</value></data><data name="plName.Help" xml:space="preserve"><value>मॉड्यूल के लिए एक उपयोगी नाम भरें.</value></data><data name="plName.Text" xml:space="preserve"><value>मॉड्यूल नाम:</value></data><data name="cmdCreate.Text" xml:space="preserve"><value>मॉड्यूल बनाएँ</value></data><data name="SourceControl.Text" xml:space="preserve"><value>मॉड्यूल नियंत्रण - {0}</value></data><data name="valFolder.Text" xml:space="preserve"><value>फ़ोल्डर आवश्यक है.&lt;br/&gt;</value></data><data name="valName.Text" xml:space="preserve"><value>नाम आवश्यक है.&lt;br/&gt;</value></data><data name="FolderExists.Text" xml:space="preserve"><value>फ़ोल्डर जिसे आपने चुना है पहले से ही मौजूद है.  कृपया कोई अन्य नाम चुनें.</value></data><data name="ManifestCreationError.Text" xml:space="preserve"><value>मैनिफ़ेस्ट बनाने में एक अप्रत्याशित त्रुटि हुई.  अधिक जानकारी के लिए कृपया घटना प्रदर्शक देखें.</value></data><data name="ManifestText.Text" xml:space="preserve"><value>&lt;dotnetnuke type="Package" version="5.0"&gt;
+  &lt;packages&gt;
+    &lt;package name="{0}" type="Module" version="01.00.00"&gt;
+      &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+      &lt;description&gt;{1}&lt;/description&gt;
+      &lt;owner&gt;
+        &lt;name/&gt;
+        &lt;organization/&gt;
+        &lt;url/&gt;
+        &lt;email/&gt;
+      &lt;/owner&gt;
+      &lt;license src="license.txt"/&gt;
+      &lt;releaseNotes src="releaseNotes.txt" /&gt;
+      &lt;dependencies&gt;
+        &lt;dependency type="coreversion"&gt;07.00.00&lt;/dependency&gt;
+        &lt;dependency type="type"&gt;सिस्टम. ट्यूपल&lt;/dependency&gt;
+      &lt;/dependencies&gt;
+      &lt;components&gt;
+        &lt;component type="Module"&gt;
+          &lt;desktopModule&gt;
+            &lt;moduleName&gt;{0}&lt;/moduleName&gt;
+            &lt;foldername&gt;रेज़र मॉड्यूल्स/{2}&lt;/foldername&gt;
+            &lt;businessControllerClass /&gt;
+            &lt;supportedFeatures /&gt;
+            &lt;moduleDefinitions&gt;
+              &lt;moduleDefinition&gt;
+                &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+                &lt;defaultCacheTime&gt;0&lt;/defaultCacheTime&gt;
+                &lt;moduleControls&gt;
+                  &lt;moduleControl&gt;
+                    &lt;controlKey /&gt;
+                    &lt;controlSrc&gt;डेस्कटॉप मॉड्यूल्स/ रेजर मॉड्यूल्स/{2}/{3}&lt;/controlSrc&gt;
+                    &lt;supportsPartialRendering&gt;गलत&lt;/supportsPartialRendering&gt;
+                    &lt;controlTitle /&gt;
+                    &lt;controlType&gt;दृश्य&lt;/controlType&gt;
+                    &lt;iconFile /&gt;
+                    &lt;helpUrl /&gt;
+                    &lt;viewOrder&gt;0&lt;/viewOrder&gt;
+                  &lt;/moduleControl&gt;
+                &lt;/moduleControls&gt;
+              &lt;/moduleDefinition&gt;
+            &lt;/moduleDefinitions&gt;
+          &lt;/desktopModule&gt;
+        &lt;/component&gt;
+        &lt;component type="File"&gt;
+          &lt;files&gt;
+            &lt;basePath&gt;डेस्कटॉप मॉड्यूल्स\Rअज़ोर मॉड्यूल्स\{2}&lt;/basePath&gt;
+            &lt;file&gt;
+              &lt;name&gt;{3}&lt;/name&gt;
+            &lt;/file&gt;
+            &lt;file&gt;
+              &lt;name&gt;{4}&lt;/name&gt;
+            &lt;/file&gt;
+          &lt;/files&gt;
+        &lt;/component&gt;
+      &lt;/components&gt;
+    &lt;/package&gt;
+  &lt;/packages&gt;
+&lt;/dotnetnuke&gt;</value></data><data name="ModuleControlCreationError.Text" xml:space="preserve"><value>मॉड्यूल नियंत्रण बनाने में एक अप्रत्याशित त्रुटि हुई.  अधिक जानकारी के लिए कृपया घटना प्रदर्शक देखें.</value></data><data name="ScriptCopyError.Text" xml:space="preserve"><value>स्क्रिप्ट को लक्षित फ़ोल्डर में नक़ल करने में एक अप्रत्याशित त्रुटि हुई.  अधिक जानकारी के लिए कृपया घटना प्रदर्शक देखें.</value></data><data name="ImportControl.ErrorMessage" xml:space="preserve"><value>मॉड्यूल नियंत्रण आयात करने में त्रुटि हुई, अधिक विवरण के लिए कृपया घटना लॉग देखें</value></data><data name="TabExists.Text" xml:space="preserve"><value>इस मॉड्यूल नाम के लिए पृष्ठ नाम मौजूद है.  मॉड्यूल बनाया गया है, परंतु परीक्षण पृष्ठ उत्पन्न नहीं किया गया.</value></data></root>

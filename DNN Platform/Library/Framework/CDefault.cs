@@ -118,6 +118,13 @@ namespace DotNetNuke.Framework
         }
 
         /// <inheritdoc />
+        protected override void OnPreInit(EventArgs e)
+        {
+            DotNetNuke.Common.Initialize.ProcessFirstPageMessages();
+            base.OnPreInit(e);
+        }
+
+        /// <inheritdoc />
         protected override void RegisterAjaxScript()
         {
             if (this.Page.Form != null)

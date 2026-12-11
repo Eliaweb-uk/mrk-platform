@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Редагувати вміст</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Модуль Text/ HTML відображає простий текст, змішаний текст або HTML. Доступно п’ ять різних переглядів редагування: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Основний текстовий блок / Текст&lt;/strong&gt;: Відображає базовий текст і мітки HTML.  Текст, введений у новий рядок, буде відтворено як розрив рядка. Стилем тексту буде Звичайний стиль, який було вказано у вашій таблиці стилів.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Основний текстовий блок / HTML&lt;/strong&gt;: Показує базовий текст у форматі HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Основний текстовий блок / Необроблений&lt;/strong&gt;: Показує базовий текст у форматі HTML. Текст, введений у новий рядок, не буде відтворено як розрив рядка.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Редактор тексту / HTML&lt;/strong&gt;: Надає змогу вставити HTML з інших джерел.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Редактор тексту / дизайн&lt;/strong&gt;: Повноцінний текстовий редактор або редактор WYSIWYG (What You See Is What You Get) з такими функціями, як гіперпосилання, посилання електронної пошти, галерея зображень менеджера файлів, пункти, перевірка правопису тощо.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Крім того, модуль також підтримує керування версіями і роботою.  У Community Edition доступні два режими потоку роботи — Direct Publish і Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Натисніть тут, щоб ввести ваш вміст</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Виберіть пункт « Редагувати вміст » з меню Дія Правка (піктограма олівця).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Для введення вмісту вам слід бути у режимі редагування, після чого ви зможете скористатися меню Дії модуля або кнопками Дії модуля для керування вмістом</value></data><data name="Workflow.Action" xml:space="preserve"><value>Потік роботи</value></data><data name="MyWork.Action" xml:space="preserve"><value>Моя робота</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Жирний</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Відступ</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Курсив</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Відступ</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Підкреслений</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Скасувати</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Створити посилання</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Змінити</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Вирівняти по центру</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Вирівняти ліворуч</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Вирівняти праворуч</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Впорядкований список</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Зберегти</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Список без порядку</value></data></root>

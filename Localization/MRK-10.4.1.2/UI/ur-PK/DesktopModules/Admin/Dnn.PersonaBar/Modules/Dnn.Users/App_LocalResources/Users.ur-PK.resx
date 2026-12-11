@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>سب</value></data><data name="Deleted.Text" xml:space="preserve"><value>حذف کیا گیا</value></data><data name="nav_Users.Text" xml:space="preserve"><value>صارفين</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>رجسٹرڈ صارفين</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>سپر یوزر</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>غیرمجاز</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>صارفين کو تلاش کريں</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>اکاؤنٹس</value></data><data name="Add.Text" xml:space="preserve"><value>شامل کریں</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>اس صارف کو ایک کردار شامل کرنے کے لیے ٹائپ کرنا شروع کریں.</value></data><data name="Approved.Help" xml:space="preserve"><value>یہ بتاتا ہے کہ کیا اس صارف کو سائٹ کے لیے اجازت دی گئی ہے.</value></data><data name="Approved.Text" xml:space="preserve"><value>اجازت دی گئی:</value></data><data name="Authorized.Header" xml:space="preserve"><value>حالت</value></data><data name="Authorized.Text" xml:space="preserve"><value>اجازت دی گئی</value></data><data name="btnApply.Text" xml:space="preserve"><value>لاگو کریں</value></data><data name="btnCancel.Text" xml:space="preserve"><value>منسوخ</value></data><data name="btnCreate.Text" xml:space="preserve"><value>بنائیں</value></data><data name="btnSave.Text" xml:space="preserve"><value>محفوظ کریں</value></data><data name="Cancel.Text" xml:space="preserve"><value>منسوخ</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>یہ سائٹ استعمال کنندگان کو سوال اور جواب داخل کرنے کے لئے ترتیب دی گئی ہے اور پاس ورڈ یاد دلاوے حاصل کرنے کیلئے.  یہ ترتیبات انتظامیہ کے ساتھ مطابقت نہیں رکھتے جو صارفين کو شامل کرتے ہیں، اس لیے اس سائٹ کے لیے غیر فعال کر دیا گیا ہے.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>آپ کی ترتیبات کو صارف کو پاس ورڈ یاد دلا نے کے لیے سوال اور جواب داخل کرنے کی ضرورت ہے.  جب یہ ترتیبات لاگو کی جاتی ہیں تو انتظامی کارکن استعمال کرنے والے کا خفیہ لفظ بدلنے میں نا قادر ہوتے ہیں، اس لیے اس سائٹ کے لئے خصوصیت کو غیر فعال کر دیا گیا ہے۔</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>خفیہ لفظ بدلیں</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>خفیہ لفظ کامیابی سے بدلا گیا</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>استعمال کرنے والے کو تصدیق کریں</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>پاس ورڈ تبدیل کرنا مجبور کریں</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>استعمال کرنے والے کو غیر مجاز کریں</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>اکاؤنٹ کی تالک کھولیں</value></data><data name="Created.Header" xml:space="preserve"><value>شامل ہوا</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>تاریخِ پیدائش اس صارف اکاؤنٹ کا.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>تاریخِ تخلیق:</value></data><data name="Delete.Text" xml:space="preserve"><value>حذف</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>کیا آپ واقعی '' کو حذف کرنا چاہتے ہیں؟{0}نقشہ{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>کیا آپ یقین رکھتے ہیں کہ آپ اس صارف کو حذف کرنا چاہتے ہیں؟</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>صارف مٹا دیں</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>عام صارف بنائیں</value></data><data name="DisplayName.Help" xml:space="preserve"><value>ایک ڈسپلے نام داخل کریں.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>نام دکھائیں:</value></data><data name="Email.Header" xml:space="preserve"><value>ای ميل</value></data><data name="Email.Help" xml:space="preserve"><value>ایک معتبر ای میل پتہ داخل کریں.</value></data><data name="Email.Text" xml:space="preserve"><value>ای میل پتہ:</value></data><data name="Expires.Header" xml:space="preserve"><value>ختم</value></data><data name="FirstName.Help" xml:space="preserve"><value>نام داخل کریں</value></data><data name="FirstName.Text" xml:space="preserve"><value>نام:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>پاس ورڈ تبدیل کرنا مجبور کریں</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>یہ بتاتا ہے کہ کیا اس صارف کو حذف کیا گیا ہے.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>حذف کیا گیا:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>یہ بتاتا ہے کہ کیا صارف اب آن لائن ہے.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>صارف آن لائن ہے:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>مالک ہے</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>تاریخِ آخر جس پر یہ صارف سایٹ پر فعال تھا.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>آخری سرگرمی کی تاریخ:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>تاریخ جس پر یہ صارف آخری بار سایٹ سے بند کیا گیا تھا کیونکہ دوبارہ لاگ ان ناکام ہوا.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>آخری لاک آؤٹ تاریخ:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>تاریخِ آخری بار اس صارف نے سائٹ میں لاگ ان کیا تھا.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>آخری لاگ ان تاریخ:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>تاریخ جس پر اس صارف نے آخری بار اپنا خفیہ لفظ بدلا.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>آخری خفیہ لفظ کی تبدیلی:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>یہ بتاتا ہے کہ کیا صارف کو اب تک سایٹ سے لاک آئوڈ کیا گیا ہے کیونکہ بار بار ناکام لاگ ان.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>بند:</value></data><data name="UserId.Text" xml:space="preserve"><value>صارفين</value></data><data name="UserId.Help" xml:space="preserve"><value>صارف کا منفرد شناختی نمبر</value></data><data name="ManageProfile.title" xml:space="preserve"><value>پروفا ئل ترتیبات</value></data><data name="ManageRoles.title" xml:space="preserve"><value>صارفين</value></data><data name="ManageSettings.title" xml:space="preserve"><value>اکاؤنٹس</value></data><data name="Name.Header" xml:space="preserve"><value>نام</value></data><data name="Never.Text" xml:space="preserve"><value>کبھی نہیں</value></data><data name="NoRoles.Text" xml:space="preserve"><value>کوئی رول نہیں ملا.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>پاس ورڈ دوبارہ مقرر کرنے کا آپشن اب تک دستیاب نہیں ہے.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>آپ کو ایک صحیح خفیہ لفظ داخل کرنا ہوگا.  اگر آپ کو خفیہ لفظ کی ضرورتیں معلوم نہیں ہیں تو لطفاً سائٹ کے انتظامی سے جانچیں.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>پاس ورڈ انتظام</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>محفوظہ کے لیے آپ کا نیا خفیہ لفظ قبول نہیں کیا گیا.  براہ مہربانی ایک پاس ورڈ داخل کریں جو آپ نے پہلے کبھی استعمال نہیں کیا ہے اور کافی طویل اور پیچیدہ ہے تاکہ سائٹ کی پاس ورڈ پیچیدگی کی ضرورتوں کو پورا کر سکے۔</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>محفوظہ کے لیے آپ کا نیا خفیہ لفظ قبول نہیں کیا گیا. براہ مہربانی ایک پاس ورڈ منتخب کریں جو پہلے سے استعمال نہیں کیا گیا ہے.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>اگر آپ نے صحیح صارف نام داخل کیا ہے تو آپ کو جلد ہی ایک نیا ای میل ملے گا جس میں آپ کا خفیہ لفظ دوبارہ مقرر کرنے کے لیے رابطہ ہوگا.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>نیا خفیہ لفظ اور تصدیق خفیہ لفظ کو ملنا چاہیے.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>تصدیق کرنے کے لیے اپنا نیا خفیہ لفظ دوبارہ داخل کریں.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>خفیہ لفظ تصدیق کریں:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>اپنا نیا خفیہ لفظ داخل کریں.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>نیا خفیہ لفظ:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>سپر یوزر بنائیں</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>کیا آپ یقین رکھتے ہیں کہ آپ اس صارف کو ہمیشہ کے لیے حذف کرنا چاہتے ہیں؟</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>استعمال کرنے والے کو ہمیشہ کے لیے حذف کریں</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>پاس ورڈ ریسٹالیشن لنک بھیجیں</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>صارفين کو واپس کريں</value></data><data name="Role.Header" xml:space="preserve"><value>کردار</value></data><data name="Roles.Title" xml:space="preserve"><value>کردار</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>صفحہ {0} يا {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>دکھائی دے رہا ہے {0}-{1} يا {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>ای میل بھیجیں</value></data><data name="Start.Header" xml:space="preserve"><value>شروع</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>یہ بتاتا ہے کہ کیا اس صارف کو اپنے خفیہ لفظ کو تازه کاری کے لیے مجبور کیا جاتا ہے.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>پاس ورڈ تازه کاری:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>صارف کو کامیابی سے تصدیق کی گئی.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>صارف کو کامیابی سے حذف کیا گیا.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>فولڈر جس میں اس صارف کی فائلیں محفوظ ہیں.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>صارفين کا فولڈر:</value></data><data name="Username.Help" xml:space="preserve"><value>استعمال کرنے والے کا نام داخل کریں. اس کو کم سے کم کم کنفگ کی گئی لمبائی کا ہونا چاہئے اور یہ ایک الف نمبری قدر ہونا چاہئے.</value></data><data name="Username.Text" xml:space="preserve"><value>صارف کا نام:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>صارف کو بعدی لاگ ان پر خفیہ لفظ تازه کاری کرنی چاہیے.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>صارف کا نام کامیابی سے محفوظ کیا گیا</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} صارفين في صفحہ</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>دکھائی دے رہا ہے {0}-{1} يا {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>صارف کو کامیابی سے غیرمجاز کیا گیا.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>صارف کا نام کامیابی سے تازه ڪاري کیا گیا.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>پروفا ئل دیکھیں</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>صارفين شامل کریں</value></data><data name="Confirm.Help" xml:space="preserve"><value>تصدیق کرنے کے لیے خفیہ لفظ دوبارہ داخل کریں.</value></data><data name="Confirm.Text" xml:space="preserve"><value>خفیہ لفظ تصدیق کریں:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>خفیہ لفظ اور تصدیق خفیہ لفظ کو ملنا چاہیے.</value></data><data name="LastName.Help" xml:space="preserve"><value>آخری نام داخل کریں.</value></data><data name="LastName.Text" xml:space="preserve"><value>آخری نام:</value></data><data name="Notify.Text" xml:space="preserve"><value>نئے صارف کو ای میل بھیجیں</value></data><data name="Password.Help" xml:space="preserve"><value>اس صارف کے لیے خفیہ لفظ داخل کریں.</value></data><data name="Password.Text" xml:space="preserve"><value>خفیہ لفظ:</value></data><data name="Random.Help" xml:space="preserve"><value>ایک بے ترتیب خفیہ لفظ پیدا کرنے کے لیے اس بکس کو چیک کریں.</value></data><data name="Random.Text" xml:space="preserve"><value>بے ترتیب خفیہ لفظ</value></data><data name="UserCreated.Text" xml:space="preserve"><value>صارف کا نام کامیابی سے بنایا گیا.</value></data><data name="Confirm.Required" xml:space="preserve"><value>آپ کو خفیہ لفظ کی تصدیق فراہم کرنی چاہیے.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>ڈسپلے نام غلط ہے.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>ڈسپلے نام ضروری ہے.</value></data><data name="Email.RegExError" xml:space="preserve"><value>آپ کو ایک معتبر ای میل پتہ داخل کرنا ہوگا.</value></data><data name="Email.Required" xml:space="preserve"><value>ای میل ضروری ہے.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>نام نام صحیح نہیں ہے.</value></data><data name="FirstName.Required" xml:space="preserve"><value>نام لازمي ہے</value></data><data name="LastName.RegExError" xml:space="preserve"><value>آخری نام غلط ہے.</value></data><data name="LastName.Required" xml:space="preserve"><value>آخری نام ضروری ہے.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>آپ کو خفیہ لفظ کی تصدیق فراہم کرنی چاہیے.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>آپ کو ایک خفیہ لفظ فراہم کرنا چاہیے.</value></data><data name="Password.Required" xml:space="preserve"><value>آپ کو ایک خفیہ لفظ فراہم کرنا چاہیے.</value></data><data name="Username.RegExError" xml:space="preserve"><value>داخل کیا گیا صارف کا نام غلط ہے.</value></data><data name="Username.Required" xml:space="preserve"><value>صارف کا نام ضروری ہے.</value></data><data name="noUsers.Text" xml:space="preserve"><value>کوئی صارفين نہیں ملے.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>دکھائیں: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>عام صارف بنائیں</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>آپ کے پاس اس عمل کو کرنے کے لیے کافی اجازتیں نہیں ہیں.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>خفیہ لفظ کا جواب غلط ہے.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>رجسٹريشن ناکام. بعد میں کوشش کریں.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>صارف کو حذف کرنے میں ناکامی.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>صارف کا نام منفرد ہونا چاہئے.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>صارفين نہیں ملے</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>صارف کو حذف نہیں کیا جاسکتا</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>صارفين کو واپس نہیں کر سکتا</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>ایک رول متعین نہیں کیا جاسکتا جو منظور نہیں ہے.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>صارف کو تالک سے کھولنے میں ناکامی.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>صارفين کو کولہ کھولیں</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>صارف کو کامیابی سے لاک کھولا گیا.</value></data><data name="AccountData.Text" xml:space="preserve"><value>اکاؤنٹس</value></data><data name="False.Text" xml:space="preserve"><value>غلط</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>بند</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>آن</value></data><data name="True.Text" xml:space="preserve"><value>صحیح</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>وہ صارف پاک نہیں کر سکتا جو پہلے حذف نہیں کیا گیا تھا. کوشش کریں delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>فہرست کو تجزیہ نہیں کرسکتے {0} تاریخ{1}'. YYYY-MM-DD فارمیٹ استعمال کرنے کی کوشش کریں.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>صارف کو اي ميل بھیج دی گئی ہے</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>اگر آپ کو واضح --{0} فلگ، اسے صحیح یا غلط مقرر کرنا چاہیے.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>ناصحیح فلگ '--{0}'. آپ کا مطلب تھا -{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>ابھرانے کے لئے کچھ نہیں. لطفاً ایک یا زیادہ فلگوں کو استعمال کرنے والے پر اپڈیٹ کرنے کے لیے ان کے ویلیو کے ساتھ منتقل کریں یا 'مدد' لکھیں set-userمزید مدد کے لیے</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>کوئی صارف ID نہیں دیا گیا. کچھ بھی نہیں کرنا.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>آپ کو ایک اور صرف ایک فلگ واضح کرنا ہوگا: --{0}, --{1}, يا --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>صارف کا خفیہ لفظ دوبارہ مقرر کیا گیا ہے.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>یہ صارف محض حذف کیا گیا ہے. دوبارہ پیدا کرنے کے لئے کچھ بھی نہیں.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--رولز خالی نہیں ہو سکتے.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>صارف کو تلاش کرنے کے لیے آپ کو یا تو --id (UserId) ، --email (User Email) یا --name (UserName) کا ذکر کرنا ہوگا.</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>شروع کی تاریخ ختم کی تاریخ سے کم نہیں ہوسکتی.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>صارف کا نام پہلے ہی حذف کر دیا گیا ہے. ہمیشہ کے لیے حذف کرنا چاہتے ہیں؟ استعمال کریں \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>صارف ملا لیکن نظام اسے حذف کرنے میں ناکارآمد ہے.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>آپ کو ایک صحیح صارف ID واضح کرنا ہوگا یا تو پہلی دلیل کے طور پر یا --id فلگ کا استعمال کر کے.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>صارف کو ہمیشہ کے لیے سائٹ سے ہٹا دیا گیا ہے۔</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;صارف کو نقشہ شامل کریں&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;صارف کو ملٹی ورڈ کردار شامل کریں&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;ایک صارف کو متعدد کردار شامل کریں&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>ایک یا زیادہ DNN سکیورٹی رولس کو ایک صارف کے لیے شامل کریں.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>رول کا خاتمہ کی تاریخ.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>صارفين کا ID جس میں رولز شامل کیے جائیں گے. اگر نمبر کو پہلے آرگومنٹ کے طور پر منتقل کیا گیا تو آپ کو ضرورت نہیں
+            استعمال کرنے کے ليے &lt;span class="mono"&gt;--id&lt;/span&gt; واضح طور پر فلگ</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>DNN رول ناموں کی کمون سے الگ ہوئی سٹرنڈ استعمال کرنے والے پر لاگو کرنے کے لیے.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>رول کا اثر رسوخ تاریخ.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>رول نہیں مل سکتا{0} '{1}'. --roles پارامٹر صرف موجود نقشے قبول کرتا ہے</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>پورٹل سے مختص شدہ صارف کو حذف کرتا ہے. حذف کرنے کے بعد، صارف کو اب بھی واپس کیا جاسکتا ہے۔ صارف کو ہمیشہ کے لیے حذف کرنے کے لیے، اس کمانڈ کو &lt;code&gt;purge-user&lt;/code&gt; کمانڈ.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>صارف کا استعمال ID. اگر فلگ استعمال نہیں کیا جاتا تو پھر صارف کا ID پہلا آرگومنٹ ہونا چاہئے.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>اگر صحیح ہو تو، &amp;quot;استعمال کرنے والے کو رجسٹر نہ کریں&amp;quot; اطلاع ای میل بھیجا جائے گا (معمولاً سائٹ کے انتظامی کو)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;صارف مٹا دیں&lt;/h4&gt;
+    &lt;p&gt;یہ 345 کے صارف ID کے ساتھ صارف کو حذف کرتا ہے. صارف کا نام ہمیشہ کے لیے حذف نہیں کیا گیا ہے. یہ ایک طرح کی ری سائیکل بین میں ہے. آپ استعمال کر سکتے ہیں &lt;code&gt;get-user 345&lt;/code&gt; صارف کے تفصیلات دیکھنے کے لئے اور آپ کو دیکھیں گے کہ &lt;code&gt;IsDeleted&lt;/code&gt; خصلت اب صحیح ہے.  تو، آپ کو استعمال کر سکتے ہیں &lt;code&gt;restore-user&lt;/code&gt; صارفين کا ریکارڈ واپس لانے کے لیے کمانڈ يا آپ DNN کے صارفين کے رابطے کو استعمال کر کے صارفين کو واپس لے سکتے ہیں اگر آپ ہمیشہ کے لیے صارف کو حذف کرنا چاہتے ہیں، تو آپ کو ایک دوسرا کمانڈ چلانا ہوگا: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;یہ اوپر کوڈ کا زیادہ واضح شکل ہے.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;صارف کو حذف کریں اور اطلاع بھیجیں&lt;/h4&gt;
+    &lt;p&gt;یہ 345 کے صارف ID کے ساتھ صارف کو حذف کرتا ہے اور ایک ای میل اطلاع بھیجتا ہے. اوپر کی طرح، صارف کا نام اس وقت ہمیشہ کے لیے حذف نہیں کیا جاتا. اگر آپ ہمیشہ کے لیے صارف کو حذف کرنا چاہتے ہیں، تو آپ کو ایک دوسرا کمانڈ چلانا ہوگا: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;یہ اوپر کوڈ کا زیادہ واضح شکل ہے.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>استعمال کرنے والے کے ای میل پتہ جسے واپس کیا جارہا ہے. آپ ستارک استعمال کر سکتے هيں (&lt;span class="mono"&gt; * &lt;/span&gt;) وائلڈ کارڈ کے طور پر
+          صفر يا زیادہ حروف کو معني ديں</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>واضح طور پر استعمال کرنے والے کے لیے UserId کو واضح کرتا ہے جو واپس لیا جارہا ہے.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>اس صارف کا نام جو واپس لیا جارہا ہے. آپ ستارک استعمال کر سکتے هيں (&lt;span class="mono"&gt; * &lt;/span&gt;) وائلڈ کارڈ کے طور پر
+          صفر يا زیادہ حروف کو معني ديں</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;حالی سا نکار لینے کے لیے&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;صارفين کو صارفين ID سے حاصل کریں&lt;/h4&gt;
+
+    &lt;h5&gt;استعمال &lt;span class="mono"&gt;--id&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;کمانڈ نام کے بعد ایک واحد قدر کو واضح کرتے وقت، اگر یہ ایک انٹیجر ہے، پروموشن اس بات کا تصور کرے گا کہ یہ ایک صارف ID ہے&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;--id&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;آپ واضح طور پر استعمال کر سکتے ہیں &lt;span class="mono"&gt;--id&lt;/span&gt; کسی بھی غلط فهمی سے بچنے کے لیے فلگ&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;صارفين&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ج سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ای ميل&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ڈسپلے&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخري نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخری لاگ ان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اجازت دی گئی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;ای میل سے صارفين حاصل کریں&lt;/h4&gt;
+
+    &lt;h5&gt;استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر اس میں at علامت شامل ہے (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      پروموشن اس بات کا خیال کرے گی کہ یہ ای میل ہے&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;آپ واضح طور پر استعمال کر سکتے ہیں &lt;span class="mono"&gt;ای میل&lt;/span&gt; کسی بھی غلط فهمی سے بچنے کے لیے فلگ&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;صارفين&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ج سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ای ميل&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ڈسپلے&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخري نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخری لاگ ان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اجازت دی گئی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;جائداد کے لیے ای میل سے تلاش کریں&lt;/h4&gt;
+    &lt;h5&gt;استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;
+      جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر اس میں at علامت شامل ہے (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      پروموشن اس بات کا خیال کرے گی کہ یہ ایک ای میل ہے. صرف پہلا مطابقت رکھنے والا صارفين کا ریکارڈ واپس کیا جائے گا. استعمال کرنے کی کوشش کریں &lt;span class="mono"&gt;list-users&lt;/span&gt;      اگر آپ تمام مطابقت رکھنے والے صارفين کو تلاش کرنا چاہیں تو
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;صارفين&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ج سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ای ميل&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ڈسپلے&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخري نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخری لاگ ان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اجازت دی گئی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;صارف کا نام حاصل کریں&lt;/h4&gt;
+    &lt;h5&gt;استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر یہ ایک نمبر نہیں ہے اور اس میں at علامت نہیں ہے (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) پرو موٹ اس بات کا خیال کرے گا کہ یہ ایک صارف نام ہے&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;آپ واضح طور پر استعمال کر سکتے ہیں &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; کسی بھی غلط فهمی سے بچنے کے لیے فلگ&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;صارفين&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ج سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ای ميل&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ڈسپلے&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخري نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخری لاگ ان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اجازت دی گئی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;وائیرڈ کے استعمال سے صارف کا نام تلاش کریں&lt;/h4&gt;
+    &lt;h5&gt;استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر یہ ایک نمبر نہیں ہے اور اس میں at علامت نہیں ہے (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) پرو موٹ اس بات کا خیال کرے گا کہ یہ ایک صارف نام ہے&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (قيمت میں @ علامت نہیں ہو سکتی يا اس کے ليے انٹیجر کے طور پر سمجھي جا سکتا هے
+    کام)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;صارفين&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ج سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ای ميل&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ڈسپلے&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخري نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمتھ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخری لاگ ان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;اجازت دی گئی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>ای میل یا صارف نام کے بنیاد پر صارفين تلاش کریں ای میل یا صارف نام پر جزوی مطابقت کی حمایت کرتا ہے. آپ صرف ایک وقت پر فلگ کے مطابق تلاش کر سکتے ہیں. فلگوں کو ملا کر نہیں رکھا جا سکتا</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>صارف کے ای میل پتہ میں تلاش کرنے کے لیے ایک تلاش نمونہ. آپ ستارک استعمال کر سکتے هيں (&lt;span class="mono"&gt; * &lt;/span&gt;)0 يا زیادہ حروف کو نشانہ بنا نے کے ليے وائلڈ کارڈ کے طور پر</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>صفحے کے لیے صفحہ کا سائز. زیادہ سے زیادہ 500 ہے.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>ریکارڈ دکھانے کے لیے صفحہ نمبر</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>DNN سیکورٹی رول کا نام جس کے ارکان کو آپ فہرست کرنا چاہتے ہیں. اہم: وائلڈ کارڈ تلاش اس وقت اس فلگ کے لیے فعال نہیں ہے. رول ناموں کے لیے چھوٹے اور بڑے اعداد کا فرق نہیں ہوتا لیکن فاصلہ برابر ہونا ضروری ہے۔</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>صارف نام میں تلاش کرنے کے لیے ایک تلاش نمونہ. آپ ستارک استعمال کر سکتے هيں (&lt;span class="mono"&gt; * &lt;/span&gt;)0 يا زیادہ حروف کو نشانہ بنا نے کے ليے وائلڈ کارڈ کے طور پر</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;حالی پورٹل میں تمام صارفين کی فهرست&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;ای میل سے صارفين کے لیے تلاش کریں&lt;/h4&gt;
+        &lt;h5&gt;استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر اس میں at علامت شامل ہے (&lt;span class="mono"&gt; @ &lt;/span&gt;) پروموشن اس بات کا خیال کرے گی کہ یہ ایک ای میل ہے&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;صارفين&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ج سمتھ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ای ميل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ڈسپلے&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان سمتھ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخري نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سمتھ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخری لاگ ان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;جائداد کے لیے ای میل سے تلاش کریں&lt;/h4&gt;
+        &lt;h5&gt;استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر اس میں at علامت شامل ہے (&lt;span class="mono"&gt; @ &lt;/span&gt;) پروموشن اس بات کا خیال کرے گی کہ یہ ایک ای میل ہے&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;ای میل&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;صارفين&lt;/th&gt;
+                    &lt;th&gt;استعمال کرنے والے کا نام&lt;/th&gt;
+                    &lt;th&gt;ای ميل&lt;/th&gt;
+                    &lt;th&gt;ڈسپلے&lt;/th&gt;
+                    &lt;th&gt;نام&lt;/th&gt;
+                    &lt;th&gt;آخري نام&lt;/th&gt;
+                    &lt;th&gt;آخری لاگ ان&lt;/th&gt;
+                    &lt;th&gt;اجازت دی گئی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;ج سمتھ&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;جان سمتھ&lt;/td&gt;
+                    &lt;td&gt;جان.&lt;/td&gt;
+                    &lt;td&gt;سمتھ&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;ج سمتھسن&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;جری سمتھسن&lt;/td&gt;
+                    &lt;td&gt;جیری.&lt;/td&gt;
+                    &lt;td&gt;سمتھسن&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;صارفين کے لیے استعمال كے نام سے تلاش كريں&lt;/h4&gt;
+        &lt;h5&gt;استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر یہ ایک نمبر نہیں ہے اور اس میں at علامت نہیں ہے (&lt;span class="mono"&gt; @ &lt;/span&gt;) پرو موٹ اس بات کا خیال کرے گا کہ یہ ایک صارف نام ہے&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;صارفين&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;استعمال کرنے والے کا نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ج سمتھ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ای ميل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ڈسپلے&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان سمتھ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخري نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سمتھ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخری لاگ ان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;اجازت دی گئی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحیح&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;بنائی گئی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;حذف&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;غلط&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;وائیرڈ کے استعمال سے صارف کا نام تلاش کریں&lt;/h4&gt;
+        &lt;h5&gt;استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;p&gt;جب کمانڈ نام کے بعد ایک واحد قدر کو بیان کرتے ہیں، اگر یہ ایک نمبر نہیں ہے اور اس میں at علامت نہیں ہے (&lt;span class="mono"&gt; @ &lt;/span&gt;) پرو موٹ اس بات کا خیال کرے گا کہ یہ ایک صارف نام ہے&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;استعمال کرنے والا نام&lt;/span&gt; فلگ&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;صارفين&lt;/th&gt;
+                    &lt;th&gt;استعمال کرنے والے کا نام&lt;/th&gt;
+                    &lt;th&gt;ای ميل&lt;/th&gt;
+                    &lt;th&gt;آخری لاگ ان&lt;/th&gt;
+                    &lt;th&gt;حذف&lt;/th&gt;
+                    &lt;th&gt;اجازت دی گئی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;ج سمتھ&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;ج سمتھسن&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;DNN سیکورٹی رول میں استعمال کنندگان کی فہرست&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;صارفين&lt;/th&gt;
+                    &lt;th&gt;استعمال کرنے والے کا نام&lt;/th&gt;
+                    &lt;th&gt;ای ميل&lt;/th&gt;
+                    &lt;th&gt;آخری لاگ ان&lt;/th&gt;
+                    &lt;th&gt;حذف&lt;/th&gt;
+                    &lt;th&gt;اجازت دی گئی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;انتظام&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;tuser1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;ج سمتھ&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>پورٹل میں ایک نیا صارف کا ریکارڈ بناتا ہے</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>کیا صارف کا اکاؤنٹ تصدیق شدہ ہے. اگر مختص نہ کیا گیا تو صحیح کی دیفالٹ.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>صارف کا ای میل پتہ</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>صارف کا نام</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>صارف کا آخری نام</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>اگر صحیح ہو تو، نظام ای میل استعمال کرنے والے کو استعمال کرنے والے کے ای میل پتہ پر بھیجا جائے گا. ای میل کی قسم مقرر کی گئی ہے
+            رجسٹريشن قسم کے مطابق اگر یہ نہیں دیا گیا تو، ڈیفالٹ پورٹل ترتیبات دیکھے جائیں گے. اگر سائٹ ہے
+            رجسٹريشن موڈ کو کوئی نہیں مقرر کیا گیا ہے، کوئی ای میل بھیجا نہیں جائے گا خواہ اس کا ویلیو کتنا بھی ہو &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>صارف اکاؤنٹ کے لیے خفیہ لفظ. اگر نہیں بتایا گیا تو، ایک بے ترتیب خفیہ لفظ پیدا کیا جائے گا. یاد رکھو کہ مگر آپ
+            صارف کو اپنے پاس ورڈ کی ری سیٹ کرنے کے لیے مجبور کر رہے ہیں، آپ کو اس بات کا یقین کرنا چاہیے کہ &lt;em&gt;کوئی&lt;/em&gt; پاس ورڈ کے بارے میں اطلاع دی جاتی ہے.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>استعمال کرنے والے کا نام</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;صرف ضروری قیمتوں کے ساتھ ایک نیا صارف بناؤ&lt;/h4&gt;
+    &lt;p&gt;یہ ایک بے ترتیب خفیہ لفظ پیدا کرتا ہے اور اسے نئے بنائے گئے صارف کو لگاتا ہے. ڈسپلے نام کنکاش کے ذریعے پیدا کیا جاتا ہے
+      نام اور لقب. یاد رکھو کہ "وان دورن" میں ایک خلا موجود ہے، ہمیں اسے دو گنا کوٹوں میں بند کرنا ہوگا. ´ظ
+      نتيجہ ديکھانے والا نام "Erik van Doorne" ہو گا&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>صارف کے لیے خفیہ لفظ کی ری سیٹ ٹوکن مقرر کرتا ہے. &lt;em&gt;یہ خودکار طور پر صارف کا خفیہ لفظ دوبارہ نہیں لگاتا&lt;/em&gt;. ڈیفالٹ،
+    یہ کمانڈ صارف کو پاس ورڈ کی ری سیٹ ای میل بھیج دے گی۔ آپ اس روئے کو انکار کر سکتے ہیں &lt;code&gt;--notify&lt;/code&gt;    فلگ کے ساتھ قيمت &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>استعمال کرنے والے کا ID جسے پاس ورڈ واپس بھیجا جائے</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>اگر صحیح ہو تو، نظام ای میل استعمال کرنے والے کو استعمال کرنے والے کے ای میل پتہ پر بھیجا جائے گا.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>آپ کو مختلف اقدار مقرر کرنے کے لیے اجازت دیتی ہے جو کہ مختص کیا گیا ہے صارف سے متعلق ہیں.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>صارف کا منظوری کی حالت.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>نام جسے صارف کے لیے دکھایا جائے.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>صارف کے لیے مقرر کرنے کے لئے ای میل پتہ.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>صارف کا نام</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>استعمال کرنے والے کے لیے UID آپڈیٹ کیا جارہا ہے. یہ قيمت لازمي هے، لیکن اگر آپ قيمت کو بعد از
+                    کمانڈ کا نام، آپ کو واضح طور پر استعمال کرنے کی ضرورت نہیں ہے &lt;span class="mono"&gt;--id&lt;/span&gt; فلگ (مثالیں نيچے دیکھيں)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>صارف کا آخری نام.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>صارف کو منسوب کرنے کے لیے نیا خفیہ لفظ. پاس ورڈ کو سائٹ کے پاس ورڈ قوانین کے مطابق صحیح ہونا چاہیے.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>صارف کا نام جسے استعمال کرنے کے لیے مقرر کیا جائے.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;استعمال کرنے والے کو منظوری/نا موافقت دیں&lt;/h4&gt;
+        &lt;p&gt;
+            صارف کو 345 کے صارف ID کے ساتھ منظور/نا پسند کرتا ہے. اس مثال میں، سچ کے لیے گزرتا ہے &lt;span class="mono"&gt;--approve&lt;/span&gt;            پرچم
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;صارف کا نام بدلیں&lt;/h4&gt;
+        &lt;p&gt;صارفين کے نام کو تبديل کريں جس کا استعمال كے لیے 345 ايڈ عين ہے &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;صارف کا نام&lt;/h4&gt;
+        &lt;p&gt;
+            345 کے ID کے ساتھ صارف کا پہلا، آخری اور ڈسپلے نام مقرر کرتا ہے. یاد رکھو کہ &lt;em&gt;جان.&lt;/em&gt; اور &lt;em&gt;سمتھ&lt;/em&gt;            کوٹوں سے گھیرنے کی ضرورت نہیں ہے لیکن &lt;em&gt;جاني سمتھ&lt;/em&gt; ایک لفظ سے زیادہ ہے.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>آپ کو حال میں استعمال کرنے والے کی معلومات دکھانے کے لیے اجازت دیتی ہے، یا ایک استعمال کرنے والے کو اسکے استعمال کرنے والے ID، استعمال کرنے والے نام یا ای میل پتہ سے واپس لے لیتی ہے.
+    جزوي تلاش کو مدد دے پہلی ملنے والی صارف کا نام واپس کرتا ہے.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>صارف کا کمانڈ</value></data><data name="Answer.Help" xml:space="preserve"><value>خفیہ لفظ کے سوال کا جواب داخل کریں.</value></data><data name="Answer.Required" xml:space="preserve"><value>آپ کو پاس ورڈ جواب فراہم کرنا چاہئے.</value></data><data name="Answer.Text" xml:space="preserve"><value>خفیہ لفظ جواب:</value></data><data name="Question.Help" xml:space="preserve"><value>پاس ورڈ حاصل کرنے کے لیے استعمال ہونے والا پاس ورڈ سوال داخل کریں.</value></data><data name="Question.Required" xml:space="preserve"><value>آپ کو ایک خفیہ لفظ سوال فراہم کرنا چاہئے.</value></data><data name="Question.Text" xml:space="preserve"><value>خفیہ لفظ کا سوال:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>شرطوں پر رضامند</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>شرطوں پر رضامند نہیں ہے</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>حذف کی درخواست</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>صارفين نے استعمال کے شرطوں پر رضامندي د لي</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>صارف نے استعمال کے شرطوں سے موافقت نہیں کی</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>صارفين نے سا ئٹ سے حذف کرنے کی درخواست کی ہے</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>صارف نے استعمال کے شرطوں اور اس سائٹ کے نجی بیانات سے ڈیٹا رضامندی میکانزم کے ذریعے موافقت کر لی ہے</value></data><data name="LastConsented.Help" xml:space="preserve"><value>آخری بار استعمال کرنے والے نے اس سائٹ کے شرطوں پر رضامندی دی. اگر اس وقت سے شرطوں میں تبدیلی آئی ہے تو، صارف کو اس طرح نشانہ بنایا جا سکتا ہے کہ وہ رضامند نہیں ہے</value></data><data name="LastConsented.Text" xml:space="preserve"><value>آخری قبول شدہ</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>حذف کردہ صارفين کو ہٹاو</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>کیا آپ دائمی طور پر حذف کردہ صارفين کو حذف کرنا چاہتے ہیں؟ آپ اس آپریشن کو واپس نہیں کرسکتے.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>تمام حذف کردہ صارفين کو حذف کر دیا گیا ہے</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>تمام صارفين کو حذف نہیں کیا جاسکتا</value></data></root>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>コンソールの設定</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;コンソールモジュールは、子ページをアイコンやリンク、またはカテゴリとして表示し、ナビゲーションを支援する。  コンソールモジュールは、4つの異なる表示モードを持っています。
+&lt;ul&gt;&lt;li&gt;ツールチップに詳細を表示する小さなアイコン (小さいアイコン、シンプルビュー)&lt;/li&gt;
+&lt;li&gt;ツールチップに大きなアイコンの詳細を表示します (大型アイコン、シンプルビュー)&lt;/li&gt;
+&lt;li&gt;詳細な小さいアイコンのリスト (小さいアイコン、詳細ビュー)&lt;/li&gt;
+&lt;li&gt;詳細なアイコンリスト (大型アイコン、詳細ビュー)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;コンソールモジュールが依存するページ設定:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ページ名&lt;/td&gt;&lt;td&gt;ページ名はリンクタイトルとして表示されます。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ページの説明&lt;/td&gt;&lt;td&gt;ページの説明はツールチップまたは詳細として表示されます。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;障害&lt;/td&gt;&lt;td&gt;ページに Disabled をチェックすると、カテゴリのタイトルが表示されます。 非表示のページの子ページはタイトルの下に表示されます。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;アイコンファイル&lt;/td&gt;&lt;td&gt;このアイコンは小さいアイコンビューで使用されます。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;大型アイコンファイル&lt;/td&gt;&lt;td&gt;このアイコンは、大きなアイコンビューで使用されます。&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;ヒント: メニューに含める設定は、メニューからページを隠しますが、コンソールは隠しません。&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;コンソールモジュールの設定&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;次の子を表示&lt;/td&gt;&lt;td&gt;ページを選択すると、そのページのすべての子ページが表示されます。 現在のページのすべての子ページを表示するには、このフィールドを空にしてください。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;デフォルトのアイコンサイズ&lt;/td&gt;&lt;td&gt;アイコンのサイズを決定します。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;アイコンのサイズ変更を許可&lt;/td&gt;&lt;td&gt;ユーザがアイコンのサイズを変更できるようにします。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;デフォルトのビュー&lt;/td&gt;&lt;td&gt;デフォルトのビューを決定します。 シンプルビューは、ページの説明をツールチップとして表示します。 詳細ビューでは、各アイテムの説明とリストを表示します。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ビューの変更を許可&lt;/td&gt;&lt;td&gt;ユーザが詳細なビューと単純なビューの間を切り替えることを許可します。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ツールチップを表示&lt;/td&gt;&lt;td&gt;シンプルビューでアイコンをマウスオフしたときに詳細な説明付きのツールチップを表示します。&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;幅&lt;/td&gt;&lt;td&gt;アイコンを水平方向に拡大するには、このフィールドを空にしておくか、コンソールの幅を最小化するにはピクセル値を入力してください。  例えば 2 列のアイコンに対してこの値を 400 に設定します。&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;ヒント: ユーザがページのレイアウトを変更することを防ぐには、アイコンサイズ変更を許可とビューの変更を許可をチェックアウトしてください。&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>アイコンのサイズを変更するには、このボックスをチェックします。</value></data><data name="AllowResize.Text" xml:space="preserve"><value>アイコンのサイズ変更を許可</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>ユーザが詳細ビューと単純ビューを切り替える場合、このボックスをチェックします。</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>ビューの変更を許可</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>アイコンのサイズを決定します。</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>デフォルトのアイコンサイズ</value></data><data name="DefaultView.Help" xml:space="preserve"><value>デフォルトのビューを決定します。 シンプルビューは、ページの説明をツールチップとして表示します。 詳細ビューでは、各アイテムの説明とリストを表示します。</value></data><data name="DefaultView.Text" xml:space="preserve"><value>デフォルトのビュー</value></data><data name="ParentTab.Help" xml:space="preserve"><value>ページを選択すると、そのページのすべての子ページが表示されます。 現在のページのすべての子ページを表示するには、このフィールドを空にしてください。</value></data><data name="ParentTab.Text" xml:space="preserve"><value>子供たちのショー</value></data><data name="Hide.Text" xml:space="preserve"><value>シンプルビュー</value></data><data name="IconFile.Text" xml:space="preserve"><value>小さいアイコン (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>大型アイコン (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>詳細ビュー</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>シンプルビューでアイコンをマウスオフしたときに詳細な説明を表示するには、このボックスをチェックします。</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>ツールチップを表示</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>アイコンを水平方向に拡大するには空白にしておくか、コンソールの幅を最小化するにはピクセル値を入力します。  例えば 2 列のアイコンに対して、この値を 400 に設定します。</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>幅</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>親ページを含めるには、このボックスをチェックします。</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>親を含める</value></data><data name="Group.Text" xml:space="preserve"><value>グループ</value></data><data name="Normal.Text" xml:space="preserve"><value>ノーマル</value></data><data name="Profile.Text" xml:space="preserve"><value>プロファイル</value></data><data name="Mode.Help" xml:space="preserve"><value>モジュールのモードを選択します。</value></data><data name="Mode.Text" xml:space="preserve"><value>モード</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>個々のページの表示を管理できます。</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>ページの表示設定:</value></data><data name="Friends.Text" xml:space="preserve"><value>フレンズ</value></data><data name="User.Text" xml:space="preserve"><value>ユーザ</value></data><data name="IconNone.Text" xml:space="preserve"><value>アイコンなし</value></data><data name="Members.Text" xml:space="preserve"><value>メンバー</value></data><data name="Owner.Text" xml:space="preserve"><value>オーナー</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>ページリストを順序付けして、親ページと子ページを最後に表示するには、このボックスをチェックします。  これにより、親ページと子ページがコンソールの同じ領域に表示されるようになります。  または、このボックスをチェックしてすべてのページをアルファベット順に表示します。</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>階層でアイテムを並べる</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>メニューに隠しページを含めるには、このボックスをチェックします。</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>隠しページを含める</value></data></root>

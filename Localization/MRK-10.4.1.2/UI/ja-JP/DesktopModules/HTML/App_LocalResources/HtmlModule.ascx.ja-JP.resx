@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>コンテンツを編集</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;テキスト/HTMLモジュールは、プレーンテキスト、リッチテキストまたはHTMLを表示します。 5 つの異なる編集ビューが利用できます: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;基本的なテキストボックス/テキスト&lt;/strong&gt;基本的なテキストと HTML タグを表示します。  新しい行に入力されたテキストは、新しい行の開始として表示されます。 テキストスタイルはスタイルシートで設定した通常のスタイルです。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;基本的なテキストボックス/HTML&lt;/strong&gt;HTML フォーマットの基本テキストを表示します。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;基本的なテキストボックス / Raw&lt;/strong&gt;HTML フォーマットの基本テキストを表示します。 新しい行に入力されたテキストは、新しい行の開始として表示されません。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;リッチテキストエディタ/HTML&lt;/strong&gt;その他のソースから HTML を貼り付けます。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;リッチテキストエディタ/デザイン&lt;/strong&gt;完全なワードプロセッサまたは WYSIWYG (What You See Is What You Get) エディタで、ハイパーリンク、メールリンク、ファイルマネージャ画像ギャラリー、ブースターポイント、スペルチェックなどの機能を備えています。&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;また，バージョン管理とワークフローを支援する。  また，コミュニティ版では，直接公開とコンテンツステージングの２つのワークフローモードが利用できる。&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>ここをクリックしてコンテンツを入力</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>編集 (鉛筆アイコン) アクションメニューから「内容を編集」を選択します。</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>コンテンツを入力するには編集モードにある必要があります。その後、コンテンツを管理するには モジュールアクションメニューまたは モジュールアクションボタンを使用できます。</value></data><data name="Workflow.Action" xml:space="preserve"><value>ワークフロー</value></data><data name="MyWork.Action" xml:space="preserve"><value>マイワーク</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>ボールド</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>字下げ</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>イタリック</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>アウトデント</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>下線</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>キャンセル</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>リンクを作成</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>編集</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>ジャスティファイ・センター</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>左にジャスタイング</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>右に正当化</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>順序リスト</value></data><data name="Save.ToolTip" xml:space="preserve"><value>保存</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>順序なしリスト</value></data></root>

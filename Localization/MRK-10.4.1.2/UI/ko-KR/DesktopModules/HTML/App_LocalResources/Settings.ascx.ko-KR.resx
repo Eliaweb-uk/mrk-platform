@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>토큰 바꾸기:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>사용 &lt;strong&gt;향상된 대치&lt;/strong&gt; 토큰을 "[object:property|format]" Tab, Module, PortalSettings 또는 User 객체에 대해 적절한 환경값을 사용합니다.&lt;br /&gt;
+        참고: 토큰 교체를 사용하는 경우 인라인 편집 및 모듈 캐시가 비활성화됩니다.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>워크플로 관리</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>워크플로우</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>콘텐츠 게시 워크플로우 선택</value></data><data name="chkReplace.Text" xml:space="preserve"><value>기존 설정을 바꾸시겠습니까?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>설정 도움말</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>HTML 모듈 설정</value></data><data name="Module.Text" xml:space="preserve"><value>모듈</value></data><data name="Page.Text" xml:space="preserve"><value>페이지</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>이 워크플로가 적용되는 개체를 선택합니다.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>워크플로우 적용:</value></data><data name="Site.Text" xml:space="preserve"><value>사이트</value></data><data name="plDecorate.Help" xml:space="preserve"><value>전체 사이트에서 동일한 보기를 유지하기 위해 콘텐츠의 HTML 컨트롤을 장식할지 여부입니다.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>양식 장식 사용:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>코어 검색에서 사용되는 Description의 최대 길이를 정의합니다.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>검색에서 설명의 최대 길이:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>최대 설명 길이의 수를 입력해야 합니다.</value></data></root>

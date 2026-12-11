@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Konsollinnstillinger</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Konsollmodulen viser underordnede sider som ikoner og lenker, eller kategorier for å hjelpe til med navigasjon.  Konsollmodulen har 4 forskjellige visningsmoduser:
+&lt;ul&gt;&lt;li&gt;små ikoner med detaljer som verktøytips (Små ikoner, enkel visning)&lt;/li&gt;
+&lt;li&gt;store ikoner detaljer som verktøytips (store ikoner, enkel visning)&lt;/li&gt;
+&lt;li&gt;Små ikoner liste med detaljer (Små ikoner, detaljert visning)&lt;/li&gt;
+&lt;li&gt;Stor ikonliste med detaljer (store ikoner, detaljert visning)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;Sideinnstillinger konsollmodulen er avhengig av:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Sidenavn&lt;/td&gt;&lt;td&gt;Sidenavnet vises som koblingstittelen.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Sidebeskrivelse&lt;/td&gt;&lt;td&gt;Sidebeskrivelsen vises som verktøytips eller detalj.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Avslått&lt;/td&gt;&lt;td&gt;Kategorititler vises hvis siden har 'Deaktivert' sjekket. Underordnede sider av den deaktiverte siden vil bli vist under tittelen.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Ikonfil&lt;/td&gt;&lt;td&gt;Dette ikonet brukes i små ikonvisninger.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Stor ikonfil&lt;/td&gt;&lt;td&gt;Dette ikonet brukes i store ikonvisninger.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;Tips: 'Inkluder i menyen' innstillingen vil skjule sider fra menyen, men ikke konsollen.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;Innstillinger for konsollmodul&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Vis barn av&lt;/td&gt;&lt;td&gt;Når du velger en side, vises alle undersider til den siden. La dette feltet stå tomt for å vise alle undersider for gjeldende side.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Standard ikonstørrelse&lt;/td&gt;&lt;td&gt;Bestemmer ikonstørrelsen.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Tillat endring av ikonstørrelse&lt;/td&gt;&lt;td&gt;Tillat brukeren å endre størrelsen på ikonene.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Standardvisning&lt;/td&gt;&lt;td&gt;Bestemmer standardvisningen. Enkel visning vil vise ikoner med sidebeskrivelser som verktøytips. Detaljert visning vil vise en liste med beskrivelser for hvert element.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Tillat visningsendring&lt;/td&gt;&lt;td&gt;Tillat brukeren å veksle mellom detaljerte og enkle visninger.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Vis verktøytips&lt;/td&gt;&lt;td&gt;Vis et verktøytips med detaljert beskrivelse når du holder musepekeren over ikoner i enkel visning.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;Bredde&lt;/td&gt;&lt;td&gt;La dette feltet være tomt for å tillate at ikonene utvides horisontalt, eller angi en pikselverdi for å minimere konsollbredde.  Eksempel Sett denne verdien til 400 for to kolonner med ikoner.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;Tips: Du kan hindre brukere fra å endre utformingen av siden ved å fjerne merket for «Tillat endring av ikonstørrelse» og «Tillat endring av visning».&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>Kryss av her for å tillate brukere å endre størrelsen på ikonene.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>Tillat endring av ikonstørrelse</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>Merk av i denne boksen for å tillate brukere å veksle mellom detaljerte og enkle visninger.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>Tillat visningsendring</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>Bestemmer ikonstørrelsen.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>Standard ikonstørrelse</value></data><data name="DefaultView.Help" xml:space="preserve"><value>Bestemmer standardvisningen. Enkel visning vil vise ikoner med sidebeskrivelser som verktøytips. Detaljert visning vil vise en liste med beskrivelser for hvert element.</value></data><data name="DefaultView.Text" xml:space="preserve"><value>Standardvisning</value></data><data name="ParentTab.Help" xml:space="preserve"><value>Når du velger en side, vises alle undersider for den siden. La dette feltet stå tomt for å vise alle undersider for gjeldende side.</value></data><data name="ParentTab.Text" xml:space="preserve"><value>Barn av</value></data><data name="Hide.Text" xml:space="preserve"><value>Enkel visning</value></data><data name="IconFile.Text" xml:space="preserve"><value>Små ikoner (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Store ikoner (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>Detaljert visning</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>Kryss av her for å vise en detaljert beskrivelse når du holder musepekeren over ikoner i enkel visning.</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>Vis verktøytips</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>La feltet stå tomt for å la ikonene utvides vannrett, eller angi en pikselverdi for å minimere konsollbredde.  Eksempel Enter setter denne verdien til 400 for to kolonner med ikoner.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>Bredde</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>Kryss av her for å inkludere den overordnede siden.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>Ta med foreldre</value></data><data name="Group.Text" xml:space="preserve"><value>Gruppe</value></data><data name="Normal.Text" xml:space="preserve"><value>Normal</value></data><data name="Profile.Text" xml:space="preserve"><value>Profil</value></data><data name="Mode.Help" xml:space="preserve"><value>Velg modusen til modulen.</value></data><data name="Mode.Text" xml:space="preserve"><value>Modus</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>Du kan administrere synligheten til individuelle sider.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>Innstillinger for sidesynlighet:</value></data><data name="Friends.Text" xml:space="preserve"><value>Venner</value></data><data name="User.Text" xml:space="preserve"><value>Bruker</value></data><data name="IconNone.Text" xml:space="preserve"><value>Ingen ikoner</value></data><data name="Members.Text" xml:space="preserve"><value>Medlemmer</value></data><data name="Owner.Text" xml:space="preserve"><value>Eier</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>Kryss av her for å endre rekkefølgen på sidelisten slik at overordnede sider og deres underordnede sider vises på slutten av listen.  Dette gjør at overordnede og underordnede sider kan vises i samme område av konsollen.  Alternativt kan du fjerne avmerkingen i denne boksen for å vise alle sider i alfabetisk rekkefølge.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>Bestill elementer etter hierarki</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>Kryss av her for å inkludere sider som er skjult i menyen.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>Ta med skjulte sider</value></data></root>

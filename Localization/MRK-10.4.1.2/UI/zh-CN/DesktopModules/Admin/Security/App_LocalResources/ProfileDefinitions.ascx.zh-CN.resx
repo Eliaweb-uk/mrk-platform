@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Edit.Header" xml:space="preserve"><value /></data><data name="Del.Header" xml:space="preserve"><value /></data><data name="Dn.Header" xml:space="preserve"><value /></data><data name="Up.Header" xml:space="preserve"><value /></data><data name="ControlTitle_manageprofile.Text" xml:space="preserve"><value>管理配置文件属性</value></data><data name="AddContent.Action" xml:space="preserve"><value>添加新的配置文件属性</value></data><data name="cmdRefresh.Text" xml:space="preserve"><value>刷新網格</value></data><data name="Name.Header" xml:space="preserve"><value>姓名</value></data><data name="Category.Header" xml:space="preserve"><value>类别</value></data><data name="DataType.Header" xml:space="preserve"><value>数据类型</value></data><data name="Length.Header" xml:space="preserve"><value>长度</value></data><data name="DefaultValue.Header" xml:space="preserve"><value>默认值</value></data><data name="ValidationExpression.Header" xml:space="preserve"><value>验证表达式</value></data><data name="Required.Header" xml:space="preserve"><value>必要</value></data><data name="Visible.Header" xml:space="preserve"><value>可见</value></data><data name="MoveDown.Text" xml:space="preserve"><value>下移</value></data><data name="MoveUp.Text" xml:space="preserve"><value>上升</value></data><data name="cmdApply.Text" xml:space="preserve"><value>应用更改</value></data><data name="ProfilePropertiesHelp.Text" xml:space="preserve"><value>您可以更改配置文件字段的顺序,以及它们在此屏幕上的必填字段或可见字段。  点击"应用更改"按钮保存您所做的任何更改。  要编辑每个配置文件属性的其他属性,请单击网格第一列中的铅笔图标。</value></data><data name="DefaultVisibility.Header" xml:space="preserve"><value>默认可见性</value></data><data name="Delete.Text" xml:space="preserve"><value>删除</value></data><data name="Edit.Text" xml:space="preserve"><value>编辑</value></data></root>

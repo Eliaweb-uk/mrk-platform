@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;P&gt;המודול Text/HTML מאפשר להציג טקסט פשוט, טקסט עשיר או HTML. ישנן חמש תצוגות עריכת שונות: &lt;/P&gt;
+&lt;OL&gt;
+&lt;LI&gt;&lt;STRONG&gt;קופסת טקסט בסיסית / טקסט&lt;/STRONG&gt;: מציג טקסט בסיסי ותגים HTML.  טקסט שנכנס על שורה חדשה נרשם כהפסקת שורה. סגנון הטקסט הוא סגנון נורמלי, כפי שהוגדר בדף הסגנון שלך. 
+&lt;LI&gt;&lt;STRONG&gt;קופסת טקסט בסיסית / HTML&lt;/STRONG&gt;: מציג טקסט בסיסי בפורמט HTML.
+&lt;LI&gt;&lt;STRONG&gt;קופסת טקסט בסיסית / גולמי&lt;/STRONG&gt;: מציג טקסט בסיסי בפורמט HTML. טקסט שנכנס בשורה חדשה לא נראה כהפסקת שורה.
+&lt;LI&gt;&lt;STRONG&gt;עורך טקסט עשיר / HTMLName&lt;/STRONG&gt;: מאפשר להדביק HTML ממקורות אחרים.
+&lt;LI&gt;&lt;STRONG&gt;עורך טקסט עשיר / עיצובName&lt;/STRONG&gt;: מעבד מילים מלא או עורך WYSIWYG (מה שאתה רואה זה מה שאתה מקבל) עם פונקציונליות כמו קישורים, קישורי דוא" ל, גלריה של תמונות במנהל קובצים, נקודות, בדיקת דקדוק ועוד.</value></data><data name="ControlTitle_mywork.Text" xml:space="preserve"><value>העבודה שלי</value></data><data name="lblMessage.Text" xml:space="preserve"><value>התוכן הבא דורש ביקורת לפני שהוא יכול להיות פורסם:</value></data><data name="lblNoRecords.Text" xml:space="preserve"><value>אין לך תוכן HTML הקשור לחשבון שלך. </value></data><data name="Page.Header" xml:space="preserve"><value>דף</value></data></root>

@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>Ви повинні вибрати принаймні одну сторінку для експорту.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Сторінки</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Сторінки</value></data><data name="Description.Label" xml:space="preserve"><value>Опис</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Домашній каталог</value></data><data name="Title.Label" xml:space="preserve"><value>Заголовок</value></data><data name="Delete.Text" xml:space="preserve"><value>Вилучити</value></data><data name="Edit.Text" xml:space="preserve"><value>Змінити</value></data><data name="Settings.Text" xml:space="preserve"><value>Параметри</value></data><data name="View.Text" xml:space="preserve"><value>Перегляд</value></data><data name="Hidden.Text" xml:space="preserve"><value>Сторінка схована в меню</value></data><data name="Cancel.Text" xml:space="preserve"><value>Скасувати</value></data><data name="Continue.Text" xml:space="preserve"><value>Продовжити</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Завершено додавання відсутніх мов. Було додано лише мови, що належать до батьківської сторінки.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>Оновлення локалізації може зайняти декілька хвилин, залежно від кількості модулів. Будь ласка, зачекайте, поки процес повністю завершиться.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>Готово!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Перетягнути сторінку в розташування</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Ви не можете перетягнути сторінку як дочірню до себе.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Будь ласка, підтвердіть, що ви бажаєте вилучити цю сторінку.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Будь ласка, перетягніть сторінку у потрібне місце.</value></data><data name="Search.Text" xml:space="preserve"><value>Пошук</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Назва сторінки</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Заголовок сторінки</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Сталася помилка.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Ви справді бажаєте вилучити модуль «% 1 »?[MODULETITLE]" з цієї сторінки?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Пріоритет карти сайту</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>Введіть бажаний пріоритет (між 0 і 1. 0). Цей параметр допомагає визначити, якою буде позиція цієї сторінки у Google у порівнянні з іншими сторінками вашого сайту (типове значення — 0, 5).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Мітки заголовка сторінки</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Введіть будь- які мітки (т. е. Мітки META), які слід відобразити у мітку « HEAD » HTML- коду цієї сторінки.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Додати мітку</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>Назва</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Потрібно вказати ім' я</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Назва вже існує</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Назва має містити не більше 30 символів</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Зміст</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Потрібний вміст</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Ви справді хочете вилучити цю мітку?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>Вилучити</value></data><data name="AddUrl.Text" xml:space="preserve"><value>Додати адресу URL</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>Адреси URL для цієї сторінки</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>Тип URL</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Створено</value></data><data name="None.Text" xml:space="preserve"><value>Не вдалося відкрити% 1</value></data><data name="Include.Text" xml:space="preserve"><value>Включити</value></data><data name="Exclude.Text" xml:space="preserve"><value>Виключити</value></data><data name="Security.Text" xml:space="preserve"><value>Безпека</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Безпечне з' єднання</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Вкажіть, чи слід примусово використовувати безпечне з’ єднання (SSL) для цієї сторінки. Цей параметр буде увімкнено лише у тому випадку, якщо адміністратор ввімкнув пункт Вмикання SSL у параметрах сайту.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>Дозволити індексування</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Цей параметр визначає, чи буде сторінка індексована пошуковим роботом. Він використовує значення INDEX/NOINDEX для мета-тегу ROBOTS.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Параметри кешу</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Надавач кешу виводу</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Виберіть постачальника, який буде використано для цієї сторінки.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Тривалість кешування (секунди)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Введіть тривалість (в секундах), на яку буде кешовано сторінку. Це має бути ціле число.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Типово включати / виключати параметри</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Якщо буде позначено INCLUDE, всі варіації значень параметрів рядка запиту призведуть до створення нового елемента у кешу виводу. Якщо буде позначено EXCLUDE, параметри рядка запиту не буде використано для зміни кешованої сторінки.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Включати параметри у перевірку кешу</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Список назв параметрів рядка запиту (розділених комами), які слід ВКЛЮЧИТИ у варіанти кешованих сторінок. Цей параметр є чинним лише у тому випадку, якщо типовим вищевказаним параметром є EXCLUDE параметри рядка запиту з кешованих варіантів сторінок.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Виключити параметри під час перевірки кешу</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Список назв параметрів рядка запиту (розділених комами), які слід ВИКЛЮЧИТИ з варіантів кешованих сторінок. Цей параметр є чинним лише у тому випадку, якщо типовим вищевказаним параметром є INCLUDE параметри рядка запиту з кешованих варіантів сторінок.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Змінювати за обмеженням</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Введіть максимальну кількість варіантів, які буде кешовано для цієї сторінки. Це має бути ціле число. (Зауважте, що ця можливість запобігає можливим атакам відмови у службі.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Модулі на цій сторінці</value></data><data name="NoModules.Text" xml:space="preserve"><value>На цій сторінці немає модулів.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Додаткові</value></data><data name="Appearance.Text" xml:space="preserve"><value>Вигляд</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Скопіювати вигляд на наступні сторінки</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Копіювати права доступу до спадкових сторінок</value></data><data name="Layout.Text" xml:space="preserve"><value>Розкладка</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Контейнер сторінки</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Таблиця стилів сторінки</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Тема сторінки</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Вибрану тему буде застосовано до цієї сторінки.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Вибране розташування буде застосовано до цієї сторінки.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Вибраний контейнер буде застосовано до всіх модулів на цій сторінці.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Перегляд розкладки теми і контейнера</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Це поле обов' язкове</value></data><data name="AddPage.Text" xml:space="preserve"><value>Додати сторінку</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Параметри сторінки</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Додати декілька сторінок</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Додаткові фільтри</value></data><data name="Clear.Text" xml:space="preserve"><value>Очистити</value></data><data name="Apply.Text" xml:space="preserve"><value>Застосувати</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Це назва сторінки. Текст, який ви введете, буде показано у системі меню.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Показувати в меню</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Ви можете обрати, чи слід включати сторінку до головного меню навігації. Якщо сторінку не включено до меню, ви все одно зможете посилатися на неї за адресою URL сторінки.</value></data><data name="Name.Text" xml:space="preserve"><value>Назва</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Увімкнути планування</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Увімкнути планування для цієї сторінки.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Дата початку</value></data><data name="EndDate.Text" xml:space="preserve"><value>Дата закінчення</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Введіть заголовок сторінки. Заголовок буде показано у заголовку вікна переглядача. Для оптимізації пошуку рекомендується використовувати 50- 60 символів</value></data><data name="Keywords.Text" xml:space="preserve"><value>Ключові слова</value></data><data name="Tags.Text" xml:space="preserve"><value>Мітки</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Існуюча сторінка</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Перенаправити на існуючу сторінку вашого сайту.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Перенаправити на абсолютну або відносну адресу URL.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Постійне пересування</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Позначте цей пункт, якщо ви бажаєте повідомити клієнта про те, що цю сторінку слід вважати пересунутою назавжди. Це дозволить пошуковим системам змінювати їх URL, щоб безпосередньо посилатися на ресурс. Цей параметр ігнорується, якщо тип посилання має значення « Немає ».</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Відкрити посилання в новому вікні</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Відкрити посилання в новому вікні переглядача</value></data><data name="Save.Text" xml:space="preserve"><value>Зберегти</value></data><data name="Details.Text" xml:space="preserve"><value>Подробиці</value></data><data name="Permissions.Text" xml:space="preserve"><value>Права доступу</value></data><data name="Modules.Text" xml:space="preserve"><value>Модулі</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Більше</value></data><data name="Created.Text" xml:space="preserve"><value>Створено</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] за [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Батьківська сторінка</value></data><data name="Status.Text" xml:space="preserve"><value>Стан</value></data><data name="PageType.Text" xml:space="preserve"><value>Тип сторінки</value></data><data name="PageId.Text" xml:space="preserve"><value>ІД сторінки</value></data><data name="Standard.Text" xml:space="preserve"><value>Типовий</value></data><data name="Existing.Text" xml:space="preserve"><value>Існуючі</value></data><data name="File.Text" xml:space="preserve"><value>Файл</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>Таблицю стилів, яку буде завантажено лише для цієї сторінки. Файл має знаходитися у домашньому каталозі або підтеці поточної веб- сторінки.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>встановлює контейнер сторінки</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>розкладка сторінки</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>встановлювати тему сторінки</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Назад до сторінки</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Зміни не збережено</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Автоматично</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>Вигляд успішно скопійовано на сторінки- нащадки</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>Права доступу успішно скопійовано до нащадків сторінок</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Модуль «% 1 »[MODULETITLE]" успішно вилучено</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Параметри масової сторінки</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Масові сторінки для додавання</value></data><data name="AddPages.Text" xml:space="preserve"><value>Додати сторінку( и)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Перевірити сторінки</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Ця тема не має контейнерів</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Ця тема не має розкладок</value></data><data name="NoThemes.Text" xml:space="preserve"><value>На вашому сайті немає тем</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Будь ласка, виберіть тему для завантаження контейнерів</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Будь ласка, виберіть тему для завантаження розкладок</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Будь ласка, виберіть розкладку і контейнер для виконання цієї дії.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Ви впевнені, що хочете закрити? Зміни були внесені і будуть втрачені. Хочете продовжити? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Вже існує сторінка з такою ж назвою, {0} у тому ж шляху URL {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Вже існує сторінка з таким же шляхом URL {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Назва сторінки, яку ви обираєте, вже використовується для іншої сторінки на тому ж рівні ієрархії сторінок.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>Сторінка з цією назвою вже існує у смітнику.  Щоб відновити цю сторінку, скористайтеся смітником.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>Одна сторінка на рядок, перед якою слід вставити "&gt;" для створення ієрархії</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] з [PAGES_TOTAL] було створено сторінки.</value></data><data name="System.Text" xml:space="preserve"><value>Система</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Назва вкладки порожня</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} є некоректною заголовком сторінки.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Введена адреса URL сторінки містить символи, які не можна використовувати у адресі URL або символи, які заборонено використовувати у адресах URL.   Ці символи було вилучено.  Натисніть кнопку Оновити ще раз, щоб прийняти змінену адресу URL.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Будь ласка, виберіть коректний псевдонім сайту для цієї нетипової адреси URL.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>Цей URL є дублікатом існуючого URL.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>Запит невірний</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Додати необов’ язковий рядок запиту до адреси URL переспрямування, щоб знайти відповідність у адресі URL з шляхом і будь- якими параметрами рядка запиту. Рядок запиту — це сегмент адреси URL, що знаходиться праворуч від першого символу ? у адресі URL. Наприклад, example. com/ url- to- redirect? id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Рядок запиту</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Якщо вибраний псевдонім сайту відрізняється від основного псевдоніма сайту, оберіть пункт використання.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Використання псевдоніма вибраного сайту</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Сторінка і дочірні сторінки</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>Так само, як батьківська сторінка</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Лише ця сторінка</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Виберіть псевдонім сторінки, щоб використовувати певний псевдонім.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Псевдонім сайту</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>Вкажіть шлях до адреси URL. Не вводьте http: // або псевдонім сайту.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>Шлях URL</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>Виберіть « Активний » або « Перенаправлення ». Активний означає, що адреса URL буде використана як адреса URL сторінки і поверне код стану HTTP 200. « Переспрямування » означає, що введену адресу URL буде переспрямовано до активної адреси URL поточної сторінки.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>Тип URL</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Надіслану адресу URL неможливо знайти.  Якщо ви бажаєте прийняти запропоновану альтернативу, будь ласка, натисніть кнопку Зберегти.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Ви справді бажаєте вилучити цю адресу URL?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Не вказано &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>У вас немає прав копіювати права доступу до нащадків сторінок</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>Зберегти як шаблон</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Назад до параметрів сторінки</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Дублювати сторінку</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Батьківська гілка</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Параметри модуля</value></data><data name="TopPage.Text" xml:space="preserve"><value>Верхня сторінка</value></data><data name="Folder.Text" xml:space="preserve"><value>Тека</value></data><data name="TemplateName.Text" xml:space="preserve"><value>Назва шаблона</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Включити вміст</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Виберіть теку експортування, у якій буде збережено шаблон.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Введіть назву шаблону сторінки.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Введіть опис цього шаблона.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Позначте цей пункт, щоб включити вміст модуля.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Теки пошуку</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Шаблон сторінки було створено для {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>Сторінку неможливо перетворити на нейтральну культуру, оскільки вона містить дочірні сторінки.</value></data><data name="Detached.Text" xml:space="preserve"><value>Відокремлене {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Цей модуль було вилучено, і він знаходиться у смітнику.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Модуль: {0}&lt;br/&gt;Заголовок модуля: {1}&lt;br/&gt;Пане: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>У вас недостатньо прав для зміни назви цього модуля.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Не перекладено {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Посилання {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Довідка Типова мова {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Перекладено {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Щось пішло не так з повідомленням перекладачам.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>Перекладачі успішно повідомлені.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>Наступна сторінка має новий вміст, готовий до перекладу&lt;br/&gt;Сторінка: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Новий вміст готовий до перекладу</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Зробити сторінку перекладною</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Зробити сторінку нейтральною</value></data><data name="Site.Text" xml:space="preserve"><value>Сайт</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Шаблон сторінки не є коректним документом xml.  Будь ласка, виберіть інший шаблон і спробуйте знову.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Додати відсутні мови</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Повідомити перекладачів</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Оновити локалізацію</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Це сторінка « нейтральна щодо мови », тобто сторінку буде показано у всіх мовах сайту. Сторінки нейтральною мовою не можна перекладати.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>Щоб змінити цю сторінку на сторінку, яку можна перекласти, натисніть кнопку тут.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Спільний доступ: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Спільне використання: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Надіслати сповіщення перекладачам</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Введіть повідомлення, яке слід надіслати перекладачам</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Копіювати модуль</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Перекладено</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Опубліковано</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Цей пункт вилучить всі перекладені версії сторінки. Буде збережено лише типову версію сторінки, що відповідає культурі. Ти впевнений, що хочеш це зробити?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Сторінка успішно оновлена</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Сторінку успішно вилучено</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Вимкнути сторінку</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Якщо сторінку вимкнуто, її не можна буде клацнути у меню навігації. Цей параметр використовується для надання символів заміщення для елементів дочірнього меню.</value></data><data name="Description.Text" xml:space="preserve"><value>Опис</value></data><data name="Title.Text" xml:space="preserve"><value>Заголовок</value></data><data name="AddRole.Text" xml:space="preserve"><value>Додати</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Почати введення, щоб додати роль</value></data><data name="AddUser.Text" xml:space="preserve"><value>Додати</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>Почати вводити, щоб додати користувача</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Змінити</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Додати роль для встановлення прав доступу за роллю</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>Додати користувача для встановлення прав користувача</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Фільтрувати за групою:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>ПРАВА ЗАМОВЛЕННЯ ЗА РОЛЕЮ</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>ПРАВОМОЧІ ЗА КОРИСТУВАЧЕМ</value></data><data name="Role.Text" xml:space="preserve"><value>Роль</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Приховані</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Видимий</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>Вимкнено</value></data><data name="User.Text" xml:space="preserve"><value>Користувач</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Типовий сайт</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Очистити кеш — ця сторінка</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Кількість поточних кешів: {0} варіанти для цієї сторінки</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>Тривалість кешування має бути цілим числом.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Змінювати за межею має бути цілим числом.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Додати мітки</value></data><data name="On.Text" xml:space="preserve"><value>Ввімкнено</value></data><data name="Off.Text" xml:space="preserve"><value>Вимкнено</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Батьківська сторінка</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>Користувачеві не дозволено отримати доступ до цього методу.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Сторінку не знайдено.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Знайдено сторінку.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Ви повинні вказати коректний номер для ІД сторінки</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Не вказано коректний ІД сторінки</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Ви можете вказати або ІД сторінки, або назву сторінки з прапорцем -- name.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Якщо ви вказали --{0} Якщо ви не встановили прапорець, його значення має бути « Так » або « Ні ».</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>При вказанні --{0}, ви повинні надати коректний числовий ідентифікатор сторінки (табл.)</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Не знайдено сторінок.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>- Це...{0} Значення прапорця має бути коректним ідентифікатором сторінки (табл.).</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>Сторінка не існує.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>Сторінку було створено</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Не вдалося створити нову сторінку</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} потрібна.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Для -- вам слід надати Істина або Неправда{0} Прапор.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>Не вдалося знайти сторінку, вказану для --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>- Це...{0} значення прапорця не може бути таким самим, як і сторінка, яку ви намагаєтеся оновити</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Немає чого оновлювати! Вказує, що оновити за допомогою таких прапорців, як --{0} --{1} --{2} --{3}, тощо</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Вилучає сторінку у порталі і відсилає її до смітника. Для збільшення безпеки, за допомогою цього методу не можна вилучати сторінки з дочірніми файлами, сторінки « Хост » або сторінки у шляху // Адміністратор.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Явно вказує ідентифікатор сторінки, яку слід вилучити. Використання назви прапора не є обов’ язковим. Ви можете просто надати значення ідентифікатора як перший аргумент. Потрібно, якщо &lt;span class="mono"&gt;-- parentheses&lt;/span&gt; не вказано.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Назва (не заголовок) сторінки, яку слід вилучити.</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>ІД сторінки/ вкладки батьківської сторінки у ієрархії сторінок. Потрібно лише якщо параметр -- name вказано як параметр вилучення і сторінка не знаходиться у корені.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Вилучити ідентифікатор сторінки за сторінкою&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Вилучити сторінку за назвою, що знаходиться під іншим батьківським файлом&lt;/h4&gt;
+    &lt;p&gt;ПРИМЕТА: Зараз програма запитує вас не про вилучення сторінок, які мають дочірні сторінки&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Надає інформацію про вказану сторінку.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Сторінки проти. Вкладки&lt;/strong&gt;: З історичних причин, DNN
+        внутрішньо посилається на сторінки як &amp;quot;вкладки&amp;quot;. Так що коли ви бачите посилання на &lt;em&gt;вкладка&lt;/em&gt;
+        або &lt;em&gt;сторінка&lt;/em&gt;, пам' ятайте, що вони еквівалентні. Значення, повернені з підказки, зазвичай
+        використовувати внутрішні звичаї іменування DNN (отже &lt;em&gt;вкладка&lt;/em&gt;), хоча синтаксис команди зазвичай використовує слово &lt;em&gt;сторінка&lt;/em&gt; замість &lt;em&gt;вкладка&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Явно вказує ІД сторінки, яку слід отримати. Використання прапора не обов' язкове. Ви можете просто надати значення ідентифікатора як перший аргумент.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Назва (не заголовок) сторінки.</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>ІД сторінки/ вкладки батьківської сторінки у ієрархії сторінок. Потрібно лише якщо параметр -- name вказано як параметр get і сторінка не знаходиться у корені.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Отримати ідентифікатор сторінки за сторінкою (таб)&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Отримати сторінку за назвою&lt;/h4&gt;
+        &lt;p&gt;
+            ПРИМЕТА: Ви не можете отримати сторінки вузла за допомогою цього методу, оскільки він отримує сторінки лише з порталу. Сторінки хоста технічно живуть поза порталом. Проте, ви можете отримати їх за допомогою ідентифікатора сторінки (TabID у мові DNN).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Ідентифікатор вкладки&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Назва&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Домашня сторінка&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Заголовок&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Домашня сторінка мого веб- сайту&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;БатьківськийId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Скрині/Апертура/типовий.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Шлях&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;// Домівка&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;правда&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Адреса URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ключові слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, запит&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Опис&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Гном, гном на лінії...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Отримати сторінку за назвою сторінки і батьківським файлом&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Ідентифікатор вкладки&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Назва&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Сторінка 1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Заголовок&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Сторінка 1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;БатьківськийId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Шлях&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Сторінка1//Сторінка1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;правда&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Адреса URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ключові слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Опис&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;На сторінці 1 - мої батьки. Сторінка 1а&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>Переходить до вказаної сторінки у порталі DNN</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Вкажіть ідентифікатор сторінки (вкладки) сторінки, до якої ви бажаєте перейти. Явне використання &lt;span class="mono"&gt;-- id&lt;/span&gt; прапорець не потрібний. Просто передайте ІД сторінки як перший аргумент після назви команди</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Назва (не заголовок) сторінки.</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>ІД сторінки/ вкладки батьківської сторінки у ієрархії сторінок. Потрібно лише якщо параметр -- name вказано як параметр goto і сторінка не знаходиться у корені.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Перейти до сторінки на сайті&lt;/h4&gt;
+    &lt;p&gt;Ця команда переносить переглядач на сторінку з ідентифікатором сторінки 74&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Отримує список сторінок, заснований на вказаних критеріях&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Сторінки проти. Вкладки&lt;/strong&gt;: З історичних причин, DNN
+        внутрішньо посилається на сторінки як &amp;quot;вкладки&amp;quot;. Так що коли ви бачите посилання на &lt;em&gt;вкладка&lt;/em&gt;
+        або &lt;em&gt;сторінка&lt;/em&gt;, пам' ятайте, що вони еквівалентні. Значення, повернені з підказки, зазвичай
+        використовувати внутрішні звичаї іменування DNN (отже &lt;em&gt;вкладка&lt;/em&gt;), хоча синтаксис команди зазвичай використовує слово &lt;em&gt;сторінка&lt;/em&gt; замість &lt;em&gt;вкладка&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Якщо &lt;span class="mono"&gt;правда&lt;/span&gt;, буде повернено лише ті сторінки, які було вилучено (тобто, з смітника DNN). Якщо &lt;span class="mono"&gt;ні&lt;/span&gt; тоді буде повернено лише ті сторінки, які не було вилучено. Якщо прапорець вказано, але не має значення, тоді &lt;span class="mono"&gt;правда&lt;/span&gt; приймається. Якщо прапорець не вказано, буде повернено як вилучені, так і невилучені сторінки.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Отримувати лише сторінки, назва яких відповідає виразу. Можна використовувати шаблон зірочки (&lt;span class="mono"&gt;*&lt;/span&gt;) для відповідності 0 або більше символів.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>ІД сторінки (ІД вкладки) батьківської сторінки, дочірні сторінки якої ви бажаєте отримати. Якщо перший аргумент є коректним ідентифікатором сторінки, вам не потрібно використовувати прапорець -- parentid</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Отримувати лише сторінки, шлях до яких відповідає виразу. Можна використовувати шаблон зірочки (&lt;span class="mono"&gt;*&lt;/span&gt;) для відповідності 0 або більше символів.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Отримувати лише сторінки, оболонка яких відповідає виразу. Можна використовувати шаблон зірочки (&lt;span class="mono"&gt;*&lt;/span&gt;) для відповідності 0 або більше символів.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Отримувати лише сторінки, заголовок яких відповідає виразу. Можна використовувати шаблон зірочки (&lt;span class="mono"&gt;*&lt;/span&gt;) для відповідності 0 або більше символів.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Список всіх сторінок поточного порталу&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Ідентифікатор вкладки&lt;/th&gt;
+                    &lt;th&gt;Назва&lt;/th&gt;
+                    &lt;th&gt;Заголовок&lt;/th&gt;
+                    &lt;th&gt;БатьківськийId&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Шлях&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Вилучено&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Домашня сторінка&lt;/td&gt;
+                    &lt;td&gt;Домашня 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Скрині/Апертура/типовий.ascx&lt;/td&gt;
+                    &lt;td&gt;// Домівка&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Сторінка 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// Сторінка1&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Подачі активності&lt;/td&gt;
+                    &lt;td&gt;Подачі активності&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// Подачі активності&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Знайдено 33 сторінки&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список дочірніх сторінок батьківської сторінки&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Ідентифікатор вкладки&lt;/th&gt;
+                    &lt;th&gt;Назва&lt;/th&gt;
+                    &lt;th&gt;Заголовок&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;БатьківськийId&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Шлях&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Вилучено&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Параметри сайту&lt;/td&gt;
+                    &lt;td&gt;Параметри сайту&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// Адміністратор // Параметри сайту&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Розширення&lt;/td&gt;
+                    &lt;td&gt;Розширення&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// Адміністратор // Розширення&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Ролі безпеки&lt;/td&gt;
+                    &lt;td&gt;Ролі безпеки&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// Адміністратор // Ролі безпеки&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Знайдено 18 сторінок&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список всіх сторінок у смітнику&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Ідентифікатор вкладки&lt;/th&gt;
+                    &lt;th&gt;Назва&lt;/th&gt;
+                    &lt;th&gt;Заголовок&lt;/th&gt;
+                    &lt;th&gt;БатьківськийId&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Шлях&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Вилучено&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Сторінка 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// Сторінка1&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;правда&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Знайдено 1 сторінку&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список всіх &amp;quot;Керування&amp;quot; Сторінки в меню Адміністратор&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Ідентифікатор вкладки&lt;/th&gt;
+                    &lt;th&gt;Назва&lt;/th&gt;
+                    &lt;th&gt;Заголовок&lt;/th&gt;
+                    &lt;th&gt;БатьківськийId&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Шлях&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Вилучено&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Керування файлами&lt;/td&gt;
+                    &lt;td&gt;Керування файлами&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;// Адміністратор //&lt;/span&gt;Файл&lt;span class="bg-info"&gt;Керування&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Керування перенаправленням сайтів&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;// Адміністратор //&lt;/span&gt;Переспрямування сайту&lt;span class="bg-info"&gt;Керування&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Керування переглядом пристрою&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;// Адміністратор //&lt;/span&gt;Перегляд пристрою&lt;span class="bg-info"&gt;Керування&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;правда&lt;/td&gt;
+                    &lt;td&gt;ні&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Знайдено 3 сторінки&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Розмір сторінки. Максимум 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Номер сторінки, на якій буде показано записи.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Якщо &lt;span class="mono"&gt;правда&lt;/span&gt;, буде повернено лише ті сторінки, які можна побачити у меню навігації. Якщо &lt;span class="mono"&gt;ні&lt;/span&gt; тоді буде повернено лише сторінки, які було приховано. Якщо прапорець вказано, але не має значення, тоді &lt;span class="mono"&gt;правда&lt;/span&gt; приймається. Якщо прапорець не вказано, буде повернуто як видимі, так і приховані сторінки.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Створює нову сторінку у порталі</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>Опис, який буде використано для сторінки</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Ключові слова, які слід використовувати для сторінки</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Назва, яку буде використано для сторінки. - Це... &lt;code&gt;--name&lt;/code&gt; flag не обов’ язково оголошувати явно, якщо першим аргументом є рядок, а не прапорець.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Якщо ви бажаєте, щоб ця сторінка була дочірньою до сторінки, введіть ідентифікатор цієї сторінки як &lt;span class="mono"&gt;-- parentheses&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Заголовок, який буде використано для сторінки</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>Нетиповий адреса URL, яку слід використовувати для сторінки. Якщо не вказано, &lt;span class="mono"&gt;-- name&lt;/span&gt; використовується DNN під час створення адреси URL</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Якщо позначено, сторінка буде видимою у меню навігації сайту</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Створити нову сторінку (мінімальний синтаксис)&lt;/h4&gt;
+    &lt;h5&gt;Неявне використання &lt;span class="mono"&gt;-- name&lt;/span&gt; прапорець&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Явно використовувати &lt;span class="mono"&gt;-- name&lt;/span&gt; прапорець&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ідентифікатор вкладки&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Назва&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Моя нова сторінка&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Заголовок&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;БатьківськийId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Шлях&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;// Моянова сторінка&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;правда&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Адреса URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ключові слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Опис&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Створити дочірню сторінку з додатковими параметрами&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ідентифікатор вкладки&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Назва&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Моя підсторінка&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Заголовок&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Це заголовок підсторінки&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;БатьківськийId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Шлях&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;// Моянова сторінка // Моя підсторінка&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;правда&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Адреса URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ключові слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;зразок, підсторінка, запит, знаюкраще&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Опис&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Встановлює або оновлює властивості вказаної сторінки</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>Опис, який буде використано для сторінки</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>ІД сторінки, яку ви бажаєте оновити.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Ключові слова, які слід використовувати для сторінки</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Назва, яку використовувати для сторінки</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Якщо ви бажаєте, щоб ця сторінка була дочірньою до сторінки, введіть ідентифікатор цієї сторінки як &lt;span class="mono"&gt;-- parentheses&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Заголовок, який буде використано для сторінки</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>Нетиповий адреса URL, яку слід використовувати для сторінки. Якщо не вказано, &lt;span class="mono"&gt;-- name&lt;/span&gt; використовується DNN під час створення адреси URL</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Якщо позначено, сторінка буде видимою у меню навігації сайту</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Оновити властивості сторінки&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ідентифікатор вкладки&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Назва&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Сторінка 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Заголовок&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Заголовок нової сторінки&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;БатьківськийId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Контейнер&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;нуль&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Тема&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Шлях&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;// Моянова сторінка&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;правда&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Адреса URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ключові слова&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Опис&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Змінити батьківський файл сторінки&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ідентифікатор вкладки&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Назва&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Сторінка2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Заголовок&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Сторінка 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;БатьківськийId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Контейнер&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;нуль&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Тема&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Шлях&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;//Страниця3//Страниця2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;правда&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Адреса URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ключові слова&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;зразок, підсторінка, запит, знаюкраще&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Опис&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Команди сторінки</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>У вас немає прав на додавання сторінки.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>У вас немає прав на редагування цієї сторінки</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>У вас немає прав на копіювання цієї сторінки.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>У вас немає прав для керування сторінкою</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>У вас немає прав на перегляд сторінки</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>У вас немає прав на вилучення сторінки.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Ви не можете вилучити спеціальну сторінку.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Новий</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Копіювати</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Посилання</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Фільтрувати за зміненим діапазоном дат</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Фільтрувати за типом сторінки</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Фільтрувати за станом публікації</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Чорновола</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>ЗАГАЛЬНІ ФІЛЬТРИ</value></data><data name="lblNone.Text" xml:space="preserve"><value>Не вдалося відкрити% 1</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>Знайдено сторінки.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Опубліковано</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>ФІЛЬТРИ МЕГ</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>ЗВУЧИТЬ ВСЕ</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>ЗРОБИТИ ВСЕ</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>Поки що не вибрано жодної сторінки.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Сторінка успішно створена</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Діапазон дат</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>Від дати</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Знайдено сторінку</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Дата публікації</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>Стан публікації</value></data><data name="lblAll.Text" xml:space="preserve"><value>Всі</value></data><data name="lblFile.Text" xml:space="preserve"><value>Файл</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Типовий</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Дата зміни</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Сторінку не знайдено.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Результати пошуку на сторінці</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Почати введення для фільтрування за мітками.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Діапазон змінених дат</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>Натисніть {save|[ENTER]} щоб зберегти, або {cancel|[ESC]} Скасувати</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Перегляд файлової системи</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Зображення</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Перетягніть і скиньте файл або виберіть параметр</value></data><data name="DragOver.Text" xml:space="preserve"><value>Перетягніть і скиньте файл</value></data><data name="LinkButton.Text" xml:space="preserve"><value>Введіть посилання на адресу URL</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>Натисніть {save|[ENTER]} щоб зберегти, або {cancel|[ESC]} Скасувати</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>Посилання на URL</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Шукати файли...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Теки пошуку...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Вивантажити файл</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Вивантаження завершено</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Помилка вивантаження</value></data><data name="Uploading.Text" xml:space="preserve"><value>Вивантаження...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Неправильний формат</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>Потрібно вказати абсолютну або відносну адресу URL.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>У вас немає прав для перегляду сторінки переспрямування.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Потрібно вказати сторінку, на яку буде перенаправлено.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>Потрібний коректний файл.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] сторінки було перевірено.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Редагувати вміст</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Ви збираєтеся назавжди &lt;b&gt;вилучити&lt;/b&gt; «&lt;b&gt;{0}&lt;/b&gt;Переклад цієї сторінки. Ви впевнені, що хочете продовжити?</value></data><data name="IconFile.Help" xml:space="preserve"><value>Піктограма сторінки — це зображення, яке може використовуватися вашою темою або системою меню для кожної сторінки</value></data><data name="IconFile.Text" xml:space="preserve"><value>Маленька піктограма</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>Піктограма сторінки — це зображення, яке може використовуватися вашою темою або системою меню для кожної сторінки</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Велика піктограма</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Клацніть, щоб увімкнути локалізацію для цього модуля</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Клацніть, щоб вимкнути локалізацію для цього модуля</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Позначте, щоб модуль був перекладений</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Зняти позначку, щоб позначати модуль як очікуваний переклад</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Позначте, щоб позначити всі модулі як перекладені</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Зніміть позначку, щоб позначити всі модулі як очікуючі перекладу</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Клацніть, щоб локалізувати всі модулі</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Клацніть, щоб вимкнути локалізацію для всіх модулів</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Позначте, щоб позначити цю сторінку як перекладену для цього мови</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Зняти позначку, щоб позначити цю сторінку як очікувану для перекладу цією мовою</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Позначте, щоб позначити цю сторінку як опубліковану для цього мови</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Зняти позначку, щоб позначити цю сторінку як очікувану для публікації цією мовою</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Це локалізований спільний модуль</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Не вказано батьківської сторінки</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Фільтрувати за датою публікації</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>Фільтрувати за потоком роботи</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>Потік роботи</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>Параметри потоку роботи</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Увімкнути версії</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>Якщо буде позначено цей пункт, DNN створюватиме нову версію опублікованої сторінки під час редагування і збереже декілька старих версій у історії.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Увімкнути потоки роботи з вмістом</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>Якщо буде позначено цей пункт, DNN буде використовувати потоки роботи з вибраним вмістом під час процесу публікації змін на сторінці.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Перегляд</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Дозволяє перегляд сторінки.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Додати</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Дозволяє додавати дочірні сторінки.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Зміст</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Надає змогу редагувати вміст сторінки.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Копіювати</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Дозволяє копіювати сторінку.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>Вилучити</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Дозволяє вилучити сторінку.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>Експортувати</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Дозволяє експортувати сторінку.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>Імпортувати</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Дозволяє імпортувати сторінку.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>Керування</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Надає змогу керувати параметрами сторінки, окрім прав доступу.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>Навігація</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Дозволяє переглядати сторінку у меню навігації.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Змінити</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Надає змогу повністю керувати, включаючи додавання модулів і зміну прав доступу.</value></data></root>

@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleControlText.Text" xml:space="preserve"><value>&lt;%@ Control AutoEventWireup="false" Inherits="DotNetNuke.Web.Razor.RazorModuleBase" %&gt;</value></data><data name="ControlTitle_createmodule.Text" xml:space="preserve"><value>创建模块</value></data><data name="SourceFile.Text" xml:space="preserve"><value>源代码脚本 {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>脚本源:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>从列表中选择您想要使用的脚本。</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>选择脚本:</value></data><data name="plAddPage.Help" xml:space="preserve"><value>选中此框可为新模块创建测试页面。</value></data><data name="plAddPage.Text" xml:space="preserve"><value>添加测试页面?</value></data><data name="plDescription.Help" xml:space="preserve"><value>输入模块的描述。</value></data><data name="plDescription.Text" xml:space="preserve"><value>说明：</value></data><data name="plFolder.Help" xml:space="preserve"><value>输入新模块的文件夹名称。  这个文件夹将是"DesktopModules/RazorModules"的子文件夹</value></data><data name="plFolder.Text" xml:space="preserve"><value>文件夹：</value></data><data name="plName.Help" xml:space="preserve"><value>输入模块的友好名称。</value></data><data name="plName.Text" xml:space="preserve"><value>产品名称:</value></data><data name="cmdCreate.Text" xml:space="preserve"><value>创建模块</value></data><data name="SourceControl.Text" xml:space="preserve"><value>模块控制 - {0}</value></data><data name="valFolder.Text" xml:space="preserve"><value>文件夹是必需的。&lt;br/&gt;</value></data><data name="valName.Text" xml:space="preserve"><value>姓名是必填项。&lt;br/&gt;</value></data><data name="FolderExists.Text" xml:space="preserve"><value>您选择的文件夹已经存在。  请选择其他名称。</value></data><data name="ManifestCreationError.Text" xml:space="preserve"><value>创建清单时出现意外错误。  请查看事件查看器 以获取更多信息。</value></data><data name="ManifestText.Text" xml:space="preserve"><value>&lt;dotnetnuke type="Package" version="5.0"&gt;
+  &lt;packages&gt;
+    &lt;package name="{0}" type="Module" version="01.00.00"&gt;
+      &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+      &lt;description&gt;{1}&lt;/description&gt;
+      &lt;owner&gt;
+        &lt;name/&gt;
+        &lt;organization/&gt;
+        &lt;url/&gt;
+        &lt;email/&gt;
+      &lt;/owner&gt;
+      &lt;license src="license.txt"/&gt;
+      &lt;releaseNotes src="releaseNotes.txt" /&gt;
+      &lt;dependencies&gt;
+        &lt;dependency type="coreversion"&gt;07.00.00&lt;/dependency&gt;
+        &lt;dependency type="type"&gt;系统元素&lt;/dependency&gt;
+      &lt;/dependencies&gt;
+      &lt;components&gt;
+        &lt;component type="Module"&gt;
+          &lt;desktopModule&gt;
+            &lt;moduleName&gt;{0}&lt;/moduleName&gt;
+            &lt;foldername&gt;剃刀模块/{2}&lt;/foldername&gt;
+            &lt;businessControllerClass /&gt;
+            &lt;supportedFeatures /&gt;
+            &lt;moduleDefinitions&gt;
+              &lt;moduleDefinition&gt;
+                &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+                &lt;defaultCacheTime&gt;0&lt;/defaultCacheTime&gt;
+                &lt;moduleControls&gt;
+                  &lt;moduleControl&gt;
+                    &lt;controlKey /&gt;
+                    &lt;controlSrc&gt;桌面模块/刀片模块/{2}/{3}&lt;/controlSrc&gt;
+                    &lt;supportsPartialRendering&gt;假&lt;/supportsPartialRendering&gt;
+                    &lt;controlTitle /&gt;
+                    &lt;controlType&gt;查看&lt;/controlType&gt;
+                    &lt;iconFile /&gt;
+                    &lt;helpUrl /&gt;
+                    &lt;viewOrder&gt;0&lt;/viewOrder&gt;
+                  &lt;/moduleControl&gt;
+                &lt;/moduleControls&gt;
+              &lt;/moduleDefinition&gt;
+            &lt;/moduleDefinitions&gt;
+          &lt;/desktopModule&gt;
+        &lt;/component&gt;
+        &lt;component type="File"&gt;
+          &lt;files&gt;
+            &lt;basePath&gt;桌面模块\R阿佐尔模块{2}&lt;/basePath&gt;
+            &lt;file&gt;
+              &lt;name&gt;{3}&lt;/name&gt;
+            &lt;/file&gt;
+            &lt;file&gt;
+              &lt;name&gt;{4}&lt;/name&gt;
+            &lt;/file&gt;
+          &lt;/files&gt;
+        &lt;/component&gt;
+      &lt;/components&gt;
+    &lt;/package&gt;
+  &lt;/packages&gt;
+&lt;/dotnetnuke&gt;</value></data><data name="ModuleControlCreationError.Text" xml:space="preserve"><value>创建模块控件时出现意外错误。  请查看事件查看器 以获取更多信息。</value></data><data name="ScriptCopyError.Text" xml:space="preserve"><value>将脚本复制到目标文件夹时出现意外错误。  请查看事件查看器 以获取更多信息。</value></data><data name="ImportControl.ErrorMessage" xml:space="preserve"><value>导入模块控制时出现错误,请查看事件日志以了解更多详情</value></data><data name="TabExists.Text" xml:space="preserve"><value>页面名称存在于此模块名称。  模块已创建,但测试页面未生成。</value></data></root>

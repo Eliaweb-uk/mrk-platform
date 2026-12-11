@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Додаткові</value></data><data name="Date.Text" xml:space="preserve"><value>Дата</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Обмежити результати пошуку зміненими протягом вказаного часу.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Остання зміна:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Обмежити результати пошуку за вказаним джерелом.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Фільтр:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Обмежити результати пошуку вказаними мітками.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Фільтрувати за мітками:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Не знайдено результатів.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Всі</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 день</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 днів</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 днів</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 днів</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 рік</value></data><data name="Relevance.Text" xml:space="preserve"><value>Важливість</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Результати на сторінку:</value></data><data name="Source.Text" xml:space="preserve"><value>Джерело:</value></data><data name="Tags.Text" xml:space="preserve"><value>Мітки:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Спорожнити додаткові</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Пошук</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Результати пошуку повинні точно відповідати ключовим словам.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Точний пошук:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Додаткові підказки</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Тип&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Приклад&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Нотатки&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Нечітке&lt;/td&gt;
+                    &lt;td&gt;чайник&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Містити терміни, які близькі до слова &lt;i&gt;чайник&lt;/i&gt;, наприклад &lt;i&gt;корова&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Дикий&lt;/td&gt;
+                    &lt;td&gt;кота*&lt;/td&gt;
+                    &lt;td&gt;Має терміни, що починаються з &lt;i&gt;кіт&lt;/i&gt;, наприклад &lt;i&gt;категорія&lt;/i&gt; і точний термін &lt;i&gt;кіт&lt;/i&gt; самостійно&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Точно- одиничне&lt;/td&gt;
+                    &lt;td&gt;оранжевийcolor&lt;/td&gt;
+                    &lt;td&gt;Вміщує термін &lt;i&gt;оранжевийcolor&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Точна фраза&lt;/td&gt;
+                    &lt;td&gt;"ДНН - це чудово"&lt;/td&gt;
+                    &lt;td&gt;Вміщує точну фазу &lt;i&gt;ДНН - це чудово&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;оранжевий велосипед&lt;/td&gt;
+                    &lt;td&gt;Вміщує термін &lt;i&gt;оранжевийcolor&lt;/i&gt; або &lt;i&gt;велосипед&lt;/i&gt;, або і те, і інше. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, якщо використано, має бути в верхньому регістрі&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;оранжевийcolor &lt;b&gt;OR&lt;/b&gt; велосипед&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;оранжевийcolor &lt;b&gt;AND&lt;/b&gt; велосипед&lt;/td&gt;
+                    &lt;td&gt;Містить обидва &lt;i&gt;оранжевийcolor&lt;/i&gt; і &lt;i&gt;велосипед&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; має бути в верхньому регістрі&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Комбінація&lt;/td&gt;
+                    &lt;td&gt;(прагматичний &lt;b&gt;OR&lt;/b&gt; крайній) &lt;b&gt;AND&lt;/b&gt; методологія&lt;/td&gt;
+                    &lt;td&gt;Містить &lt;i&gt;методологія&lt;/i&gt; і має містити &lt;i&gt;гнучка&lt;/i&gt; і/або &lt;i&gt;крайній&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Оновлено:</value></data><data name="AddTag.Text" xml:space="preserve"><value>Додати мітку</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Всі</value></data><data name="Author.Text" xml:space="preserve"><value>Автор:</value></data><data name="Comments.Text" xml:space="preserve"><value>Коментарі:</value></data><data name="Likes.Text" xml:space="preserve"><value>Подобається:</value></data><data name="Views.Text" xml:space="preserve"><value>Перегляди:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Сторінка:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Про {0} Результати</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Введіть термін пошуку</value></data></root>

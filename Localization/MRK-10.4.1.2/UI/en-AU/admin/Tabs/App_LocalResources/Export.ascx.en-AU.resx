@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Folder:</value></data><data name="plFolder.Help" xml:space="preserve"><value>Select the export folder where the template will be saved.</value></data><data name="plFile.Text" xml:space="preserve"><value>Template Name:</value></data><data name="plFile.Help" xml:space="preserve"><value>Enter a name for the page template.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Export</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>Export Page</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Export Page&lt;/h1&gt;&lt;p&gt;Administrators can export content for the specified page.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>An error occurred during the export.</value></data><data name="Validation.Text" xml:space="preserve"><value>You must specify a folder and template name for export.</value></data><data name="Root.Text" xml:space="preserve"><value>Root</value></data><data name="plDescription.Help" xml:space="preserve"><value>Enter a description of this template.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Description:</value></data><data name="plContent.Help" xml:space="preserve"><value>Check this box to include the module content.</value></data><data name="plContent.Text" xml:space="preserve"><value>Include Content:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>The page template has been created to &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>You are required to provide a description of the template.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>You must provide a file name for the template.</value></data></root>

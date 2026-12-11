@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>کنسول ترتیبات</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;کنسول ماڈول بچے کے صفحات کو آئکن اور لنکس کے طور پر دکھاتا ہے، یا درجہ بندی کے طور پر جس سے ناویشن میں مدد مل سکے۔  کنسول ماڈول میں چار مختلف ڈسپلے موڈ ہیں:
+&lt;ul&gt;&lt;li&gt;ٹول ٹپ کے طور پر تفصیلات کے ساتھ چھوٹے آئکن ( چھوٹے آئکن ، سادہ نگا ه)&lt;/li&gt;
+&lt;li&gt;ٹول ٹپ کے طور پر بڑے آئکن کی تفصیلات (بڑے آئکن، سادہ نگا ه)&lt;/li&gt;
+&lt;li&gt;تفصیلات کے ساتھ چھوٹے آئکنوں کی فہرست (لچھٹے آئکن، تفصیلی نگاہیں)&lt;/li&gt;
+&lt;li&gt;تفصیلات کے ساتھ بڑی آئکن فہرست (بڑے آئکن، تفصیلی نگاہیں)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;صفحہ ترتیبات کنسول ماڈل اس پر منحصر ہے:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;صفحہ کا نام&lt;/td&gt;&lt;td&gt;صفحہ نام رابطے کے عنوان کے طور پر دکھایا جاتا ہے.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;صفحہ کی تفصیل&lt;/td&gt;&lt;td&gt;صفحہ کی وضاحت ٹولٹیپ یا تفصیل کے طور پر دکھائی جاتی ہے.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;غیر فعال&lt;/td&gt;&lt;td&gt;اگر صفحہ 'نافعال' چکا ہوا ہے تو زمرے کے عنوان دکھائے جاتے ہیں. غیر فعال صفحے کے بچے صفحے عنوان کے نیچے دکھائے جائیں گے.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;آئکن فائل&lt;/td&gt;&lt;td&gt;یہ آئکن چھوٹے آئکن ویز میں استعمال ہوتا ہے.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;بڑی آئکن فائل&lt;/td&gt;&lt;td&gt;یہ آئکن بڑے آئکن ویزوں میں استعمال ہوتا ہے.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;ہدایت: 'منی میں شامل کریں' ترتیبات صفحے منی سے چھپا دے گی لیکن کنسول نہیں.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;کنسول ماڈول کی ترتیبات&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;بچے دکھائیں&lt;/td&gt;&lt;td&gt;صفحہ منتخب کر نے سے اس صفحے کے تمام بچے صفحے دکھائی دیں گے اس فائل کو خالی چھوڑيں تاکہ حالي صفحے کے تمام بچے صفحے دکھلا سکيں&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;دیفالٹ آئکن سائز&lt;/td&gt;&lt;td&gt;آئکن کی سائز طے کرتی ہے&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;آئکن کی دوبارہ سائز کرنے کی اجازت دیں&lt;/td&gt;&lt;td&gt;صارف کو آئکنوں کی سائز بدلنے کی اجازت دیں.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;دیفالٹ ویز&lt;/td&gt;&lt;td&gt;دیفالٹ وِيو طے کرتا ہے. سادہ نگا هے صفحہ کی وضاحت کے ساتھ آئکنوں کو ٹولٹیپ کے طور پر دکھائے گا تفصیلی وِیو ہر آیٹم کے لئے وضاحتوں کے ساتھ ایک فهرست دکھائے گی.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;وِيو بدلنے کی اجازت دیں&lt;/td&gt;&lt;td&gt;صارف کو تفصیلی اور سادہ نگاہوں کے درمیان تبدیل کرنے کی اجازت دیں.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ٹولٹیپ دکھائیں&lt;/td&gt;&lt;td&gt;سادہ نگا ه میں آئکن پر ہوزر کر کے ایک ٹول ٹپ بذریعہ تفصیلی بیان دکھائیں&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;عرض&lt;/td&gt;&lt;td&gt;آئکن کو افقی طور پر پھیلنے کے لیے اس فائل کو خالی چھوڑيں يا کنسول کی عرض کو کم کرنے کے ليے پيکسل کي قيمت داخل کريں  مثال اس قدر کو 400 پر 2 کالم کے آئکن کے لیے مقرر کریں&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;ہدایت: آپ صفحے کے لانچر کو بدلنے سے صارفين کو روک سکتے ہیں 'آئیکن ری سائز کرنے کی اجازت' اور 'ویو تبدیل کرنے کی اجازت' کو غیر چیک کر کے.&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>صارفين کو آئکنوں کی سایز بدلنے کی اجازت دینے کے لیے اس بکس کو چکیے.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>نمائشی سایز بدلنے کی اجازت دیں</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>استعمال کنندگان کو تفصیلی اور سادہ نگاہوں کے درمیان تبدیل کرنے کی اجازت دینے کے لیے اس باکس کو چیک کریں.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>نگا هے بدلنے کی اجازت دیں</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>آئکن کی سائز طے کرتی ہے</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>دیفالٹ آئکن سائز</value></data><data name="DefaultView.Help" xml:space="preserve"><value>دیفالٹ وِيو طے کرتا ہے. سادہ نگا هے صفحہ کی وضاحت کے ساتھ آئکنوں کو ٹولٹیپ کے طور پر دکھائے گا تفصیلی وِیو ہر آیٹم کے لئے وضاحتوں کے ساتھ ایک فهرست دکھائے گی.</value></data><data name="DefaultView.Text" xml:space="preserve"><value>دیفالٹ ویز</value></data><data name="ParentTab.Help" xml:space="preserve"><value>صفحہ منتخب کر نے سے اس صفحے کے تمام بچے صفحات دکھائی دیں گے اس فائل کو خالی چھوڑيں تاکہ حالي صفحے کے تمام بچے صفحے دکھلا سکيں</value></data><data name="ParentTab.Text" xml:space="preserve"><value>بچے دکھائیں</value></data><data name="Hide.Text" xml:space="preserve"><value>سادہ نگا ه</value></data><data name="IconFile.Text" xml:space="preserve"><value>چھوٹے آئکن (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>بڑے آئکن (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>تفصیلی نگا ه</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>اس بکس کو چیک کریں جب آپ سادہ نگا ه میں آئکن پر ہوزر کر ایک تفصیلی بیان دکھاتے ہیں.</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>ٹولٹیپ دکھائیں</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>آئکن کو افقی طور پر پھیلنے کے لیے خالی چھوڑیں يا کنسول کی عرض کو کم کرنے کے ليے پيکسل کي قيمت داخل کريں  مثال اس قدر کو 400 پر 2 کالم کے آئکن کے لیے مقرر کریں</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>عرض</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>والدین صفحہ شامل کرنے کے لیے اس بکس کو چیک کریں.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>والدین شامل کریں</value></data><data name="Group.Text" xml:space="preserve"><value>گروپ</value></data><data name="Normal.Text" xml:space="preserve"><value>عام</value></data><data name="Profile.Text" xml:space="preserve"><value>پروفا ئل</value></data><data name="Mode.Help" xml:space="preserve"><value>ماڈول کا موڈ منتخب کريں</value></data><data name="Mode.Text" xml:space="preserve"><value>موڈ</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>آپ انفرادی صفحات کی دیده آمدگی کا انتظام کر سکتے ہیں.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>صفحہ ديداني</value></data><data name="Friends.Text" xml:space="preserve"><value>دوست</value></data><data name="User.Text" xml:space="preserve"><value>صارفين</value></data><data name="IconNone.Text" xml:space="preserve"><value>کوئی آئکن نہیں</value></data><data name="Members.Text" xml:space="preserve"><value>رکن</value></data><data name="Owner.Text" xml:space="preserve"><value>مالک</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>صفحہ فہرست کو دوبارہ ترتیب دینے کے لیے اس باکس کو چیک کریں تاکہ والدین صفحے اور انکے بچے کے صفحات فہرست کے آخر میں دکھائی دیں۔  یہ والدین اور بچے کے صفحات کو کنسول کے ایک ہی علاقے میں دکھانے کی اجازت دیتا ہے.  بدلا، اس باکس کو خالی کر دیں سب صفحات کو حروف کے ترتیب میں دکھانے کے لیے.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>درجہ بدرجہ کے مطابق آیٹمیں ترتیب دیں</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>اس بکس کو چکیے تاکہ وہ صفحات شامل کیے جائیں جو مینو میں چھپے ہیں.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>پوشیدہ صفحات شامل کریں</value></data></root>

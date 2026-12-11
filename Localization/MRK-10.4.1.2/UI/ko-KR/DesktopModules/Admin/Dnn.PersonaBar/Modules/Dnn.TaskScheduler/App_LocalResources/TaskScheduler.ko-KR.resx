@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>예약 상태 보기</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>일정 기록 보기</value></data><data name="plType.Text" xml:space="preserve"><value>전체 클래스 이름 및 어셈블리</value></data><data name="plEnabled.Text" xml:space="preserve"><value>일정 활성화</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>주파수</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>이 작업이 얼마나 자주 실행되는지를 결정하기 위한 시간 기간을 설정합니다.</value></data><data name="Minutes.Text" xml:space="preserve"><value>분</value></data><data name="Days.Text" xml:space="preserve"><value>일</value></data><data name="Hours.Text" xml:space="preserve"><value>시간</value></data><data name="Weeks.Text" xml:space="preserve"><value>주</value></data><data name="Months.Text" xml:space="preserve"><value>달</value></data><data name="Years.Text" xml:space="preserve"><value>년</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>시간 경과 다시 시도하기</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>실패한 후 이 작업을 다시 실행할 시간을 설정합니다.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>일정 기록 보존</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>일정 기록에 보존할 항목 수를 선택합니다.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>이벤트에 실행</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>웹 앱이 시작될 때 이 이벤트를 실행하려면 "Application Start"을 선택합니다. APPLICATION_END에서 실행되는 이벤트는 일부 호스트에서 안정적으로 실행되지 않을 수 있다는 점에 유의하라.</value></data><data name="None.Text" xml:space="preserve"><value>없음</value></data><data name="All.Text" xml:space="preserve"><value>모두</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>작업 잡기</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>서버 다운타임 중에 놓친 주파수마다 이 이벤트를 한 번 실행하려면 이 상자를 선택합니다.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>개체 종속성</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>이 이벤트가 의존하는 테이블 또는 다른 개체를 입력합니다.  예를 들어 "Users,UsersOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>변경 사항이 저장되었습니다.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>삭제되었습니다.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>예약 항목을 삭제할 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>작업 편집</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;일정 정보&lt;/h1&gt;&lt;p&gt;지정된 간격으로 실행할 작업을 예약할 수 있습니다.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>이것은 어셈블리 이름 뒤에 클래스 이름을 완전히 표시합니다.  예를 들어, "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>서버 이름:</value></data><data name="plServers.Help" xml:space="preserve"><value>단일 서버로 예약된 작업을 필터링하거나 모든 작업을 보려면 모두 를 선택합니다.</value></data><data name="Seconds.Text" xml:space="preserve"><value>초</value></data><data name="plEnabled.Help" xml:space="preserve"><value>이 작업에 대한 스케줄링을 사용하려면 이 상자를 선택하십시오.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>예약된 작업의 이름을 입력합니다.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>친숙한 이름</value></data><data name="cmdRun.Text" xml:space="preserve"><value>지금 실행</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>삭제</value></data><data name="RunNow.Text" xml:space="preserve"><value>즉각적인 실행을 위해 예약에 추가된 항목.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>스케줄 항목의 유형이 필요합니다.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>주파수 범위는 1에서 999999입니다.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>주파수 값은 1에서 999999까지 설정해야 합니다.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>재시도 빈도 범위는 1에서 999999입니다.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>시작 날짜/시간 예약</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>예약된 작업의 시작 날짜/시간을 입력합니다.  참고: 예약된 시간에 서버가 다운되거나 다른 작업이 이미 실행 중인 경우 서버가 온라인으로 돌아오면 작업이 실행됩니다.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>재시도 간격이 주파수 간격을 초과하기 때문에 빈도 및 재시도에 대한 값은 유효하지 않습니다.</value></data><data name="AddContent.Action" xml:space="preserve"><value>예약에 항목 추가</value></data><data name="Type.Header" xml:space="preserve"><value>종류</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>사용됨</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>재시도 시간이 지났습니다</value></data><data name="NextStart.Header" xml:space="preserve"><value>다음 시작</value></data><data name="NextStart.Label" xml:space="preserve"><value>다음 시작</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>과거 기록</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>매</value></data><data name="Minute.Text" xml:space="preserve"><value>분</value></data><data name="Hour.Text" xml:space="preserve"><value>시간</value></data><data name="Day.Text" xml:space="preserve"><value>일</value></data><data name="n/a.Text" xml:space="preserve"><value>별도</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>일정</value></data><data name="Name.Header" xml:space="preserve"><value>작업 이름</value></data><data name="History.Text" xml:space="preserve"><value>과거 기록 보기</value></data><data name="Status.Text" xml:space="preserve"><value>상태 보기</value></data><data name="ViewLog.Header" xml:space="preserve"><value>로그</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>스케줄러 모드:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>타이머 메서드는 작업자 프로세스가 실행 중일 때 예약된 작업을 실행하기 위해 별도의 스레드를 유지한다. 또는 Request Method는 HTTP 요청이 이루어질 때 작업을 실행한다.  사용 안 함 을 선택하여 스케줄러를 비활성화할 수도 있습니다.</value></data><data name="Disabled.Text" xml:space="preserve"><value>비활성화됨</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>타이머 방법</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>요청 방법</value></data><data name="Settings.Text" xml:space="preserve"><value>설정</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>예약 지연:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>재시작 후 예약된 작업을 실행하기 전에 시스템이 기다려야 하는 분 수입니다. 기본값은 1분입니다.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>값은 분으로 표시되어야 합니다.</value></data><data name="Started.Header" xml:space="preserve"><value>시작됨</value></data><data name="Ended.Header" xml:space="preserve"><value>완료됨</value></data><data name="Duration.Header" xml:space="preserve"><value>지속 시간 (초)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>성공</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>시작/종료/다음 시작</value></data><data name="Notes.Header" xml:space="preserve"><value>노트</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>작업 기록</value></data><data name="Description.Header" xml:space="preserve"><value>설명</value></data><data name="Start.Header" xml:space="preserve"><value>시작/끝/다음</value></data><data name="Server.Header" xml:space="preserve"><value>서버에서 실행됨</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>상태:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>최대 스레드 수:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>활성 스레드:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>무료 스레드:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>명령:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>항목 처리 중</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>개체 종속성: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>다음으로 트리거됨: </value></data><data name="Thread.Header" xml:space="preserve"><value>메시지 목록 </value></data><data name="Servers.Header" xml:space="preserve"><value>서버: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>대기열에 있는 항목</value></data><data name="Overdue.Header" xml:space="preserve"><value>지연 시간 (초): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>남은 시간: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>대기열에 작업이 없습니다</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>대기열 또는 처리 중인 작업이 있을 때마다 여기에 나타납니다.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>홈페이지가 업데이트 중입니다.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>스케줄러 상태 페이지에서 수동으로 중단됨</value></data><data name="cmdStart.Text" xml:space="preserve"><value>시작</value></data><data name="cmdStop.Text" xml:space="preserve"><value>멈추기</value></data><data name="cmdSave.Text" xml:space="preserve"><value>저장</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>예약 상태</value></data><data name="Stop.Header" xml:space="preserve"><value>멈추기</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>작업 큐</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>예약 기록</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>작업 기록: </value></data><data name="Cancel.Text" xml:space="preserve"><value>취소</value></data><data name="Update.Text" xml:space="preserve"><value>업데이트</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>설정되지 않음</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>열린 스레드를 기다리는 중</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>런닝 이벤트 스케줄</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>실행 타이머 스케줄</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>실행 요청 스케줄</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>요청을 기다리는 중</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>종료 중</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>스케줄러 설정이 성공적으로 업데이트되었습니다.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>예약 설정을 업데이트할 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>스케줄러가 성공적으로 시작되었습니다.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>스케줄러를 시작할 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>스케줄러가 성공적으로 중지되었습니다.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>스케줄러를 중지할 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>일정 시작</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>일정 정지</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>실패를 피하기 위해, 다음과 같은 웹 서버(s)에서 실행하도록 이 스케줄러를 설정하는 것이 좋습니다:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;그럼에도 불구하고 계속하시겠습니까?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>스케줄 시작 지연 (분):</value></data><data name="processing.Text" xml:space="preserve"><value>처리 중...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>이 항목을 예약에 추가할 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>서버에서 실행됨</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>지속 시간 (초)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>스케줄러</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>스케줄 항목 성공적으로 업데이트되었습니다.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>예약 항목을 업데이트할 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>스케줄 항목이 성공적으로 생성되었습니다.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>예약 항목을 만들 수 없습니다. 나중에 다시 시도해 주세요.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>이 일정 항목을 정말로 삭제하시겠습니까?</value></data><data name="Yes.Text" xml:space="preserve"><value>네</value></data><data name="No.Text" xml:space="preserve"><value>아니요</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>변경 사항을 취소하시겠습니까?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>서버 시간:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>작업 추가</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} 페이지당 결과</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>보이는 중 {0}-{1} 날짜 {2} 결과</value></data><data name="Servers.Text" xml:space="preserve"><value>서버</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>1분 미만</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>분</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>분</value></data><data name="HourSingular.Text" xml:space="preserve"><value>시간</value></data><data name="HourPlural.Text" xml:space="preserve"><value>시간</value></data><data name="DaySingular.Text" xml:space="preserve"><value>일</value></data><data name="DayPlural.Text" xml:space="preserve"><value>일</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>작업 세부 정보를 가져올 수 없습니다. 자세한 내용은 이벤트 로그를 참조하십시오.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>지정되면 --{0} 플래그는 비어 있을 수 없습니다.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>지정되면 --{0} flag는 숫자여야 합니다.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>지정되면 --{0} flag 는 True 또는 False여야 합니다.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>그건...{0} 플래그가 필요합니다.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>예약된 항목의 ID를 -- 를 사용하여 지정해야 합니다.{0} flag 또는 숫자를 첫 번째 인수로 전달함으로써.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>작업이 이미 비활성화되었습니다.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>작업이 이미 활성화되었습니다.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>ID가 있는 작업을 찾을 수 없음 {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>작업 {0} 찾아졌습니다.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} 작업을 찾을 수 없습니다.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>작업 업데이트 성공.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>작업을 업데이트하는 데 실패했습니다.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>지정된 스케줄러 작업에 대한 세부 정보를 가져옵니다. DNN은 이것들을 스케줄러 항목 또는 스케줄러로 언급한다. 프롬프트는 작업으로 참조합니다.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>검색할 항목의 Schedule ID. 명령어 이름 뒤에 ID를 첫번째 값으로 전달하면, 명시적으로 사용할 필요가 없습니다. &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; 플래그 이름입니다.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;작업 가져오기&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;결과&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;일정 번호&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;친절한Name&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;메시지 전송&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;종류&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;메시징 스케줄러, 메시징 스케줄러, 메시징 스케줄러, 메시징 스케줄러&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;다음 시작&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53 에이미 리처드슨&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;사용됨&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;캐치업&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;생성됨&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00: 00: 00 에이미 리처드슨&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;시작일&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00: 00: 00 에이미 리처드슨&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>지정된 기준에 따라 예약된 작업 목록을 가져옵니다. DNN은 이것들을 스케줄러 항목 또는 스케줄러로 언급한다. 프롬프트는 작업으로 참조합니다.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>지정되면, Prompt 는 사용 가능한(이 플래그가 true로 설정되어 있으면) 또는 비활성화된(이 플래그가 false로 설정되어 있으면) 작업을 반환합니다. 이 플래그를 지정하지 않으면, Prompt는 사용 가능한 상태에 관계없이 작업을 반환합니다.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>지정되면 Prompt는 Friendly Name이 표현식과 일치하는 작업을 반환합니다. 이것은 별표 (를 통해 와일드카드 일치를 지원합니다. &lt;span class="mono"&gt;*&lt;/span&gt; ) 0 (0) 또는 더 많은 문자를 나타내기 위하여.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;모든 작업 목록&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;결과&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;일정 번호&lt;/th&gt;
+      &lt;th&gt;친절한Name&lt;/th&gt;
+      &lt;th&gt;다음 시작&lt;/th&gt;
+      &lt;th&gt;사용됨&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;메시지&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53 에이미 리처드슨&lt;/td&gt;
+      &lt;td&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;캐시 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00 에이즈 백신을 맞은 환자들의 치료 과정&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;클라이언트 의존성 파일 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00 에이즈 백신을 맞은 환자들의 치료 과정&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;로그 버퍼 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00 에이즈 백신을 맞은 환자들의 치료 과정&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;모듈 캐시 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533 에이미 리처드슨&lt;/td&gt;
+      &lt;td&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 작업 찾음&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;모든 활성화된 작업 보기&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;결과&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;일정 번호&lt;/th&gt;
+      &lt;th&gt;친절한Name&lt;/th&gt;
+      &lt;th&gt;다음 시작&lt;/th&gt;
+      &lt;th&gt;사용됨&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;메시지&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53 에이미 리처드슨&lt;/td&gt;
+      &lt;td class="bg-info"&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;모듈 캐시 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533 에이미 리처드슨&lt;/td&gt;
+      &lt;td class="bg-info"&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;일정 기록 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45 에이미 리처드슨&lt;/td&gt;
+      &lt;td class="bg-info"&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;검색: 사이트 크롤러&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94 에이미 리처드슨&lt;/td&gt;
+      &lt;td class="bg-info"&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 작업 찾음&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;이름이 다음으로 시작되는 모든 작업 목록 &amp;quot;청소&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;결과&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;일정 번호&lt;/th&gt;
+      &lt;th&gt;친절한Name&lt;/th&gt;
+      &lt;th&gt;다음 시작&lt;/th&gt;
+      &lt;th&gt;사용됨&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;캐시 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 에이미 로빈슨&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;클라이언트 의존성 파일 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 에이미 로빈슨&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;로그 버퍼 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 에이미 로빈슨&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;모듈 캐시 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48 에이스 코리아&lt;/td&gt;
+      &lt;td&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;출력 캐시 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 에이미 로빈슨&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;일정 기록 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45 에이미 리처드슨&lt;/td&gt;
+      &lt;td&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;온라인 사용자 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 에이미 로빈슨&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 작업 찾음&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;이름이 다음으로 시작되는 모든 활성화된 작업 목록 &amp;quot;청소&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;결과&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;일정 번호&lt;/th&gt;
+      &lt;th&gt;친절한Name&lt;/th&gt;
+      &lt;th&gt;다음 시작&lt;/th&gt;
+      &lt;th&gt;사용됨&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;모듈 캐시 청소&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48 에이스 코리아&lt;/td&gt;
+      &lt;td class="bg-info"&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;일정 기록 삭제&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45 에이미 리처드슨&lt;/td&gt;
+      &lt;td class="bg-info"&gt;참&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 작업 찾음&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>지정된 예약된 작업의 속성을 설정하거나 업데이트합니다.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>true이면 지정한 작업을 활성화합니다. false로 설정하면 지정한 작업이 비활성화됩니다.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>업데이트할 작업의 일정 ID입니다. 명시적으로 입력하는 것을 피할 수 있습니다. &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; Schedule ID 를 첫 번째 인수로 전달하는 것만으로도 플래그를 만들 수 있습니다.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;메시지 보내기 &amp;quot;일정 기록 삭제&amp;quot; 작업&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;결과&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;일정 번호&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;친절한Name&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;일정 기록 삭제&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;종류&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2015년 1월 1일에 확인함.  “DotNetNuke.Services.Scheduling.PurgeScheduleHistory”.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;다음 시작&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00 에이미 로빈슨&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;사용됨&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;캐치업&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;틀렸습니다&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;생성됨&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00: 00: 00 에이미 리처드슨&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;시작일&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79 에이미 리처드슨&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 작업 업데이트됨
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>스케줄러 명령</value></data></root>

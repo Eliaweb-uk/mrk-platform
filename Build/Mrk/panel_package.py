@@ -1,0 +1,68 @@
+"""Build a native DNN Library maintenance package for the 10.4.1 platform line."""
+from pathlib import Path
+from io import BytesIO
+from xml.etree import ElementTree as ET
+from zipfile import ZipFile, ZIP_DEFLATED
+
+import json
+import sys
+
+artifacts=Path(sys.argv[1])
+here=Path(__file__).resolve().parent
+release=json.loads((here/"upstream.json").read_text(encoding="utf8"))
+version=release["fileVersion"]
+prefix="MRK_Platform_DNN_"+version+"_Eliaweb_"
+output=artifacts/(prefix+"PanelUpdate.zip")
+codes=json.loads((here/"brand-locales.json").read_text(encoding="utf8"))
+catalog=json.loads((here/"resource-catalog.json").read_text(encoding="utf8"))
+select={n[:-5]+"."+c+".resx" for n in catalog for c in codes if c!="en-US"}
+select.update({"App_Data/MRK-release.json","Install/MrkWizard.css","Install/fonts/Inter-Variable.woff2","Install/fonts/Inter-OFL.txt","Install/fonts/Vazirmatn-Arabic.woff2","Install/fonts/Vazirmatn-OFL.txt","Install/fonts/web.config","Install/UpgradeWizard.aspx","images/eliaweb-site.ico","Portals/_default/Default Website.template","Install/App_LocalResources/UpgradeWizard.aspx.resx","Portals/_default/Skins/Aperture/partials/_includes.ascx"})
+for code in codes:
+    for template in ("Default Website","Blank Website"):
+        select.add("Portals/_default/"+template+".template."+code+".resx")
+select.add("Portals/_default/Skins/Aperture/css/skin.min.css")
+select.add("DesktopModules/Admin/Dnn.PersonaBar/index.html")
+select={n.casefold() for n in select}
+doc=ET.Element("dotnetnuke",{"type":"Package","version":"5.0"})
+p=ET.SubElement(ET.SubElement(doc,"packages"),"package",{"name":"Eliaweb.MRK.Platform","version":release["platformVersion"],"type":"Library","isSystem":"true"})
+ET.SubElement(p,"friendlyName").text="MRK Platform (DNN) · Eliaweb R"+str(release["editionRevision"])
+ET.SubElement(p,"description").text="Maintenance update for an existing MRK Platform (DNN) 10.4.1 site."
+owner=ET.SubElement(p,"owner")
+ET.SubElement(owner,"name").text="Eliaweb"
+ET.SubElement(owner,"url").text="https://eliaweb.co.uk"
+ET.SubElement(p,"license",{"src":"License.txt"})
+ET.SubElement(p,"releaseNotes").text="Built on DNN and developed by Eliaweb. DNN "+release["platformVersion"]+", maintenance revision "+str(release["editionRevision"])+"."
+deps=ET.SubElement(p,"dependencies")
+ET.SubElement(deps,"dependency",{"type":"CoreVersion"}).text=release["platformVersion"]
+components=ET.SubElement(p,"components")
+resources=ET.SubElement(ET.SubElement(components,"component",{"type":"ResourceFile"}),"resourceFiles")
+ET.SubElement(ET.SubElement(resources,"resourceFile"),"name").text="MRK.Platform.Resources.zip"
+assemblies=ET.SubElement(ET.SubElement(components,"component",{"type":"Assembly"}),"assemblies")
+# DNN registers package versions for CKEditor and three-part file versions for platform libraries.
+registered={"DotNetNuke":version,"DotNetNuke.Website":version,"Dnn.PersonaBar.Extensions":version,
+            "DotNetNuke.WebControls":"10.2.3","DotNetNuke.WebUtility":"4.2.1",
+            "DNNConnect.CKEditorProvider":release["platformVersion"],"System.Web.Http":"5.3.61130",
+            "System.Web.Http.WebHost":"5.3.61130","System.Net.Http.Formatting":"6.0.61130"}
+tmp=output.with_suffix(".tmp")
+with ZipFile(artifacts/(prefix+"Upgrade.zip")) as source, ZipFile(tmp,"w",ZIP_DEFLATED) as package:
+    payload=BytesIO()
+    with ZipFile(payload,"w",ZIP_DEFLATED) as files:
+        for name in source.namelist():
+            key=name.casefold()
+            if key in select or (key.startswith("desktopmodules/admin/dnn.personabar") and key.endswith((".css","eliaweb-mark.png"))) or (key.startswith("licenses/") and key.endswith(".txt")):
+                files.writestr(name,source.read(name))
+                select.discard(key)
+    if select:raise ValueError("Missing resources: "+str(sorted(select)))
+    package.writestr("MRK.Platform.Resources.zip",payload.getvalue())
+    package.writestr("License.txt",source.read("LICENSE"))
+    package.writestr("NOTICE.md",source.read("NOTICE.md"))
+    for name,v in registered.items():
+        filename=name+".dll"
+        node=ET.SubElement(assemblies,"assembly")
+        for tag,text in (("name",filename),("path","bin"),("version",v)):
+            ET.SubElement(node,tag).text=text
+        package.writestr("bin/"+filename,source.read("bin/"+filename))
+    package.writestr("Eliaweb.MRK.Platform.dnn",ET.tostring(doc,encoding="utf-8",xml_declaration=True))
+tmp.replace(output)
+print(output.name,output.stat().st_size)
+

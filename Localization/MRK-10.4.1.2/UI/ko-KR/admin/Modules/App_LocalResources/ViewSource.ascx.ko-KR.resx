@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="cmdUpdate.Text" xml:space="preserve"><value>소스 업데이트</value></data><data name="ControlTitle_viewsource.Text" xml:space="preserve"><value>모듈 제어 소스 보기</value></data><data name="plSource.Help" xml:space="preserve"><value>아래의 텍스트 상자에서 모듈 컨트롤의 소스를 볼 수 있습니다.  로컬 컴퓨터에서 실행하는 경우 소스를 편집하고 수정할 수 있습니다.</value></data><data name="plSource.Text" xml:space="preserve"><value>모듈 제어 소스:</value></data><data name="SourceFile.Text" xml:space="preserve"><value>소스 파일 - {0}</value></data><data name="plFile.Help" xml:space="preserve"><value>보고자 하는 소스의 파일을 선택합니다.</value></data><data name="plFile.Text" xml:space="preserve"><value>파일 선택:</value></data><data name="NoFileTypeSelected.Text" xml:space="preserve"><value>업데이트 단추를 클릭하기 전에 편집할 파일 유형을 선택해야 합니다.</value></data></root>

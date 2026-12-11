@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Schemastatus bekijken</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Schemageschiedenis bekijken</value></data><data name="plType.Text" xml:space="preserve"><value>Volledige klassenaam en assemblage</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Schema inschakelen</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Frequentie</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Stel de tijdsperiode in om te bepalen hoe vaak deze taak wordt uitgevoerd.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Notulen</value></data><data name="Days.Text" xml:space="preserve"><value>Dagen</value></data><data name="Hours.Text" xml:space="preserve"><value>Uren</value></data><data name="Weeks.Text" xml:space="preserve"><value>Weken</value></data><data name="Months.Text" xml:space="preserve"><value>Maanden</value></data><data name="Years.Text" xml:space="preserve"><value>Jaar</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Probeer Time Lapse opnieuw</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Stel de tijdsduur in om deze taak opnieuw uit te voeren na een fout.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Schemageschiedenis behouden</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Selecteer het aantal items dat u wilt bewaren in de planninggeschiedenis.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Run op Evenement</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Selecteer "Application Start" om deze gebeurtenis uit te voeren wanneer de web-app wordt gestart. Merk op dat gebeurtenissen die worden uitgevoerd op APPLICATION_END mogelijk niet betrouwbaar worden uitgevoerd op sommige hosts.</value></data><data name="None.Text" xml:space="preserve"><value>Geen</value></data><data name="All.Text" xml:space="preserve"><value>Allemaal</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Taken inhalen</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Schakel dit selectievakje in om deze gebeurtenis eenmaal uit te voeren voor elke frequentie die is gemist tijdens een serveronderbreking.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Object afhankelijkheden</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Voer de tabellen of andere objecten in waarvan deze gebeurtenis afhankelijk is.  Bijv. "Gebruikers,GebruikersOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Uw wijzigingen zijn opgeslagen.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Het schema-item is verwijderd.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Het schema-item kon niet worden verwijderd. Probeer het later nog eens.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Taak bewerken</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Over het schema&lt;/h1&gt;&lt;p&gt;Hiermee kunt u taken plannen die met opgegeven intervallen worden uitgevoerd.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Dit is de volledige klassenaam gevolgd door de assemblynaam.  Bijvoorbeeld: "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Naam van de server:</value></data><data name="plServers.Help" xml:space="preserve"><value>Filter geplande taken op één server of kies Alles om alle taken weer te geven.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Seconden</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Vink dit vakje aan om de planning voor deze taak in te schakelen.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Voer een naam in voor de geplande taak.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Vriendelijke naam</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Nu uitvoeren</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Verwijderen</value></data><data name="RunNow.Text" xml:space="preserve"><value>Item toegevoegd aan planning voor onmiddellijke uitvoering.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Het type planningsitem is verplicht.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Het frequentiebereik is van 1 tot 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>U moet de Frequentie waarde instellen van 1 tot 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Het bereik van de herhaalfrequentie is 1 tot 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Startdatum/-tijd</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Voer de begindatum/-tijd voor de geplande taak in.  Opmerking: Als de server op het geplande tijdstip niet beschikbaar is of als er al andere taken worden uitgevoerd, wordt de taak uitgevoerd zodra de server weer online is.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>De waarden voor frequentie en opnieuw proberen zijn ongeldig omdat het interval voor opnieuw proberen groter is dan het interval voor frequentie.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Item toevoegen aan planning</value></data><data name="Type.Header" xml:space="preserve"><value>Type</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Ingeschakeld</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>Tijdsverloop</value></data><data name="NextStart.Header" xml:space="preserve"><value>Volgende start</value></data><data name="NextStart.Label" xml:space="preserve"><value>Volgende start</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Geschiedenis</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Elke</value></data><data name="Minute.Text" xml:space="preserve"><value>minuut</value></data><data name="Hour.Text" xml:space="preserve"><value>Uur</value></data><data name="Day.Text" xml:space="preserve"><value>Dag</value></data><data name="n/a.Text" xml:space="preserve"><value>n/a</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Schema</value></data><data name="Name.Header" xml:space="preserve"><value>Taaknaam</value></data><data name="History.Text" xml:space="preserve"><value>Geschiedenis bekijken</value></data><data name="Status.Text" xml:space="preserve"><value>Status bekijken</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Logboek</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>De Wijze van de planner:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>De Timer Methode onderhoudt een aparte thread om geplande taken uit te voeren terwijl het werkproces actief is. Als alternatief voert de Request Method taken uit wanneer HTTP-verzoeken worden gedaan.  U kunt de planner ook uitschakelen door Uitgeschakeld te selecteren.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Uitgeschakeld</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Timer methode</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Verzoekmethode</value></data><data name="Settings.Text" xml:space="preserve"><value>Instellingen</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Schema vertraging: 10 minuten</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Het aantal minuten dat het systeem moet wachten voordat geplande taken worden uitgevoerd na een herstart. De standaardwaarde is 1 min.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Waarde moet in minuten zijn.</value></data><data name="Started.Header" xml:space="preserve"><value>Gestart</value></data><data name="Ended.Header" xml:space="preserve"><value>Einde</value></data><data name="Duration.Header" xml:space="preserve"><value>Duur (in seconden)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Geslaagd</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Start/Einde/volgende start</value></data><data name="Notes.Header" xml:space="preserve"><value>Opmerkingen</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Taakgeschiedenis</value></data><data name="Description.Header" xml:space="preserve"><value>Beschrijving</value></data><data name="Start.Header" xml:space="preserve"><value>Start/einde/volgende</value></data><data name="Server.Header" xml:space="preserve"><value>Op server gedraaid</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Status:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Max aantal draden:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Actieve onderwerpen: 1</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Gratis Threads: 100000000</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Opdracht:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Verwerking van items</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Object afhankelijkheden: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Geactiveerd door: </value></data><data name="Thread.Header" xml:space="preserve"><value>Thread: </value></data><data name="Servers.Header" xml:space="preserve"><value>Servers: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Items in wachtrij</value></data><data name="Overdue.Header" xml:space="preserve"><value>Te laat (seconden): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Resterende tijd: 1 uur </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Er staan geen taken in de wachtrij</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Wanneer u taken in de wachtrij of in verwerking hebt, verschijnen deze hier.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>De planning is momenteel uitgeschakeld.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Handmatig gestopt vanaf de statuspagina van de planner</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Start</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Stoppen</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Opslaan</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Status van schema</value></data><data name="Stop.Header" xml:space="preserve"><value>Stoppen</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>TAAKWIJK</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Schema Geschiedenis van Schema</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Geschiedenis van taken: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Annuleren</value></data><data name="Update.Text" xml:space="preserve"><value>Bijwerken</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>NIET INGESTELD</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>WACHTENDE OP OPEN Draad</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>RUNNING EVENT SCHEDULE</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>Running Timer Schema</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>RUNNING REQUEST SCHEMA</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>WACHT OP AANVRAAG</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>Sluiten</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Schedulerinstellingen succesvol bijgewerkt.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Kan de planningsinstellingen niet bijwerken. Probeer het later nog eens.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Scheduler is succesvol gestart.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Kan de scheduler niet starten. Probeer het later nog eens.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Scheduler is succesvol gestopt.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Kan de scheduler niet stoppen. Probeer het later nog eens.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Startschema</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Stop Schedule</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Om fouten te voorkomen, wordt het sterk aanbevolen om deze scheduler in te stellen om op de volgende webserver(s) te draaien:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Toch doorgaan?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Schema Start vertraging (min):</value></data><data name="processing.Text" xml:space="preserve"><value>Verwerking van...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Dit item kon niet aan de planning worden toegevoegd. Probeer het later nog eens.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Op server gezet</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>Duur (in seconden)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Planner</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Het schema-item is succesvol bijgewerkt.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Het schema-item kon niet worden bijgewerkt. Probeer het later nog eens.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Het item is succesvol aangemaakt.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Het schema-item kon niet worden gemaakt. Probeer het later nog eens.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Weet je zeker dat je dit schema-item wilt verwijderen?</value></data><data name="Yes.Text" xml:space="preserve"><value>Ja</value></data><data name="No.Text" xml:space="preserve"><value>Nee</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Weet je zeker dat je de wijzigingen wilt annuleren?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Server tijd:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Taak toevoegen</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} 10 resultaten per pagina</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Tonen {0}-{1} of {2} resultaten</value></data><data name="Servers.Text" xml:space="preserve"><value>Servers</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>Minder dan een minuut</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>minuten</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>minuten</value></data><data name="HourSingular.Text" xml:space="preserve"><value>uur</value></data><data name="HourPlural.Text" xml:space="preserve"><value>uur</value></data><data name="DaySingular.Text" xml:space="preserve"><value>dag</value></data><data name="DayPlural.Text" xml:space="preserve"><value>dagen</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>De taakdetails kunnen niet worden opgehaald. Zie het gebeurtenislogboek voor meer details.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Wanneer opgegeven, de --{0} Dit veld kan niet leeg zijn.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Wanneer opgegeven, de --{0} De vlag moet een getal zijn.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Wanneer opgegeven, de --{0} Flag moet Waar of Onwaar zijn.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>De...{0} Een vlag is vereist.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>U moet de ID van het geplande item opgeven met behulp van --{0} Of door het nummer als eerste argument door te geven.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Taak is al uitgeschakeld.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Taak is al ingeschakeld.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Geen taak gevonden met id {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Taak {0} De pagina is niet gevonden.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Geen taken gevonden.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Taak succesvol bijgewerkt.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>De taak kan niet worden bijgewerkt.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Haalt details op voor de opgegeven Scheduler-taak. DNN verwijst naar deze als schema's of scheduler items. Prompt verwijst naar hen als taken.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>De planning-id voor het item dat u wilt ophalen. Als u de ID als eerste waarde na de opdrachtnaam doorgeeft, hoeft u de &lt;span class="mono"&gt;--id&lt;/span&gt; De vlagnaam.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Een taak ophalen&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultaten&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Schema-id&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Vriendelijk&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Messaging Dispatch&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Type&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;De naam van dit bestand is: DotNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;VolgendeStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ingeschakeld&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aangemaakt&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Begindatum&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Haalt een lijst met geplande taken op basis van de opgegeven criteria op. DNN verwijst naar deze als schema's of scheduler items. Prompt verwijst naar hen als taken.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Wanneer dit is opgegeven, retourneert Prompt taken die zijn ingeschakeld (als deze vlag is ingesteld op Waar) of uitgeschakeld (als deze vlag is ingesteld op Onwaar). Als deze vlag niet is opgegeven, retourneert Prompt taken ongeacht de status van de ingeschakelde taken.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Wanneer opgegeven, geeft Prompt taken als resultaat waarvan de vriendelijke naam overeenkomt met de expressie. Dit ondersteunt wildcard matching via het sterretje ( &lt;span class="mono"&gt;*&lt;/span&gt; ) om nul (0) of meer tekens weer te geven.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Alle taken weergeven&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultaten&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Schema-id&lt;/th&gt;
+      &lt;th&gt;Vriendelijk&lt;/th&gt;
+      &lt;th&gt;VolgendeStart&lt;/th&gt;
+      &lt;th&gt;Ingeschakeld&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Berichten&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Cache leegmaken&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Clientafhankelijkheidsbestanden verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Logboekbuffer verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Module cache verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 taken gevonden&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Alle ingeschakelde taken weergeven&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultaten&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Schema-id&lt;/th&gt;
+      &lt;th&gt;Vriendelijk&lt;/th&gt;
+      &lt;th&gt;VolgendeStart&lt;/th&gt;
+      &lt;th&gt;Ingeschakeld&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Berichten&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Module cache verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Geschiedenis van het zuiveringsschema&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Zoeken: Site crawler&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 taken gevonden&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Alle taken waarvan de naam begint met weergeven &amp;quot;zuiveren&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultaten&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Schema-id&lt;/th&gt;
+      &lt;th&gt;Vriendelijk&lt;/th&gt;
+      &lt;th&gt;VolgendeStart&lt;/th&gt;
+      &lt;th&gt;Ingeschakeld&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Cache leegmaken&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Clientafhankelijkheidsbestanden verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Logboekbuffer verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Module cache verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Uitvoercache verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Geschiedenis van het zuiveringsschema&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Gebruikers online verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 taken gevonden&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Alle ingeschakelde taken weergeven waarvan de naam begint met &amp;quot;zuiveren&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultaten&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Schema-id&lt;/th&gt;
+      &lt;th&gt;Vriendelijk&lt;/th&gt;
+      &lt;th&gt;VolgendeStart&lt;/th&gt;
+      &lt;th&gt;Ingeschakeld&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Module cache verwijderen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Geschiedenis van het zuiveringsschema&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;waar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 taken gevonden&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Eigenschappen instellen of bijwerken voor de opgegeven geplande taak.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Als dit waar is, wordt de opgegeven taak ingeschakeld. Als deze optie is ingesteld op onwaar, wordt de opgegeven taak uitgeschakeld.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>De plannings-id van de taak die u wilt bijwerken. U kunt het expliciet typen van de &lt;span class="mono"&gt;--id&lt;/span&gt; De Schedule ID wordt als eerste argument doorgegeven.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Schakel de &amp;quot;Geschiedenis van het zuiveringsschema&amp;quot; Taak&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultaten&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Schema-id&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Vriendelijk&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Geschiedenis van het zuiveringsschema&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Type&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Dit is een voorbeeld van een DOTNETNUKE.Services.Scheduling.PurgeScheduleHistory.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;VolgendeStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ingeschakeld&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;onwaar&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aangemaakt&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Begindatum&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 taak bijgewerkt
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Scheduler-opdrachten</value></data></root>

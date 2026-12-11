@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} نوع المجلد</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>تحرير رسم المجلد</value></data><data name="Description.Text" xml:space="preserve"><value>استخدم هذا الحوار لتحديد نوع مجلد جديد.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>توجد بالفعل خريطة بنفس الاسم.  لم يتم حفظ التغييرات.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>إعدادات مقدم المجلد</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>الإعدادات العامة</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>انقر على مقدم المجلد الذي تريد استخدامه.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>مقدم المجلدات</value></data><data name="NameLabel.Help" xml:space="preserve"><value>أدخل اسم هذا الملف.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>الاسم</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>تشير إلى الحقول المطلوبة.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- انتقِ مُقدم المجلد -</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>بعد تحديث نوع المجلد، سيجري تزامن على المجلدات التي تستخدم هذا النوع.  وقد يستغرق ذلك بعض الوقت، حسب عدد الملفات التي تستوفي المعايير.</value></data><data name="Update.Text" xml:space="preserve"><value>آخر المستجدات</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>مقدم المجلد مطلوب.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>الاسم مطلوب.</value></data></root>

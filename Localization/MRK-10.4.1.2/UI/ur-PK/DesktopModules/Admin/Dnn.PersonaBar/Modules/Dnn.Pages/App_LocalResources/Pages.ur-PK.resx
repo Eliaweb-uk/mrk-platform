@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>آپ کو صادرات کے لیے کم سے کم ایک صفحہ منتخب کرنا ہوگا.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>صفحے</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>صفحے</value></data><data name="Description.Label" xml:space="preserve"><value>بیان</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>گھر کی ڈائریکٹري</value></data><data name="Title.Label" xml:space="preserve"><value>عنوان</value></data><data name="Delete.Text" xml:space="preserve"><value>حذف</value></data><data name="Edit.Text" xml:space="preserve"><value>ایڈٹ</value></data><data name="Settings.Text" xml:space="preserve"><value>ترتیبات</value></data><data name="View.Text" xml:space="preserve"><value>نگا ه</value></data><data name="Hidden.Text" xml:space="preserve"><value>صفحہ مینو میں چھپا ہے</value></data><data name="Cancel.Text" xml:space="preserve"><value>منسوخ</value></data><data name="Continue.Text" xml:space="preserve"><value>جاری</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>گم شدہ زبانوں کو شامل کرنے کا کام مکمل. صرف وہ زبانیں شامل کی گئیں جو والدین صفحے سے تعلق رکھتی ہیں.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>لوکلائزیشن کو اپڈیٹ کرنے میں چند منٹ لگ سکتے ہیں، ماڈیولز کی تعداد پر منحصر. براہ مہربانی انتظار کریں جب تک عمل مکمل طور پر ختم نہ ہو جائے.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>ٹھیک ہے!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>صفحہ مقام پر کھينچ کر لاؤ</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>آپ خود بچے کے طور پر صفحہ کو گھما نہیں سکتے.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;براہ مہربانی تصدیق کریں کہ آپ اس صفحے کو حذف کرنا چاہتے ہیں.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>لطفاً صفحہ کو پسندیدہ مقام پر کھنچے جاؤ.</value></data><data name="Search.Text" xml:space="preserve"><value>تلاش</value></data><data name="page_name_tooltip" xml:space="preserve"><value>صفحہ کا نام</value></data><data name="page_title_tooltip" xml:space="preserve"><value>صفحہ کا عنوان</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>غلطی.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>کیا آپ یقین رکھتے ہیں کہ آپ ماڈول کو حذف کرنا چاہتے ہیں "[MODULETITLE]اس صفحے سے؟</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>سائٹ میپ ترجیح</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>ترجیح دخول کریں (0 اور 1. 0 کے درمیان) یہ آپ کی سائٹ پر دوسرے صفحات کے بارے میں گوگل میں اس صفحے کو مرتب کرنے میں مدد کرتا ہے (0.5 دیفالٹ ہے).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>صفحہ سرخط</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>کوئی بھی ٹیگ داخل کریں (مثلاً ميٹا ٹیگ) جو اس صفحے کے لیے HTML کے "HEAD" ٹیگ میں رنڈ کیا جانا چاہیے.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>ٹیگ شامل کریں</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>نام</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>نام لازمي ہے</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>نام پہلے ہی موجود ہے</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>نام 30 حرف یا کم ہونا چاہیے</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>مواد</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>مواد ضروری ہے</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>کیا آپ اس ٹیگ کو حذف کرنے کے لیے یقینی ہیں؟</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>حذف</value></data><data name="AddUrl.Text" xml:space="preserve"><value>URL شامل کریں</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>اس صفحے کے لیے URLs</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL قسم</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>پیدا کیا گیا</value></data><data name="None.Text" xml:space="preserve"><value>کوئی نہیں</value></data><data name="Include.Text" xml:space="preserve"><value>شامل کریں</value></data><data name="Exclude.Text" xml:space="preserve"><value>خارج</value></data><data name="Security.Text" xml:space="preserve"><value>محفوظ</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>محفوظ اتصال</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>واضح کریں کہ کیا اس صفحے کو محفوظ اتصال (SSL) استعمال کرنے کے لیے مجبور کیا جانا چاہیئے. یہ آپشن صرف اس صورت میں فعال کیا جائے گا اگر انتظامیہ نے سا یٹ سٹ سیٹنگز میں SSL کو فعال کر دیا ہو.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>فہرست بنانے کی اجازت دیں</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>یہ ترتیبات کو کنٹرول کرتے ہیں اگر صفحہ تلاش کررو ل کے ذریعے انڈیکس کیا جانا چاہیے. اسکے ليے INDEX/NOINDEX قيمتوں کا استعمال کريں ROBOTS ميٹا ٽيڪ</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>کیش ترتیبات</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>آؤٹ پٹ کیش فراہم کُنندہ</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>اس صفحے کے لیے استعمال کرنے کے لئے فراہم کُنندہ منتخب کریں.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>کیش مدت (سیکنڈ)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>صفحہ کی کیشنگ کے لیے مدت (سیکنڈ میں) داخل کریں. یہ ایک عدد ہونا چاہئے.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>آپریشن</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>اگر INCLUDE پر مقرر کیا گیا تو، تمام کویرسٹرنگ پیرامیٹرا قدروں کے فرق کی وجہ سے آؤٹ پٹ کیش میں ایک نیا آئٹم ہوگا. اگر EXCLUDE پر مقرر کیا گیا تو، کیشڈ صفحے کو تبدیل کرنے کے لیے کویر سٹرینڈ پیرامیٹرز استعمال نہیں کیے جائیں گے.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>کیش تائید میں پارامٹر شامل کریں</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>کیشڈ صفحات کے مختلف قسموں میں شامل کرنے کے لیے کویر سٹرینڈ پیرامیٹر ناموں کی ایک فهرست (کموں سے الگ) یہ ترتیب صرف اس وقت صحیح ہے جب اوپر کی دیفالٹ کو EXCLUDE کے لیے مقرر کیا جاتا ہے کیشڈ صفحہ کی تبدیلیوں سے.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>کیش تائید میں پارامٹر خارج کریں</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>کیشڈ صفحات کے مختلف شکلوں سے خارج کرنے کے لئے کویر سٹرینڈ پیرامیٹر ناموں کی ایک فهرست (کموں سے الگ) یہ ترتیب صرف اس وقت صحیح ہے جب اوپر کی دیفالٹ کو INCLUDE کیے گئے صفحہ کی تبدیلیوں سے کویر سٹرینڈ پیرامیٹرز کے لیے مقرر کیا جاتا ہے.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>حد سے فرق</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>اس صفحے کے لیے کیش کرنے کے لئے تعدیل کی زیادہ سے زیادہ تعداد داخل کریں. یہ ایک عدد ہونا ضروری ہے. (تذکرہ، یہ خصوصیت سروس حملوں کے ممکنہ انکار سے بچاتی ہے.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>اس صفحے پر ماڈولز</value></data><data name="NoModules.Text" xml:space="preserve"><value>اس صفحے پر کوئی ماڈول نہیں ہے.</value></data><data name="Advanced.Text" xml:space="preserve"><value>اعلیٰ</value></data><data name="Appearance.Text" xml:space="preserve"><value>نظر</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>منحرف صفحات پر نظریے کی نقل کریں</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>اجازے کاپی کریں</value></data><data name="Layout.Text" xml:space="preserve"><value>لزبن</value></data><data name="PageContainer.Text" xml:space="preserve"><value>صفحہ کنٹریکٹ</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>صفحہ</value></data><data name="PageTheme.Text" xml:space="preserve"><value>صفحہ</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>منتخب شدہ موضوع اس صفحے پر لاگو کیا جائے گا.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>منتخب کردہ لانچر اس صفحے پر لاگو کیا جائے گا.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>منتخب کردہ کنٹینر اس صفحے پر تمام ماڈولز پر لاگو کیا جائے گا.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>موضوعی لانچر اور کنٹینر پیش منظر</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>یہ شعبہ ضروری ہے</value></data><data name="AddPage.Text" xml:space="preserve"><value>صفحہ شامل کریں</value></data><data name="PageSettings.Text" xml:space="preserve"><value>صفحہ ترتیبات</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>متعدد صفحے شامل کریں</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>اعلیٰ فلٹر</value></data><data name="Clear.Text" xml:space="preserve"><value>صاف</value></data><data name="Apply.Text" xml:space="preserve"><value>لاگو کریں</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>صفحہ کا نام جس متن کو آپ داخل کرتے ہیں وہ مینو سسٹم میں دکھایا جائے گا.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>مینو میں دکھائیں</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>آپ کو اختیار ہے کہ صفحہ کو اصلی نائٹنگ مینو میں شامل کیا جائے یا نہ کیا جائے. اگر کوئی صفحہ مینو میں شامل نہیں ہے تو آپ اس کے صفحے URL پر مبنی اس سے رابطہ قائم کر سکتے ہیں.</value></data><data name="Name.Text" xml:space="preserve"><value>نام</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>شیڈولنگ فعال کریں</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>اس صفحے کے لیے شیڈولنگ فعال کریں.</value></data><data name="StartDate.Text" xml:space="preserve"><value>شروع کی تاریخ</value></data><data name="EndDate.Text" xml:space="preserve"><value>ختم ہونے کی تاریخ</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>صفحے کے ليے عنوان داخل کريں عنوان براؤزر وینڈو کے عنوان میں دکھایا جائے گا. SEO کے لئے یہ 50 - 60 حروف استعمال کرنے کی سفارش کی جاتی ہے</value></data><data name="Keywords.Text" xml:space="preserve"><value>کلیدی لفظ</value></data><data name="Tags.Text" xml:space="preserve"><value>ٹیگ</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>موجود صفحہ</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>آپ کے سائٹ پر موجود صفحے کو دوبارہ متعارف کرا ئیں.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>ایک مکمل یا نسبی URL پر واپس لنک کریں.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>ہمیشہ کے لیے دوبارہ متوجہ کریں</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>اگر آپ کلاینٹ کو اطلاع دینا چاہتے ہیں کہ یہ صفحہ ہمیشہ کے لیے منتقل کیا گیا ہے تو اس باکس کو چیک کریں. یہ سرچ انجنوں کو اپنے URLs کو تبدیل کرنے کی اجازت دے گا تاکہ وہ براہ راست وسائل سے رابطہ کریں. اگر رابطہ کا قسم کوئی نہيں تو اس کو نظرانداز کیا جاتا ہے.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>رابطہ نئے وینڈو میں کھولیں</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>لنک کو نئے براؤزر میں کھولیں</value></data><data name="Save.Text" xml:space="preserve"><value>محفوظ کریں</value></data><data name="Details.Text" xml:space="preserve"><value>تفصیلات</value></data><data name="Permissions.Text" xml:space="preserve"><value>اجازتیں</value></data><data name="Modules.Text" xml:space="preserve"><value>ماڈل</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>مزید</value></data><data name="Created.Text" xml:space="preserve"><value>بنائی گئی</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] سے [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>صفحہ</value></data><data name="Status.Text" xml:space="preserve"><value>حالت</value></data><data name="PageType.Text" xml:space="preserve"><value>صفحہ</value></data><data name="PageId.Text" xml:space="preserve"><value>صفحہ ID</value></data><data name="Standard.Text" xml:space="preserve"><value>معیرِم</value></data><data name="Existing.Text" xml:space="preserve"><value>موجود</value></data><data name="File.Text" xml:space="preserve"><value>فائلیں</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>ایک سٹیل شیٹ جو صرف اس صفحے کے لیے لوڈ کیا جائے گا. فائل کو گھر کے ڈائریکٹری یا جاری ویب سائٹ کے سب فولڈر میں ہونا چاہئے.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>صفحہ</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>صفحہ</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>صفحہ</value></data><data name="BackToPages.Text" xml:space="preserve"><value>صفحے پر واپس جائیں</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>تبدیلیوں کو محفوظ نہیں کیا گیا ہے</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>خودکار</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>چہرے کو کامیابی سے نیچے کے صفحات پر نقل کیا گیا ہے</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>اجازتیں کامیابی سے نیچے کے صفحات پر نقل کی گئی ہیں</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>ماڈل[MODULETITLE]"سچلے سے حذف کیا گیا ہے</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>صفحہ ترتیبات</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>شامل کرنے کے لیے بلک صفحات</value></data><data name="AddPages.Text" xml:space="preserve"><value>صفحہ شامل کریں</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>صفحہ(وں) کو تصدیق کریں</value></data><data name="NoContainers.Text" xml:space="preserve"><value>اس تناظر میں کوئی کنٹینر نہیں</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>اس تناظر میں کوئی لانچر نہیں</value></data><data name="NoThemes.Text" xml:space="preserve"><value>آپ کی سائٹ پر کوئی موضوعات نہیں ہیں</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>لطفاً، کنٹینر لوڈ کرنے کے لیے ایک موضوع منتخب کریں</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>لطفاً، لزویے ایک موضوع منتخب کريں</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>لطفاً، آپ کو اس عمل کو انجام دینے کے ليے لانچر اور کنٹينر منتخب کر نے کي ضرورت هے</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>کیا آپ کو یقین ہے کہ آپ بند کرنا چاہتے ہیں؟ تبدیلییں کی گئی ہیں اور کھو دی جائیں گی. کیا آپ جاری رہنا چاہتے ہیں؟ </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>اسی نام کا ایک صفحہ پہلے ہی موجود ہے، {0} ایک ہی URL راستہ پر {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>ایک صفحہ پہلے ہی موجود ہے جس میں ایک ہی URL پائیچے ہے {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>صفحہ کا نام جو آپ نے منتخب کیا ہے وہ پہلے ہی صفحہ کے درجہ بندی کے ایک ہی سطح پر ایک دوسرے صفحے کے لیے استعمال میں ہے.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>رخصت کی گئی صفحہ رخصت کی گئی صفحے میں موجود ہے  اس صفحے کو دوبارہ حاصل کرنے کے لیے رسٹ بک استعمال کریں.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>ہر لائن پر ایک صفحہ، درجہ بدرجہ بنانے کے ليے "&gt;" سے شروع</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] يا [PAGES_TOTAL] صفحات بنائے گئے</value></data><data name="System.Text" xml:space="preserve"><value>نظام</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>ٹیب کا نام خالی ہے</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} صفحہ کا عنوان غلط ہے.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>صفحہ URL جسے آپ نے داخل کیا ہے اس میں وہ حروف ہیں جو URL میں استعمال نہیں کی جاسکتے یا URL کے لیے غیر قانونی حروف ہیں.   یہ حروف ہٹا دئے گئے هے  تبدیل شدہ URL قبول کرنے کے لیے دوبارہ اپڈیٹ بٹن پر کلک کریں.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>براہ مہربانی اس من پسند URL کے لیے ایک معتبر سایٹ ایلیس منتخب کریں.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>URL موجود URL کا ایک نقل ہے.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>درخواست غلط ہے</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>URL کو دوبارہ متوجہ کرنے کے لیے آپشنل Querystring شامل کریں تاکہ URL میں پتھ اور کوئی بھی مطابقت رکھنے والا Querystring پیرامیٹر مل جائے. URL میں پہلی ? کے دائیں طرف URL کا سگمنٹ کو Querystring کہتے ہیں. مثال example.com/url-to-redirect؟id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>سوالات</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>اگر منتخب کردہ سایٹ لقب بنیادی سایٹ لقب سے مختلف ہے تو استعمال آپشن منتخب کریں.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>منتخب کردہ سائٹ کا نام</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>صفحہ اور بچے کے صفحے</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>والدین صفحہ</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>صرف یہ صفحہ</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>ایک مخصوص لقب استعمال کرنے کے لیے صفحے کے لیے لقب منتخب کریں.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>سائٹ کا نام</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>URL کے لیے راستہ بیان کریں. http:// یا سا یٹ کے نام کو داخل نہ کریں</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL راستہ</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>'فعال' یا 'پیچھے پھیرنے' منتخب کریں. فعال کا مطلب ہے کہ URL صفحے کے URLکے طور پر استعمال کیا جائے گا اور HTTPحالت کود 200 واپس کرے گا۔ 'ری ڈائرکٹ' کا مطلب ہے کہ داخل کردہ URLحالتی صفحے کے لیے فعال URLکے طور پر دوبارہ رڈائرکٹ کیا جائے گا۔</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL قسم</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>پیش کردہ URL دستیاب نہیں ہے.  اگر آپ اس تجویز کو قبول کرنا چاہتے ہیں تو محفوظ کرو کلک کریں.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>کیا آپ یقینا اس URL کو حذف کرنا چاہتے ہیں؟</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>کوئی خاص </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>آپ کے پاس تابع صفحات پر اجازتوں کی نقل کرنے کی اجازت نہیں ہے</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>ٹیمپلیٹ کے طور پر محفوظ کریں</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>صفحہ ترتیبات</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>صفحہ دوبارہ بنائیں</value></data><data name="BranchParent.Text" xml:space="preserve"><value>برانڈ</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>ماڈول ترتیبات</value></data><data name="TopPage.Text" xml:space="preserve"><value>اوپری صفحہ</value></data><data name="Folder.Text" xml:space="preserve"><value>فولڈر</value></data><data name="TemplateName.Text" xml:space="preserve"><value>ٹیمپلیٹ نام</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>مواد شامل کریں</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>اس فولڈر کو منتخب کریں جس میں ٹیمپلیٹ محفوظ کیا جائے گا.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>صفحہ ٹیمپلیٹ کے لیے نام داخل کریں.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>اس ٹیمپلیٹ کا بیان داخل کریں.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>ماڈول کے مواد شامل کرنے کے لیے اس باکس کو چیک کریں.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>فولڈر تلاش کریں</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>صفحہ ٹیمپلیٹ اس کے لیے بنایا گیا ہے {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>صفحہ کو ایک غیر جانبدار ثقافت میں تبدیل نہیں کیا جاسکتا کیونکہ اس میں بچے کے صفحے ہیں.</value></data><data name="Detached.Text" xml:space="preserve"><value>الگ {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>یہ ماڈل حذف کیا گیا ہے اور رشیدہ میں موجود ہے.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>ماڈل: {0}&lt;br/&gt;ماڈل عنوان: {1}&lt;br/&gt;صاحب: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>آپ کے پاس اس ماڈل کے عنوان کو تبدیل کرنے کے لیے کافی اجازتیں نہیں ہیں.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>ترجمہ نہیں کیا گیا {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>حوالہ {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>رفرنس ڈیفالٹ زبان {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>ترجمہ {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>کچھ غلطی سے ترجمانوں کو اطلاع دی گئی.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>ترجمانوں کو کامیابی سے اطلاع دی گئی.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>نيل صفحے ميں ترجمه کے ليے جديد مواد موجود هے&lt;br/&gt;صفحہ: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>ترجمے کے لیے نیا مواد تیار</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>صفحہ ترجمہ کرنے کے قابل بنائیں</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>صفحہ خنثی بنائیں</value></data><data name="Site.Text" xml:space="preserve"><value>سائٹ</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>صفحہ ٹیمپلیٹ ایک معتبر xml دستاویز نہیں ہے.  لطفاً ایک مختلف ٹیمپلیٹ منتخب کريں اور دوبارہ کوشش کرو.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>گم شدہ زبانیں شامل کریں</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>ترجمانوں کو خبردار کریں</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>لوکیشن اپڈیٹ کریں</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>یہ صفحہ "زبان خنثی" ہے، جس کا مطلب ہے کہ صفحہ سائٹ کی ہر زبان میں نظر آئے گا۔ زبان خنثی صفحات ترجمہ نہیں کی جاسکتی</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>اس کو ایک ترجمہ کرنے کے قابل صفحے میں تبدیل کرنے کے لیے یہاں بٹن پر کلک کریں.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>مشترکہ:</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>مشترکہ:</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>ترجمانوں کو اطلاع بھیجیں</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>ترجمانوں کو بھیجنے کے لیے پیغام داخل کریں</value></data><data name="CopyModule.Text" xml:space="preserve"><value>ماڈول کاپی کریں</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>ترجمہ</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>شائع</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>یہ صفحے کے تمام ترجمہ شدہ ورژن کو حذف کر دے گا. صرف صفحے کا دیفالٹ کلچر ورژن باقی رہے گا. آپ کو یقین ہے کہ آپ یہ کرنا چاہتے ہیں؟</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>صفحہ کامیابی سے اپڈیٹ کیا گیا</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>صفحہ کامیابی سے حذف کیا گیا</value></data><data name="DisableLink.Text" xml:space="preserve"><value>صفحہ غیر فعال کریں</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>اگر صفحہ غیر فعال ہے تو اسے کسی بھی نائٹ مینو میں کلک نہیں کیا جاسکتا. یہ آپشن بچے کے مینو آیٹموں کے لیے جگہ رکھنے والے فراہم کرنے کے لیے استعمال ہوتا ہے.</value></data><data name="Description.Text" xml:space="preserve"><value>بیان</value></data><data name="Title.Text" xml:space="preserve"><value>عنوان</value></data><data name="AddRole.Text" xml:space="preserve"><value>شامل کریں</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>نقشہ شامل کرنے کے ليے ٹائپ کرنا شروع کريں</value></data><data name="AddUser.Text" xml:space="preserve"><value>شامل کریں</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>صارفين کو شامل کرنے کے ليے ٹائپ کرنا شروع کريں</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>ایڈٹ</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>نقشے کے مطابق اجازتیں مقرر کرنے کے لیے ایک کردار شامل کریں</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>استعمال کرنے والے کے مطابق اجازتیں مقرر کرنے کے لیے استعمال کرنے والا شامل کریں</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>گروپ کے مطابق فلٹر:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>نقشے کے مطابق اجازتیں</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>استعمال کرنے والے کی اجازتیں</value></data><data name="Role.Text" xml:space="preserve"><value>کردار</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>چھپائی ہوئی</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>د</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>غیر فعال</value></data><data name="User.Text" xml:space="preserve"><value>صارفين</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>سائٹ ڈیفالٹ</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>کیش صاف کریں - یہ صفحہ</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>حالیہ کیش شمار: {0} اس صفحے کے ليے مختلف</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>کیش مدت کو ایک عدد ہونا چاہئے.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>حد سے فرق کرنا ایک عدد ہونا چاہئے</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>ٹیگ شامل کریں</value></data><data name="On.Text" xml:space="preserve"><value>آن</value></data><data name="Off.Text" xml:space="preserve"><value>بند</value></data><data name="ParentPage.Text" xml:space="preserve"><value>پرائمر صفحہ</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>صارف کو اس طریقہ کار پر رسائی کی اجازت نہیں ہے.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>صفحہ نہیں ملا.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>صفحہ ملا.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>آپ کو صفحہ ID کے لیے ایک صحیح نمبر واضح کرنا ہوگا</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>کوئی صحیح صفحہ ID نہیں</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>صفحہ ID یا صفحہ نام --name کے ساتھ واضح کیا جانا چاہیے.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>اگر آپ کو واضح --{0} فلگ، اسے صحیح یا غلط مقرر کرنا چاہیے.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>جب واضح کرتے ہیں -{0}آپ کو ایک صحیح نمبری صفحہ (Tab) ID فراہم کرنے چاہیے</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>کوئی صفحہ نہیں ملا.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>یہ -{0} فلگ کے قدر کو صحيح صفحہ (Tab) ID ہونا چاہئے.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>صفحہ موجود نہیں ہے.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>صفحہ بنائی گئی ہے</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>نیا صفحہ نہیں بنایا جاسکتا</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} لازمي ہے</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>آپ کو اس کے لئے سچ یا جھوٹ کا گزرنا ہوگا -{0} پرچم</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>صفحہ نہیں مل سکتا جس کے لیے --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>یہ -{0} فلگ قدر اس صفحے کے ساتھ ایک ہی نہیں ہو سکتا جسے آپ اپڈیٹ کرنے کی کوشش کر رہے ہیں</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>ابھرانے کے لیے کچھ نہیں! آپ کو بتائیں کہ کیا اپڈیٹ کرنا ہے{0} --{1} --{2} --{3}, اور</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>پورٹل میں ایک صفحہ حذف کرتا ہے اور اسے رسٹ بک میں بھیجتا ہے. محفوظ ہونے کے لیے یہ طریقہ کار بچوں کے ساتھ صفحات کو حذف کرنے کی اجازت نہیں دے گا، میزبان صفحات، یا // ادمین راستے میں صفحات.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>حذف کرنے کے لیے صفحہ ID واضح طور پر بیان کرتا ہے. فلگ نام کا استعمال ضروری نہیں ہے. آپ صرف ID قدر کو پہلی دلیل کے طور پر فراہم کر سکتے ہیں. ضروری اگر &lt;span class="mono"&gt;--براينٹس&lt;/span&gt; واضح نہیں</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>حذف کرنے کے لئے صفحے کا نام (عنوان نہیں)</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>صفحہ درجہ بدرجہ میں صفحے کے والدین کا صفحہ/ٹب ID. صرف اس صورت میں ضروری ہے اگر --name کو حذف کرنے کے پارامٹر کے طور پر مختص کیا گیا ہو اور صفحہ ریشے پر نہیں ہو.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;صفحہ ID کے مطابق حذف کریں&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;صفحہ کو نام کے مطابق حذف کریں&lt;/h4&gt;
+    &lt;p&gt;یادداشت: اس وقت، پرو موٹ آپ کو کوئی صفحہ حذف کرنے کی اجازت نہیں دے گا جس میں بچے ہوں&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;مختص کردہ صفحے پر معلومات فراہم کرتا ہے.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;صفحے ٹیب&lt;/strong&gt;: تاریخی وجہ سے، DNN
+        صفحات کو اندروني طور پر اس طرح اشارہ کرتا ہے &amp;quot;ٹیب&amp;quot;. تو جب بھی آپ کو کوئی نصیحت دیکھیں &lt;em&gt;ٹیب&lt;/em&gt;
+        يا &lt;em&gt;صفحہ&lt;/em&gt;یاد رکھو کہ وہ برابر ہیں. پروموشن سے واپس کیے گئے اقدار عام طور پر
+        DNN کے اندروني نامي کنوانشن استعمال کريں (اس ليے &lt;em&gt;ٹیب&lt;/em&gt;)، اگرچہ پرو موٹ کا اپنا سنٹکس عام طور پر لفظ استعمال کرے گا &lt;em&gt;صفحہ&lt;/em&gt; بدلے میں &lt;em&gt;ٹیب&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>صفحہ ID کو واضح طور پر لیں فلگ کا استعمال ضروری نہیں ہے. آپ صرف ID قدر کو پہلی دلیل کے طور پر فراہم کر سکتے ہیں.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>صفحے کا نام (عنوان نہیں)</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>صفحہ درجہ بدرجہ میں صفحے کے والدین کا صفحہ/ٹب ID. صرف اس صورت میں ضروری ہے اگر --name کو گيٹ پیرامٹر کے طور پر واضح کیا گیا ہو اور صفحہ ریشے پر نہیں ہو.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;صفحہ پر صفحہ (ٹب) ID حاصل کریں&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;صفحہ نام سے صفحہ حاصل کریں&lt;/h4&gt;
+        &lt;p&gt;
+            یادداشت: آپ اس طریقہ کار کے استعمال سے میزبان صفحات نہیں حاصل کرسکتے کیونکہ یہ صرف پورٹل کے اندر صفحات حاصل کرتا ہے. مہمان صفحات تکنیکی طور پر پورٹل کے باہر رہتے ہیں۔ آپ، اگرچہ، صفحے کے ID (DNN زبان میں TabID) استعمال کر کے انہیں واپس لے سکتے ہیں.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;ٹیب ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;گھر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;عنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ویب سائٹ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;والدین&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کنٹنر&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;موضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]جلدیں/آپچر/درآمد.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;راستہ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;// گھر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;شامل کریں&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحیح&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کلیدی لفظ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN، KnowBetter، پرو موٹ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;بیان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;گنوم، گنوم کے سلسلے میں ...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;صفحہ نام اور والدین کے مطابق صفحہ حاصل کریں&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;ٹیب ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفحہ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;عنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفحہ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;والدین&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کنٹنر&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;موضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;راستہ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفحہ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;شامل کریں&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحیح&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کلیدی لفظ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;بیان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفحہ 1 میرے والدین ہے. میں صفحہ 1a ہوں&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>DNN پورٹل کے اندر مختص کیے گئے صفحے پر نئےگ</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>صفحہ (ٹب) ID کا ذکر کریں جس پر آپ جانا چاہتے ہیں. واضح استعمال &lt;span class="mono"&gt;--id&lt;/span&gt; فلگ کا احتياج نہیں ہے کمانڈ کے نام کے بعد صرف صفحہ ID کو پہلی آرگومنٹ کے طور پر منتقل کریں</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>صفحے کا نام (عنوان نہیں)</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>صفحہ درجہ بدرجہ میں صفحے کے والدین کا صفحہ/ٹب ID. صرف اس صورت میں ضروری ہے اگر --name کو goto پارامٹر کے طور پر مختص کیا گیا ہو اور صفحہ ریشے پر نہیں ہو.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;سائٹ کے اندر صفحے پر چلاتے ہیں&lt;/h4&gt;
+    &lt;p&gt;یہ کمانڈ براؤزر کو صفحہ پر لے جاتا ہے جس کا صفحہ ID 74 ہے&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;صفحات کی فہرست کو مقررہ معیار پر مبنی حاصل کرتے ہیں&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;صفحے ٹیب&lt;/strong&gt;: تاریخی وجہ سے، DNN
+        صفحات کو اندروني طور پر اس طرح اشارہ کرتا ہے &amp;quot;ٹیب&amp;quot;. تو جب بھی آپ کو کوئی نصیحت دیکھیں &lt;em&gt;ٹیب&lt;/em&gt;
+        يا &lt;em&gt;صفحہ&lt;/em&gt;یاد رکھو کہ وہ برابر ہیں. پروموشن سے واپس کیے گئے اقدار عام طور پر
+        DNN کے اندروني نامي کنوانشن استعمال کريں (اس ليے &lt;em&gt;ٹیب&lt;/em&gt;)، اگرچہ پرو موٹ کا اپنا سنٹکس عام طور پر لفظ استعمال کرے گا &lt;em&gt;صفحہ&lt;/em&gt; بدلے میں &lt;em&gt;ٹیب&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>اگر &lt;span class="mono"&gt;صحیح&lt;/span&gt;, صرف وہ صفحے واپس کئے جائیں گے جو حذف کر دیئے گئے ہیں (یعنی DNN کے ری سائیکل بین میں) اگر &lt;span class="mono"&gt;غلط&lt;/span&gt; پھر صرف صفحات جو حذف نہیں کیے گئے ہیں واپس کر دیئے جائیں گے. اگر فلگ مقرر کیا گیا ہے لیکن اس کا کوئی قدر نہیں ہے، تو &lt;span class="mono"&gt;صحیح&lt;/span&gt; فرض کیا جاتا ہے. اگر فلگ نہیں دیا گیا تو، دو ہارے ہوئے اور نا ہٹاے گئے صفحات واپس کیے جائیں گے.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>صرف وہ صفحے واپس کريں جنکے نام اس اظہار سے ميچتے هيں ستاره ويلد کارڈ استعمال کر سکتے هيں (&lt;span class="mono"&gt;*&lt;/span&gt;)0یا زیادہ حروف سے ملتا ہے</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>صفحہ ID (Tab ID) کے والدین صفحے جس کے بچے صفحات آپ واپس لینا چاہتے ہیں. اگر پہلا آرگومنٹ صحيح صفحہ ID ہے تو آپ کو واضح طور پر --parentid فلگ استعمال کرنے کی ضرورت نہیں</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>صرف وہ صفحے واپس لائیں جن کا راستہ ایکسپریشن سے ملتا ہے. ستاره ويلد کارڈ استعمال کر سکتے هيں (&lt;span class="mono"&gt;*&lt;/span&gt;)0یا زیادہ حروف سے ملتا ہے</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>صرف وہ صفحے واپس لائیں جن کا جلد اس اظہار سے ملتا ہے. ستاره ويلد کارڈ استعمال کر سکتے هيں (&lt;span class="mono"&gt;*&lt;/span&gt;)0یا زیادہ حروف سے ملتا ہے</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>صرف وہ صفحے واپس کريں جن کا عنوان اس اظہار سے ميچتا هے ستاره ويلد کارڈ استعمال کر سکتے هيں (&lt;span class="mono"&gt;*&lt;/span&gt;)0یا زیادہ حروف سے ملتا ہے</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;حالی پورٹل میں تمام صفحات کی فہرست&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ٹیب ID&lt;/th&gt;
+                    &lt;th&gt;نام&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;
+                    &lt;th&gt;والدین&lt;/th&gt;
+                    &lt;th&gt;موضوع&lt;/th&gt;
+                    &lt;th&gt;راستہ&lt;/th&gt;
+                    &lt;th&gt;شامل کریں&lt;/th&gt;
+                    &lt;th&gt;حذف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;گھر&lt;/td&gt;
+                    &lt;td&gt;گھر 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]جلدیں/آپچر/درآمد.ascx&lt;/td&gt;
+                    &lt;td&gt;// گھر&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;صفحہ 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;صفحہ&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;سرگرمی فڈ&lt;/td&gt;
+                    &lt;td&gt;سرگرمی فڈ&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//فعاليت&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;صفحے ملے&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;والدین صفحے کے بچہ صفحات کی فہرست&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ٹیب ID&lt;/th&gt;
+                    &lt;th&gt;نام&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;والدین&lt;/th&gt;
+                    &lt;th&gt;موضوع&lt;/th&gt;
+                    &lt;th&gt;راستہ&lt;/th&gt;
+                    &lt;th&gt;شامل کریں&lt;/th&gt;
+                    &lt;th&gt;حذف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;سائٹ کی ترتیبات&lt;/td&gt;
+                    &lt;td&gt;سائٹ کی ترتیبات&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//ادمین//سائٹ سیٹنگز&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;توسیع&lt;/td&gt;
+                    &lt;td&gt;توسیع&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// ادمین // توسیع&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;محفوظہ&lt;/td&gt;
+                    &lt;td&gt;محفوظہ&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//ادمین//سیکورٹی رولز&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;صفحے ملے&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;رسٹ فایڈ میں تمام صفحات کی فهرست&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ٹیب ID&lt;/th&gt;
+                    &lt;th&gt;نام&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;
+                    &lt;th&gt;والدین&lt;/th&gt;
+                    &lt;th&gt;موضوع&lt;/th&gt;
+                    &lt;th&gt;راستہ&lt;/th&gt;
+                    &lt;th&gt;شامل کریں&lt;/th&gt;
+                    &lt;th&gt;حذف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;صفحہ 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;صفحہ&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;صفحہ ملا&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;سب کو فهرست میں شامل کریں &amp;quot;انتظام&amp;quot; انتظامی مینو پر صفحات&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ٹیب ID&lt;/th&gt;
+                    &lt;th&gt;نام&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;
+                    &lt;th&gt;والدین&lt;/th&gt;
+                    &lt;th&gt;موضوع&lt;/th&gt;
+                    &lt;th&gt;راستہ&lt;/th&gt;
+                    &lt;th&gt;شامل کریں&lt;/th&gt;
+                    &lt;th&gt;حذف&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;فائلیں&lt;/td&gt;
+                    &lt;td&gt;فائلیں&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;انتظام&lt;/span&gt;فائلیں&lt;span class="bg-info"&gt;انتظام&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;سائٹ ری ڈائرکشن انتظام&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;انتظام&lt;/span&gt;سا ئٹ&lt;span class="bg-info"&gt;انتظام&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;ڈیوائس پیش منظر انتظام&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;انتظام&lt;/span&gt;ڈیوائس&lt;span class="bg-info"&gt;انتظام&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;صحیح&lt;/td&gt;
+                    &lt;td&gt;غلط&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;صفحے ملے&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>صفحے کے لیے صفحہ کا سائز. زیادہ سے زیادہ 500 ہے.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>ریکارڈ دکھانے کے لیے صفحہ نمبر</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>اگر &lt;span class="mono"&gt;صحیح&lt;/span&gt;, صرف وہ صفحات واپس کیے جائیں گے جو نائٹ گیج مین میں دیکھنے کے لئے ہیں. اگر &lt;span class="mono"&gt;غلط&lt;/span&gt; پھر صرف وہ صحیفے واپس کر دیئے جائیں گے جو چھپائے گئے ہیں. اگر فلگ مقرر کیا گیا ہے لیکن اس کا کوئی قدر نہیں ہے، تو &lt;span class="mono"&gt;صحیح&lt;/span&gt; فرض کیا جاتا ہے. اگر فلگ نہیں دیا گیا تو، دو دیکھنے اور چھپے صفحات واپس کیے جائیں گے.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>پورٹل میں ایک نیا صفحہ بناتا ہے</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے بیان</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لیے کلیدی لفظ</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے نام. ´ظ &lt;code&gt;--name&lt;/code&gt; فلگ واضح طور پر بیان نہیں کرنا چاہیے اگر پہلا آرگومنٹ ایک سٹرنڈ ہے اور فلگ نہیں ہے.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>اگر آپ چاہتے ہیں کہ یہ صفحہ کے بچے ہو، اس صفحے کی ID کو واضح کریں &lt;span class="mono"&gt;--براينٹس&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے ڈسپلے عنوان</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے ایک مخصوص URL. اگر واضح نہیں ہے، &lt;span class="mono"&gt;نام&lt;/span&gt; URL بناتے وقت DNN کے ذریعے استعمال ہوتا ہے</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>اگر صحیح ہو تو صفحہ سائٹ کے نائبلیگیشن مینو میں نظر آئے گا</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;نیا صفحہ بنائیں&lt;/h4&gt;
+    &lt;h5&gt;استعمال &lt;span class="mono"&gt;نام&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;واضح استعمال &lt;span class="mono"&gt;نام&lt;/span&gt; فلگ&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ٹیب ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;نیا صفحہ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;والدین&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کنٹنر&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;موضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;راستہ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//میرے نئے صفحے&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;شامل کریں&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کلیدی لفظ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;بیان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;اضافی اختیارات کے ساتھ ایک بچہ صفحہ بنائیں&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ٹیب ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;میرا سب صفحہ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عنوان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;یہ سب صفحہ کا عنوان ہے&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;والدین&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کنٹنر&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;موضوع&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;راستہ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//میرے نئے صفحے//میرے سب صفحے&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;شامل کریں&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صحیح&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کلیدی لفظ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;مثال، سب صفحہ، پرو موٹ، بہتر جاننا&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;بیان&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>مختص کردہ صفحے کی خصوصیات کو سیٹ یا اپڈیٹ کرتا ہے</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے بیان</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>صفحہ کا ID جسے آپ اپڈیٹ کرنا چاہتے ہیں.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لیے کلیدی لفظ</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے نام</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>اگر آپ چاہتے ہیں کہ یہ صفحہ کے بچے ہو، اس صفحے کی ID کو واضح کریں &lt;span class="mono"&gt;--براينٹس&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے ڈسپلے عنوان</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>صفحے کے لیے استعمال کرنے کے لئے ایک مخصوص URL. اگر واضح نہیں ہے، &lt;span class="mono"&gt;نام&lt;/span&gt; URL بناتے وقت DNN کے ذریعے استعمال ہوتا ہے</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>اگر صحیح ہو تو صفحہ سائٹ کے نائبلیگیشن مینو میں نظر آئے گا</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;صفحہ کی خصوصیات تازه کریں&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ٹیب ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;نام&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفحہ 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;عنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;نیا عنوان&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;والدین&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;کنٹنر&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفر&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;موضوع&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;راستہ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//میرے نئے صفحے&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;شامل کریں&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صحیح&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;کلیدی لفظ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;بیان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;صفحہ کا پرائمر بدلیں&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ٹیب ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;نام&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفحہ2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;عنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفحہ 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;والدین&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;کنٹنر&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفر&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;موضوع&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;راستہ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;صفحہ 3&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;شامل کریں&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صحیح&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;کلیدی لفظ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;مثال، سب صفحہ، پرو موٹ، بہتر جاننا&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;بیان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>صفحہ کمانڈز</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>آپ کے پاس صفحہ شامل کرنے کی اجازت نہیں ہے.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>آپ کے پاس اس صفحے کو تبدیل کرنے کی اجازت نہیں ہے</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>آپ کے پاس اس صفحے کی نقل کرنے کی اجازت نہیں ہے.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>آپ کے پاس صفحہ کو منٹال کرنے کی اجازت نہیں ہے</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>آپ کے پاس صفحہ دیکھنے کی اجازت نہیں ہے</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>آپ کے پاس صفحہ کو حذف کرنے کی اجازت نہیں ہے.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>آپ خاص صفحہ حذف نہیں کرسکتے.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>نیا</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>نقل کریں</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>حوالہ</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>تبدیل شدہ تاریخ کے سلسلے سے فلٹر</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>صفحہ</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>شائع کرنے کی حالت کے مطابق فلٹر</value></data><data name="lblDraft.Text" xml:space="preserve"><value>ڈرافٹ</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>عام فلٹر</value></data><data name="lblNone.Text" xml:space="preserve"><value>کوئی نہیں</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>صفحات مل گیا.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>شائع</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>ٹائپ</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>سب کو کٹ کريں</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>سب کو پھیلاؤ</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>کوئی صفحہ منتخب نہیں کیا گیا ہے.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>صفحہ کامیابی سے بنائی گئی</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>تاریخے کا سلسلہ</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>تاریخ سے</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>صفحہ ملا</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>تاریخِ شائع</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>حالت شائع کریں</value></data><data name="lblAll.Text" xml:space="preserve"><value>سب</value></data><data name="lblFile.Text" xml:space="preserve"><value>فائلیں</value></data><data name="lblNormal.Text" xml:space="preserve"><value>معیرِم</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>تبدیل شدہ تاریخ</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>کوئی صفحہ نہیں ملا.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>تلاش کے نتائج</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>ٹیگ کے مطابق فلٹر کرنے کے لیے ٹائپ کرنا شروع کریں.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>تاریخِ تبدیلی</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>دباؤ {save|[ENTER]} بچانے کے لئے، یا {cancel|[ESC]} بند</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>فائل سسٹم براؤز کریں</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>تصویر</value></data><data name="DragDefault.Text" xml:space="preserve"><value>فائلیں گھما کر رکھیں یا آپشن منتخب کریں</value></data><data name="DragOver.Text" xml:space="preserve"><value>فائلیں گھما کر رکھیں</value></data><data name="LinkButton.Text" xml:space="preserve"><value>URL رابطہ داخل کریں</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>دباؤ {save|[ENTER]} بچانے کے لئے، یا {cancel|[ESC]} بند</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL رابطہ</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>فائلیں تلاش کریں...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>فولڈر تلاش کریں...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>فائلیں اپ لوڈ کریں</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>اپ لوڈ مکمل</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>اپ لوڈ ناکام ہوا</value></data><data name="Uploading.Text" xml:space="preserve"><value>اپ لوڈ کیا جارہا ہے...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>غلط فارمیٹ</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>ایک مکمل یا نسبی URL ضروری ہے.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>آپ کے پاس اس صفحے کو دیکھنے کی اجازت نہیں ہے.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>صفحہ جس پر واپس جانا ہے ضروری ہے.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>صحيح فائل ضروری ہے.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] صفحے معتبر تھے.</value></data><data name="EditContent.Text" xml:space="preserve"><value>مواد کا تغیر</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>آپ ہمیشہ کے لئے &lt;b&gt;حذف&lt;/b&gt; ے&lt;b&gt;{0}&lt;/b&gt;اس صفحے کا ترجمہ. کیا آپ کو یقین ہے کہ آپ جاری کرنا چاہتے ہیں؟</value></data><data name="IconFile.Help" xml:space="preserve"><value>صفحہ نما ایک تصویر ہے جو آپ کے موضوع یا ہر صفحے کے لیے مینو سسٹم کے ذریعے استعمال کی جاسکتی ہے</value></data><data name="IconFile.Text" xml:space="preserve"><value>چھوٹا آئکن</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>صفحہ نما ایک تصویر ہے جو آپ کے موضوع یا ہر صفحے کے لیے مینو سسٹم کے ذریعے استعمال کی جاسکتی ہے</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>بڑے آئکن</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>اس ماڈل کے لیے لوکلائزیشن کو فعال کرنے کے لیے کلک کریں</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>اس ماڈول کے لیے لوکلائزیشن کو غیر فعال کرنے کے لیے کلک کریں</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>ماڈول کو ترجمہ کے طور پر فلاگ کرنے کے لیے چیک کریں</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>ماڈول کو انتظار میں تراجم کے طور پر فلاگ کرنے کے لیے چیک نکالیں</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>تمام ماڈولز کو ترجمہ کے طور پر فلاگ کرنے کے لیے چیک کریں</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>تمام ماڈولز کو انتظار میں تراجم کے طور پر فلاگ کرنے کے لیے چیک نکالیں</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>تمام ماڈولز کو مقامی بنانے کے لیے کلک کریں</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>تمام ماڈولز کے لیے لوکلائزیشن کو غیر فعال کرنے کے لیے کلک کریں</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>اس صفحے کو اس زبان کے لیے ترجمہ کی طرح نشان کرنے کے لئے چیک کریں</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>اس صفحے کو اس زبان کے لیے ترجمہ کی انتظار میں ہونے والے طور پر فروغ دینے کے لیے چیک نکالیں</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>اس صفحے کو اس زبان کے لیے شائع ہونے کے طور پر فلاگ کرنے کے لیے چیک کریں</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>اس صفحے کو اس زبان کے لیے جاری نشر کے طور پر فلاگ کرنے کے لیے چیک نکالیں</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>یہ ایک مقامی مشترکہ ماڈول ہے</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>کوئی والدین صفحہ نہیں دیا گیا</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>شائع کرنے کی تاریخ کے مطابق فلٹر کریں</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>ورک فلو کے مطابق فلٹر</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>ورک فلو</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>ورک فلو ترتیبات</value></data><data name="EnabledVersioning" xml:space="preserve"><value>ورژننگ فعال کریں</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>جب فعال کیا جاتا ہے، DNN ایڈٹنگ کے دوران شائع شدہ صفحے کا نیا ورژن بنائے گا اور تاریخ میں کئی پرانے ورژن محفوظ رکھے گا۔</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>مواد کی ورک فلو فعال کریں</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>جب فعال کیا جاتا ہے، DNN صفحہ ادائیگی کے شائع کرنے کے عمل کے دوران منتخب مواد کی ورک فلو کو مجبور کرے گا۔</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>نگا ه</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>صفحہ دیکھنے کی اجازت دیتا ہے.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>شامل کریں</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>بچہ صفحات شامل کرنے کی اجازت دیتا ہے.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>مواد</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>صفحے کے مواد کو تبدیل کرنے کی اجازت دیتا ہے.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>نقل کریں</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>صفحہ کاپی کرنے کی اجازت دیتا ہے.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>حذف</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>صفحہ کو حذف کرنے کی اجازت دیتا ہے.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>صادرات</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>صفحہ کو برآمد کرنے کی اجازت دیتا ہے.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>_ادخل</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>صفحہ کو وارد کرنے کی اجازت دیتا ہے.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>انتظام</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>صفحہ تنظیمات کو انتظام کرنے کی اجازت دیتی ہے مگر اجازتیں نہیں.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>نائٹ</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>صفحہ کو نائٹ مینو میں دیکھنے کی اجازت دیتا ہے.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>ایڈٹ</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>ماڈول شامل کرنے اور اجازتیں تبدیل کرنے کے ساتھ مکمل کنٹرول کی اجازت دیتا ہے.</value></data></root>

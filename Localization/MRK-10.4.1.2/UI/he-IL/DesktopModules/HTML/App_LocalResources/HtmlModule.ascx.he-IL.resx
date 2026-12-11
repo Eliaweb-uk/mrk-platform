@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>עריכת תוכן</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;המודול Text/HTML מאפשר להציג טקסט פשוט, טקסט עשיר או HTML. ישנן חמש תצוגות עריכת שונות: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;קופסת טקסט בסיסית / טקסט&lt;/strong&gt;: מציג טקסט בסיסי ותגים HTML.  טקסט שנכנס על שורה חדשה נרשם כהפסקת שורה. סגנון הטקסט הוא סגנון נורמלי, כפי שהוגדר בדף הסגנון שלך.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;קופסת טקסט בסיסית / HTML&lt;/strong&gt;: מציג טקסט בסיסי בפורמט HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;קופסת טקסט בסיסית / גולמי&lt;/strong&gt;: מציג טקסט בסיסי בפורמט HTML. טקסט שנכנס בשורה חדשה לא נראה כהפסקת שורה.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;עורך טקסט עשיר / HTMLName&lt;/strong&gt;: מאפשר להדביק HTML ממקורות אחרים.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;עורך טקסט עשיר / עיצובName&lt;/strong&gt;: מעבד מילים מלא או עורך WYSIWYG (מה שאתה רואה זה מה שאתה מקבל) עם פונקציונליות כמו קישורים, קישורי דוא" ל, גלריה של תמונות במנהל קובצים, נקודות, בדיקת דקדוק ועוד.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;בנוסף, המודול גם תומך בניהול גרסאות וזרימת עבודה.  ב- Community Edition שני מצבי זרימת עבודה זמינים - Direct Publish ו Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>לחץ כאן כדי להכניס את התוכן שלך</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>בחר "עריכה של תוכן" מתוך תפריט הפעולה עריכת (אייקון עפרון).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>אתה חייב להיות במצב עריכה כדי להכניס תוכן, ואז אתה יכול להשתמש בתפריט פעולות מודול או בכפתורי פעולות מודול כדי לנהל את התוכן</value></data><data name="Workflow.Action" xml:space="preserve"><value>זרימת עבודה</value></data><data name="MyWork.Action" xml:space="preserve"><value>העבודה שלי</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>מודגש</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>הרחבה</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>איטלקית</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>קדימה</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>כתוב תחתון</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>בטל</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>יצירת קישור</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>עריכת</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>מרכז</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>התאמה לשמאל</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>צד ימין</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>רשימה מסודרת</value></data><data name="Save.ToolTip" xml:space="preserve"><value>שמור</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>רשימה לא מסודרת</value></data></root>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>מתקדם</value></data><data name="Date.Text" xml:space="preserve"><value>תאריך</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>מגביל את תוצאות החיפוש ששונו בתוך הזמן המצוין.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>שונה לאחרונה:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>מוגבל תוצאות החיפוש מהמקור המצוין.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>מסנן:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>מוגבל תוצאות החיפוש עם התגיות המוגדרות.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>מסנן לפי תגיות:</value></data><data name="NoResults.Text" xml:space="preserve"><value>לא נמצאו תוצאות.</value></data><data name="optionAll.Text" xml:space="preserve"><value>כל</value></data><data name="optionDay.Text" xml:space="preserve"><value>יום אחד</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 יום.</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 יום</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 ימים</value></data><data name="optionYear.Text" xml:space="preserve"><value>שנה אחת.</value></data><data name="Relevance.Text" xml:space="preserve"><value>רלוונטיות</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>תוצאות לדף:</value></data><data name="Source.Text" xml:space="preserve"><value>מקור:</value></data><data name="Tags.Text" xml:space="preserve"><value>תגיות:</value></data><data name="btnClear.Text" xml:space="preserve"><value>נייר מתקדם</value></data><data name="btnSearch.Text" xml:space="preserve"><value>חיפוש</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>תוצאות החיפוש חייב להיות התאמה מדויקת למילים המפתח.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>חיפוש מדויק:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>טיפים מתקדמים</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;סוג&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;דוגמה&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;הערות&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;מעורפל&lt;/td&gt;
+                    &lt;td&gt;סיר&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;מכיל מונחים הקרובים למילה &lt;i&gt;סיר&lt;/i&gt;, כמו &lt;i&gt;בקר.&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;פראי.&lt;/td&gt;
+                    &lt;td&gt;חתול!&lt;/td&gt;
+                    &lt;td&gt;מכיל מונחים שמתחילים ב &lt;i&gt;חתול.&lt;/i&gt;, כמו &lt;i&gt;קטגוריה&lt;/i&gt; והמונח המדויק &lt;i&gt;חתול.&lt;/i&gt; עצמו&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;חד- משמעי&lt;/td&gt;
+                    &lt;td&gt;כתוםcolor&lt;/td&gt;
+                    &lt;td&gt;מכיל את המונח &lt;i&gt;כתוםcolor&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;ביטוי- התאמה&lt;/td&gt;
+                    &lt;td&gt;"הד.נ.נ. מדהים"&lt;/td&gt;
+                    &lt;td&gt;מכיל את הפאזה המדויקת &lt;i&gt;זה מדהים.&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;אופניים כתומים&lt;/td&gt;
+                    &lt;td&gt;מכיל את המונח &lt;i&gt;כתוםcolor&lt;/i&gt; או &lt;i&gt;אופניים&lt;/i&gt;או שניהם. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, אם משתמשים בו, צריך להיות באות גדולה&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;כתוםcolor &lt;b&gt;OR&lt;/b&gt; אופניים&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;כתוםcolor &lt;b&gt;AND&lt;/b&gt; אופניים&lt;/td&gt;
+                    &lt;td&gt;מכיל את שניהם &lt;i&gt;כתוםcolor&lt;/i&gt; ו &lt;i&gt;אופניים&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; חייב להיות באות גדולה&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;קומבו&lt;/td&gt;
+                    &lt;td&gt;(זריז &lt;b&gt;OR&lt;/b&gt; קיצוני) &lt;b&gt;AND&lt;/b&gt; שיטת עבודה&lt;/td&gt;
+                    &lt;td&gt;מכיל &lt;i&gt;שיטת עבודה&lt;/i&gt; ועליה גם לכלול &lt;i&gt;זריז&lt;/i&gt; ו/או &lt;i&gt;קיצוני&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>עדכון:</value></data><data name="AddTag.Text" xml:space="preserve"><value>הוסף תג</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>כל</value></data><data name="Author.Text" xml:space="preserve"><value>מחבר:</value></data><data name="Comments.Text" xml:space="preserve"><value>הערות:</value></data><data name="Likes.Text" xml:space="preserve"><value>אוהבים:</value></data><data name="Views.Text" xml:space="preserve"><value>צפיות:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>דף:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>על {0} תוצאות</value></data><data name="DefaultText.Text" xml:space="preserve"><value>הזן את המונח לחיפוש</value></data></root>

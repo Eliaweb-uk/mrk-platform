@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>सभी</value></data><data name="Deleted.Text" xml:space="preserve"><value>मिटाया</value></data><data name="nav_Users.Text" xml:space="preserve"><value>उपयोक्ता</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>पंजीकृत उपयोक्ता</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>सुपरउपयोक्ता</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>अवैध</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>उपयोक्ता ढूंढें</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>खाता विन्यास</value></data><data name="Add.Text" xml:space="preserve"><value>जोड़ें</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>इस उपयोक्ता के लिए भूमिका जोड़ने के लिए टाइप करना प्रारंभ करें.</value></data><data name="Approved.Help" xml:space="preserve"><value>यह दर्शाता है कि क्या यह उपयोक्ता साइट के लिए प्रमाणित है.</value></data><data name="Approved.Text" xml:space="preserve"><value>अनुमोदित:</value></data><data name="Authorized.Header" xml:space="preserve"><value>स्थिति</value></data><data name="Authorized.Text" xml:space="preserve"><value>अनुमोदित</value></data><data name="btnApply.Text" xml:space="preserve"><value>लागू करें</value></data><data name="btnCancel.Text" xml:space="preserve"><value>रद्द करें</value></data><data name="btnCreate.Text" xml:space="preserve"><value>बनाएँ</value></data><data name="btnSave.Text" xml:space="preserve"><value>सहेजें</value></data><data name="Cancel.Text" xml:space="preserve"><value>रद्द करें</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>यह साइट कॉन्फ़िगर किया गया है ताकि उपयोक्ता को प्रश्न भरना पड़े तथा उत्तर पाने के लिए पासवर्ड याद दिलाया जाए.  यह कॉन्फ़िगरेशन प्रशासक द्वारा उपयोक्ता जोड़ने के साथ असंगत है, अतः इस साइट के लिए अक्षम किया गया है.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>आपके कॉन्फ़िगरेशन में पासवर्ड स्मरण के लिए प्रश्न तथा उत्तर प्रविष्ट करने की आवश्यकता है.  जब यह विन्यास लागू किया जाता है तो प्रशासक उपयोक्ता के पासवर्ड को बदल नहीं सकते, अतः इस साइट के लिए यह विशेषता अक्षम कर दिया गया है.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>पासवर्ड बदलें</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>पासवर्ड सफलतापूर्वक बदल दिया गया</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>उपयोक्ता को प्रमाणित करें</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>पासवर्ड बदलें</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>उपयोक्ता को अन- ऑथराइज़ करें</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>खाता ताला खोलें</value></data><data name="Created.Header" xml:space="preserve"><value>शामिल</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>इस उपयोक्ता खाता को बनाने की तिथि.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>बनाया गया:</value></data><data name="Delete.Text" xml:space="preserve"><value>मिटाएँ (D)</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>क्या आप वाक़ई '% 1' को हटाना चाहते हैं?{0}'रोल ऑफ़'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>क्या आप वाक़ई इस उपयोक्ता को मिटाना चाहते हैं?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>उपयोक्ता मिटाएँ</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>नियमित उपयोक्ता बनाएँ</value></data><data name="DisplayName.Help" xml:space="preserve"><value>एक प्रदर्शक नाम भरें.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>प्रदर्शक नामः</value></data><data name="Email.Header" xml:space="preserve"><value>ईमेल</value></data><data name="Email.Help" xml:space="preserve"><value>कृपया एक वैध ईमेल पता भरें.</value></data><data name="Email.Text" xml:space="preserve"><value>ईमेल पता:</value></data><data name="Expires.Header" xml:space="preserve"><value>समाप्ति</value></data><data name="FirstName.Help" xml:space="preserve"><value>कृपया एक नाम भरें.</value></data><data name="FirstName.Text" xml:space="preserve"><value>प्रथम नाम:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>पासवर्ड बदलें</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>यह इंगित करता है कि क्या इस उपयोक्ता को मिटाया गया है.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>मिटाया:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>यह दर्शाता है कि क्या उपयोक्ता वर्तमान में ऑनलाइन है.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>उपयोक्ता ऑनलाइन है:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>मालिक है</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>तारीख़ जब यह उपयोक्ता साइट पर अंतिम बार सक्रिय था.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>अंतिम क्रिया तिथि:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>इस उपयोक्ता को अंतिम बार साइट से बाहर तालाबंद किया गया था क्योंकि बार-बार असफल लॉगइन.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>अंतिम लॉकआउट तिथि:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>इस उपयोक्ता ने साइट में लॉगइन की अंतिम तिथि.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>अंतिम लॉगइन तिथि:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>इस उपयोक्ता ने अपना पासवर्ड अंतिम बार बदलने की तिथि.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>अंतिम पासवर्ड परिवर्तन:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>यह दर्शाता है कि क्या उपयोक्ता वर्तमान में साइट से बाहर तालाबंद है, क्योंकि बार- बार असफल लॉगइन.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>तालाबंद:</value></data><data name="UserId.Text" xml:space="preserve"><value>उपयोक्ता ID:</value></data><data name="UserId.Help" xml:space="preserve"><value>उपयोक्ता का अद्वितीय पहचानकर्ता.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>प्रोफ़ाइल विन्यास</value></data><data name="ManageRoles.title" xml:space="preserve"><value>उपयोक्ता भूमिकाएँ</value></data><data name="ManageSettings.title" xml:space="preserve"><value>खाता विन्यास</value></data><data name="Name.Header" xml:space="preserve"><value>नाम</value></data><data name="Never.Text" xml:space="preserve"><value>कभी नहीं</value></data><data name="NoRoles.Text" xml:space="preserve"><value>कोई भूमिका नहीं मिली.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>पासवर्ड रीसेट विकल्प वर्तमान में उपलब्ध नहीं है.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>आपको एक वैध पासवर्ड भरना होगा.  यदि आप पासवर्ड आवश्यकताओं को नहीं जानते हैं तो कृपया साइट प्रशासक से जाँचें.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>पासवर्ड प्रबंधन</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>सुरक्षा कारणों से आपका नया पासवर्ड स्वीकार नहीं किया गया.  कृपया एक पासवर्ड भरें जो आपने पहले कभी इस्तेमाल नहीं किया हो तथा साइट के पासवर्ड जटिलता आवश्यकताओं को पूरा करने के लिए पर्याप्त लंबा तथा जटिल हो.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>सुरक्षा कारणों से आपका नया पासवर्ड स्वीकार नहीं किया गया. कृपया एक पासवर्ड चुनें जो पहले इस्तेमाल नहीं किया गया हो.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>यदि प्रविष्ट उपयोक्ता नाम सही है, तो आपको अपने पासवर्ड रीसेट करने के लिंक के साथ एक नया ईमेल प्राप्त होगा.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>नया पासवर्ड तथा पुष्टिकरण पासवर्ड को मेल खाना चाहिए.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>पुष्टि के लिए अपना नया कूटशब्द फिर से भरें.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>पासवर्ड की पुष्टि करें:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>अपना नया पासवर्ड भरें.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>नया पासवर्ड:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>सुपर उपयोक्ता बनाएँ</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>क्या आप निश्चित हैं कि आप इस उपयोक्ता को स्थायी रूप से हटाना चाहते हैं?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>उपयोक्ता को स्थायी रूप से मिटाएँ</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>पासवर्ड रीसेट लिंक भेजें</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>उपयोक्ता बहाल करें</value></data><data name="Role.Header" xml:space="preserve"><value>भूमिका</value></data><data name="Roles.Title" xml:space="preserve"><value>भूमिकाएँ</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>पृष्ठ {0} के {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>दिखा रहा है {0}-{1} के {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>ईमेल भेजें</value></data><data name="Start.Header" xml:space="preserve"><value>प्रारंभ</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>यह इंगित करता है कि क्या इस उपयोक्ता को अपने कूटशब्द को अद्यतन करने के लिए मजबूर किया जाना चाहिए.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>पासवर्ड अद्यतन करें:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक प्रमाणित.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक मिटाया गया.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>फ़ोल्डर जो इस उपयोक्ता की फ़ाइलों को भंडारित करता है.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>उपयोक्ता फ़ोल्डर:</value></data><data name="Username.Help" xml:space="preserve"><value>उपयोक्ता नाम भरें. इसे कम से कम न्यूनतम कॉन्फ़िगर लंबाई का होना चाहिए तथा यह अल्फ़ा- न्यूमेरिक मूल्य होना चाहिए.</value></data><data name="Username.Text" xml:space="preserve"><value>उपयोक्ता नाम:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>अगले लॉगइन पर उपयोक्ता को पासवर्ड अद्यतन करना होगा.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक बहाल किया गया</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} उपयोक्ता प्रति पृष्ठ</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>दिखा रहा है {0}-{1} के {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक अन- ऑथॉरिटीड.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक अद्यतन किया गया.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>प्रोफ़ाइल देखें</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>उपयोक्ता जोड़ें</value></data><data name="Confirm.Help" xml:space="preserve"><value>पुष्टि के लिए पासवर्ड फिर से भरें.</value></data><data name="Confirm.Text" xml:space="preserve"><value>पासवर्ड की पुष्टि करें:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>पासवर्ड तथा पुष्टिकरण पासवर्ड समान होना चाहिए.</value></data><data name="LastName.Help" xml:space="preserve"><value>अंतिम नाम भरें.</value></data><data name="LastName.Text" xml:space="preserve"><value>अंतिम नाम:</value></data><data name="Notify.Text" xml:space="preserve"><value>नए उपयोक्ता को ईमेल भेजें</value></data><data name="Password.Help" xml:space="preserve"><value>इस उपयोक्ता के लिए पासवर्ड भरें.</value></data><data name="Password.Text" xml:space="preserve"><value>पासवर्ड:</value></data><data name="Random.Help" xml:space="preserve"><value>बेतरतीब पासवर्ड बनाने के लिए इस बक्से को चेक करें.</value></data><data name="Random.Text" xml:space="preserve"><value>बेतरतीब पासवर्ड</value></data><data name="UserCreated.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक बनाया गया.</value></data><data name="Confirm.Required" xml:space="preserve"><value>आपको पासवर्ड पुष्टिकरण प्रदान करना होगा.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>प्रदर्शक नाम अवैध है.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>प्रदर्शक नाम आवश्यक है.</value></data><data name="Email.RegExError" xml:space="preserve"><value>आपको एक वैध ईमेल पता भरना होगा.</value></data><data name="Email.Required" xml:space="preserve"><value>ईमेल आवश्यक है.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>प्रथम नाम अवैध है.</value></data><data name="FirstName.Required" xml:space="preserve"><value>प्रथम नाम आवश्यक है.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>अंतिम नाम अवैध है.</value></data><data name="LastName.Required" xml:space="preserve"><value>अंतिम नाम आवश्यक है.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>आपको पासवर्ड पुष्टिकरण प्रदान करना होगा.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>आपको पासवर्ड देना होगा.</value></data><data name="Password.Required" xml:space="preserve"><value>आपको पासवर्ड देना होगा.</value></data><data name="Username.RegExError" xml:space="preserve"><value>प्रविष्ट उपयोक्ता नाम अवैध है.</value></data><data name="Username.Required" xml:space="preserve"><value>उपयोक्ता नाम आवश्यक है.</value></data><data name="noUsers.Text" xml:space="preserve"><value>कोई उपयोक्ता नहीं मिला.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>दिखाएँ: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>नियमित उपयोक्ता बनाएँ</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>इस क्रिया को करने के लिए आपके पास पर्याप्त अनुमतियाँ नहीं हैं.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>पासवर्ड उत्तर अवैध है.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>पंजीकरण असफल. कृपया बाद में कोशिश करें.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>उपयोक्ता को मिटाने में असफल.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>उपयोक्ता नाम अद्वितीय होना चाहिए.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>उपयोक्ता नहीं मिला.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>उपयोक्ता को मिटाया नहीं जा सकता.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>उपयोक्ता को बहाल नहीं कर सकता.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>एक भूमिका को आबंटित नहीं कर सकता है जो अनुमोदित नहीं है.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>उपयोक्ता को ताला खोलने में असफल.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>उपयोक्ता ताला खोलें</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>उपयोक्ता सफलतापूर्वक ताला खोला गया.</value></data><data name="AccountData.Text" xml:space="preserve"><value>खाता डाटा</value></data><data name="False.Text" xml:space="preserve"><value>गलत</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>बन्द</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>चालू</value></data><data name="True.Text" xml:space="preserve"><value>सही</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>उपयोक्ता को साफ नहीं कर सकता है जो पहले मिटाया नहीं गया है. कोशिश करें delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>%s को पार्स करने में अक्षम {0} तारीख़{1}'. YYYY- MM- DD फ़ॉर्मेट का प्रयोग करने की कोशिश करें.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>उपयोक्ता को एक ईमेल भेजा गया है.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>यदि आप निर्दिष्ट करते हैं --{0} फ्लैग, इसे सही या गलत पर सेट करना चाहिए.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>अवैध फ्लैग '--'{0}'. आप का मतलब था -{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>अद्यतन करने के लिए कुछ नहीं. कृपया एक या अधिक फ्लैग को मूल्यों के साथ पास करें जो उपयोक्ता पर अद्यतन करने के लिए हैं या टाइप करें 'help' set-user'अधिक मदद के लिए</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>कोई उपयोक्ता आईडी पास नहीं किया गया. कुछ भी नहीं करना है.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>आपको एक और सिर्फ एक फ्लैग निर्दिष्ट करना होगा: --{0}, --{1}, या --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>उपयोक्ता पासवर्ड रीसेट किया गया है.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>यह उपयोक्ता मिटाया नहीं गया है. बहाल करने के लिए कुछ नहीं.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>-- roles खाली नहीं हो सकता.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>उपयोक्ता के लिए खोजने के लिए, आपको या तो --id (उपयोक्ता पहचान), --email (उपयोक्ता ईमेल), या --name (उपयोक्ता नाम) निर्दिष्ट करना होगा.</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>प्रारंभ तिथि अंत तिथि से कम नहीं हो सकती.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>उपयोक्ता पहले से ही मिटाया गया है. क्या आप स्थायी रूप से मिटाना चाहते हैं? "purge-user" प्रयोग करें</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>उपयोक्ता पाया गया लेकिन तंत्र इसे मिटा नहीं सकता.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>आपको एक वैध उपयोक्ता आईडी निर्दिष्ट करना होगा या तो पहले तर्क के रूप में या --id फ्लैग का उपयोग कर.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>उपयोक्ता को साइट से स्थायी रूप से हटा दिया गया है.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;उपयोक्ता को भूमिका जोड़ें&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;उपयोक्ता को बहु- शब्द भूमिका जोड़ें&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;एक उपयोक्ता को अनेक भूमिकाएँ जोड़ें&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>एक या अधिक डीएनएन सुरक्षा भूमिकाओं को एक उपयोक्ता में जोड़ें.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>भूमिका की अंत तिथि.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>उपयोक्ता का उपयोक्ता आईडी जिसमें भूमिका जोड़ी जाएगी. यदि संख्या प्रथम तर्क के रूप में दी जाती है, तो आपको इसकी आवश्यकता नहीं होगी
+            इसका प्रयोग करें &lt;span class="mono"&gt;--id&lt;/span&gt; फ्लैग एक्सप्लीसिटिवली</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>उपयोक्ता के लिए लागू करने के लिए डीएनएन भूमिका नामों की अल्पविराम-विभाजित स्ट्रिंग.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>भूमिका की प्रभावी तिथि.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>भूमिका नहीं पा सकता है{0} '{1}'. -- roles पैरामीटर सिर्फ मौज़ूदा भूमिकाओं को स्वीकारता है.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>पोर्टल से उल्लेखित उपयोक्ता को मिटाएँ. मिटाने के बाद, उपयोगकर्ता अभी भी पुनर्प्राप्त किया जा सकता है। उपयोक्ता को स्थायी रूप से मिटाएँ, इस कमांड को निम्न के साथ करें &lt;code&gt;purge-user&lt;/code&gt; कमांड</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>उपयोक्ता का उपयोक्ता आईडी. यदि यह त्रुटि नहीं होती है तो प्रयोक्ता को पहले इसका पता लगाना चाहिए।</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>यदि सही है, तो &amp;quot;उपयोक्ता अनपंजीकृत करें&amp;quot; सूचना ईमेल भेजा जाएगा (आमतौर पर साइट प्रशासक को)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;उपयोक्ता मिटाएँ&lt;/h4&gt;
+    &lt;p&gt;यह मिटाना है उपयोक्ता के साथ एक उपयोक्ता आईडी 345. इस समय तक यह स्थायी रूप से नहीं मिटता है। यह एक प्रकार का वायुमंडलीय वायुमंडल है। आप उपयोग कर सकते हैं &lt;code&gt;get-user 345&lt;/code&gt; उपयोक्ता विवरण देखने के लिए और आप देखेंगे कि &lt;code&gt;IsDeleted&lt;/code&gt; गुण अब सही है.  तो, आप उपयोग कर सकते हैं &lt;code&gt;restore-user&lt;/code&gt; उपयोक्ता रिकॉर्ड को पुनर्प्राप्त करने के लिए कमांड या आप डीएनएन के उपयोक्ता इंटरफेस का उपयोग कर उपयोक्ता को पुनर्प्राप्त कर सकते हैं. यदि आप स्थायी रूप से उपयोक्ता को मिटाना चाहते हैं, तो आपको एक दूसरे कमांड को चलाने की आवश्यकता होगी: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;यह ऊपर वर्णित विधि का सबसे सरल रूप है।&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;उपयोक्ता को मिटाएँ तथा अधिसूचना भेजें&lt;/h4&gt;
+    &lt;p&gt;यह 345 के उपयोगकर्ता आईडी के साथ उपयोक्ता को मिटा देता है और एक ईमेल अधिसूचना भेजता है। इस प्रकार के प्रयोग में, उपयोगकर्ता को कभी भी किसी भी तरह का नुकसान नहीं पहुंचाया जाता है। यदि आप स्थायी रूप से उपयोक्ता को मिटाना चाहते हैं, तो आपको एक दूसरे कमांड को चलाने की आवश्यकता होगी: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;यह ऊपर वर्णित विधि का सबसे सरल रूप है।&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>उपयोक्ता के लिए ईमेल पता जो प्राप्त किया जा रहा है. आप तारा का प्रयोग कर सकते हैं (&lt;span class="mono"&gt; * &lt;/span&gt;) एक वाइल्डकार्ड के रूप में
+          0या अधिक अक्षरों को दर्शाने के लिए.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>प्रयोक्ता के लिए प्रयोक्ता आईडी को स्पष्ट रूप से निर्दिष्ट करता है जो प्राप्त किया जा रहा है.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>उपयोक्ता के लिए उपयोक्ता नाम जो प्राप्त किया जा रहा है. आप तारा का प्रयोग कर सकते हैं (&lt;span class="mono"&gt; * &lt;/span&gt;) एक वाइल्डकार्ड के रूप में
+          0या अधिक अक्षरों को दर्शाने के लिए.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;वर्तमान उपयोक्ता प्राप्त करें&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;उपयोक्ता आईडी द्वारा उपयोक्ता प्राप्त करें&lt;/h4&gt;
+
+    &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--id&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;जब कमांड नाम के बाद एकल मान निर्दिष्ट किया जाता है, यदि यह पूर्णांक है, प्रॉम्प्ट यह मान लेगा कि यह उपयोक्ता आईडी है&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;इसका स्पष्ट प्रयोग &lt;span class="mono"&gt;--id&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;आप स्पष्ट रूप से उपयोग कर सकते हैं &lt;span class="mono"&gt;--id&lt;/span&gt; किसी भी भ्रम को दूर करने के लिए फ्लैग&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जेस्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ईमेल&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;डिस्प्ले&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रथम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम लॉगइन&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अनुमोदित&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;ईमेल द्वारा उपयोक्ता प्राप्त करें&lt;/h4&gt;
+
+    &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;जब कमांड नाम के बाद एकल मूल्य निर्दिष्ट किया जाता है, यदि इसमें एट चिह्न होता है (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      पूछें यह मानकर कि यह एक ईमेल है&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;के एक्सप्लीसिटिव यूज़ &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;आप स्पष्ट रूप से उपयोग कर सकते हैं &lt;span class="mono"&gt;--email&lt;/span&gt; किसी भी भ्रम को दूर करने के लिए फ्लैग&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जेस्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ईमेल&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;डिस्प्ले&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रथम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम लॉगइन&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अनुमोदित&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;ईमेल द्वारा उपयोक्ता के लिए खोजें&lt;/h4&gt;
+    &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;
+      जब कमांड नाम के बाद एकल मूल्य निर्दिष्ट किया जाता है, यदि इसमें एट चिह्न होता है (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      प्रोम्प्ट यह मान लेगा कि यह एक ईमेल है. सिर्फ प्रथम मिलान उपयोक्ता रिकॉर्ड लौटाया जाएगा. प्रयोग करने की कोशिश करें &lt;span class="mono"&gt;list-users&lt;/span&gt;      यदि आप सभी मिलते जुलते उपयोक्ताओं को ढूंढना चाहते हैं.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;के एक्सप्लीसिटिव यूज़ &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जेस्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ईमेल&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;डिस्प्ले&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रथम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम लॉगइन&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अनुमोदित&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;उपयोक्ता नाम से उपयोक्ता प्राप्त करें&lt;/h4&gt;
+    &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;जब कमांड नाम के बाद एकल मान निर्दिष्ट किया जाता है, यदि यह संख्या नहीं है तथा इसमें एट चिह्न नहीं है (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), प्रोम्प्ट यह मान लेगा कि यह उपयोक्ता नाम है&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;के एक्सप्लीसिटिव यूज़ &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;आप स्पष्ट रूप से उपयोग कर सकते हैं &lt;span class="mono"&gt;--username&lt;/span&gt; किसी भी भ्रम को दूर करने के लिए फ्लैग&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जेस्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ईमेल&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;डिस्प्ले&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रथम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम लॉगइन&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अनुमोदित&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;वाइल्डकार्ड का प्रयोग कर उपयोक्ता नाम से उपयोक्ता के लिए ढूंढें&lt;/h4&gt;
+    &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;p&gt;जब कमांड नाम के बाद एकल मान निर्दिष्ट किया जाता है, यदि यह संख्या नहीं है तथा इसमें एट चिह्न नहीं है (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), प्रोम्प्ट यह मान लेगा कि यह उपयोक्ता नाम है&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;के एक्सप्लीसिटिव यूज़ &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (मूल्य में @ चिह्न नहीं हो सकता या इसे एक पूर्णांक के रूप में समझा जा सकता है)
+    कार्य)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;उपयोक्ता नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जेस्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ईमेल&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;डिस्प्ले&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रथम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;जॉन&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम नाम&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;स्मिथ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अंतिम लॉगइन&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;अनुमोदित&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>ईमेल या उपयोक्ता नाम के आधार पर उपयोक्ता ढूंढें. ईमेल या उपयोक्ता नाम पर आंशिक मिलान समर्थन करता है. आप एक समय में सिर्फ फ्लैग के द्वारा ढूंढ सकते हैं. ध्वज को जोड़ा नहीं जा सकता है।</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>उपयोक्ता के ईमेल पता में खोजने के लिए एक खोज पैटर्न. आप तारा का प्रयोग कर सकते हैं (&lt;span class="mono"&gt; * &lt;/span&gt;)0या अधिक अक्षरों को दर्शाने के लिए वाइल्डकार्ड के रूप में</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>पृष्ठ के लिए पृष्ठ आकार. अधिकतम 500 है.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>रिकॉर्ड दिखाने के लिए पृष्ठ संख्या.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>डीएनएन सुरक्षा भूमिका का नाम जिसके सदस्यों को आप सूचीबद्ध करना चाहते हैं. महत्वपूर्ण: इस फ्लैग के लिए वाइल्डकार्ड खोज इस समय सक्षम नहीं है. भूमिका नाम केस संवेदनशील नहीं हैं, लेकिन स्पेसिंग मेल खानी चाहिए.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>उपयोक्ता नाम में ढूंढने के लिए खोज पैटर्न. आप तारा का प्रयोग कर सकते हैं (&lt;span class="mono"&gt; * &lt;/span&gt;)0या अधिक अक्षरों को दर्शाने के लिए वाइल्डकार्ड के रूप में</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;वर्तमान पोर्टल में सभी उपयोक्ताओं की सूची दें&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;ईमेल द्वारा उपयोक्ताओं के लिए ढूंढें&lt;/h4&gt;
+        &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;p&gt;जब कमांड नाम के बाद एकल मूल्य निर्दिष्ट किया जाता है, यदि इसमें एट चिह्न होता है (&lt;span class="mono"&gt; @ &lt;/span&gt;), प्रोम्प्ट यह मान लेगा कि यह एक ईमेल है&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;इसका स्पष्ट प्रयोग &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;उपयोक्ता नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;जेस्मिथ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ईमेल&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;डिस्प्ले&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;जॉन स्मिथ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;प्रथम नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;जॉन&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;अंतिम नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;स्मिथ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;अंतिम लॉगइन&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;वाइल्डकार्ड का प्रयोग कर ईमेल द्वारा उपयोक्ताओं के लिए ढूंढें&lt;/h4&gt;
+        &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;p&gt;जब कमांड नाम के बाद एकल मूल्य निर्दिष्ट किया जाता है, यदि इसमें एट चिह्न होता है (&lt;span class="mono"&gt; @ &lt;/span&gt;), प्रोम्प्ट यह मान लेगा कि यह एक ईमेल है&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;इसका स्पष्ट प्रयोग &lt;span class="mono"&gt;--email&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;उपयोक्ता आईडी&lt;/th&gt;
+                    &lt;th&gt;उपयोक्ता नाम&lt;/th&gt;
+                    &lt;th&gt;ईमेल&lt;/th&gt;
+                    &lt;th&gt;डिस्प्ले&lt;/th&gt;
+                    &lt;th&gt;प्रथम नाम&lt;/th&gt;
+                    &lt;th&gt;अंतिम नाम&lt;/th&gt;
+                    &lt;th&gt;अंतिम लॉगइन&lt;/th&gt;
+                    &lt;th&gt;अनुमोदित&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;जेस्मिथ&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;जॉन स्मिथ&lt;/td&gt;
+                    &lt;td&gt;जॉन&lt;/td&gt;
+                    &lt;td&gt;स्मिथ&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;जेस्मिथसन&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;जेरी स्मिथसन&lt;/td&gt;
+                    &lt;td&gt;जेरी&lt;/td&gt;
+                    &lt;td&gt;स्मिथसनusa. kgm&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;उपयोक्ता नाम से उपयोक्ताओं को ढूंढें&lt;/h4&gt;
+        &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;p&gt;जब कमांड नाम के बाद एकल मान निर्दिष्ट किया जाता है, यदि यह संख्या नहीं है तथा इसमें एट चिह्न नहीं है (&lt;span class="mono"&gt; @ &lt;/span&gt;), प्रोम्प्ट यह मान लेगा कि यह उपयोक्ता नाम है&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;के एक्सप्लीसिटिव यूज़ &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;उपयोक्ता आईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;उपयोक्ता नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;जेस्मिथ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ईमेल&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;डिस्प्ले&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;जॉन स्मिथ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;प्रथम नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;जॉन&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;अंतिम नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;स्मिथ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;अंतिम लॉगइन&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;अनुमोदित&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;सही&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;बनाया गया&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;मिटाया गया&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;गलत&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;वाइल्डकार्ड का प्रयोग कर उपयोक्ता नाम से उपयोक्ता के लिए ढूंढें&lt;/h4&gt;
+        &lt;h5&gt;इसका अप्रत्यक्ष उपयोग &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;p&gt;जब कमांड नाम के बाद एकल मान निर्दिष्ट किया जाता है, यदि यह संख्या नहीं है तथा इसमें एट चिह्न नहीं है (&lt;span class="mono"&gt; @ &lt;/span&gt;), प्रोम्प्ट यह मान लेगा कि यह उपयोक्ता नाम है&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;के एक्सप्लीसिटिव यूज़ &lt;span class="mono"&gt;--username&lt;/span&gt; फ्लैग&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;उपयोक्ता आईडी&lt;/th&gt;
+                    &lt;th&gt;उपयोक्ता नाम&lt;/th&gt;
+                    &lt;th&gt;ईमेल&lt;/th&gt;
+                    &lt;th&gt;अंतिम लॉगइन&lt;/th&gt;
+                    &lt;th&gt;मिटाया गया&lt;/th&gt;
+                    &lt;th&gt;अनुमोदित&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;जेस्मिथ&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;जेस्मिथसन&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;डीएनएन सुरक्षा भूमिका में उपयोक्ताओं की सूची&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;उपयोक्ता आईडी&lt;/th&gt;
+                    &lt;th&gt;उपयोक्ता नाम&lt;/th&gt;
+                    &lt;th&gt;ईमेल&lt;/th&gt;
+                    &lt;th&gt;अंतिम लॉगइन&lt;/th&gt;
+                    &lt;th&gt;मिटाया गया&lt;/th&gt;
+                    &lt;th&gt;अनुमोदित&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;प्रशासक&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;बुधवार1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09: 31: 38.413-07: 00&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;जेस्मिथ&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>पोर्टल में नया उपयोक्ता रिकॉर्ड बनाता है</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>क्या उपयोक्ता खाता प्राधिकारित है. यदि निर्दिष्ट नहीं है तो तयशुदा सही होगा.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>उपयोक्ता का ईमेल पता</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>उपयोक्ता का प्रथम नाम</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>उपयोक्ता का अंतिम नाम</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>यदि सही है, तंत्र ईमेल उपयोक्ता के ईमेल पता पर उपयोक्ता को भेजा जाएगा. ईमेल का प्रकार निर्धारित है
+            पंजीकरण क़िस्म द्वारा. यदि यह नहीं किया जाता है तो पोर्टल के डिफ़ॉल्ट सेटिंग्स को देखा जाएगा. यदि साइट है
+            पंजीकरण मोड को कोई नहीं पर सेट किया गया है, कोई ईमेल भेजा नहीं जाएगा चाहे मूल्य का क्या हो &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>उपयोक्ता खाता के लिए कूटशब्द. यदि निर्दिष्ट नहीं किया गया है, एक बेतरतीब पासवर्ड बनाया जाएगा. ध्यान दें कि जब तक आप
+            उपयोक्ता को अपने पासवर्ड रीसेट करने के लिए मजबूर कर रहे हैं, आपको यह सुनिश्चित करना चाहिए कि &lt;em&gt;कोई&lt;/em&gt; पासवर्ड के बारे में सूचित किया जाता है.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>उपयोक्ता का उपयोक्ता नाम</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;सिर्फ आवश्यक मानों के साथ नया उपयोक्ता बनाएँ&lt;/h4&gt;
+    &lt;p&gt;यह एक बेतरतीब पासवर्ड उत्पन्न करता है और इसे नए बनाये गए उपयोक्ता को सौंप देता है। डिस्प्ले नाम कंकेनेटिंग द्वारा उत्पन्न किया जाता है
+      प्रथम तथा अंतिम नाम. ध्यान दें कि चूंकि "वान डोर्न" में एक खाली स्थान है, इसलिए हमें इसे दोहरे उद्धरणों में बंद करने की आवश्यकता है। द.
+      परिणामी प्रदर्शक नाम "एरिक वैन डोर्न" होगा.&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>उपयोक्ता के लिए रीसेट पासवर्ड टोकन सेट करता है. &lt;em&gt;यह स्वचालित रूप से उपयोक्ता के कूटशब्द को रीसेट नहीं करता है&lt;/em&gt;. डिफ़ॉल्ट से,
+    यह कमांड उपयोक्ता को रीसेट पासवर्ड ईमेल भेजेगा. आप इस व्यवहार को निम्न निर्दिष्ट करके ओवरराइड कर सकते हैं &lt;code&gt;--notify&lt;/code&gt;    के मान के साथ फ्लैग &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>उपयोक्ता का उपयोक्ता आईडी जिसे पासवर्ड रीसेट लिंक भेजा जाना है.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>यदि सही है, तंत्र ईमेल उपयोक्ता के ईमेल पता पर उपयोक्ता को भेजा जाएगा.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>उल्लेखित उपयोक्ता से संबंधित विभिन्न मानों को सेट करने में सक्षम करता है.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>उपयोक्ता की स्वीकृति स्थिति.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>उपयोक्ता के लिए प्रदर्शित होने वाला नाम.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>उपयोक्ता के लिए सेट करने के लिए ईमेल पता.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>उपयोक्ता का प्रथम नाम.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>अद्यतन किए जा रहे उपयोक्ता के लिए उपयोक्ता आईडी. यह मूल्य आवश्यक है, लेकिन यदि आप मूल्य को पहले तर्क के रूप में पारित करते हैं
+                    कमांड नाम, आपको स्पष्ट रूप से उपयोग करने की आवश्यकता नहीं है &lt;span class="mono"&gt;--id&lt;/span&gt; फ्लैग. (नीचे उदाहरण देखें)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>उपयोक्ता का अंतिम नाम.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>उपयोक्ता को सौंपा जाने वाला नया पासवर्ड. पासवर्ड साइट के पासवर्ड नियमों के अनुसार वैध होना चाहिए.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>उपयोक्ता के लिए सेट करने के लिए उपयोक्ता नाम.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;उपयोक्ता को स्वीकृत/अस्वीकृत करें&lt;/h4&gt;
+        &lt;p&gt;
+            इसका उपयोग एक उपयोगकर्ता के रूप में या एक समूह के रूप में किया जा सकता है। इस उदाहरण में, सही के लिए पारित किया जाता है &lt;span class="mono"&gt;--approve&lt;/span&gt;            फ्लैग.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;उपयोक्ता का उपयोक्ता नाम बदलें&lt;/h4&gt;
+        &lt;p&gt;उपयोक्ता आईडी 345 के साथ उपयोक्ता का उपयोक्ता नाम बदलता है &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;उपयोक्ता नाम गुण बदलें&lt;/h4&gt;
+        &lt;p&gt;
+            आईडी 345 के साथ उपयोक्ता के लिए प्रथम, अंतिम तथा प्रदर्शित नाम सेट करता है. ध्यान दें कि &lt;em&gt;जॉन&lt;/em&gt; और &lt;em&gt;स्मिथ&lt;/em&gt;            उद्धरणों से घिरा होने की जरूरत नहीं है लेकिन &lt;em&gt;जॉनी स्मिथ&lt;/em&gt; करता है चूंकि यह एक शब्द से अधिक है.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>आपको मौज़ूदा उपयोक्ता की जानकारी दिखाने में सक्षम करता है, या उनके उपयोक्ता आईडी, उपयोक्ता नाम या ईमेल पता के द्वारा उपयोक्ता को प्राप्त करता है.
+    यह अर्ध-विकल्पी खोज का समर्थन करता है। प्रथम उपयोक्ता जो मिला उसे लौटाता है.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>उपयोक्ता कमांड</value></data><data name="Answer.Help" xml:space="preserve"><value>पासवर्ड प्रश्न के लिए उत्तर भरें.</value></data><data name="Answer.Required" xml:space="preserve"><value>आपको पासवर्ड उत्तर देना होगा.</value></data><data name="Answer.Text" xml:space="preserve"><value>पासवर्ड जवाबः</value></data><data name="Question.Help" xml:space="preserve"><value>पासवर्ड पाने के लिए इस्तेमाल में आने वाले पासवर्ड प्रश्न को भरें.</value></data><data name="Question.Required" xml:space="preserve"><value>आपको पासवर्ड प्रश्न अवश्य देना होगा.</value></data><data name="Question.Text" xml:space="preserve"><value>पासवर्ड प्रश्न:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>शर्तों को स्वीकार किया</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>शर्तों को स्वीकार नहीं किया है</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>हटाने के लिए निवेदन</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>उपयोक्ता ने उपयोग की शर्तों को स्वीकार किया है</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>उपयोक्ता ने उपयोग की शर्तों को स्वीकार नहीं किया है</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>उपयोक्ता ने साइट से हटाने के लिए निवेदन किया है</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>उपयोक्ता ने डाटा सहमति तंत्र के माध्यम से इस साइट के उपयोग और गोपनीयता बयान की शर्तों को स्वीकार किया है</value></data><data name="LastConsented.Help" xml:space="preserve"><value>अंतिम बार जब उपयोक्ता ने इस साइट की शर्तों को स्वीकार किया. यदि शर्तों को तब से बदल दिया गया है, उपयोक्ता को स्वीकार नहीं करने के रूप में चिह्नित किया जा सकता है</value></data><data name="LastConsented.Text" xml:space="preserve"><value>अंतिम बार स्वीकृत</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>मिटाए उपयोक्ता हटाएँ</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>क्या आप मिटाए उपयोक्ताओं को स्थायी रूप से हटाना चाहते हैं? आप इस ऑपरेशन को पूर्ववत नहीं कर सकते.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>सभी मिटाए गए उपयोक्ता हटा दिए गए हैं</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>सभी उपयोक्ताओं को हटा नहीं सका</value></data></root>

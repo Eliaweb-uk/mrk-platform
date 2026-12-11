@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="cmdUpdate.Text" xml:space="preserve"><value>Päivitä lähdekoodi</value></data><data name="ControlTitle_viewsource.Text" xml:space="preserve"><value>Näytä moduulin ohjauslähde</value></data><data name="plSource.Help" xml:space="preserve"><value>Voit tarkastella moduulin ohjausobjektin lähdekoodia alla olevassa tekstiruudussa.  Jos olet käynnissä paikallisella koneella, voit myös muokata ja muuttaa lähdekoodia.</value></data><data name="plSource.Text" xml:space="preserve"><value>Moduulin ohjauslähde:</value></data><data name="SourceFile.Text" xml:space="preserve"><value>Lähdetiedosto - {0}</value></data><data name="plFile.Help" xml:space="preserve"><value>Valitse Tiedosto, jonka lähdettä haluat tarkastella.</value></data><data name="plFile.Text" xml:space="preserve"><value>Valitse tiedosto:</value></data><data name="NoFileTypeSelected.Text" xml:space="preserve"><value>Sinun on valittava muokattava tiedostotyyppi ennen kuin napsautat Päivitä-painiketta.</value></data></root>

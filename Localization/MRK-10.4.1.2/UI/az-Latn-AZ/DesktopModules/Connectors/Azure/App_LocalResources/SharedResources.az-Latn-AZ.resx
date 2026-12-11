@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>Qeydiyyat Hesabının Adı:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>Qeydiyyat Hesabının Açarı:</value></data><data name="Container.Text" xml:space="preserve"><value>_Ad:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>Tanıtma xətası baş verdi.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>Bağlan</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>Xüsusi hesab tapılmadı.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>Göstərilən konteyner adı düzgün deyil.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>_Seç</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>Depozitə çıxış açarı və Depozit Hesab adı tələb olunur.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>Bağlantı adı artıq mövcuddur.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>Giriş düzgün Depozit Hesab Açarı deyil.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>Giriş düzgün Depozit Hesab Adıdır.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Depozit Hesab Adları boş ola bilməz.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Depozit hesab açarı boş ola bilməz.</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Editar o conteúdo</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;O módulo Texto/HTML renderiza texto simples, rich text ou HTML. Cinco diferentes visualizações de edição estão disponíveis: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Caixa de texto básica / Texto&lt;/strong&gt;: Renderiza texto básico e tags HTML.  O texto inserido em uma nova linha é renderizado como uma quebra de linha. O estilo de texto é o estilo Normal, conforme definido na folha de estilos.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Caixa de texto básica / HTML&lt;/strong&gt;: Exibe texto básico em formato HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Caixa de texto básica / Raw&lt;/strong&gt;: Exibe texto básico em formato HTML. O texto inserido em uma nova linha não é renderizado como quebra de linha.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Editor de Rich Text / HTML&lt;/strong&gt;: Permite que você cole HTML de outras fontes.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Editor de texto / Design&lt;/strong&gt;: Um processador de texto completo ou editor WYSIWYG (What You See is What You Get) com funcionalidades como hiperlinks, links de e-mail, galeria de imagens do File Manager, marcadores, verificação ortográfica e muito mais.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Além disso, o módulo também suporta gerenciamento de versão e fluxo de trabalho.  Na Community Edition, dois modos de fluxo de trabalho estão disponíveis - Publicação direta e Preparação de conteúdo.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Clique aqui para entrar no seu conteúdo</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Selecione "Editar conteúdo" no menu de ação Editar (ícone de lápis).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Você deve estar no modo de edição para inserir conteúdo, e então você pode usar o menu de ação do módulo ou botões de ação do módulo para gerenciar o conteúdo</value></data><data name="Workflow.Action" xml:space="preserve"><value>Fluxo de trabalho</value></data><data name="MyWork.Action" xml:space="preserve"><value>O meu trabalho</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Negrito</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Recuo</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Itálico</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Recuo</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Sublinhar</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Cancelar</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Criar um link</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Editar</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Justify CenterTradução</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Justifique à Esquerda</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Justify RightTradução</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Lista ordenada</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Salvar</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Lista não ordenada</value></data></root>

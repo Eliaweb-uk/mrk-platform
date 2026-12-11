@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Alla</value></data><data name="Deleted.Text" xml:space="preserve"><value>Raderad</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Användare</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Registrerade användare</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Superanvändare</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Obehörig</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Sök efter användare</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Kontoinställningar för Google</value></data><data name="Add.Text" xml:space="preserve"><value>Lägg till</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Börja skriva för att lägga till en roll för den här användaren.</value></data><data name="Approved.Help" xml:space="preserve"><value>Anger om användaren är auktoriserad för webbplatsen.</value></data><data name="Approved.Text" xml:space="preserve"><value>Godkänd:</value></data><data name="Authorized.Header" xml:space="preserve"><value>Status</value></data><data name="Authorized.Text" xml:space="preserve"><value>Godkänd</value></data><data name="btnApply.Text" xml:space="preserve"><value>Ansökan</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Avbryt</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Skapa</value></data><data name="btnSave.Text" xml:space="preserve"><value>Spara</value></data><data name="Cancel.Text" xml:space="preserve"><value>Avbryt</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Den här webbplatsen är konfigurerad så att användare måste ange en fråga och ett svar för att få lösenordspåminnelser.  Denna konfiguration är inte kompatibel med administratörer som lägger till användare, så den har inaktiverats för denna webbplats.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Din konfiguration kräver att användaren anger en fråga och ett svar för lösenordspåminnelsen.  När den här inställningen tillämpas kan administratörer inte ändra en användares lösenord, så funktionen har inaktiverats för den här webbplatsen.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Ändra lösenord »</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Lösenord ändrat</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Auktorisera användare</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Tvinga lösenordsändring</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Av-auktorisera användare</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Lås upp konto</value></data><data name="Created.Header" xml:space="preserve"><value>Anslutna</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>Datumet då användarkontot skapades.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Datum för skapande:</value></data><data name="Delete.Text" xml:space="preserve"><value>Radera</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Är du säker på att du vill ta bort "{0}'roll from'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Är du säker på att du vill radera den här användaren?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Ta bort användare</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Gör en vanlig användare</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Ange ett visningsnamn.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Ditt namn: *</value></data><data name="Email.Header" xml:space="preserve"><value>E- post</value></data><data name="Email.Help" xml:space="preserve"><value>Ange en giltig e-postadress.</value></data><data name="Email.Text" xml:space="preserve"><value>Din e-postadress:</value></data><data name="Expires.Header" xml:space="preserve"><value>Upphör</value></data><data name="FirstName.Help" xml:space="preserve"><value>Ange ett förnamn.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Ditt namn: *</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Tvinga lösenordsändring</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Anger om användaren är borttagen.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Strykt:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Anger om användaren är online för tillfället.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>Användaren är online:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>Är ägare</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>Datumet då användaren senast var aktiv på webbplatsen.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Senaste aktivitetsdatum:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>Datumet då användaren senast var utelåst från webbplatsen på grund av upprepade misslyckade inloggningar.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Senaste lockoutdatum:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>Datumet då användaren senast loggade in på webbplatsen.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Senaste inloggningsdatum:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>Datumet då användaren senast ändrade sitt lösenord.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Senaste lösenordsbyte:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Anger om användaren för närvarande är låst från webbplatsen på grund av upprepade misslyckade inloggningar.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Låst ute:</value></data><data name="UserId.Text" xml:space="preserve"><value>Användarnamn eller e-postadress:</value></data><data name="UserId.Help" xml:space="preserve"><value>Användarens unika identifierare.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Profilinställningar för sökmotorer</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Användarroller</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Kontoinställningar för Google</value></data><data name="Name.Header" xml:space="preserve"><value>Namn</value></data><data name="Never.Text" xml:space="preserve"><value>Aldrig</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Inga roller hittades.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Denna sida är för närvarande inte tillgänglig.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Du måste ange ett giltigt lösenord.  Kontakta webbplatsadministratören om du inte vet vad som krävs för att skapa ett lösenord.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Hantering av lösenord</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Ditt nya lösenord accepterades inte av säkerhetsskäl.  Ange ett lösenord som du inte har använt tidigare och som är tillräckligt långt och komplext för att uppfylla webbplatsens krav på lösenordskomplexitet.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Ditt nya lösenord accepterades inte av säkerhetsskäl. Välj ett lösenord som inte har använts tidigare.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Om användarnamnet du angav var korrekt, bör du snart få ett nytt e-postmeddelande med en länk för att återställa ditt lösenord.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Det nya lösenordet och bekräftelselösenordet måste matcha.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Ange ditt nya lösenord igen för att bekräfta.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Bekräfta lösenord:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Ange ditt nya lösenord.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Nytt lösenord:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Gör en superanvändare</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Är du säker på att du vill ta bort den här användaren permanent?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Ta bort användare permanent</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Skicka lösenordsåterställningslänk</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Återställ användare</value></data><data name="Role.Header" xml:space="preserve"><value>Roll</value></data><data name="Roles.Title" xml:space="preserve"><value>Roller</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Sida {0} av {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Visar {0}-{1} av {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>Skicka e-post till mig</value></data><data name="Start.Header" xml:space="preserve"><value>Start</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Anger om användaren måste uppdatera sitt lösenord.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Uppdatera lösenord:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Användaren har godkänts.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Användaren har raderats.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>Mappen som innehåller den här användarens filer.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Användarmapp:</value></data><data name="Username.Help" xml:space="preserve"><value>Ange ett användarnamn. Det måste vara minst lika långt som den minsta konfigurerade längden och det måste vara ett alfanumeriskt värde.</value></data><data name="Username.Text" xml:space="preserve"><value>Ditt namn: *</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>Användaren måste uppdatera lösenordet vid nästa inloggning.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Användaren återställdes framgångsrikt</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} Användare per sida</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Visar {0}-{1} av {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Användaren har blivit obehörig.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Användaren uppdaterades framgångsrikt.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Visa profil »</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Lägg till användare</value></data><data name="Confirm.Help" xml:space="preserve"><value>Ange lösenordet igen för att bekräfta.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Bekräfta lösenord:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Lösenordet och bekräftelselösenordet måste stämma överens.</value></data><data name="LastName.Help" xml:space="preserve"><value>Ange ett efternamn.</value></data><data name="LastName.Text" xml:space="preserve"><value>Ditt namn: *</value></data><data name="Notify.Text" xml:space="preserve"><value>Skicka ett e-postmeddelande till en vän</value></data><data name="Password.Help" xml:space="preserve"><value>Ange ett lösenord för denna användare.</value></data><data name="Password.Text" xml:space="preserve"><value>Lösenord:</value></data><data name="Random.Help" xml:space="preserve"><value>Markera den här rutan för att generera ett slumpmässigt lösenord.</value></data><data name="Random.Text" xml:space="preserve"><value>Slumpmässigt lösenord</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Användaren skapades.</value></data><data name="Confirm.Required" xml:space="preserve"><value>Du måste ange en lösenordsbekräftelse.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Visningsnamnet är ogiltigt.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Visningsnamn krävs.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Du måste ange en giltig e-postadress.</value></data><data name="Email.Required" xml:space="preserve"><value>E-post krävs.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Förnamn är ogiltigt.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Förnamn är obligatoriskt.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Efternamnet är ogiltigt.</value></data><data name="LastName.Required" xml:space="preserve"><value>Efternamn är obligatoriskt.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>Du måste ange en lösenordsbekräftelse.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>Du måste ange ett lösenord.</value></data><data name="Password.Required" xml:space="preserve"><value>Du måste ange ett lösenord.</value></data><data name="Username.RegExError" xml:space="preserve"><value>Användarnamnet du angav är ogiltigt.</value></data><data name="Username.Required" xml:space="preserve"><value>Användarnamn är obligatoriskt.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Inga användare hittades.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Visa: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Gör en vanlig användare</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>Du har inte tillräckliga behörigheter för att utföra den här åtgärden.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Lösenordssvaret är ogiltigt.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>Registreringen misslyckades. Försök igen senare.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Det gick inte att ta bort användaren.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Användarnamnet måste vara unikt.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Sidan hittades inte.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Det går inte att ta bort användaren.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Det går inte att återställa användaren.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Det går inte att tilldela en roll som inte är godkänd.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Det gick inte att låsa upp användaren.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Lås upp användare</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Användaren har låsts upp.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Kontouppgifter för tjänsten</value></data><data name="False.Text" xml:space="preserve"><value>Falskt</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>Av</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>På</value></data><data name="True.Text" xml:space="preserve"><value>Sann</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Det går inte att rensa användare som inte har tagits bort först. Försök delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Det går inte att tolka sidan {0} Datum{1}'. Prova att använda formatet YYYY-MM-DD.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Ett e-postmeddelande har skickats till användaren.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Om du anger --{0} flagga, måste den ställas in på True eller False.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Ogiltig flagga '--'{0}'. Menade du...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Inget att uppdatera. Vänligen skicka in en eller flera flaggor med värden som ska uppdateras på användaren eller skriv 'help set-user' för mer hjälp</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Inget användar-ID skickades. Inget att göra.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Du måste ange en och endast en flagga: --{0}, --{1}, eller --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Användarens lösenord har återställts.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Denna användare har inte blivit raderad. Inget att återställa.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles kan inte vara tomt.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>För att söka efter en användare måste du ange antingen --id (AnvändarID), --email (Användarens e-postadress) eller --name (Användarnamn).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Startdatum kan inte vara mindre än slutdatum.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>Användaren är redan raderad. Vill du radera permanent? Använd \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>Användaren hittades men systemet kan inte ta bort den.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>Du måste ange ett giltigt användar-ID som antingen det första argumentet eller med flaggan --id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>Användaren har permanent tagits bort från webbplatsen.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Lägga till en roll för en användare&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Lägga till en flerordsroll för en användare&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Lägga till flera roller för en användare&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Lägg till en eller flera DNN-säkerhetsroller för en användare.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Slutdatum för rollen.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Användar-ID för användaren som rollerna kommer att läggas till. Om ett tal överförs som det första argumentet, behöver du inte
+            för att använda &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga uttryckligen</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Kommaavgränsad sträng med DNN-rollnamn som ska tillämpas på användaren.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Effektivt datum för rollen.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Kan inte hitta roll{0} '{1}Parametern --roles accepterar endast befintliga roller.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Tar bort den angivna användaren från portalen. Efter radering kan användaren fortfarande återställas. För att permanent radera användaren, följ detta kommando med &lt;code&gt;purge-user&lt;/code&gt; Kommando.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>Användarens användar-ID. Om flaggan inte används måste användarens ID vara det första argumentet.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Om sant, &amp;quot;Avregistrera användare&amp;quot; ett meddelande skickas till dig (vanligtvis till webbplatsadministratören)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Radera en användare&lt;/h4&gt;
+    &lt;p&gt;Den här radering är användaren med ett användar-ID på 345. Användaren raderas inte permanent vid denna tidpunkt. Det är i en sorts papperskorg. Du kan använda &lt;code&gt;get-user 345&lt;/code&gt; för att se användarinformation och du kommer att se att &lt;code&gt;IsDeleted&lt;/code&gt; egenskapen är nu True.  Så, du kan använda &lt;code&gt;restore-user&lt;/code&gt; kommando för att återställa användarposten eller så kan du återställa användaren med hjälp av DNN:s användargränssnitt. Om du vill ta bort användaren permanent måste du köra ett andra kommando: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Detta är den mer explicita formen av ovanstående kod.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Radera en användare och skicka meddelande&lt;/h4&gt;
+    &lt;p&gt;Detta raderar användaren med ett användar-ID på 345 och skickar en e-postmeddelande. Precis som ovan raderas inte användaren permanent vid denna tidpunkt. Om du vill ta bort användaren permanent måste du köra ett andra kommando: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Detta är den mer explicita formen av ovanstående kod.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>E-postadressen för användaren som hämtas. Du kan använda asterisken (&lt;span class="mono"&gt; * &lt;/span&gt;) som jokertecken
+          för att beteckna 0 eller fler tecken.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Anger uttryckligen UserId för användaren som hämtas.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Användarnamnet för användaren som hämtas. Du kan använda asterisken (&lt;span class="mono"&gt; * &lt;/span&gt;) som jokertecken
+          för att beteckna 0 eller fler tecken.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Hämta aktuell användare&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Få användare via användar-ID&lt;/h4&gt;
+
+    &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det är ett heltal, antar Prompt att det är ett användar-ID&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;Du kan uttryckligen använda &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga för att undvika förvirring&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användar-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användarnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- post&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith - Wikipedia&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Förnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Senaste inloggning&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Få användare via e-post&lt;/h4&gt;
+
+    &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det innehåller symbolen at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt kommer att anta att det är en e-post&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;Du kan uttryckligen använda &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga för att undvika förvirring&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användar-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användarnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- post&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith - Wikipedia&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Förnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Senaste inloggning&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Sök efter användare via e-post med hjälp av jokertecken&lt;/h4&gt;
+    &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;
+      När du anger ett enskilt värde efter kommandonamnet, om det innehåller symbolen at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt antar att det är ett e-postmeddelande. Endast den första matchade användarposten returneras. Prova att använda &lt;span class="mono"&gt;list-users&lt;/span&gt;      om du vill hitta alla matchande användare.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användar-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användarnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- post&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith - Wikipedia&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Förnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Senaste inloggning&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Få användare via användarnamn&lt;/h4&gt;
+    &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det inte är ett tal och inte innehåller symbolen at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt kommer att anta att det är ett användarnamn&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;Du kan uttryckligen använda &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga för att undvika förvirring&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användar-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användarnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- post&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith - Wikipedia&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Förnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Senaste inloggning&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Sök efter användare med användarnamn med hjälp av jokertecken&lt;/h4&gt;
+    &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det inte är ett tal och inte innehåller symbolen at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt kommer att anta att det är ett användarnamn&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (värdet kan inte ha en @ symbol eller tolkas som ett heltal för detta att
+    (Arbete)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användar-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Användarnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E- post&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith - Wikipedia&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Förnamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Efternamn&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Senaste inloggning&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Hitta användare baserat på e-post eller användarnamn. Stöder partiell matchning på e-post eller användarnamn. Du kan bara söka efter en flagga i taget. Flaggor får inte kombineras.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Ett sökmönster som ska sökas efter i användarens e-postadress. Du kan använda asterisken (&lt;span class="mono"&gt; * &lt;/span&gt;) som jokertecken för att ange 0 eller fler tecken</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Sidstorlek för sidan. Max är 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Sidnummer för att visa poster.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Namnet på DNN-säkerhetsrollen vars medlemmar du vill lista. VIKTIGT: Sökning med jokertecken är INTE aktiverat för denna flagga just nu. Rollnamn är skiftlägeskänsliga men mellanslag måste matcha.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Ett sökmönster att söka efter i användarnamnet. Du kan använda asterisken (&lt;span class="mono"&gt; * &lt;/span&gt;) som jokertecken för att ange 0 eller fler tecken</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Lista alla användare i aktuell portal&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Sök efter användare via e-post&lt;/h4&gt;
+        &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det innehåller symbolen at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt kommer att anta att det är en e-post&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Användar-ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Användarnamn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E- post&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith - Wikipedia&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Förnamn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Efternamn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Senaste inloggning&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Sök efter användare via e-post med hjälp av jokertecken&lt;/h4&gt;
+        &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det innehåller symbolen at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt kommer att anta att det är en e-post&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- email&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Användar-ID&lt;/th&gt;
+                    &lt;th&gt;Användarnamn&lt;/th&gt;
+                    &lt;th&gt;E- post&lt;/th&gt;
+                    &lt;th&gt;DisplayName&lt;/th&gt;
+                    &lt;th&gt;Förnamn&lt;/th&gt;
+                    &lt;th&gt;Efternamn&lt;/th&gt;
+                    &lt;th&gt;Senaste inloggning&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;John Smith - Wikipedia&lt;/td&gt;
+                    &lt;td&gt;John.&lt;/td&gt;
+                    &lt;td&gt;Smith.&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;av Jerry Smithson&lt;/td&gt;
+                    &lt;td&gt;Jerry.&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Sök efter användare med användarnamn&lt;/h4&gt;
+        &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det inte är ett tal och inte innehåller symbolen at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt kommer att anta att det är ett användarnamn&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Användar-ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Användarnamn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E- post&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith - Wikipedia&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Förnamn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Efternamn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Senaste inloggning&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IsAuthorized&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;sant&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Skapad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ÄrRaderad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;falsk&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Sök efter användare med användarnamn med hjälp av jokertecken&lt;/h4&gt;
+        &lt;h5&gt;Användning av webbplatsen &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;p&gt;När du anger ett enskilt värde efter kommandonamnet, om det inte är ett tal och inte innehåller symbolen at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt kommer att anta att det är ett användarnamn&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Explicit användning av &lt;span class="mono"&gt;-- användarnamn&lt;/span&gt; flagga&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Användar-ID&lt;/th&gt;
+                    &lt;th&gt;Användarnamn&lt;/th&gt;
+                    &lt;th&gt;E- post&lt;/th&gt;
+                    &lt;th&gt;Senaste inloggning&lt;/th&gt;
+                    &lt;th&gt;ÄrRaderad&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Lista användare i en DNN-säkerhetsroll&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Användar-ID&lt;/th&gt;
+                    &lt;th&gt;Användarnamn&lt;/th&gt;
+                    &lt;th&gt;E- post&lt;/th&gt;
+                    &lt;th&gt;Senaste inloggning&lt;/th&gt;
+                    &lt;th&gt;ÄrRaderad&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;admin&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;tuser1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Skapar en ny användarpost i portalen</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>Om användarkontot är auktoriserat. Standardvärdet är true om inget anges.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Användarens e-postadress</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>Användarens förnamn</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>Användarens efternamn</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Om det är sant, kommer systemets e-postmeddelande att skickas till användaren på användarens e-postadress. Typ av e-post bestäms
+            efter registreringstyp. Om detta inte skickas kommer standardportalinställningarna att observeras. Om webbplatsen är
+            registreringsläge är inställt på Ingen, kommer inget e-postmeddelande skickas oavsett värdet av &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>Lösenordet för användarkontot. Om inget anges kommer ett slumpmässigt lösenord att genereras. Observera att om du inte
+            tvingar användaren att återställa sitt lösenord, bör du se till att &lt;em&gt;någon&lt;/em&gt; meddelas lösenordet.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>Användarens användarnamn</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Skapa en ny användare med endast de värden som krävs&lt;/h4&gt;
+    &lt;p&gt;Detta genererar ett slumpmässigt lösenord och tilldelar det till den nyligen skapade användaren. Visningsnamnet genereras genom att sammanfoga
+      förnamn och efternamn. Observera att eftersom "van Doorne" innehåller ett blanksteg, måste vi omsluta det med citattecken. Den
+      Det resulterande visningsnamnet blir "Erik van Doorne".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Anger token för återställning av lösenord för användaren. &lt;em&gt;Det återställer inte automatiskt användarens lösenord&lt;/em&gt;. Som standard är
+    Detta kommando kommer att skicka e-postmeddelandet för återställning av lösenord till användaren. Du kan åsidosätta detta beteende genom att ange &lt;code&gt;--notify&lt;/code&gt;    flagga med ett värde av &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Användar-ID för användaren som du vill skicka länken för återställning av lösenord till.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Om det är sant, kommer systemets e-postmeddelande att skickas till användaren på användarens e-postadress.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Gör att du kan ange olika värden som är relaterade till den angivna användaren.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Godkännandestatus för användaren.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>Namnet som ska visas för användaren.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>E-postadressen som ska anges för användaren.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>Användarens förnamn.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>UserId för användaren som uppdateras. Det här värdet är obligatoriskt, men om du skickar värdet som det första argumentet efter
+                    kommandonamn, behöver du inte uttryckligen använda &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga. (se exemplen nedan)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>Användarens efternamn.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>Det nya lösenordet som ska tilldelas användaren. Lösenordet måste vara giltigt enligt webbplatsens lösenordsregler.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>Användarnamnet som ska ställas in för användaren.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Godkänna/avvisa en användare&lt;/h4&gt;
+        &lt;p&gt;
+            Godkänner/avsäger godkännande för användaren med ett användar-ID på 345. I detta exempel, true skickas för &lt;span class="mono"&gt;-- approve&lt;/span&gt;            flagga.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;Ändra en användares användarnamn&lt;/h4&gt;
+        &lt;p&gt;Ändra användarnamnet för användaren med ett användar-ID på 345 till &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;Ändra ett användarnamn Egenskaper&lt;/h4&gt;
+        &lt;p&gt;
+            Anger första, sista och visningsnamn för användaren med ett ID på 345. Observera att &lt;em&gt;John.&lt;/em&gt; och &lt;em&gt;Smith.&lt;/em&gt;            behöver inte vara omgiven av citat men &lt;em&gt;Mer om Johnny Smith&lt;/em&gt; gör eftersom det är mer än ett ord.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Gör att du kan visa den aktuella användarens information eller hämta en användare med deras användar-ID, användarnamn eller e-postadress.
+    Stöder partiell sökning. Returnerar den första användaren som hittas.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Användarkommandon</value></data><data name="Answer.Help" xml:space="preserve"><value>Ange ett svar på lösenordsfrågan.</value></data><data name="Answer.Required" xml:space="preserve"><value>Du måste ange ett lösenordssvar.</value></data><data name="Answer.Text" xml:space="preserve"><value>Lösenord Svar:</value></data><data name="Question.Help" xml:space="preserve"><value>Ange en lösenordsfråga som ska användas när lösenordet hämtas.</value></data><data name="Question.Required" xml:space="preserve"><value>Du måste ange en lösenordsfråga.</value></data><data name="Question.Text" xml:space="preserve"><value>Fråga: Vad är det?</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Samtyckt till villkor</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Har inte samtyckt till villkoren</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Begärd borttagning av meddelande</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Användaren har godkänt användarvillkoren</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Användaren har inte godkänt användarvillkoren</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Användaren har begärt borttagning från webbplatsen</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Användaren har godkänt användarvillkoren och sekretesspolicyn för denna webbplats genom mekanismen för data samtycke</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Den senaste gången användaren samtyckte till villkoren för denna webbplats. Om villkoren har ändrats sedan dess kan användaren markeras som inte samtyckt</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Senast samtyckt den</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Ta bort raderade användare</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Vill du permanent ta bort raderade användare? Du kan inte ångra den här åtgärden.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alla raderade användare har tagits bort</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Det gick inte att ta bort alla användare</value></data></root>

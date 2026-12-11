@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} نوع پوشه</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>ویرایش نگاشت پوشه</value></data><data name="Description.Text" xml:space="preserve"><value>از این گفتگو برای تعریف یک نوع پوشه جدید استفاده کنید.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>نگاشتی با همین نام از قبل وجود دارد. تغییرات ذخیره نشده است.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>تنظیمات ارائه دهنده پوشه</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>تنظیمات عمومی</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>ارائه دهنده پوشه مورد استفاده را انتخاب کنید.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>ارائه دهنده پوشه</value></data><data name="NameLabel.Help" xml:space="preserve"><value>نام نگاشت این پوشه را وارد کنید.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>نام</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>فیلدهای الزامی را نشان می دهد.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- انتخاب یک ارائه دهنده پوشه -</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>پس از به روز رسانی نوع پوشه، با استفاده از این نوع، یک همگام سازی روی پوشه ها انجام می شود. این ممکن است مدتی طول بکشد، بسته به تعداد پوشه هایی که با معیارها مطابقت دارند.</value></data><data name="Update.Text" xml:space="preserve"><value>به‌روزرسانی</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>ارائه دهنده پوشه الزامی است.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>نام الزامی است.</value></data></root>

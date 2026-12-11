@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Allemaal</value></data><data name="Deleted.Text" xml:space="preserve"><value>Verwijderd</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Gebruikers</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Geregistreerde gebruikers</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Supergebruikers</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Niet geautoriseerd</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Zoek gebruikers</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Account instellingen bekijken</value></data><data name="Add.Text" xml:space="preserve"><value>Toevoegen</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Begin te typen om een rol aan deze gebruiker toe te voegen.</value></data><data name="Approved.Help" xml:space="preserve"><value>Geeft aan of deze gebruiker is geautoriseerd voor de site.</value></data><data name="Approved.Text" xml:space="preserve"><value>Geautoriseerd:</value></data><data name="Authorized.Header" xml:space="preserve"><value>Status</value></data><data name="Authorized.Text" xml:space="preserve"><value>Geautoriseerd</value></data><data name="btnApply.Text" xml:space="preserve"><value>Toepassen</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Annuleren</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Aanmaken</value></data><data name="btnSave.Text" xml:space="preserve"><value>Opslaan</value></data><data name="Cancel.Text" xml:space="preserve"><value>Annuleren</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Deze site is zo geconfigureerd dat gebruikers een vraag moeten invoeren en antwoorden ontvangen om wachtwoordherinneringen te ontvangen.  Deze configuratie is niet compatibel met het toevoegen van gebruikers door beheerders, dus is deze uitgeschakeld voor deze site.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Uw configuratie vereist dat de gebruiker een vraag en antwoord invoert voor de wachtwoordherinnering.  Wanneer deze instelling is toegepast, kunnen beheerders het wachtwoord van een gebruiker niet wijzigen. De functie is dus uitgeschakeld voor deze site.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Wachtwoord wijzigen -</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Wachtwoord succesvol gewijzigd</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Gebruiker autoriseren</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Wachtwoordwijziging forceren</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Gebruiker niet autoriseren</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Account ontgrendelen</value></data><data name="Created.Header" xml:space="preserve"><value>Toegevoegd</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>De datum waarop dit gebruikersaccount is aangemaakt.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Datum van aanmaak:</value></data><data name="Delete.Text" xml:space="preserve"><value>Verwijderen</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Weet je zeker dat je de '{0}'rol van'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Weet je zeker dat je deze gebruiker wilt verwijderen?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Gebruiker verwijderen</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Regelmatige gebruiker maken</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Voer een weergavenaam in.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Uw naam: *</value></data><data name="Email.Header" xml:space="preserve"><value>E-mail</value></data><data name="Email.Help" xml:space="preserve"><value>Vul een geldig e-mailadres in.</value></data><data name="Email.Text" xml:space="preserve"><value>Uw e-mailadres:</value></data><data name="Expires.Header" xml:space="preserve"><value>Verloopt</value></data><data name="FirstName.Help" xml:space="preserve"><value>Voer een voornaam in.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Voornaam: *</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Wachtwoordwijziging forceren</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Geeft aan of deze gebruiker is verwijderd.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Verwijderd:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Geeft aan of de gebruiker momenteel online is.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>Gebruiker is online:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>Is eigenaar</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>De datum waarop deze gebruiker voor het laatst actief was op de site.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Datum van laatste activiteit:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>De datum waarop deze gebruiker voor het laatst van de site werd uitgesloten vanwege herhaalde mislukte aanmeldingen.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Laatste lock-out datum:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>De datum waarop deze gebruiker voor het laatst op de site is ingelogd.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Laatste login datum:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>De datum waarop deze gebruiker zijn wachtwoord voor het laatst heeft gewijzigd.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Laatste wachtwoordwijziging:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Geeft aan of de gebruiker momenteel buiten de site is vanwege herhaalde mislukte inlogpogingen.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Vergrendeld uit:</value></data><data name="UserId.Text" xml:space="preserve"><value>Gebruikersnaam: *</value></data><data name="UserId.Help" xml:space="preserve"><value>De unieke identificatie van de gebruiker.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Profiel instellingen bekijken</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Gebruikersrollen</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Account instellingen bekijken</value></data><data name="Name.Header" xml:space="preserve"><value>Naam</value></data><data name="Never.Text" xml:space="preserve"><value>Nooit</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Geen rollen gevonden.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Deze website is momenteel niet beschikbaar.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>U moet een geldig wachtwoord invoeren.  Neem contact op met de sitebeheerder als u niet weet wat het wachtwoord is.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Wachtwoordbeheer voor bedrijven</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Uw nieuwe wachtwoord is om veiligheidsredenen niet geaccepteerd.  Voer een wachtwoord in dat u nog niet eerder hebt gebruikt en dat lang en complex genoeg is om te voldoen aan de vereisten voor wachtwoordcomplexiteit van de site.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Uw nieuwe wachtwoord is om veiligheidsredenen niet geaccepteerd. Kies een wachtwoord dat nog niet eerder is gebruikt.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Als de ingevoerde gebruikersnaam correct is, ontvangt u binnenkort een nieuwe e-mail met een link om uw wachtwoord opnieuw in te stellen.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Het Nieuwe Wachtwoord en het Bevestigingswachtwoord moeten overeenkomen.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Voer uw nieuwe wachtwoord opnieuw in om te bevestigen.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Bevestig uw wachtwoord:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Voer uw nieuwe wachtwoord in.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Nieuw wachtwoord aanvragen</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Super User aanmaken</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Weet je zeker dat je deze gebruiker permanent wilt verwijderen?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Gebruiker permanent verwijderen</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Wachtwoord opnieuw instellen</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Gebruiker herstellen</value></data><data name="Role.Header" xml:space="preserve"><value>Rol</value></data><data name="Roles.Title" xml:space="preserve"><value>Rollen</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Pagina {0} of {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Tonen {0}-{1} of {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>E-mail versturen</value></data><data name="Start.Header" xml:space="preserve"><value>Start</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Geeft aan of deze gebruiker gedwongen is om zijn wachtwoord bij te werken.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Wachtwoord bijwerken:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Gebruiker succesvol geautoriseerd.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Gebruiker succesvol verwijderd.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>De map waarin de bestanden van deze gebruiker worden opgeslagen.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Gebruikersmap:</value></data><data name="Username.Help" xml:space="preserve"><value>Geef een gebruikersnaam op. Het moet ten minste de minimale geconfigureerde lengte hebben en een alfanumerieke waarde zijn.</value></data><data name="Username.Text" xml:space="preserve"><value>Gebruikersnaam: Wachtwoord:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>Gebruiker moet wachtwoord bijwerken bij volgende login.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Gebruiker succesvol hersteld</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} Gebruikers per pagina</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Tonen {0}-{1} of {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Gebruiker succesvol ongeautoriseerd.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Gebruiker bijgewerkt met succes.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Profiel bekijken »</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Gebruiker toevoegen</value></data><data name="Confirm.Help" xml:space="preserve"><value>Voer het wachtwoord opnieuw in om te bevestigen.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Bevestig uw wachtwoord:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Het wachtwoord en het bevestigingswachtwoord moeten overeenkomen.</value></data><data name="LastName.Help" xml:space="preserve"><value>Voer een achternaam in.</value></data><data name="LastName.Text" xml:space="preserve"><value>Uw naam: *</value></data><data name="Notify.Text" xml:space="preserve"><value>Stuur een e-mail naar nieuwe gebruiker</value></data><data name="Password.Help" xml:space="preserve"><value>Geef een wachtwoord op voor deze gebruiker.</value></data><data name="Password.Text" xml:space="preserve"><value>Wachtwoord:</value></data><data name="Random.Help" xml:space="preserve"><value>Vink dit vakje aan om een willekeurig wachtwoord te genereren.</value></data><data name="Random.Text" xml:space="preserve"><value>Willekeurig wachtwoord</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Gebruiker succesvol aangemaakt.</value></data><data name="Confirm.Required" xml:space="preserve"><value>U moet een wachtwoordbevestiging verstrekken.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>De weergavenaam is ongeldig.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Weergavenaam is verplicht.</value></data><data name="Email.RegExError" xml:space="preserve"><value>U moet een geldig e-mailadres invoeren.</value></data><data name="Email.Required" xml:space="preserve"><value>E-mail is verplicht.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Voornaam is ongeldig.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Voornaam is verplicht.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Achternaam is ongeldig.</value></data><data name="LastName.Required" xml:space="preserve"><value>Achternaam is verplicht.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>U moet een wachtwoordbevestiging verstrekken.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>U moet een wachtwoord opgeven.</value></data><data name="Password.Required" xml:space="preserve"><value>U moet een wachtwoord opgeven.</value></data><data name="Username.RegExError" xml:space="preserve"><value>De ingevoerde gebruikersnaam is ongeldig.</value></data><data name="Username.Required" xml:space="preserve"><value>Gebruikersnaam is verplicht.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Geen gebruikers gevonden.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Tonen: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Regelmatige gebruiker maken</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>U hebt niet voldoende rechten om deze actie uit te voeren.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Wachtwoord antwoord is ongeldig.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>De registratie is mislukt. Probeer het later nog eens.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Het verwijderen van de gebruiker is mislukt.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Gebruikersnaam moet uniek zijn.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Pagina niet gevonden.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Kan de gebruiker niet verwijderen.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Kan de gebruiker niet herstellen.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Kan geen rol toewijzen die niet is goedgekeurd.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Kan de gebruiker niet ontgrendelen.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Gebruiker ontgrendelen</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Gebruiker succesvol ontgrendeld.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Gegevens van account</value></data><data name="False.Text" xml:space="preserve"><value>Onwaar</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>Uit</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>Aan</value></data><data name="True.Text" xml:space="preserve"><value>Waar</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Kan gebruiker niet zuiveren die niet eerst is verwijderd. Probeer het eens. delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Kan de pagina niet vinden {0} Datum{1}'. Probeer de notatie JJJJ-MM-DD te gebruiken.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Er is een e-mail verzonden naar de gebruiker.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Als u de -- specificeert{0} Als u een vlag wilt gebruiken, moet deze op True of False worden ingesteld.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Ongeldige vlag '--{0}'. Bedoelde u --{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Niets om te updaten. Geef een of meer vlaggen door met waarden die bijgewerkt moeten worden op de gebruiker of typ 'help set-user' voor meer hulp</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Geen gebruikersnaam doorgegeven. Niets te doen.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>U moet één en slechts één vlag specificeren: --{0}, --{1}, of --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Het wachtwoord is opnieuw ingesteld.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Deze gebruiker is niet verwijderd. Niets om te herstellen.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles kan niet leeg zijn.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>Om naar een gebruiker te zoeken, moet u --id (GebruikersId), --email (E-mail van de gebruiker) of --name (Gebruikersnaam) specificeren.</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Begindatum kan niet kleiner zijn dan Einddatum.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>Gebruiker is al verwijderd. Wil je permanent verwijderen? Gebruik \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>De gebruiker is gevonden, maar het systeem kan hem niet verwijderen.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>U moet een geldige gebruikers-id opgeven als eerste argument of met de --id-flagg.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>De Gebruiker is permanent van de site verwijderd.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Een rol toevoegen aan een gebruiker&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Een rol met meerdere woorden toevoegen aan een gebruiker&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Meerdere rollen toevoegen aan een gebruiker&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Voeg een of meer DNN-beveiligingsrollen toe aan een gebruiker.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Einddatum van de rol.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Gebruikers-ID van de gebruiker waaraan de rollen worden toegevoegd. Als een getal wordt doorgegeven als het eerste argument, hoeft u niet
+            Hoe gebruik ik de &lt;span class="mono"&gt;--id&lt;/span&gt; Vlag expliciet</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Door komma's gescheiden tekenreeks van DNN-rolnamen die op de gebruiker moeten worden toegepast.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Ingangsdatum van de rol.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Kan rol niet vinden{0} '{1}'. --roles parameter accepteert alleen bestaande rollen.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Hiermee verwijdert u de opgegeven gebruiker uit het portaal. Na verwijdering kan de gebruiker nog steeds worden hersteld. Om de gebruiker permanent te verwijderen, volgt u dit commando met de &lt;code&gt;purge-user&lt;/code&gt; commando.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>De gebruikers-ID van de gebruiker. Als de vlag niet wordt gebruikt, dan moet de gebruikers-ID het eerste argument zijn.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Als waar, dan is de &amp;quot;Gebruiker uitschrijven&amp;quot; Een notificatie e-mail zal worden verzonden (meestal naar de site Admin)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Een gebruiker verwijderen&lt;/h4&gt;
+    &lt;p&gt;Dit delete is de gebruiker met een User ID van 345. De gebruiker wordt op dit moment niet permanent verwijderd. Het is in een soort prullenbak. U kunt gebruiken &lt;code&gt;get-user 345&lt;/code&gt; Klik op de gebruikersdetails en je zult zien dat de &lt;code&gt;IsDeleted&lt;/code&gt; De eigenschap is nu True.  Dus, kunt u de &lt;code&gt;restore-user&lt;/code&gt; U kunt ook de gebruiker herstellen met behulp van de gebruikersinterface van DNN. Als je de gebruiker permanent wilt verwijderen, dan moet je een tweede commando uitvoeren: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Dit is de meer expliciete vorm van bovenstaande code.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Een gebruiker verwijderen en melding verzenden&lt;/h4&gt;
+    &lt;p&gt;Hiermee verwijdert u de gebruiker met een gebruikers-id van 345 en stuurt u een e-mailmelding. Net als hierboven wordt de gebruiker op dit moment niet permanent verwijderd. Als je de gebruiker permanent wilt verwijderen, dan moet je een tweede commando uitvoeren: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Dit is de meer expliciete vorm van bovenstaande code.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>Het e-mailadres van de gebruiker die wordt opgehaald. U kunt het sterretje (&lt;span class="mono"&gt; * &lt;/span&gt;) als wildcard
+          Gebruik 0 of meer tekens.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Geeft expliciet de UserId op voor de gebruiker die wordt opgehaald.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>De gebruikersnaam van de gebruiker die wordt opgehaald. U kunt het sterretje (&lt;span class="mono"&gt; * &lt;/span&gt;) als wildcard
+          Gebruik 0 of meer tekens.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Huidige gebruiker&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Gebruiker opvragen via gebruikers-ID&lt;/h4&gt;
+
+    &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--id&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, gaat Prompt ervan uit dat het een gebruikers-ID is als deze een geheel getal is.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--id&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;U kunt expliciet gebruik maken van de &lt;span class="mono"&gt;--id&lt;/span&gt; Vlag om verwarring te voorkomen&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikers-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikersnaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith (schrijver)&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Voornaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Achternaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Laatste aanmelding&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;waar&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Gebruiker per e-mail&lt;/h4&gt;
+
+    &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze het at-symbool (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt zal aannemen dat het een e-mail is&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;U kunt expliciet gebruik maken van de &lt;span class="mono"&gt;--email&lt;/span&gt; Vlag om verwarring te voorkomen&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikers-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikersnaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith (schrijver)&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Voornaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Achternaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Laatste aanmelding&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;waar&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Zoek gebruiker op e-mail met wildcards&lt;/h4&gt;
+    &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;
+      Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze het at-symbool (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt gaat ervan uit dat het een e-mail is. Alleen de eerste overeenkomende gebruikersrecord wordt geretourneerd. Probeer het te gebruiken &lt;span class="mono"&gt;list-users&lt;/span&gt;      Gebruik deze zoekoptie als je alle overeenkomende gebruikers wilt vinden.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikers-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikersnaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith (schrijver)&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Voornaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Achternaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Laatste aanmelding&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;waar&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Gebruiker opvragen via gebruikersnaam&lt;/h4&gt;
+    &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze geen getal is en niet het at-symbool bevat (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt zal aannemen dat het een gebruikersnaam is&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;U kunt expliciet gebruik maken van de &lt;span class="mono"&gt;--username&lt;/span&gt; Vlag om verwarring te voorkomen&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikers-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikersnaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith (schrijver)&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Voornaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Achternaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Laatste aanmelding&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;waar&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Zoek naar gebruiker op gebruikersnaam met wildcards&lt;/h4&gt;
+    &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze geen getal is en niet het at-symbool bevat (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt zal aannemen dat het een gebruikersnaam is&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (waarde mag geen @-symbool bevatten of als een Integer worden geïnterpreteerd om dit te kunnen doen)
+    (werk)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikers-ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Gebruikersnaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-mail&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith (schrijver)&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Voornaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Achternaam&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Laatste aanmelding&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;waar&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Zoek gebruikers op basis van e-mail of gebruikersnaam. Ondersteunt gedeeltelijke matching op e-mail of gebruikersnaam. U kunt alleen zoeken op een vlag tegelijk. Vlaggen mogen niet gecombineerd worden.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Een zoekpatroon om te zoeken in het e-mailadres van de gebruiker. U kunt het sterretje (&lt;span class="mono"&gt; * &lt;/span&gt;) als jokerteken om 0 of meer tekens aan te geven</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Paginagrootte voor de pagina. Max is 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Paginanummer om records te tonen.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>De naam van de DNN-beveiligingsrol waarvan u de leden wilt weergeven. BELANGRIJK: zoeken met wildcards is op dit moment NIET ingeschakeld voor deze vlag. Rolnamen zijn hoofdlettergevoelig, maar de spaties moeten overeenkomen.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Een zoekpatroon om te zoeken in de gebruikersnaam. U kunt het sterretje (&lt;span class="mono"&gt; * &lt;/span&gt;) als jokerteken om 0 of meer tekens aan te geven</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Alle gebruikers in Huidige Portal weergeven&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Zoek naar gebruikers op e-mail&lt;/h4&gt;
+        &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze het at-symbool (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt zal aannemen dat het een e-mail is&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Gebruikers-ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Gebruikersnaam&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E-mail&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith (schrijver)&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Voornaam&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Achternaam&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Laatste aanmelding&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Zoek naar gebruikers op e-mail met behulp van jokertekens&lt;/h4&gt;
+        &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze het at-symbool (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt zal aannemen dat het een e-mail is&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--email&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Gebruikers-ID&lt;/th&gt;
+                    &lt;th&gt;Gebruikersnaam&lt;/th&gt;
+                    &lt;th&gt;E-mail&lt;/th&gt;
+                    &lt;th&gt;DisplayName&lt;/th&gt;
+                    &lt;th&gt;Voornaam&lt;/th&gt;
+                    &lt;th&gt;Achternaam&lt;/th&gt;
+                    &lt;th&gt;Laatste aanmelding&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;John Smith (schrijver)&lt;/td&gt;
+                    &lt;td&gt;John.&lt;/td&gt;
+                    &lt;td&gt;Smith.&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;Jerry Smithson (schrijver)&lt;/td&gt;
+                    &lt;td&gt;Jerry.&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Zoek naar gebruikers op gebruikersnaam&lt;/h4&gt;
+        &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze geen getal is en niet het at-symbool bevat (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt zal aannemen dat het een gebruikersnaam is&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Gebruikers-ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Gebruikersnaam&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E-mail&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith (schrijver)&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Voornaam&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Achternaam&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Laatste aanmelding&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IsAuthorized&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;waar&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Aangemaakt&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IsVerwijderd&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;onwaar&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Zoek naar gebruiker op gebruikersnaam met wildcards&lt;/h4&gt;
+        &lt;h5&gt;Impliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;p&gt;Wanneer u een enkele waarde na de opdrachtnaam opgeeft, als deze geen getal is en niet het at-symbool bevat (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt zal aannemen dat het een gebruikersnaam is&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Expliciet gebruik van &lt;span class="mono"&gt;--username&lt;/span&gt; vlag&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Gebruikers-ID&lt;/th&gt;
+                    &lt;th&gt;Gebruikersnaam&lt;/th&gt;
+                    &lt;th&gt;E-mail&lt;/th&gt;
+                    &lt;th&gt;Laatste aanmelding&lt;/th&gt;
+                    &lt;th&gt;IsVerwijderd&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;onwaar&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;onwaar&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Gebruikers in een DNN-beveiligingsrol weergeven&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Gebruikers-ID&lt;/th&gt;
+                    &lt;th&gt;Gebruikersnaam&lt;/th&gt;
+                    &lt;th&gt;E-mail&lt;/th&gt;
+                    &lt;th&gt;Laatste aanmelding&lt;/th&gt;
+                    &lt;th&gt;IsVerwijderd&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;admin&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;onwaar&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;tuser1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;onwaar&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;onwaar&lt;/td&gt;
+                    &lt;td&gt;waar&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Maakt een nieuwe gebruikersrecord aan in het portaal</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>Of het gebruikersaccount is geautoriseerd. Standaardwaarde is true als deze niet is opgegeven.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Het e-mailadres van de gebruiker</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>De voornaam van de gebruiker</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>De achternaam van de gebruiker</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Als dit waar is, wordt de systeemmail naar het e-mailadres van de gebruiker gestuurd. Het type e-mail wordt bepaald
+            Door het registratietype. Als dit niet wordt doorgegeven, worden de standaard portalinstellingen gevolgd. Als de site
+            Als de registratiemodus is ingesteld op Geen, wordt er geen e-mail verzonden, ongeacht de waarde van &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>Het wachtwoord voor de gebruikersaccount. Als dit niet is opgegeven, wordt een willekeurig wachtwoord gegenereerd. Merk op dat tenzij u
+            Als u de gebruiker dwingt om zijn wachtwoord opnieuw in te stellen, moet u ervoor zorgen dat &lt;em&gt;iemand&lt;/em&gt; U ontvangt het wachtwoord op uw e-mailadres.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>De gebruikersnaam van de gebruiker</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Een nieuwe gebruiker maken met alleen de vereiste waarden&lt;/h4&gt;
+    &lt;p&gt;Dit genereert een willekeurig wachtwoord en wijst het toe aan de nieuw gemaakte gebruiker. Weergavenaam wordt gegenereerd door samenvoegen
+      Vul uw voor- en achternaam in. Merk op dat omdat "van Doorne" een spatie bevat, we het tussen dubbele aanhalingstekens moeten plaatsen. De
+      De resulterende schermnaam zal "Erik van Doorne" zijn.&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Hiermee stelt u het token voor het opnieuw instellen van het wachtwoord in voor de gebruiker. &lt;em&gt;Het wachtwoord van de gebruiker wordt niet automatisch opnieuw ingesteld&lt;/em&gt;. Standaard is dit
+    Dit commando zal de e-mail voor het resetten van het wachtwoord naar de gebruiker sturen. U kunt dit gedrag negeren door de &lt;code&gt;--notify&lt;/code&gt;    Vlag met een waarde van &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Gebruikersnaam van de gebruiker naar wie u een link voor het resetten van uw wachtwoord wilt sturen.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Als dit waar is, wordt de systeemmail naar het e-mailadres van de gebruiker gestuurd.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Hiermee kunt u verschillende waarden instellen die betrekking hebben op de opgegeven gebruiker.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Goedkeuringsstatus van de gebruiker.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>De naam die voor de gebruiker moet worden weergegeven.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>Het e-mailadres dat voor de gebruiker moet worden ingesteld.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>De voornaam van de gebruiker.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>De UserId voor de gebruiker die wordt bijgewerkt. Deze waarde is verplicht, maar als u de waarde doorgeeft als het eerste argument na de
+                    Als u de opdrachtnaam gebruikt, hoeft u niet expliciet de &lt;span class="mono"&gt;--id&lt;/span&gt; (zie de voorbeelden hieronder)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>De achternaam van de gebruiker.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>Het nieuwe wachtwoord dat aan de gebruiker moet worden toegewezen. Het wachtwoord moet geldig zijn volgens de wachtwoordregels van de site.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>De gebruikersnaam die voor de gebruiker moet worden ingesteld.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Een gebruiker goedkeuren/niet goedkeuren&lt;/h4&gt;
+        &lt;p&gt;
+            De gebruiker met een gebruikers-id van 345 wordt goedgekeurd/niet goedgekeurd. In dit voorbeeld wordt true doorgegeven voor de &lt;span class="mono"&gt;--approve&lt;/span&gt;            vlag.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;De gebruikersnaam van een gebruiker wijzigen&lt;/h4&gt;
+        &lt;p&gt;Wijzigt de gebruikersnaam van de gebruiker met een gebruikers-ID van 345 in &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;De naam van een gebruiker wijzigen Eigenschappen&lt;/h4&gt;
+        &lt;p&gt;
+            Hiermee stelt u de voornaam, achternaam en weergavenaam in voor de gebruiker met een id van 345. Merk op dat &lt;em&gt;John.&lt;/em&gt; en &lt;em&gt;Smith.&lt;/em&gt;            Je hoeft niet omringd te worden door aanhalingstekens, maar &lt;em&gt;Johnny Smith&lt;/em&gt; Het is meer dan één woord.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Hiermee kunt u de informatie van de huidige gebruiker weergeven of een gebruiker ophalen op basis van zijn gebruikers-ID, gebruikersnaam of e-mailadres.
+    Ondersteunt gedeeltelijk zoeken. Geeft de eerste gevonden gebruiker als resultaat.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Gebruikersopdrachten</value></data><data name="Answer.Help" xml:space="preserve"><value>Voer een antwoord op de wachtwoordvraag in.</value></data><data name="Answer.Required" xml:space="preserve"><value>U moet een wachtwoord opgeven.</value></data><data name="Answer.Text" xml:space="preserve"><value>Antwoord: Wachtwoord vergeten?</value></data><data name="Question.Help" xml:space="preserve"><value>Voer een wachtwoordvraag in die gebruikt moet worden bij het ophalen van het wachtwoord.</value></data><data name="Question.Required" xml:space="preserve"><value>U moet een wachtwoordvraag opgeven.</value></data><data name="Question.Text" xml:space="preserve"><value>Wachtwoord vraag: *</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Instemming met voorwaarden</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Heeft niet ingestemd met de voorwaarden</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Verzoek om verwijdering</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Gebruiker heeft ingestemd met de gebruiksvoorwaarden</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Gebruiker heeft niet ingestemd met de gebruiksvoorwaarden</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Gebruiker heeft verwijdering van site aangevraagd</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>De gebruiker heeft akkoord gegaan met de gebruiksvoorwaarden en privacyverklaring van deze site via het toestemmingsmechanisme voor gegevens</value></data><data name="LastConsented.Help" xml:space="preserve"><value>De laatste keer dat de gebruiker akkoord ging met de voorwaarden van deze site. Als de voorwaarden sindsdien zijn gewijzigd, kan de gebruiker worden gemarkeerd als niet-instemming.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Laatst ingestemd op</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Verwijderde gebruikers verwijderen</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Wil je verwijderde gebruikers permanent verwijderen? U kunt deze bewerking niet ongedaan maken.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alle verwijderde gebruikers zijn verwijderd</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kan niet alle gebruikers verwijderen</value></data></root>

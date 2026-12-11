@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Gweld Statws Trefnlennu</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Gweld Hanes Trefnlennu</value></data><data name="plType.Text" xml:space="preserve"><value>Enw a Chynulliad Llawn y Dosbarth</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Galluogi Trefnlennu</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Amlder</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Gosodwch y cyfnod amser i bennu pa mor aml y rhedir y dasg yma.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Munud</value></data><data name="Days.Text" xml:space="preserve"><value>Diwrnodau</value></data><data name="Hours.Text" xml:space="preserve"><value>awr</value></data><data name="Weeks.Text" xml:space="preserve"><value>Wythnosau</value></data><data name="Months.Text" xml:space="preserve"><value>Misoedd</value></data><data name="Years.Text" xml:space="preserve"><value>Blynyddoedd</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Ail- geisio' r amser</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Gosod yr amser i ail-redeg y dasg yma ar ôl methiant.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Cadw Hanes Trefnlennu</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Dewiswch y nifer o eitemau i' w cadw yn yr hanes trefnlennu.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Rhedeg ar Digwyddiad</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Dewiswch "Dechrau Cymhwysiad" i redeg y digwyddiad hwn pan mae'r cymhwysiad gwe yn dechrau. Noder y gallai digwyddiadau sy'n rhedeg ar APPLICATION_END beidio â rhedeg yn ddi-os ar rai gwesteiwyr.</value></data><data name="None.Text" xml:space="preserve"><value>Dim</value></data><data name="All.Text" xml:space="preserve"><value>&amp; Pob un</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Gweithredoedd</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Brithwch y blwch yma i redeg y digwyddiad yma unwaith am bob amlder a gollwyd yn ystod unrhyw amser di- weiniwr.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Dibyniadau Gwrthrych</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Rhowch y tabl neu' r gwrthrych arall mae' r digwyddiad yma yn dibynnu arno.  Er enghraifft, "Defnyddwyr,DefnyddwyrAr-lein"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Mae eich newidiadau wedi eu cadw.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Mae' r eitem trefnlennu wedi ei dileu.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Methu dileu' r eitem trefnlennu. Ceisiwch eto yn ddiweddarach.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Golygu Tasg</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Amserlen&lt;/h1&gt;&lt;p&gt;Caniatâ i chi drefnu tasgau i' w rhedeg mewn cyfnodau penodedig.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Dyma' r enw dosbarth llawn wedi ei ddilyn gan enw' r cysawd.  Er enghraifft, "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Enw Gweinydd:</value></data><data name="plServers.Help" xml:space="preserve"><value>Hidlo tasgau trefnlenedig gan weinydd unigol neu ddewis Popeth i weld pob tasg.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Eiliadau</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Brithwch y blwch yma i alluogi' r trefnu ar gyfer y dasg yma.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Rhowch enw ar gyfer y dasg trefnlenedig.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Enw Cysylltiedig</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Rhedeg Nawr</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>&amp; Dileu</value></data><data name="RunNow.Text" xml:space="preserve"><value>@ info</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Mae' r math o eitem trefnlennu angenrheidiol.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Mae' r amrediad amledd o 1 i 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Rhaid i chi osod gwerth Amlder o 1 i 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Mae' r amrediad Amlder Ail- geisio o 1 i 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Dyddiad/Amser Dechrau Trefnlennu</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Rhowch y dyddiad/amser dechrau ar gyfer y dasg trefnu.  Noder: Os yw' r gweinydd i lawr yn yr amser trefnus neu os mae swyddi eraill yn rhedeg eisoes, yna rhedir y swydd cyn gynted ag y daw' r gweinydd ar-lein eto.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Mae'r gwerthoedd am amlder ac ail-geisio yn annilys gan fod yr amser ail-geisio yn fwy na'r amser amlder.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Ychwanegu Eitem at y Trefnlen</value></data><data name="Type.Header" xml:space="preserve"><value>Math</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Galluogi</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>CYFRYNGAU AMSER</value></data><data name="NextStart.Header" xml:space="preserve"><value>Dechrau Nesaf</value></data><data name="NextStart.Label" xml:space="preserve"><value>Dechrau Nesaf</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Hanes</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Bob</value></data><data name="Minute.Text" xml:space="preserve"><value>Munud</value></data><data name="Hour.Text" xml:space="preserve"><value>awr</value></data><data name="Day.Text" xml:space="preserve"><value>Diwrnod</value></data><data name="n/a.Text" xml:space="preserve"><value>n/a</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Trefnlennu</value></data><data name="Name.Header" xml:space="preserve"><value>Enw Tasg</value></data><data name="History.Text" xml:space="preserve"><value>Gweld Hanes</value></data><data name="Status.Text" xml:space="preserve"><value>Gweld Statws</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Cofnodion</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Modd Trefnlennydd:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Mae'r dull Amserydd yn cadw trywydd ar wahân i weithredu tasgau trefnus tra bod y broses weithredol yn fyw. Fel arall, mae' r dull cais yn gweithredu tasgau pan wneir cais HTTP.  Gallwch hefyd analluogi'r trefnydd drwy ddewis Analluog.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Analluogwyd</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Dull Amserydd</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Dull Cais</value></data><data name="Settings.Text" xml:space="preserve"><value>Gosodiadau</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Oedi Trefnlennu:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Y nifer o funudau dylai'r system aros cyn rhedeg unrhyw waith trefnus ar ôl ailgychwyn. 1 munud yw' r rhagosodyn.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Dylai' r gwerth fod mewn munudau.</value></data><data name="Started.Header" xml:space="preserve"><value>Cychwynnwyd</value></data><data name="Ended.Header" xml:space="preserve"><value>Diwedd</value></data><data name="Duration.Header" xml:space="preserve"><value>Dyddiad</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Llwyddiant</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Dechrau/Diweddu/Dechrau Nesaf</value></data><data name="Notes.Header" xml:space="preserve"><value>Nodiadau</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Hanes Tasgau</value></data><data name="Description.Header" xml:space="preserve"><value>Disgrifiad</value></data><data name="Start.Header" xml:space="preserve"><value>Dechrau/Diwedd/Nesaf</value></data><data name="Server.Header" xml:space="preserve"><value>Rhedeg ar y Gweinydd</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>&amp; Cyflwr:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Uchafswm trywyddau:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Trywyddau Gweithredol:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Trywyddau Rhydd:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Gorchymyn:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Prosesu eitemau</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Dibyniadau Gwrthrych </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Chwaraewyd Gan: </value></data><data name="Thread.Header" xml:space="preserve"><value>&amp; Trywydd: </value></data><data name="Servers.Header" xml:space="preserve"><value>Gweinyddion: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Eitem yn y Ciw</value></data><data name="Overdue.Header" xml:space="preserve"><value>Wedi' i Ddim </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Amser ar ôl: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Does dim tasgau yn y ciw</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>@ info: status</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Mae'r trefnydd wedi ei analluogi ar hyn o bryd.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Wedi'i atal â llaw o'r dudalen statws trefnydd</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Cychwyn</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Atal</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Cadw</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Cyflwr Trefnlennu</value></data><data name="Stop.Header" xml:space="preserve"><value>Atal</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>Ciw Tasgau</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Hanes Trefnlennu</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Hanes Tasgau: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Diddymu</value></data><data name="Update.Text" xml:space="preserve"><value>Diweddaru</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>DIM YN DDAGOS</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>Yn aros am yr edefyn i agor</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>SCHEDULEN DIGWYDDIAD YN RHEOLI</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>SCHEDULAR RUNNING TIMER</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>SCHEDULAR REQUEST RUNNING</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>WEDI AROS AM GYFRIFON</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>YN CYSYLLTU</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Diweddarwyd gosodiadau' r trefnydd yn llwyddiannus.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Methu diweddaru gosodiadau'r trefnydd. Ceisiwch eto yn ddiweddarach.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Cychwynnodd y Trefnydd yn llwyddiannus.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Methu cychwyn y trefnydd. Ceisiwch eto yn ddiweddarach.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Terfynodd y trefnydd yn llwyddiannus.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Methu atal y trefnydd. Ceisiwch eto yn ddiweddarach.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Trefnlennu Cychwyn</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Terfynu Trefnlen</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>I osgoi methiannau, mae' n argymelledig iawn i chi osod y trefnydd yma i redeg ar y gweinydd( au) gwe canlynol:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Parhau beth bynnag?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Oedi Cychwyn Trefnlennu (eiliadau):</value></data><data name="processing.Text" xml:space="preserve"><value>Prosesu...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Methu ychwanegu'r eitem yma at y trefnlen. Ceisiwch eto yn ddiweddarach.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Rhedeg ar y Gweinydd</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>Dyddiad</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Trefnlennydd</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Diweddarwyd y ffeil yn llwyddiannus.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Methu diweddaru'r eitem trefnlennu. Ceisiwch eto yn ddiweddarach.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Creuwyd yr eitem trefnlennu yn llwyddiannus.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Methu creu' r eitem trefnlennu. Ceisiwch eto yn ddiweddarach.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Ydych chi'n siŵr eich bod am ddileu'r eitem trefnlennu yma?</value></data><data name="Yes.Text" xml:space="preserve"><value>&amp; # 160; IeQShortcut</value></data><data name="No.Text" xml:space="preserve"><value>&amp; # 160; Na</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Ydych chi'n siŵr eich bod am ddiddymu'ch newidiadau?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Amser Gweinydd:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Ychwanegu Tasg</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} canlyniadau fesul tudalen</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Dangos {0}-{1} o {2} canlyniadau</value></data><data name="Servers.Text" xml:space="preserve"><value>Gweinyddion</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>llai na munud</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>munud</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>munud</value></data><data name="HourSingular.Text" xml:space="preserve"><value>awr</value></data><data name="HourPlural.Text" xml:space="preserve"><value>awr</value></data><data name="DaySingular.Text" xml:space="preserve"><value>diwrnod</value></data><data name="DayPlural.Text" xml:space="preserve"><value>diwrnod</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Methu nôl y manylion tasg. Gweler y cofnod digwyddiadau am fwy o fanylion.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Pan benodir, y --{0} ni all y faner fod yn wag.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Pan benodir, y --{0} Rhaid i' r faner fod yn rhif.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Pan benodir, y --{0} Rhaid i' r faner fod yn Gwir neu' n Ffug.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>Y --{0} Mae angen baneri.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Rhaid i chi benodi ID yr eitem trefnu gan ddefnyddio'r --{0} Bandiau neu drwy basio' r rhif fel yr ymresymiad cyntaf.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Mae' r dasg wedi ei analluogi eisoes.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Mae' r dasg wedi ei galluogi eisoes.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Dim tasg wedi' i chanfod gyda ID {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Tasg {0} wedi' i ganfod.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} canfuwyd tasgau.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Diweddarwyd y dasg yn llwyddiannus.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Methwyd diweddaru' r dasg.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Nôl manylion am y dasg Trefnydd penodedig. Mae DNN yn cyfeirio at y rhain fel trefnlenni neu eitemau trefnydd. Mae Prompt yn cyfeirio atynt fel tasgau.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Y dynodiad trefnlennu ar gyfer yr eitem rydych am ei nôl. Os ydych yn pasio'r ID fel y gwerth cyntaf ar ôl enw'r gorchymyn, nid oes angen i chi ddefnyddio'r &lt;span class="mono"&gt;--id&lt;/span&gt; enw' r faner.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Cyrchu Tasg&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Canlyniadau&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;FfrindName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Neges Newydd&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Math&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;NesafDechrau&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Galluogi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Creuwyd&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;DyddiadDefault color scheme&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Nôl rhestr o dasgau trefnlenedig yn seiliedig ar y meini prawf penodedig. Mae DNN yn cyfeirio at y rhain fel trefnlenni neu eitemau trefnydd. Mae Prompt yn cyfeirio atynt fel tasgau.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Pan benodir, bydd Prompt yn dychwelyd tasgau sydd wedi eu galluogi (os yw'r faner yma wedi ei gosod i wir) neu analluog (os yw'r faner yma wedi ei gosod i ffug). Os na phenodir y faner yma, bydd Prompt yn dychwelyd tasgau waeth beth fo'u cyflwr galluog.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Pan benodir, bydd Prompt yn dychwelyd tasgau y mae eu Enw Cysylltiedig yn cydweddu â' r mynegiad. Cynhelir cydweddu llythrennau gwyllt drwy' r seren ( &lt;span class="mono"&gt;*&lt;/span&gt; ) i gynrychioli sero (0) neu fwy o nodau.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Rhestr Pob Tasg&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Canlyniadau&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FfrindName&lt;/th&gt;
+      &lt;th&gt;NesafDechrau&lt;/th&gt;
+      &lt;th&gt;Galluogi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Neges&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;&amp; Gwaredu Celc&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Dileu Ffeiliau Dibyniaeth&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Gwagio Byffer Cofnodion&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;&amp; Gwaredu Celc&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Canfuwyd 10 tasg&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Rhestr Pob Tasg Galluog&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Canlyniadau&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FfrindName&lt;/th&gt;
+      &lt;th&gt;NesafDechrau&lt;/th&gt;
+      &lt;th&gt;Galluogi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Neges&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;&amp; Gwaredu Celc&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Dileu Hanes&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Chwilio:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Canfuwyd 4 dasg&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Rhestr o' r holl dasgau sy' n dechrau gyda &amp;quot;&amp; Gwaredu Iaith&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Canlyniadau&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FfrindName&lt;/th&gt;
+      &lt;th&gt;NesafDechrau&lt;/th&gt;
+      &lt;th&gt;Galluogi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;&amp; Gwaredu Celc&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Dileu Ffeiliau Dibyniaeth&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Gwagio Byffer Cofnodion&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;&amp; Gwaredu Celc&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;&amp; Gwaredu Celc Allbwn&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Dileu Hanes&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Gwagio Defnyddwyr Ar-lein&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Canfuwyd 7 tasg&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Rhestr o' r holl dasgau a weithredir sy' n dechrau gyda &amp;quot;&amp; Gwaredu Iaith&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Canlyniadau&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FfrindName&lt;/th&gt;
+      &lt;th&gt;NesafDechrau&lt;/th&gt;
+      &lt;th&gt;Galluogi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;&amp; Gwaredu Celc&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Dileu Hanes&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;gwir&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;Canfuwyd 2 dasg&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Gosod neu ddiweddaru priodweddau ar y dasg Trefnlenedig penodol.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Os yn wir, bydd y dasg benodol yn cael ei galluogi. Os yn ffug, analluogir y dasg benodol.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Dynodiad y dasg rydych am ei diweddaru. Gallwch osgoi teipio'r &lt;span class="mono"&gt;--id&lt;/span&gt; &amp; # 160; baneri gan basio' r ID Trefnlen fel yr ymresymiad cyntaf.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Analluogi' r &amp;quot;Dileu Hanes&amp;quot; Tasg&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Canlyniadau&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;FfrindName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Dileu Hanes&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Math&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;NesafDechrau&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Galluogi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ffug&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Creuwyd&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;DyddiadDefault color scheme&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        Diweddaru
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Gorchmynion Trefnlennydd</value></data></root>

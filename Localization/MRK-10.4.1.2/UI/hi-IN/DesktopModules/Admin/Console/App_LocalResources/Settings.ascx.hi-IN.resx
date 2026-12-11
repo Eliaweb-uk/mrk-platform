@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>कंसोल विन्यास</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;कंसॉल मॉड्यूल नेविगेशन में सहायता के लिए चिह्नों और लिंक, या श्रेणियों के रूप में बाल पृष्ठों को प्रदर्शित करता है।  कंसोल मॉड्यूल में4अलग- अलग प्रदर्शक मोड हैं:
+&lt;ul&gt;&lt;li&gt;औज़ार- नुस्ख़े के रूप में विवरण के साथ छोटे प्रतीक (छोटे प्रतीक, सरल दृश्य)&lt;/li&gt;
+&lt;li&gt;औज़ार- युक्तियों के रूप में बड़े प्रतीक विवरण (बड़े प्रतीक, सरल दृश्य)&lt;/li&gt;
+&lt;li&gt;विवरण के साथ छोटे प्रतीक सूची (छोटे प्रतीक, विस्तृत दृश्य) Name&lt;/li&gt;
+&lt;li&gt;विस्तृत विवरण के साथ बड़ा प्रतीक सूची (बड़े प्रतीक, विस्तृत दृश्य) Name&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;पृष्ठ विन्यास कंसोल मॉड्यूल पर निर्भर करता है:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;पृष्ठ नाम&lt;/td&gt;&lt;td&gt;इसका नाम 'अंग्रेजी शब्दकोश' के नाम पर रखा गया है।&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;पृष्ठ वर्णन&lt;/td&gt;&lt;td&gt;पृष्ठ वर्णन औज़ार- नुस्ख़ा या विवरण के रूप में दिखाया जाता है.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;अक्षम&lt;/td&gt;&lt;td&gt;श्रेणी शीर्षक दिखाया जाता है यदि पृष्ठ में 'अक्षम' चेक किया गया है. अक्षम पृष्ठ के शाखा पृष्ठ शीर्षक के नीचे दिखाए जाएँगे.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;प्रतीक फ़ाइल&lt;/td&gt;&lt;td&gt;यह प्रतीक छोटे प्रतीक दृश्य में उपयोग में आता है.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;बड़ा प्रतीक फ़ाइल&lt;/td&gt;&lt;td&gt;यह प्रतीक बड़े प्रतीक दृश्यों में उपयोग में आता है.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;नुस्ख़ा: 'मेन्यू में शामिल करें' विन्यास मेन्यू से पृष्ठों को छुपाएगा, लेकिन कंसोल नहीं.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;कंसोल मॉड्यूल विन्यास&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;इसकी संतान दिखाएँ&lt;/td&gt;&lt;td&gt;पृष्ठ चुनने पर उस पृष्ठ के सभी शाखा पृष्ठ दिखाई देंगे. मौज़ूदा पृष्ठ के सभी शाखा पृष्ठों को दिखाने के लिए इस क्षेत्र को खाली छोड़ दें.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;डिफ़ॉल्ट प्रतीक आकार&lt;/td&gt;&lt;td&gt;प्रतीक आकार निर्धारित करता है.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;प्रतीक आकार बदलें&lt;/td&gt;&lt;td&gt;उपयोक्ता को प्रतीकों का आकार बदलने की अनुमति दें.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;डिफ़ॉल्ट दृश्य&lt;/td&gt;&lt;td&gt;डिफ़ॉल्ट दृश्य निर्धारित करता है. सरल दृश्य औज़ार- नुस्खों के रूप में पृष्ठ वर्णन के साथ प्रतीक दिखाएगा. विस्तृत दृश्य प्रत्येक वस्तु के लिए वर्णन के साथ सूची दिखाएगा.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;दृश्य परिवर्तन स्वीकारें&lt;/td&gt;&lt;td&gt;उपयोक्ता को विस्तृत तथा सरल दृश्यों के बीच स्विच करने देता है.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;औज़ार- नुस्ख़ा दिखाएँ&lt;/td&gt;&lt;td&gt;जब सरल दृश्य में प्रतीकों पर होवर किया जाए तो विस्तृत वर्णन के साथ औज़ार- नुस्ख़ा दिखाएँ.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;चौड़ाई&lt;/td&gt;&lt;td&gt;प्रतीकों को आड़ा विस्तारित करने के लिए इस क्षेत्र को खाली छोड़ें या कंसोल चौड़ाई को कम करने के लिए पिक्सेल मूल्य भरें.  उदाहरण प्रतीकों के2स्तंभों के लिए इस मूल्य को 400 पर सेट करें.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;नुस्ख़ा: आप 'चिह्न आकार बदलें' तथा 'दृश्य परिवर्तन स्वीकारें' को अनचेक करके उपयोक्ताओं को पृष्ठ के लेआउट को बदलने से रोक सकते हैं.&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>उपयोक्ता को प्रतीकों के आकार बदलने की अनुमति देने के लिए इस बक्से को चेक करें.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>प्रतीक आकार बदलें स्वीकारें</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>विस्तृत तथा सरल दृश्य के बीच स्विच करने के लिए इस बक्से को चेक करें.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>दृश्य परिवर्तन स्वीकारें</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>प्रतीक आकार निर्धारित करता है.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>डिफ़ॉल्ट प्रतीक आकार</value></data><data name="DefaultView.Help" xml:space="preserve"><value>डिफ़ॉल्ट दृश्य निर्धारित करता है. सरल दृश्य औज़ार- नुस्खों के रूप में पृष्ठ वर्णन के साथ प्रतीक दिखाएगा. विस्तृत दृश्य प्रत्येक वस्तु के लिए वर्णन के साथ सूची दिखाएगा.</value></data><data name="DefaultView.Text" xml:space="preserve"><value>डिफ़ॉल्ट दृश्य</value></data><data name="ParentTab.Help" xml:space="preserve"><value>पृष्ठ चुनने पर उस पृष्ठ के सभी शाखा पृष्ठ दिखाई देंगे. मौज़ूदा पृष्ठ के सभी शाखा पृष्ठों को दिखाने के लिए इस क्षेत्र को खाली छोड़ दें.</value></data><data name="ParentTab.Text" xml:space="preserve"><value>इसकी संतान दिखाएँ</value></data><data name="Hide.Text" xml:space="preserve"><value>सरल दृश्य</value></data><data name="IconFile.Text" xml:space="preserve"><value>छोटे प्रतीक (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>बड़े प्रतीक (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>विस्तृत दृश्य</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>जब सरल दृश्य में प्रतीकों पर  cursor रखा जाता है तो विस्तृत वर्णन दिखाने के लिए इस बक्से को चेक करें.</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>औज़ार- नुस्ख़ा दिखाएँ</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>प्रतीकों को आड़ा विस्तारित करने के लिए खाली छोड़ें या कंसोल की चौड़ाई कम करने के लिए पिक्सेल मूल्य भरें.  उदाहरण इनपुट इस मूल्य को प्रतीकों के2स्तंभों के लिए 400 पर सेट करें.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>चौड़ाई</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>पैरेन्ट पृष्ठ को शामिल करने के लिए इस बक्से को चेक करें.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>पैरेंट शामिल करें</value></data><data name="Group.Text" xml:space="preserve"><value>समूह</value></data><data name="Normal.Text" xml:space="preserve"><value>सामान्य</value></data><data name="Profile.Text" xml:space="preserve"><value>प्रोफ़ाइल</value></data><data name="Mode.Help" xml:space="preserve"><value>मॉड्यूल के मोड को चुनें.</value></data><data name="Mode.Text" xml:space="preserve"><value>मोड</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>आप व्यक्तिगत पृष्ठों की दृश्यता प्रबंधित कर सकते हैं.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>पृष्ठ दृश्य विन्यास:</value></data><data name="Friends.Text" xml:space="preserve"><value>दोस्त</value></data><data name="User.Text" xml:space="preserve"><value>उपयोक्ता</value></data><data name="IconNone.Text" xml:space="preserve"><value>कोई प्रतीक नहीं</value></data><data name="Members.Text" xml:space="preserve"><value>सदस्य</value></data><data name="Owner.Text" xml:space="preserve"><value>मालिक</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>पृष्ठ सूची को फिर से अनुक्रमित करने के लिए इस बक्से को चेक करें ताकि पैरेंट पृष्ठ तथा उनके बाल पृष्ठ सूची के अंत में दिखाई जाएँ.  यह एक ही स्थान पर माता और पुत्र के चित्रों को रखने की अनुमति देता है।  अन्यथा, सभी पृष्ठों को वर्णानुक्रम में दिखाने के लिए इस बक्से को अनचेक करें.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>पदानुक्रम के अनुसार वस्तुएँ छांटें</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>मेन्यू में छुपे पृष्ठों को शामिल करने के लिए इस बक्से को चेक करें.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>छुपे पृष्ठों को शामिल करें</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>İçerik Düzenle</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Text/HTML Modülü, sade metin, zengin metin veya HTML'yi göstermektedir. Beş farklı düzenleme görünümü mevcuttur: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Temel Metin Kutusu / Metin&lt;/strong&gt;: Temel metin ve HTML etiketlerini gösterir.  Yeni bir satıra girilmiş metin, satır kırımı olarak gösterilir. Metin tarzı, tarz sayfanızda belirlendiği gibi Normal tarzıdır.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Temel Metin Kutusu / HTML&lt;/strong&gt;: HTML biçiminde temel metin göster.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Temel Metin Kutusu / Ham&lt;/strong&gt;: HTML biçiminde temel metin göster. Yeni bir satıra girilmiş metin, satır kırımı olarak gösterilmiyor.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Zengin metin düzenleyici / HTML&lt;/strong&gt;: Diğer kaynaklardan HTML' yi yapıştırmanıza izin verir.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Zengin metin düzenleyici / tasarım&lt;/strong&gt;: Hiper bağlantılar, e- posta bağlantıları, Dosya Yöneticisi resim galerisi, noktalama işaretleri, hece ölçüsü ve daha fazlası gibi işlevsellikle tam bir söz işlemci veya WYSIWYG (Ne Gördün Ne Aldın) editör.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Buna ek olarak, modül ayrıca sürüm yönetimi ve iş akışını da destekler.  Community Edition'da iki çalışma akış modu mevcuttur - Direct Publish ve Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>İçerikinizi Giriş Yapmak İçin Buraya Tıklayın</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Düzenle (Kalpazan simgesi) Eylem Menüsü'nden "İçerik Düzenle"yi seçin.</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>İçerik girmek için Edit Mode' da olmanız gerekir, sonra içeriği yönetmek için Modülün Etkinlik Menüsü veya Modülün Etkinlik Düğmelerini kullanabilirsiniz</value></data><data name="Workflow.Action" xml:space="preserve"><value>İş Akışını</value></data><data name="MyWork.Action" xml:space="preserve"><value>İşim</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Kalın</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Çerçeve</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>İtalyanca</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Çizgi</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Alt çizgi</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>İptal Et</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Bağlantı Yarat</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Düzenle</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Ortaya Doğrula</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Sola doğrulat</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Sağa doğru</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Düzenli Liste</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Kaydet</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Düzensiz Liste</value></data></root>

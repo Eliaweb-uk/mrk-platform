@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>उन्नत</value></data><data name="Date.Text" xml:space="preserve"><value>तारीख़</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>निर्दिष्ट समय के भीतर संशोधित खोज परिणामों को सीमित करें.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>अंतिम परिवर्धित:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>उल्लेखित स्रोत से खोज परिणामों को सीमित करें.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>फ़िल्टर:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>उल्लेखित टैग के साथ खोज परिणामों को सीमित करें.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>टैग के द्वारा फ़िल्टर:</value></data><data name="NoResults.Text" xml:space="preserve"><value>कोई परिणाम नहीं मिला.</value></data><data name="optionAll.Text" xml:space="preserve"><value>सभी</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 दिन</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 दिन</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 दिन</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 दिन</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 वर्ष</value></data><data name="Relevance.Text" xml:space="preserve"><value>प्रासंगिकता</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>परिणाम प्रति पृष्ठ:</value></data><data name="Source.Text" xml:space="preserve"><value>स्रोत:</value></data><data name="Tags.Text" xml:space="preserve"><value>टैग:</value></data><data name="btnClear.Text" xml:space="preserve"><value>उन्नत साफ करें</value></data><data name="btnSearch.Text" xml:space="preserve"><value>खोज</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>खोज परिणामों को कुंजीशब्दों के लिए सही मेल होना चाहिए.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>सटीक खोज:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>उन्नत नुस्ख़े</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;प्रकार&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;उदाहरण&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;नोट्स&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;फ़जी&lt;/td&gt;
+                    &lt;td&gt;केतली&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;शब्द के पास शब्दों को शामिल करें &lt;i&gt;केतली&lt;/i&gt;, जैसे कि &lt;i&gt;गाय&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;जंगली&lt;/td&gt;
+                    &lt;td&gt;कैट*&lt;/td&gt;
+                    &lt;td&gt;इस से प्रारंभ होने वाले शब्दों को शामिल करें &lt;i&gt;बिल्ली&lt;/i&gt;, जैसे कि &lt;i&gt;नए फ़ोल्डर&lt;/i&gt; और समय की &lt;i&gt;बिल्ली&lt;/i&gt; स्वयं&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;एकल&lt;/td&gt;
+                    &lt;td&gt;नारंगीcolor&lt;/td&gt;
+                    &lt;td&gt;शब्द शामिल करें &lt;i&gt;नारंगीcolor&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;सही वाक्यांश&lt;/td&gt;
+                    &lt;td&gt;"डीएनएन है awesome है"&lt;/td&gt;
+                    &lt;td&gt;सटीक चरण शामिल करें &lt;i&gt;डीएनएन है awesome&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;नारंगी बाइक&lt;/td&gt;
+                    &lt;td&gt;शब्द शामिल करें &lt;i&gt;नारंगीcolor&lt;/i&gt; या &lt;i&gt;बाइक&lt;/i&gt;, या दोनों. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, यदि प्रयोग में लिया जाए तो अपर केस में होना चाहिए&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;नारंगीcolor &lt;b&gt;OR&lt;/b&gt; बाइक&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;नारंगीcolor &lt;b&gt;AND&lt;/b&gt; बाइक&lt;/td&gt;
+                    &lt;td&gt;दोनों शामिल करें &lt;i&gt;नारंगीcolor&lt;/i&gt; और &lt;i&gt;बाइक&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; अपरकेस में होना चाहिए&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;कॉम्बो&lt;/td&gt;
+                    &lt;td&gt;(अति गतिशील &lt;b&gt;OR&lt;/b&gt; चरम) &lt;b&gt;AND&lt;/b&gt; विधि&lt;/td&gt;
+                    &lt;td&gt;शामिल करें &lt;i&gt;विधि&lt;/i&gt; और इसमें भी होना चाहिए &lt;i&gt;गतिशील&lt;/i&gt; और/या &lt;i&gt;अति&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>अद्यतन:</value></data><data name="AddTag.Text" xml:space="preserve"><value>टैग जोड़ें</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>सभी</value></data><data name="Author.Text" xml:space="preserve"><value>लेखकः</value></data><data name="Comments.Text" xml:space="preserve"><value>टिप्पणीः</value></data><data name="Likes.Text" xml:space="preserve"><value>पसंदीदा:</value></data><data name="Views.Text" xml:space="preserve"><value>दृश्य:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>पृष्ठ:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>के बारे में {0} परिणाम</value></data><data name="DefaultText.Text" xml:space="preserve"><value>खोज शब्द भरें</value></data></root>

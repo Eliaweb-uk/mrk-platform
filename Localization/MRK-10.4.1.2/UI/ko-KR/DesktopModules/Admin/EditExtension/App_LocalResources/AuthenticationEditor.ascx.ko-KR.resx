@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>인증 유형:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>인증 시스템의 유형 (예 : LiveID, OpenID 등)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>이 인증 시스템을 사용하도록 선택합니다.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>활성화?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>이 인증 시스템에 대한 로그인 제어의 소스</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>로그인 제어 소스:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>이 인증 시스템에 대한 로그아웃 제어 소스</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>로그아웃 제어 소스:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>이 인증 시스템에 대한 설정 제어의 소스</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>설정 제어 소스:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>인증 설정</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>인증 설정 업데이트</value></data><data name="HostHelp.Text" xml:space="preserve"><value>이 편집기를 사용하여 인증 공급자를 구성할 수 있습니다.  소스 파일의 위치를 구성하고 제공자를 사용할 수 있습니다.  사용 가능한 제공자는 웹 사이트 관리자가 사용할 수 있으며, 이들은 자신의 웹 사이트에 대한 제공자를 구성할 수 있습니다.</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>이 편집기를 사용하여 인증 공급자를 구성할 수 있습니다. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>이 인증 시스템에는 구성할 설정이 없습니다.</value></data></root>

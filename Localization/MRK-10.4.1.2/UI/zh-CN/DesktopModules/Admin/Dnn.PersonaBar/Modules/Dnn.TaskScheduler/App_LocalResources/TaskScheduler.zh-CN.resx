@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>查看计划状态</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>查看时间表历史</value></data><data name="plType.Text" xml:space="preserve"><value>类名称和组件</value></data><data name="plEnabled.Text" xml:space="preserve"><value>启用排程</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>频率</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>设置时间段以确定此任务运行的频率。</value></data><data name="Minutes.Text" xml:space="preserve"><value>会议记录</value></data><data name="Days.Text" xml:space="preserve"><value>日数</value></data><data name="Hours.Text" xml:space="preserve"><value>小时</value></data><data name="Weeks.Text" xml:space="preserve"><value>周数</value></data><data name="Months.Text" xml:space="preserve"><value>月份</value></data><data name="Years.Text" xml:space="preserve"><value>年份</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>重试时间间隔</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>设置失败后重新运行此任务的时间段。</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>保留计划历史记录</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>选择要在计划历史记录中保留的项目数。</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>事件上运行</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>选择"应用程序启动"以在 Web 应用程序启动时运行此事件。 请注意,在 APPLICATION_END 上运行的事件可能在某些主机上无法可靠运行。</value></data><data name="None.Text" xml:space="preserve"><value>无</value></data><data name="All.Text" xml:space="preserve"><value>所有</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>赶上任务</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>选中此复选框,以便对任何服务器停机期间错过的每个频率运行一次此事件。</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>对象依赖关系</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>输入此事件依赖的表或其他对象。  例如"用户,在线用户"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>您的更改已保存。</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>该时间表项目已删除。</value></data><data name="DeleteError.Text" xml:space="preserve"><value>无法删除该计划项目。 请稍后再试!</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>编辑任务</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;关于时间表&lt;/h1&gt;&lt;p&gt;允许您安排任务在指定的间隔内运行。&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>此类型的名称是全部类名称,然后是程序集名称。  例如 : " DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE" 的使用者名称</value></data><data name="plServers.Text" xml:space="preserve"><value>服务器名称:</value></data><data name="plServers.Help" xml:space="preserve"><value>按单个服务器过滤计划任务,或选择全部 以查看所有任务。</value></data><data name="Seconds.Text" xml:space="preserve"><value>秒</value></data><data name="plEnabled.Help" xml:space="preserve"><value>选中此复选框以启用此作业的计划。</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>输入计划作业的名称。</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>友好名称</value></data><data name="cmdRun.Text" xml:space="preserve"><value>快跑</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>删除</value></data><data name="RunNow.Text" xml:space="preserve"><value>项目已增列到时间表中，以立即执行。</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>计划项目类型是必填项。</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>频率范围为1至999999。</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>您必须将频率值设置为 1 至 999999。</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>重试频率范围为1至999999。</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>计划开始日期/时间</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>输入计划作业的开始日期/时间。  注意: 如果服务器在计划时间停机或其他作业已经运行,则该作业将在服务器重新联机后立即运行。</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>频率和重试值无效,因为重试间隔超过频率间隔。</value></data><data name="AddContent.Action" xml:space="preserve"><value>添加到收藏夹</value></data><data name="Type.Header" xml:space="preserve"><value>类型</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>已启用</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>时间流逝</value></data><data name="NextStart.Header" xml:space="preserve"><value>下一步</value></data><data name="NextStart.Label" xml:space="preserve"><value>下一步</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>历史</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>每</value></data><data name="Minute.Text" xml:space="preserve"><value>分钟</value></data><data name="Hour.Text" xml:space="preserve"><value>小时</value></data><data name="Day.Text" xml:space="preserve"><value>日期</value></data><data name="n/a.Text" xml:space="preserve"><value>未提供</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>时间表</value></data><data name="Name.Header" xml:space="preserve"><value>任务名称</value></data><data name="History.Text" xml:space="preserve"><value>查看历史记录</value></data><data name="Status.Text" xml:space="preserve"><value>查看状态</value></data><data name="ViewLog.Header" xml:space="preserve"><value>日志</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>调度器模式:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Timer 方法在工作进程处于活跃状态时维护一个单独的线程来执行计划任务。 或者,请求方法在HTTP请求发出时执行任务。  您还可以通过选择已禁用 来禁用调度程序。</value></data><data name="Disabled.Text" xml:space="preserve"><value>残疾人</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>定时法</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>请求方法</value></data><data name="Settings.Text" xml:space="preserve"><value>设置</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>排程延迟:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>系统在重新启动后运行任何计划作业之前应等待的分钟数。 默认值为 1 min。</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>值应该是分钟。</value></data><data name="Started.Header" xml:space="preserve"><value>已开始</value></data><data name="Ended.Header" xml:space="preserve"><value>已结束</value></data><data name="Duration.Header" xml:space="preserve"><value>持续时间（秒）</value></data><data name="Succeeded.Header" xml:space="preserve"><value>成功</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>开始/结束/下一个开始</value></data><data name="Notes.Header" xml:space="preserve"><value>注</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>任务历史</value></data><data name="Description.Header" xml:space="preserve"><value>说明</value></data><data name="Start.Header" xml:space="preserve"><value>开始/结束/下一步</value></data><data name="Server.Header" xml:space="preserve"><value>服务器上运行</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>现状：</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>最大线程数:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>活动线程:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>免费线程:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>指挥官：</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>物品处理</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>对象依赖关系： </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>由以下原因引发: </value></data><data name="Thread.Header" xml:space="preserve"><value>线程： </value></data><data name="Servers.Header" xml:space="preserve"><value>服务器： </value></data><data name="lblQueue.Text" xml:space="preserve"><value>队列中的项目</value></data><data name="Overdue.Header" xml:space="preserve"><value>逾期(秒)： </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>剩余时间: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>没有任务在队列中</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>只要您有队列或处理中的任务,它们就会显示在这里。</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>当前禁用了调度器。</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>从调度器状态页面手动停止</value></data><data name="cmdStart.Text" xml:space="preserve"><value>起点</value></data><data name="cmdStop.Text" xml:space="preserve"><value>停止</value></data><data name="cmdSave.Text" xml:space="preserve"><value>萨维</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>时间表状况</value></data><data name="Stop.Header" xml:space="preserve"><value>停止</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>任务队列</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>时间表历史</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>任务历史: </value></data><data name="Cancel.Text" xml:space="preserve"><value>取消</value></data><data name="Update.Text" xml:space="preserve"><value>最新情况</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>未设定</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>等待开放线程</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>运行事件时间表</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>运行计时器时间表</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>运行请求时间表</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>等待请求</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>关闭</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>调度器设置成功更新。</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>无法更新计划设置。 请稍后再试!</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>调度器成功启动。</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>无法启动调度器。 请稍后再试!</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>调度器成功停止。</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>无法找到该页面 请稍后再试!</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>开始时间表</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>停車時間表</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>为了避免出现故障,强烈建议您将此调度器设置为在以下 Web 服务器上运行:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;无论如何继续?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>计划启动延迟(分钟 ) :</value></data><data name="processing.Text" xml:space="preserve"><value>处理中...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>无法添加此项目到计划。 请稍后再试!</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>服务器上运行</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>持续时间(秒)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>排程器</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>已成功更新。</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>无法更新该日历项目。 请稍后再试!</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>您的订单已成功发送!</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>无法创建该页面 请稍后再试!</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>您确定要删除此日程项目吗?</value></data><data name="Yes.Text" xml:space="preserve"><value>是</value></data><data name="No.Text" xml:space="preserve"><value>没有</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>您确定要取消更改吗?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>服务器时间:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>添加任务</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} 每页结果</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>展示 {0}-{1} 的 {2} 结果</value></data><data name="Servers.Text" xml:space="preserve"><value>服务器</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>不到一分钟</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>分钟</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>分钟</value></data><data name="HourSingular.Text" xml:space="preserve"><value>小时</value></data><data name="HourPlural.Text" xml:space="preserve"><value>工作小时</value></data><data name="DaySingular.Text" xml:space="preserve"><value>日</value></data><data name="DayPlural.Text" xml:space="preserve"><value>日</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>无法找到该页面 请参阅事件日志以了解更多详情。</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>当指定时，{0} 该栏目不能为空\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>当指定时，{0} 标志必须是数字。\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>当指定时，{0} 标志必须是真或假。\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>是的{0} 标志是必需的。\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>您必须使用 - - - 指定计划项目的 ID。{0} 将数字作为第一个参数传递。\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>任务已禁用。</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>任务已启用。</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>没有找到相关的内容 {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>任务 {0} 已经找到。</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} 找不到任务。</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>任务成功更新。</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>无法更新任务。</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>检索指定的计划器任务的详细信息。 DNN 将这些称为时间表或调度器项目。 Prompt 将它们称为任务。</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>要检索的项目的 Schedule ID。 若要将 ID 作为命令名后的第一个值传递,则无需明确使用 &lt;span class="mono"&gt;标识符&lt;/span&gt; 旗帜名称。</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;获取任务&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;结果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;时间表ID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;友好&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;消息分发&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;类型&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;服务.社交.消息.调度.核心消息调度,DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;下一步&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;已启用&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;追赶&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;设立&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 关于联合国系统内部的安全问题&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;开始日期&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 关于联合国系统内部的安全问题&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>根据指定的条件检索计划任务列表。 DNN 将这些称为时间表或调度器项目。 Prompt 将它们称为任务。</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>指定时,Prompt 将返回启用(如果此标志设置为 true)或禁用(如果此标志设置为 false)的任务。 如果未指定此标志,则 Prompt 将返回任务,而不论其启用状态如何。</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>指定时,Prompt 将返回 Friendly Name 与表达式匹配的任务。 这支持通过星号( ) 进行通配符匹配。 &lt;span class="mono"&gt;*&lt;/span&gt; ) 表示零(0)或更多字符。</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;列出所有任务&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;结果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;时间表ID&lt;/th&gt;
+      &lt;th&gt;友好&lt;/th&gt;
+      &lt;th&gt;下一步&lt;/th&gt;
+      &lt;th&gt;已启用&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;消息发送&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;清除缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;清除客户端依赖项文件&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;清除日志缓冲区&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;清除模块缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 任务找到&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;列出所有启用的任务&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;结果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;时间表ID&lt;/th&gt;
+      &lt;th&gt;友好&lt;/th&gt;
+      &lt;th&gt;下一步&lt;/th&gt;
+      &lt;th&gt;已启用&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;消息发送&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;清除模块缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;清除计划历史&lt;/td&gt;
+      &lt;td&gt;2017年1月3日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;搜索: 搜索 近期文章&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 任务找到&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;列出所有名称开始于 &amp;quot;清除&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;结果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;时间表ID&lt;/th&gt;
+      &lt;th&gt;友好&lt;/th&gt;
+      &lt;th&gt;下一步&lt;/th&gt;
+      &lt;th&gt;已启用&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除客户端依赖项文件&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除日志缓冲区&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除模块缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除输出缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除计划历史&lt;/td&gt;
+      &lt;td&gt;2017年1月3日&lt;/td&gt;
+      &lt;td&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;在线用户&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 任务找到&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;列出所有名称以开始的启用任务 &amp;quot;清除&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;结果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;时间表ID&lt;/th&gt;
+      &lt;th&gt;友好&lt;/th&gt;
+      &lt;th&gt;下一步&lt;/th&gt;
+      &lt;th&gt;已启用&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除模块缓存&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;清除计划历史&lt;/td&gt;
+      &lt;td&gt;2017年1月3日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 任务找到&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>设置或更新指定的计划任务的属性。</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>当设置为 true 时,指定的任务将被启用。 当设置为 false 时,指定的任务将被禁用。</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>要更新的任务的计划 ID。 您可以避免明确地键入 &lt;span class="mono"&gt;标识符&lt;/span&gt; 通过将 Schedule ID 作为第一个参数传递来设置标志。</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;禁用 &amp;quot;清除计划历史&amp;quot; 任务&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;结果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;时间表ID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;友好&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;清除计划历史&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;类型&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;下一步&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;已启用&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;追赶&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;假&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;设立&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 关于联合国系统内部的安全问题&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;开始日期&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        更新了1项任务
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>调度器命令</value></data></root>

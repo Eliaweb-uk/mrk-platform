@@ -1,0 +1,1205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Prompt_InvalidData.Text" xml:space="preserve">
+     <value>شما داده های نامعتبر ارسال کرده اید. درخواست شما قابل پردازش نیست.</value>
+   </data>
+  <data name="Prompt_InvalidSyntax.Text" xml:space="preserve">
+     <value> نحو نامعتبر</value>
+   </data>
+  <data name="Prompt_NotAuthorized.Text" xml:space="preserve">
+     <value>شما مجاز به دسترسی به این منبع نیستید. ممکن است زمان جلسه شما به پایان رسیده باشد. اگر چنین است دوباره وارد شوید.</value>
+   </data>
+  <data name="Prompt_NotImplemented.Text" xml:space="preserve">
+     <value>این عملکرد هنوز اجرا نشده است.</value>
+   </data>
+  <data name="Prompt_ServerError.Text" xml:space="preserve">
+     <value>سرور با مشکل مواجه شده است و قادر به پردازش درخواست شما نیست. لطفاً بعداً دوباره امتحان کنید.</value>
+   </data>
+  <data name="Prompt_SessionTimedOut.Text" xml:space="preserve">
+     <value>ممکن است زمان جلسه شما به پایان رسیده باشد. اگر چنین است دوباره وارد شوید.</value>
+   </data>
+  <data name="CommandNotFound.Text" xml:space="preserve">
+    <value>فرمان "{0}" یافت نشد.</value>
+  </data>
+  <data name="CommandOptionText.Text" xml:space="preserve">
+    <value>{0} یا {1}</value>
+  </data>
+  <data name="DidYouMean.Text" xml:space="preserve">
+    <value>منظور شما '{0}' بود؟</value>
+  </data>
+  <data name="Prompt_NoModules.Text" xml:space="preserve">
+<value>هیچ ماژولی یافت نشد.</value>
+  </data>
+  <data name="Prompt_AddModuleError.Text" xml:space="preserve">
+    <value>هنگام تلاش برای افزودن ماژول خطایی روی داد. لطفاً برای جزئیات، به گزارش‌های مدیریت DNN مراجعه کنید.</value>
+  </data>
+  <data name="Prompt_DesktopModuleNotFound.Text" xml:space="preserve">
+    <value>نمی توان یک ماژول دسکتاپ با نام "{0}" برای این پورتال پیدا کرد</value>
+  </data>
+  <data name="Prompt_ModuleAdded.Text" xml:space="preserve">
+    <value>{0} ماژول{1} با موفقیت اضافه شد.</value></data>
+  <data name="Prompt_ModuleCopied.Text" xml:space="preserve">
+    <value>ماژول با موفقیت کپی شد.</value>
+  </data>
+  <data name="Prompt_ModuleDeleted.Text" xml:space="preserve">
+    <value>ماژول با موفقیت حذف شد.</value>
+  </data>
+  <data name="Prompt_NoModulesAdded.Text" xml:space="preserve">
+    <value>هیچ ماژولی اضافه نشد</value>
+  </data>
+  <data name="Prompt_SourceAndTargetPagesAreSame.Text" xml:space="preserve">
+    <value>شناسه صفحه مبدأ و شناسه صفحه مقصد نمی توانند یکسان باشند.\n</value>
+  </data>
+  <data name="Prompt_ModuleMoved.Text" xml:space="preserve">
+    <value>ماژول با موفقیت منتقل شد.</value>
+  </data>
+  <data name="Prompt_ErrorWhileCopying.Text" xml:space="preserve">
+    <value>هنگام تلاش برای کپی کردن ماژول خطایی روی داد. برای جزئیات به گزارش‌های مدیریت DNN مراجعه کنید.</value>
+  </data>
+  <data name="Prompt_ErrorWhileMoving.Text" xml:space="preserve">
+    <value>هنگام تلاش برای انتقال ماژول خطایی روی داد. برای جزئیات به گزارش‌های مدیریت DNN مراجعه کنید.</value>
+  </data>
+  <data name="Prompt_FailedtoDeleteModule.Text" xml:space="preserve">
+    <value>ماژول با شناسه {0} حذف نشد. لطفاً برای جزئیات بیشتر به نمایشگر گزارش مراجعه کنید.</value>
+  </data>
+  <data name="Prompt_InsufficientPermissions.Text" xml:space="preserve">
+    <value>شما مجوز کافی برای انجام این عملیات را ندارید.</value>
+  </data>
+  <data name="Prompt_ModuleNotFound.Text" xml:space="preserve">
+    <value>ماژول با شناسه {0} در صفحه با شناسه {1} یافت نشد</value></data>
+  <data name="Prompt_NoModule.Text" xml:space="preserve">
+    <value>هیچ ماژولی با شناسه {0} یافت نشد.</value>
+  </data>
+  <data name="Prompt_PageNotFound.Text" xml:space="preserve">
+    <value>صفحه هدف بارگیری نشد. صفحه ای با شناسه "{0}" در پورتال یافت نشد</value></data>
+  <data name="Prompt_UserRestart.Text" xml:space="preserve">
+    <value>کاربر راه اندازی مجدد برنامه را راه اندازی کرد</value>
+  </data>
+  <data name="Prompt_RestartApplication_Description.Text" xml:space="preserve">
+    <value>راه‌اندازی مجدد نمونه DNN و بارگیری مجدد صفحه را آغاز می‌کند.</value>
+  </data>
+  <data name="Prompt_Default.Text" xml:space="preserve">
+    <value>پیش‌فرض</value>
+  </data>
+  <data name="Prompt_Description.Text" xml:space="preserve">
+    <value>شرح</value>
+  </data>
+  <data name="Prompt_Options.Text" xml:space="preserve">
+    <value>گزینه ها</value>
+  </data>
+  <data name="Prompt_Required.Text" xml:space="preserve">
+    <value>الزامی</value>
+  </data>
+  <data name="Prompt_Type.Text" xml:space="preserve">
+    <value>نوع</value>
+  </data>
+  <data name="Prompt_CommandNotFound.Text" xml:space="preserve">
+    <value>نمی توان برای آن دستور راهنمایی پیدا کرد</value>
+  </data>
+  <data name="Prompt_CommandHelpLearn.Text" xml:space="preserve">
+    <value>&lt;section class="dnn-prompt-inline-help"&gt;
+&lt;h3&gt;درک دستورات اعلان&lt;/h3&gt;
+  &lt;p&gt;
+    مانند بسیاری از رابط های خط فرمان، هر چه دستورات بیشتری را به خاطر بسپارید، کارآمدتر خواهید بود. درک استدلال پشت &lt;em&gt;چگونه&lt;/em&gt; دستورات اعلان نامگذاری و ساختار یافته، یادگیری و درونی کردن آنها را بسیار آسان تر می کند.
+  &lt;/p&gt;
+  &lt;ol&gt;
+    &lt;li&gt;
+      &lt;strong&gt;Prompt به حروف بزرگ و کوچک حساس نیست&lt;/strong&gt;. این بدان معناست که می توانید از نام دستورات با حروف کوچک، بزرگ یا مختلط و نام پرچم گزینه ها استفاده کنید. این برای اکثر خطوط فرمان معمول است و ما دریافتیم که استفاده روزانه از آن را آسان‌تر می‌کند.
+    &lt;/li&gt;
+    &lt;li&gt;
+      دستورات &lt;strong&gt;فرمان‌ها 1 کلمه یا 2 کلمه هستند که با یک خط تیره (-) از هم جدا شده‌اند و هیچ فاصله‌ای ندارند&lt;/strong&gt;.
+    &lt;/li&gt;
+    &lt;li&gt;
+      &lt;strong&gt;فرمانهای تک کلمه ای:&lt;/strong&gt; اینها معمولاً برای دستوراتی که با خود کنسول Prompt یا مرورگر تعامل دارند، رزرو می‌شوند. به عبارت دیگر بیشتر این دستورات در مرورگر انجام می شود. چند نمونه عبارتند از: &lt;code&gt;cls&lt;/code&gt; که صفحه کنسول را پاک می کند و &lt;code&gt;بارگیری مجدد&lt;/code&gt; که به مرورگر می گوید صفحه را مجدداً بارگذاری کند. دستورات دو کلمه ای نیز وجود دارد که عمل می کنند
+      در سمت مشتری مانند &lt;code&gt;clear-history&lt;/code&gt; (اگرچه یک میانبر برای پاک کردن تاریخچه وجود دارد: &lt;code&gt;clh&lt;/code&gt;&lt;/li&gt;
+    &lt;li&gt;
+      &lt;strong&gt;فرمانهای دو کلمه ای:&lt;/strong&gt; این دستورات از قالب &lt;code&gt;action-component&lt;/code&gt;&amp;mdash;یک عمل پیروی می‌کنند که با یک خط تیره همراه با یک جزء یا شیئی که عمل روی آن عمل می‌کند، دنبال می‌شود.
+    &lt;/li&gt;
+  &lt;/ol&gt;
+&lt;h4&gt;عملکردهای مشترک&lt;/h4&gt;
+   &lt;p&gt;این فهرست کاملی از همه اقدامات نیست، اما بیشتر آنها را پوشش می‌دهد...&lt;/p&gt;
+
+   &lt;table class="table"&gt;
+     &lt;سر&gt;
+     &lt;tr&gt;
+       &lt;th&gt;عمل&lt;/th&gt;
+       &lt;th&gt;توضیح&lt;/th&gt;
+     &lt;/tr&gt;
+     &lt;/thead&gt;
+     &lt;tbody&gt;
+     &lt;tr&gt;
+       &lt;td class="mono"&gt;list&lt;/td&gt;
+       &lt;td&gt;
+         لیستی از اشیاء را بازیابی می کند. فرض بر این است که دو یا چند شی برگردانده خواهند شد، بنابراین بخش جزء دستور جمع است:&lt;br&gt;
+         &lt;code&gt;list-pages&lt;/code&gt; &lt;code&gt;list-page&lt;/code&gt;
+       &lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td class="mono"&gt;get&lt;/td&gt;
+ &lt;td&gt;
+        یک شی واحد را بازیابی می کند. اگر دستور به چندین شی منجر شود، فقط اولین شی پیدا شده بازیابی می شود. از آنجایی که این دستور روی یک آیتم عمل می کند، جزء مفرد است نه جمع:&lt;br&gt;
+        &lt;کد&gt;get-page&lt;/code&gt; &lt;کد&gt;get-pages&lt;/code&gt;
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;new&lt;/td&gt;
+      &lt;td&gt;
+        یک شی جدید ایجاد می کند. ما کلمه &lt;code&gt;new&lt;/code&gt; زیرا به تایپ کمتری نسبت به «ایجاد» نیاز دارد و دقیق‌تر از «افزودن» است که به معنای افزودن چیزی به چیز دیگری است.
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;add&lt;/td&gt;
+      &lt;td&gt;
+        چیزی را به چیز دیگری اضافه می کند. این نباید با &lt;code&gt;new&lt;/code&gt; که &lt;em&gt;ایجاد می کند&lt;/em&gt; یک شی جدید &lt;code&gt;add-roles&lt;/code&gt; و &lt;code&gt;new-role&lt;/code&gt;. اولی برای &lt;em&gt;add&lt;/em&gt; یک یا چند نقش امنیتی برای یک کاربر (یعنی یک نقش را به لیست نقش هایی که کاربر قبلاً داشته است اضافه کنید)، در حالی که دستور دوم یک نقش امنیتی جدید در سیستم DNN ایجاد می کند.
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;set&lt;/td&gt;
+      &lt;td&gt;
+        یک شی را تغییر می دهد. این می تواند به معنای "به روز رسانی" یا تنظیم (برای اولین بار) یک مقدار باشد. ما کلمه "set" را نه تنها به این دلیل انتخاب کردیم که تایپ آن کوتاه و آسان است، بلکه به این دلیل که در سناریوهای بیشتر دقیق تر است. «به‌روزرسانی» به این معنی است که مقداری را که قبلاً تنظیم شده است تغییر می‌دهید، اما اگر برای اولین بار مقداری را تنظیم می‌کنید، دقت کمتری دارد. و آیا اشاره کردیم که «تنظیم» نصف طول «به‌روزرسانی» است؟
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;حذف&lt;/td&gt;
+      &lt;td&gt;
+        یک شی را حذف می کند. نتایج این اقدام به زمینه وابسته است. اگر DNN یک تسهیلات سطل بازیافت را مانند آنچه برای صفحات و کاربران انجام می دهد فراهم کند، آنگاه این دستور شی را به سطل بازیافت ارسال می کند و اجازه می دهد تا بعداً بازیابی شود. اگر چنین امکاناتی وجود نداشته باشد، آن شی به طور دائم حذف می شود.
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;بازیابی&lt;/td&gt;
+      &lt;td&gt;
+        اگر یک شی قبلاً حذف شده باشد و DNN یک تسهیلات بازیافت برای شی فراهم کند، آنگاه شیء را بازیابی می کند.
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+ &lt;td class="mono"&gt;purge&lt;/td&gt;
+      &lt;td&gt;
+        اگر شی قبلاً حذف شده باشد و DNN یک تسهیلات بازیافت برای شی فراهم کند، آنگاه این دستور برای همیشه شی را حذف می کند. رابط کاربری DNN معمولاً به آن به عنوان "حذف" اشاره می کند، اما ما احساس کردیم که "پاکسازی" با دقت بیشتری این عمل را منعکس می کند.
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;کامپوننتهای مشترک&lt;/h4&gt;
+  &lt;p&gt;اکثر کامپوننت‌ها باید برای هر کاربری با تجربه مدیریت DNN آشنا باشند. در زیر متداول ترین آنها آمده است:&lt;/p&gt;
+  &lt;p&gt;نکته ای در مورد مولفه های جمع در مقابل مفرد: هر زمان که دستوری بتواند 1 یا چند مورد را داشته باشد، جزء جمع خواهد بود. به عنوان مثال &lt;code&gt;list-modules&lt;/code&gt;. هنگامی که دستور برای برگرداندن یک شی یا اولین شی طراحی شده است، آنگاه جزء مانند &lt;code&gt;get-module&lt;/code&gt;&lt;/p&gt;
+
+  &lt;table class="table"&gt;
+    &lt;سر&gt;
+    &lt;tr&gt;
+      &lt;th&gt;کامپوننت&lt;/th&gt;
+      &lt;th&gt;توضیح&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;user/users&lt;/td&gt;
+      &lt;td&gt;
+        یک کاربر DNN
+      &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;page/pages&lt;/td&gt;
+      &lt;td&gt;یک صفحه در سایت. توجه: به دلایل تاریخی، DNN به صفحات &lt;em&gt;داخلی&lt;/em&gt; به عنوان Tabs در حالی که رابط کاربری DNN به آنها به عنوان صفحات اشاره می کند. ما استفاده از "صفحه" را انتخاب کرده‌ایم، اما ممکن است ارجاعاتی به Tab یا TabID از دستورات مربوط به صفحه را مشاهده کنید. برای اهداف Prompt، شما باید فقط از «صفحه» استفاده کنید اما بدانید که «صفحه» و «tab» مترادف هستند. &lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;نقش/نقش&lt;/td&gt;
+      &lt;td&gt;نقش امنیتی DNN.&lt;/td&gt;
+&lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;task/tasks&lt;/td&gt;
+      &lt;td&gt;یک کار یک آیتم زمانبندی DNN یا کار زمانبندی شده است. ما از کلمه task به دلیل مختصر بودن آن استفاده می کنیم.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;portal/portals&lt;/td&gt;
+      &lt;td&gt;یک سایت یا پورتال DNN.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td class="mono"&gt;module/modules&lt;/td&gt;
+      &lt;td&gt;یک ماژول DNN. بسته به دستور، این می تواند یک تعریف ماژول یا نمونه ماژول باشد.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;همچنین ببینید&lt;/h4&gt;
+  &lt;a data-cmd="راهنمای نحو" class="dnn-prompt-cmd-insert" href="#"&gt; نحو اساسی&lt;/a&gt;
+  &lt;a data-cmd="help" class="dnn-prompt-cmd-insert" href="#"&gt;فهرست دستورات Prompt&lt;/a&gt;
+
+&lt;/section&gt;</value>
+  </data>
+  <data name="Prompt_CommandHelpSyntax.Text" xml:space="preserve">
+    <value>&lt;section class="dnn-prompt-inline-help"&gt;
+  &lt;h3&gt; نحو اساسی&lt;/h3&gt;
+  &lt;p&gt;
+    &lt;em&gt;Prompt&lt;/em&gt; عملکردی شبیه به ترمینال، پوسته Bash، پوسته Windows CMD یا Powershell دارد. شما یک دستور را وارد کرده و &lt;code&gt;ENTER&lt;/code&gt; و کامپیوتر با نتیجه پاسخ می دهد. برای دستورات بسیار ساده مانند &lt;code&gt;help&lt;/code&gt; یا &lt;code&gt;list-modules&lt;/code&gt;، این تنها چیزی است که نیاز دارید. با این حال، برخی از دستورات ممکن است به داده های اضافی نیاز داشته باشند یا ممکن است به شما امکان ارائه گزینه های اضافی را بدهند.
+  &lt;/p&gt;
+  &lt;p&gt;
+    تعیین یک هدف یا زمینه برای یک دستور: برای دستوراتی که روی یک شی مانند یک کاربر عمل می کنند، یا نیاز به زمینه ای مانند یک صفحه دارند، شما به سادگی آن اطلاعات را بعد از دستور ارائه می کنید. به عنوان مثال، برای پیدا کردن کاربر &lt;em&gt;jsmith&lt;/em&gt; با استفاده از &lt;code&gt;get-user&lt;/code&gt; دستور، شما باید تایپ کنید: &lt;code&gt;get-user jsmith&lt;/code&gt; به دنبال آن &lt;کد&gt;ENTER&lt;/code&gt; کلید ارسال آن اگر پرچم‌ها را مشخص می‌کنید (به پاراگراف بعدی مراجعه کنید)، این پرچم‌ها باید &lt;em&gt;همیشه بعد از&lt;/em&gt; هدف/زمینه فرمان
+  &lt;/p&gt;
+  &lt;p&gt;
+    تعیین گزینه‌ها برای دستورات: برخی از دستورات به داده‌های بیشتری نیاز دارند یا به شما اجازه می‌دهند اطلاعات پیکربندی اختیاری را مشخص کنید. در &lt;em&gt;Prompt&lt;/em&gt; ما اینها را &amp;quot;پرچم&amp;quot; می نامیم. اینها باید &lt;em&gt;بعد&lt;/em&gt; هر هدف/زمینه مورد نیاز دستور (به پاراگراف بالا مراجعه کنید) و &lt;em&gt;باید&lt;/em&gt; قبل از آن دو خط فاصله یا خط تیره قرار دهید (&lt;code&gt;--&lt;/code&gt;). بین خط تیره ها و نام پرچم نباید فاصله باشد. اگر پرچم نیاز به یک مقدار دارد، آن را بعد از پرچم اضافه می‌کنید.
+  &lt;/p&gt;
+  &lt;p&gt;
+    به عنوان نمونه ای از استفاده از پرچم ها، &lt;code&gt;get-user&lt;/code&gt; فرمان به طور پیش فرض، نام کاربری کاربری را که می خواهید پیدا کنید، مشخص می کنید. با این حال، می توانید با آدرس ایمیل آنها نیز جستجو کنید. در آن صورت، از &lt;code&gt;--email&lt;/code&gt; پرچم. در اینجا نحوه استفاده از آن آمده است:
+  &lt;/p&gt;
+  &lt;کد class="block"&gt;
+    دریافت کاربر -- ایمیل jsmith@sample.com
+  &lt;/code&gt;
+  &lt;p&gt;
+    اگر مقدار یک پرچم بیش از یک کلمه است، آن را در دو گیومه مانند زیر قرار دهید:
+  &lt;/p&gt;
+  &lt;کد class="block"&gt;
+    set-page -- عنوان "صفحه من"
+  &lt;/code&gt;
+
+  &lt;h4&gt;همچنین ببینید&lt;/h4&gt;
+  &lt;a data-cmd="کمک به یادگیری" class="dnn-prompt-cmd-insert" href="#"&gt;فرمانهای خط یادگیری&lt;/a&gt;
+  &lt;a data-cmd="help" class="dnn-prompt-cmd-insert" href="#"&gt;فهرست دستورات Prompt&lt;/a&gt;
+
+&lt;/section&gt;</value>
+  </data>
+  <data name="Prompt_AddModule_Description.Text" xml:space="preserve">
+    <value>یک ماژول به صفحه ای در وب سایت اضافه می کند.</value>
+  </data>
+  <data name="Prompt_AddModule_FlagModuleName.Text" xml:space="preserve">
+    <value>نام ماژول دسکتاپ برای افزودن. این باید نام ماژول موجود منحصر به فرد باشد.</value>
+  </data>
+  <data name="Prompt_AddModule_FlagModuleTitle.Text" xml:space="preserve">
+    <value>عنوان ماژول را در صفحه مشخص کنید.</value>
+  </data>
+  <data name="Prompt_AddModule_FlagPageId.Text" xml:space="preserve">
+    <value>شناسه صفحه برای افزودن ماژول</value>
+  </data>
+  <data name="Prompt_AddModule_FlagPane.Text" xml:space="preserve">
+    <value>جایگاهی را که ماژول باید در آن اضافه شود را مشخص کنید. اگر ارائه نشود، ماژول به ContentPane اضافه خواهد شد.</value>
+  </data>
+  <data name="Prompt_AddModule_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;افزودن یک ماژول به صفحه&lt;/h4&gt;
+    &lt;code class="block"&gt;add-module --name "Html" --pageid 23 --pane TopPane&lt;/code&gt;</value>
+  </data>
+  <data name="Prompt_CopyModule_Description.Text" xml:space="preserve">
+    <value>یک ماژول را در صفحه مشخص شده کپی می کند.</value>
+  </data>
+  <data name="Prompt_CopyModule_FlagId.Text" xml:space="preserve">
+    <value> به صراحت شناسه ماژول ماژول را برای کپی کردن مشخص می کند. استفاده از پرچم الزامی نیست. شما به سادگی می توانید مقدار ID را به عنوان اولین آرگومان ارائه دهید.</value>
+  </data>
+  <data name="Prompt_CopyModule_FlagIncludesettings.Text" xml:space="preserve">
+    <value>اگر درست باشد، Prompt تنظیمات ماژول منبع را در ماژول کپی شده کپی می کند.</value>
+  </data>
+  <data name="Prompt_CopyModule_FlagPageId.Text" xml:space="preserve">
+    <value>شناسه صفحه صفحه ای که شامل ماژولی است که می خواهید کپی کنید.</value>
+  </data>
+  <data name="Prompt_CopyModule_FlagPane.Text" xml:space="preserve">
+    <value>پنجره ای را که ماژول باید در آن کپی شود را مشخص کنید. اگر ارائه نشود، ماژول در ContentPane کپی می‌شود.</value>
+  </data>
+  <data name="Prompt_CopyModule_FlagToPageId.Text" xml:space="preserve">
+    <value> شناسه صفحه صفحه مورد نظر. صفحه ای که می خواهید ماژول را در آن کپی کنید.</value>
+  </data>
+  <data name="Prompt_DeleteModule_Description.Text" xml:space="preserve">
+    <value> یک ماژول را در یک صفحه خاص حذف می کند. ماژول به سطل بازیافت DNN ارسال خواهد شد. این کار ماژول ها را حذف نمی کند یا بر تعاریف ماژول تأثیر نمی گذارد.</value>
+  </data>
+  <data name="Prompt_DeleteModule_FlagId.Text" xml:space="preserve">
+    <value> به صراحت شناسه ماژول ماژول را برای بازیابی مشخص می کند. استفاده از پرچم الزامی نیست. شما به سادگی می توانید مقدار ID را به عنوان اولین آرگومان ارائه دهید.</value>
+  </data>
+  <data name="Prompt_DeleteModule_FlagPageId.Text" xml:space="preserve">
+    <value>شناسه صفحه صفحه ای که ماژول حذف در آن قرار دارد را مشخص می کند.</value>
+  </data>
+  <data name="Prompt_DeleteModule_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;حذف و ارسال نمونه ماژول به سطل بازیافت&lt;/h4&gt;
+    &lt;p&gt;این یک نمونه ماژول را در یک صفحه خاص حذف می‌کند و به سطل بازیافت DNN ارسال می‌کند&lt;/p&gt;
+    &lt;code class="block"&gt;delete-module 345 --pageid 42&lt;/code&gt;</value>
+  </data>
+  <data name="Prompt_GetModule_Description.Text" xml:space="preserve">
+    <value>جزئیات یک ماژول واحد را در یک صفحه مشخص بازیابی می کند</value>
+  </data>
+  <data name="Prompt_GetModule_FlagId.Text" xml:space="preserve">
+    <value> به صراحت شناسه ماژول ماژول را برای بازیابی مشخص می کند. استفاده از پرچم الزامی نیست. شما به سادگی می توانید مقدار ID را به عنوان اولین آرگومان ارائه دهید.</value>
+  </data>
+  <data name="Prompt_GetModule_FlagPageId.Text" xml:space="preserve">
+    <value>شناسه صفحه صفحه حاوی ماژول.</value>
+  </data>
+  <data name="Prompt_GetModule_Result.Text" xml:space="preserve">
+    <value>ماژول "{0}" در صفحه "{1}" یافت شد.</value>
+  </data>
+  <data name="Prompt_GetModule_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;دریافت اطلاعات در مورد یک ماژول خاص&lt;/h4&gt;
+        &lt;p&gt;کد زیر جزئیات ماژولی را که شناسه ماژول آن 345 در صفحه 48 است بازیابی می‌کند&lt;/p&gt;
+        &lt;code class="block"&gt;get-module 359 --pageid 48&lt;/code&gt;
+        &lt;p&gt;نسخه زیر یک نسخه واضح تر از کد بالا است، اما همین کار را در صفحه 48 انجام می دهد.&lt;/p&gt;
+        &lt;code class="block"&gt;get-module --id 359 --pageid 48&lt;/code&gt;
+
+        &lt;h4&gt;نتایج&lt;/h4&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ModuleId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;359&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;عنوان&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;ناوبری&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ModuleName&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;کنسول&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;FriendlyName&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;کنسول&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ModuleDefId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;102&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabModuleId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;48&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;AddedToPages&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;42، 46، 47، 48&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_ListModules_Description.Text" xml:space="preserve">
+    <value>لیستی از ماژول ها را بر اساس معیارهای جستجو بازیابی می کند</value>
+  </data>
+  <data name="Prompt_ListModules_FlagDeleted.Text" xml:space="preserve">
+    <value>با مقدار &lt;code&gt;true&lt;/code&gt;، فقط ماژول‌های سطل بازیافت نمایش داده می‌شوند. با مقدار &lt;code&gt;false&lt;/code&gt;، فقط ماژول‌های فعال نمایش داده می‌شوند. اگر مقدار را ننویسید، &lt;code&gt;true&lt;/code&gt; در نظر گرفته می‌شود.</value>
+  </data>
+  <data name="Prompt_ListModules_FlagMax.Text" xml:space="preserve">
+    <value>اندازه صفحه برای صفحه. حداکثر 500 است.</value>
+  </data>
+  <data name="Prompt_ListModules_FlagModuleName.Text" xml:space="preserve">
+    <value>نام ماژول مورد جستجو. این کاراکتر عام (*) را برای انجام جستجوهای جزئی می پذیرد. نام ماژول با نام دوستانه ماژول یا عنوان ماژول یکسان نیست. برای یافتن نام ماژول، &lt;code&gt;list-modules&lt;/code&gt; در صفحه ای حاوی ماژول جستجوها به حروف بزرگ و کوچک حساس نیستند</value>
+  </data>
+  <data name="Prompt_ListModules_FlagModuleTitle.Text" xml:space="preserve">
+    <value>عنوان ماژول مورد جستجو. این مکان‌نماهای علامت‌های عام (*) را می‌پذیرد که نشان‌دهنده 0 یا بیشتر کاراکتر است. جستجوها به حروف بزرگ و کوچک حساس نیستند.</value>
+  </data>
+  <data name="Prompt_ListModules_FlagPage.Text" xml:space="preserve">
+    <value>شماره صفحه برای نمایش سوابق.</value>
+  </data>
+  <data name="Prompt_ListModules_FlagPageId.Text" xml:space="preserve">
+    <value>وقتی مشخص شد، فرمان فقط ماژول ها را از صفحه مشخص شده نشان می دهد. استفاده از پرچم الزامی نیست. شما به سادگی می توانید مقدار ID را به عنوان اولین آرگومان ارائه دهید.</value>
+  </data>
+  <data name="Prompt_ListModules_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;لیست ماژول ها در پورتال فعلی&lt;/h4&gt;
+        &lt;code class="block"&gt;list-modules&lt;/code&gt;&lt;h4&gt;لیست ماژول ها در صفحه خاص&lt;/h4&gt;
+        &lt;code class="block"&gt;list-modules 72&lt;/code&gt;
+
+        &lt;h4&gt;فهرست ماژول‌های فیلتر شده بر اساس نام ماژول&lt;/h4&gt;
+        &lt;p&gt;این همه ماژول‌های XMod و XMod Pro را در پورتال فعلی برمی‌گرداند&lt;/p&gt;
+        &lt;code class="block"&gt;list-modules --name XMod*&lt;/code&gt;
+
+        &lt;h4&gt;فهرست ماژول ها در یک صفحه خاص فیلتر شده بر اساس نام ماژول&lt;/h4&gt;
+        &lt;p&gt;این همه ماژول‌های XMod و XMod Pro را در صفحه با Page/TabId 72 برمی‌گرداند&lt;/p&gt;
+        &lt;code class="block"&gt;list-modules 72 --name XMod*&lt;/code&gt;
+
+        &lt;h4&gt;فهرست همه ماژول های فیلتر شده بر اساس نام و عنوان&lt;/h4&gt;
+        &lt;p&gt;این همه ماژول‌های پورتالی را که نام ماژول آن با Site &lt;strong&gt;and&lt;/strong&gt; شروع می‌شود، برمی‌گرداند. عنوان با Configure شروع می شود.&lt;/p&gt;
+        &lt;code class="block"&gt;list-modules --title Configure* --name Site*&lt;/code&gt;
+        &lt;h4&gt;بازگشت&lt;/h4&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;سر&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ModuleId&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;
+                    &lt;th&gt;ModuleName&lt;/th&gt;
+                    &lt;th&gt;FriendlyName&lt;/th&gt;
+                    &lt;th&gt;ModuleDefId&lt;/th&gt;
+                    &lt;th&gt;TabModuleId&lt;/th&gt;
+                    &lt;th&gt;AddedToPages&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;394&lt;/td&gt;
+                    &lt;td&gt;تنظیمات پورتال، طراحی صفحه و اعمال یک الگو...&lt;/td&gt;
+                    &lt;td&gt;SiteWizard&lt;/td&gt;
+                    &lt;td&gt;جادوگر سایت&lt;/td&gt;
+                    &lt;td&gt;88&lt;/td&gt;
+                    &lt;td&gt;86&lt;/td&gt;
+                    &lt;td&gt;64&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;395&lt;/td&gt;
+                    &lt;td&gt;نقشه سایت را برای ارسال به موتورهای جستجوی رایج پیکربندی کنید&lt;/td&gt;
+                    &lt;td&gt;نقشه سایت&lt;/td&gt;
+                    &lt;td&gt;نقشه سایت&lt;/td&gt;
+                    &lt;td&gt;106&lt;/td&gt;
+                    &lt;td&gt;87&lt;/td&gt;
+                    &lt;td&gt;65&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;لیست تمام ماژول های حذف شده در پورتال&lt;/h4&gt;
+        &lt;p&gt;این کار همه ماژول‌های موجود در سطل بازیافت DNN را برمی‌گرداند.&lt;/p&gt;
+        &lt;code class="block"&gt;list-modules --deleted&lt;/code&gt;
+        &lt;h4&gt;بازگشت&lt;/h4&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;سر&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ModuleId&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;
+                    &lt;th&gt;پنجره&lt;/th&gt;
+                    &lt;th&gt;ModuleName&lt;/th&gt;
+                    &lt;th&gt;FriendlyName&lt;/th&gt;
+                    &lt;th&gt;ModuleDefId&lt;/th&gt;
+                    &lt;th&gt;TabModuleId&lt;/th&gt;
+                    &lt;th&gt;حذف شده&lt;/th&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;358&lt;/td&gt;
+                    &lt;td&gt;بنر خانه&lt;/td&gt;
+                    &lt;td&gt;ContentPane&lt;/td&gt;
+                    &lt;td&gt;DNN_HTML&lt;/td&gt;
+                    &lt;td&gt;HTML&lt;/td&gt;
+                    &lt;td&gt;120&lt;/td&gt;
+                    &lt;td&gt;106&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                    &lt;td&gt;74&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;410&lt;/td&gt;
+                    &lt;td&gt;ماژولی که کپی شد&lt;/td&gt;
+                    &lt;td&gt;ContentPane&lt;/td&gt;
+                    &lt;td&gt;DNN_HTML&lt;/td&gt;
+                    &lt;td&gt;HTML&lt;/td&gt;
+                    &lt;td&gt;120&lt;/td&gt;
+                    &lt;td&gt;104&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;لیست تمام ماژول های حذف شده فیلتر شده بر اساس نام و عنوان&lt;/h4&gt;
+        &lt;p&gt;با این کار همه ماژول‌های موجود در سطل بازیافت DNN که نام ماژول آنها با &amp;quot;HTML&amp;quot; ختم می‌شود، بازمی‌گرداند. و عنوان ماژول آن حاوی &amp;quot;که&amp;quot;.&lt;/p&gt;
+        &lt;code class="block"&gt;list-modules --deleted --name *HTML --title *that*&lt;/code&gt;
+        &lt;h4&gt;بازگشت&lt;/h4&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;سر&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ModuleId&lt;/th&gt;
+                    &lt;th&gt;عنوان&lt;/th&gt;&lt;th&gt;پنجره&lt;/th&gt;
+                     &lt;th&gt;ModuleName&lt;/th&gt;
+                     &lt;th&gt;FriendlyName&lt;/th&gt;
+                     &lt;th&gt;ModuleDefId&lt;/th&gt;
+                     &lt;th&gt;TabModuleId&lt;/th&gt;
+                     &lt;th&gt;حذف شده&lt;/th&gt;
+                     &lt;th&gt;TabId&lt;/th&gt;
+                 &lt;/tr&gt;
+             &lt;/thead&gt;
+             &lt;tbody&gt;
+                 &lt;tr&gt;
+                     &lt;td&gt;410&lt;/td&gt;
+                     &lt;td&gt;ماژولی که کپی شد&lt;/td&gt;
+                     &lt;td&gt;ContentPane&lt;/td&gt;
+                     &lt;td&gt;DNN_HTML&lt;/td&gt;
+                     &lt;td&gt;HTML&lt;/td&gt;
+                     &lt;td&gt;120&lt;/td&gt;
+                     &lt;td&gt;104&lt;/td&gt;
+                     &lt;td&gt;درست&lt;/td&gt;
+                     &lt;td&gt;71&lt;/td&gt;
+                 &lt;/tr&gt;
+             &lt;/tbody&gt;
+         &lt;/table&gt;</value>
+   </data>
+  <data name="Prompt_MoveModule_Description.Text" xml:space="preserve">
+    <value>یک ماژول را به صفحه مشخص شده منتقل می کند</value>
+  </data>
+  <data name="Prompt_MoveModule_FlagId.Text" xml:space="preserve">
+    <value> به صراحت شناسه ماژول ماژول را برای کپی کردن مشخص می کند. استفاده از پرچم الزامی نیست. شما به سادگی می توانید مقدار ID را به عنوان اولین آرگومان ارائه دهید.</value>
+  </data>
+  <data name="Prompt_MoveModule_FlagPageId.Text" xml:space="preserve">
+    <value>شناسه صفحه صفحه ای که شامل ماژولی است که می خواهید کپی کنید.</value>
+  </data>
+  <data name="Prompt_MoveModule_FlagPane.Text" xml:space="preserve">
+    <value>پنجره ای را که ماژول باید در آن جابه جا شود را مشخص کنید. اگر ارائه نشود، ماژول به ContentPane منتقل می‌شود.</value>
+  </data>
+  <data name="Prompt_MoveModule_FlagToPageId.Text" xml:space="preserve">
+    <value> شناسه صفحه صفحه مورد نظر. صفحه ای که می خواهید ماژول را در آن کپی کنید.</value>
+  </data>
+  <data name="Prompt_MoveModule_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;انتقال یک ماژول از یک صفحه به صفحه دیگر&lt;/h4&gt;
+    &lt;p&gt;این دستور ماژول را با شناسه ماژول 358 در صفحه با شناسه صفحه 71 می گیرد و ماژول را در صفحه با شناسه صفحه 75 قرار می دهد&lt;/p&gt;
+    &lt;code class="block"&gt;move-module 358 --pageid 71 --topageid 75&lt;/code&gt;
+
+    &lt;h4&gt;نتایج&lt;/h4&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ModuleId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;358&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عنوان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ماژول من&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ModuleName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;DNN_HTML&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;FriendlyName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;HTML&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ModuleDefId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;120&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabModuleId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;107&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;AddedToPages&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;71، 75&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td colspan="3"&gt;ماژول با موفقیت منتقل شد.&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_ClearCache_Description.Text" xml:space="preserve">
+    <value>حافظه پنهان سرور را پاک می کند و صفحه را دوباره بارگیری می کند.</value>
+  </data>
+  <data name="Prompt_ClearCache_ResultHtml.Text" xml:space="preserve">
+    <value> &lt;code class="block"&gt;
+      پاک کردن حافظه پنهان
+    &lt;/code&gt;
+    &lt;h4&gt;نتایج&lt;/h4&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;حافظه پنهان پاک شد&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;بارگیری مجدد در 3 ثانیه&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_ClearHistory_Description.Text" xml:space="preserve">
+    <value>تاریخچه دستورات استفاده شده در جلسه جاری را پاک می کند</value>
+  </data>
+  <data name="Prompt_ClearLog_Description.Text" xml:space="preserve">
+    <value>گزارش رویداد برای پورتال فعلی را پاک می‌کند.</value>
+  </data>
+  <data name="Prompt_ClearLog_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;code class="block"&gt;
+      روشن ورود
+    &lt;/code&gt;
+    &lt;h4&gt;نتایج&lt;/h4&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;&lt;em&gt;[گزارش رویداد پاک شد]&lt;/em&gt;&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_Cls_Description.Text" xml:space="preserve">
+    <value>کنسول Prompt را پاک می‌کند. &lt;کد&gt;cls&lt;/code&gt; یک میانبر برای &lt;a href="#clear-screen" class="dnn-prompt-cmd-insert"&gt;&lt;code&gt;clear-screen&lt;/code&gt;&lt;/a&gt; است</value></data>
+  <data name="Prompt_Echo_Description.Text" xml:space="preserve">
+    <value>اولین آرگومان دریافتی را بازتاب می دهد</value>
+  </data>
+  <data name="Prompt_Exit_Description.Text" xml:space="preserve">
+    <value>از کنسول Prompt خارج می شود.</value>
+  </data>
+  <data name="Prompt_GetHost_Description.Text" xml:space="preserve">
+    <value>اطلاعات مربوط به نصب DNN را بازیابی می کند</value>
+  </data>
+  <data name="Prompt_GetHost_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;دریافت اطلاعات در مورد نصب فعلی DNN&lt;/h4&gt;
+  &lt;کد class="block"&gt;
+    میزبان
+  &lt;/code&gt;
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;محصول&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;پلتفرم DNN&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;&lt;td&gt;نسخه&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;9.0.0.1002&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ارتقای موجود&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;چارچوب&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;4.6&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;آدرس IP&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;fe80::a952:8263:d357:ab90%5&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;مجوزها&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ReflectionPermission، WebPermission، AspNetHostingPermission&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;سایت&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;dnnprompt.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;عنوان&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DNN Corp&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;آدرس&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;http://www.dnnsoftware.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ایمیل&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;support@dnnprompt.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تم&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;گرانش (2-Col)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;کانتینر&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;گرانش (Title_h2)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ویرایش تم&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;گرانش (2-Col)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;EditContainer&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;گرانش (Title_h2)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PortalCount&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;1&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_GetPortal_Description.Text" xml:space="preserve">
+    <value>اطلاعات اولیه در مورد پورتال فعلی یا پورتال مشخص شده را بازیابی می کند</value>
+  </data>
+  <data name="Prompt_GetPortal_FlagId.Text" xml:space="preserve">
+    <value>شناسه پورتال برای دریافت اطلاعات. فقط میزبان می‌تواند اطلاعات پورتال‌هایی غیر از فعلی را دریافت کند.</value>
+  </data>
+  <data name="Prompt_GetPortal_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;دریافت اطلاعات در پورتال فعلی&lt;/h4&gt;
+  &lt;کد class="block"&gt;
+    دریافت پورتال
+  &lt;/code&gt;
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PortalId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PortalName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;dnnsoftware.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CdfVersion&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;-1&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;RegistrationMode&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;تأیید شده&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;DefaultPortalAlias&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;dnnsoftware.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تعداد صفحه&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;34&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تعداد کاربر&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;5&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;SiteTheme&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (داخلی)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;AdminTheme&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (سرپرست)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;کانتینر&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (NoTitle)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;AdminContainer&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (Title_h2)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;زبان&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;en-US&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_GetSite_Description.Text" xml:space="preserve">
+    <value>اطلاعات اولیه در مورد پورتال فعلی یا پورتال مشخص شده را بازیابی می کند</value>
+  </data>
+  <data name="Prompt_GetSite_FlagId.Text" xml:space="preserve">
+    <value>شناسه سایت برای دریافت اطلاعات. فقط میزبان می‌تواند اطلاعات پورتال‌هایی غیر از فعلی را دریافت کند.</value>
+  </data>
+  <data name="Prompt_GetSite_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;دریافت اطلاعات در پورتال فعلی&lt;/h4&gt;
+  &lt;کد class="block"&gt;
+    دریافت پورتال
+  &lt;/code&gt;
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PortalId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PortalName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;dnnsoftware.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CdfVersion&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;-1&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;RegistrationMode&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;تأیید شده&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;DefaultPortalAlias&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;dnnsoftware.com&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تعداد صفحه&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;34&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;تعداد کاربر&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;5&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;SiteTheme&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (داخلی)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;AdminTheme&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (سرپرست)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;کانتینر&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (NoTitle)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;AdminContainer&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Xcillion (Title_h2)&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;زبان&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;en-US&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_ListCommands_Description.Text" xml:space="preserve">
+     <value>همه دستورات را فهرست می‌کند.</value>
+   </data>
+  <data name="Prompt_ListPortals_Description.Text" xml:space="preserve">
+     <value>لیستی از پورتال‌ها را برای نصب DNN فعلی بازیابی می‌کند</value>
+   </data>
+  <data name="Prompt_ListSites_Description.Text" xml:space="preserve">
+     <value>لیستی از پورتال‌ها را برای نصب DNN فعلی بازیابی می‌کند</value>
+   </data>
+  <data name="Prompt_Reload_Description.Text" xml:space="preserve">
+     <value>صفحه فعلی را دوباره بارگیری می‌کند</value>
+   </data>
+  <data name="Prompt_PagingMessage.Text" xml:space="preserve">
+     <value>صفحه {0} از {1}.</value>
+   </data>
+  <data name="Prompt_PagingMessageWithLoad.Text" xml:space="preserve">
+     <value>صفحه {0} از {1}. برای بارگیری صفحه بعدی، هر کلیدی را فشار دهید. CTRL + X را برای پایان فشار دهید.</value>
+   </data>
+  <data name="Help_Default.Text" xml:space="preserve">
+    <value>پیش فرض</value>
+  </data>
+  <data name="Help_Description.Text" xml:space="preserve">
+    <value>توضیحات</value>
+  </data>
+  <data name="Help_Flag.Text" xml:space="preserve">
+    <value>پرچم</value>
+  </data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>گزینه ها</value>
+  </data>
+  <data name="Help_Required.Text" xml:space="preserve">
+    <value>الزامی</value>
+  </data>
+  <data name="Help_Type.Text" xml:space="preserve">
+    <value>نوع</value>
+  </data>
+  <data name="Prompt_GeneralCategory.Text" xml:space="preserve">
+    <value>فرمان‌های عمومی</value>
+  </data>
+  <data name="Prompt_HostCategory.Text" xml:space="preserve">
+    <value>فرمانهای میزبان</value>
+  </data>
+  <data name="Prompt_ModulesCategory.Text" xml:space="preserve">
+    <value>فرمان های ماژول</value>
+  </data>
+  <data name="Prompt_PortalCategory.Text" xml:space="preserve">
+    <value>فرمانهای پورتال</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>فرمان</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>فرمان‌ها</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>شرح</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>فرمانهای دستورات یادگیری</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>در اینجا لیستی از دستورات موجود برای Prompt وجود دارد.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>دستورات اعلان</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>همچنین ببینید</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>نمای کلی/ نحو اساسی</value>
+  </data>
+  <data name="Prompt_ClearCache_Error.Text" xml:space="preserve">
+    <value>هنگام تلاش برای پاک کردن حافظه پنهان خطایی روی داد.</value>
+  </data>
+  <data name="Prompt_ClearCache_Success.Text" xml:space="preserve">
+    <value>حافظه پنهان پاک شد.</value>
+  </data>
+  <data name="Prompt_ClearLog_Error.Text" xml:space="preserve">
+    <value>هنگام تلاش برای پاک کردن گزارش رویداد خطایی روی داد.</value>
+  </data>
+  <data name="Prompt_ClearLog_Success.Text" xml:space="preserve">
+    <value>گزارش رویداد پاک شد.</value>
+  </data>
+  <data name="Prompt_Echo_Nothing.Text" xml:space="preserve">
+    <value>چیزی برای بازتاب دادن وجود ندارد</value>
+  </data>
+  <data name="Prompt_Echo_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;&lt;/h4&gt;</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>گزینهٔ {0} الزامی است.</value>
+  </data>
+  <data name="Prompt_GetHost_Unauthorized.Text" xml:space="preserve">
+    <value>شما مجوز دسترسی به این عملکرد را ندارید.</value>
+  </data>
+  <data name="Prompt_GetHost__NoArgs.Text" xml:space="preserve">
+    <value>فرمان get-host هیچ آرگومان یا پرچمی را نمی گیرد.</value>
+  </data>
+  <data name="Prompt_GetHost_OkMessage.Text" xml:space="preserve">
+    <value>فرمان get-host با موفقیت اجرا شد.</value>
+  </data>
+  <data name="Prompt_GetPortal_NoArgs.Text" xml:space="preserve">
+    <value>فرمان get-portal هیچ آرگومان یا پرچمی را نمی گیرد.</value>
+  </data>
+  <data name="Prompt_GetPortal_NotFound.Text" xml:space="preserve">
+    <value>سایتی با شناسهٔ {0} پیدا نشد.</value></data>
+  <data name="Prompt_GetPortal_Found.Text" xml:space="preserve">
+    <value>پورتال "{0}" پیدا شد.</value>
+  </data>
+  <data name="Prompt_ListCommands_Error.Text" xml:space="preserve">
+    <value>هنگام تلاش برای فهرست کردن دستورات خطایی روی داد.</value>
+  </data>
+  <data name="Prompt_ListCommands_Found.Text" xml:space="preserve">
+    <value>دستورهای {0} پیدا شد.</value>
+  </data>
+  <data name="Prompt_ListCommands_H_Description.Text" xml:space="preserve">
+    <value>شرح</value>
+  </data>
+  <data name="Prompt_ListCommands_H_Name.Text" xml:space="preserve">
+    <value>نام</value>
+  </data>
+  <data name="Prompt_ListCommands_H_Version.Text" xml:space="preserve">
+    <value>نسخه</value>
+  </data>
+  <data name="Prompt_ListCommands__H_Category.Text" xml:space="preserve">
+    <value>دسته</value>
+  </data>
+  <data name="Prompt_ListPortals_NoArgs.Text" xml:space="preserve">
+    <value>فرمان list-portal هیچ آرگومان یا پرچمی را نمی گیرد</value>
+  </data>
+  <data name="Prompt_ListPortals_Results.Text" xml:space="preserve">
+    <value>«{0}» پورتال{1} یافت شد.</value>
+  </data>
+  <data name="Prompt_SetMode_Description.Text" xml:space="preserve">
+    <value> حالت مشاهده DNN را تنظیم می کند. این کار مانند کلیک روی گزینه‌های مناسب در نوار کنترل DNN است.</value>
+  </data>
+  <data name="Prompt_SetMode_FlagMode.Text" xml:space="preserve">
+    <value>یکی از سه حالت مشاهده: &lt;code&gt;ویرایش&lt;/code&gt;، &lt;code&gt;layout&lt;/code&gt;، یا &lt;code&gt;نمایش&lt;/code&gt;. لازم نیست مشخص کنید
+          &lt;span class="mono"&gt;--mode&lt;/span&gt; به صراحت پرچم گذاری کنید به سادگی یکی از مقادیر حالت view را بعد از دستور تایپ کنید.</value>
+  </data>
+  <data name="Prompt_SetMode_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;div&gt;
+    &lt;h4&gt;تغییر حالت مشاهده DNN&lt;/h4&gt;
+    &lt;کد class="block"&gt;
+      چیدمان حالت تنظیمی
+    &lt;/code&gt; یا
+    &lt;کد class="block"&gt;
+      نمای حالت تنظیم
+    &lt;/code&gt; یا
+    &lt;کد class="block"&gt;
+      ویرایش حالت تنظیم
+    &lt;/code&gt;
+  &lt;/div&gt;</value>
+  </data>
+  <data name="Prompt_UserRestart_Error.Text" xml:space="preserve">
+    <value>هنگام تلاش برای راه اندازی مجدد برنامه خطایی روی داد.</value>
+  </data>
+  <data name="Prompt_UserRestart_Success.Text" xml:space="preserve">
+    <value>برنامه راه اندازی مجدد شد</value>
+  </data>
+  <data name="Prompt_CopyModule_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;کپی یک ماژول از یک صفحه به صفحه دیگر&lt;/h4&gt;
+    &lt;p&gt;این دستور یک کپی از ماژول با شناسه ماژول 358 در صفحه با شناسه صفحه 71 ایجاد می کند و آن را در صفحه با شناسه صفحه 75 قرار می دهد&lt;/p&gt;
+    &lt;code class="block"&gt;copy-module 358 --pageid 71 --topageid 75&lt;/code&gt;
+
+    &lt;h4&gt;نتایج&lt;/h4&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ModuleId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;358&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;عنوان&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ماژول من&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ModuleName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;DNN_HTML&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;FriendlyName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;HTML&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ModuleDefId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;120&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabModuleId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;107&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;AddedToPages&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;71، 75&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td colspan="3"&gt;ماژول با موفقیت کپی شد.&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_ListCommands_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;&lt;/h4&gt;</value>
+  </data>
+  <data name="Prompt_ListPortals_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;&lt;/h4&gt;</value>
+  </data>
+  <data name="Prompt_ListSites_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;&lt;/h4&gt;</value>
+  </data>
+  <data name="Prompt_RestartApplication_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;نتایج&lt;/h4&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;برنامه راه اندازی مجدد شد&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;بارگیری مجدد در 3 ثانیه&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;</value>
+  </data>
+  <data name="Prompt_ListServices_ImplementationFactory.Text" xml:space="preserve">
+    <value>&lt;em&gt; { Factory Method } &lt;/em&gt;</value>
+  </data>
+  <data name="Prompt_ListServices_ImplementationInstance.Text" xml:space="preserve">
+    <value>&lt;em&gt; { نمونه خاص } &lt;/em&gt;</value>
+  </data>
+  <data name="Prompt_ListServices_None.Text" xml:space="preserve">
+    <value>&lt;em&gt; { هیچ } &lt;/em&gt;</value>
+  </data>
+  <data name="Prompt_ListServices_Unauthorized.Text" xml:space="preserve">
+    <value>شما مجوز دسترسی به این عملکرد را ندارید.</value>
+  </data>
+</root>

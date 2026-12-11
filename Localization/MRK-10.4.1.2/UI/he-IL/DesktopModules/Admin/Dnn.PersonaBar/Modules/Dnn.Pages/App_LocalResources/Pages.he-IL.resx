@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>עליך לבחור לפחות דף אחד שייצא.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>דפים</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>דפים</value></data><data name="Description.Label" xml:space="preserve"><value>תיאור</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>תיקיית הבית</value></data><data name="Title.Label" xml:space="preserve"><value>כותרת</value></data><data name="Delete.Text" xml:space="preserve"><value>מחק</value></data><data name="Edit.Text" xml:space="preserve"><value>עריכת</value></data><data name="Settings.Text" xml:space="preserve"><value>הגדרות</value></data><data name="View.Text" xml:space="preserve"><value>תצוגה</value></data><data name="Hidden.Text" xml:space="preserve"><value>דף זה חבוי בתפריט</value></data><data name="Cancel.Text" xml:space="preserve"><value>בטל</value></data><data name="Continue.Text" xml:space="preserve"><value>המשך</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>סיימתי להוסיף שפות חסר. רק שפות שייכים לדף הורה הווספו.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>עדכון הלוקליזציה עשוי לקחת כמה דקות, תלוי במספר המודולים. בבקשה חכו עד שהתהליך יסתיים לגמרי.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>סיימנו!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>גרור דף למקום</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>אתה לא יכול לגרור דף כילד של עצמו.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;בבקשה אישר שאתה רוצה למחוק את הדף הזה.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>בבקשה תרימו את הדף למקום הרצוי.</value></data><data name="Search.Text" xml:space="preserve"><value>חיפוש</value></data><data name="page_name_tooltip" xml:space="preserve"><value>שם דף</value></data><data name="page_title_tooltip" xml:space="preserve"><value>כותרת דף</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>התרחשה שגיאה.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה למחוק את המודול "[MODULETITLE]"מדף זה?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>עדיפות מפת האתר</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>הזן את עדיפות הרצויה (בין 0 ל- 1. 0). זה עוזר לקבוע כיצד הדף הזה מודרג בגוגל ביחס לדפים אחרים באתר שלך (0.5 היא ברירת המחדל).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>תגיות כותרת דף</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>הכנס כל תגיות (כגון: תגיות META) שצריך להציג בתג "HEAD" של HTML עבור דף זה.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>הוסף תג</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>שם</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>שם נדרש</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>שם זה כבר קיים</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>השם חייב להיות באורך של 30 תווים או פחות</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>תוכן</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>התוכן נדרש</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה למחוק את התג הזה?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>מחק</value></data><data name="AddUrl.Text" xml:space="preserve"><value>הוסף כתובת</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>כתובת לדף זה</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>סוג כתובת</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>נוצר על ידי</value></data><data name="None.Text" xml:space="preserve"><value>אף אחד</value></data><data name="Include.Text" xml:space="preserve"><value>כולל</value></data><data name="Exclude.Text" xml:space="preserve"><value>חסר</value></data><data name="Security.Text" xml:space="preserve"><value>אבטחה</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>חיבור בטוח</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>הגדרה אם הדף הזה צריך להיות כפוף לשימוש בחיבור מאובטח (SSL). אפשרות זו תהיה זמינה רק אם המנהל הפעיל את SSL בהגדרות האתר.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>הרשאת מדד</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>ההגדרה הזו קובעת אם דף צריך להיות מודגם על ידי מנוע החיפוש. הוא משתמש ב-INDEX/NOINDEX ערכים עבור תג המטה ROBOTS.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>הגדרות המטמון</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>ספק המטמון של הפלט</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>בחר את הספק בו יש להשתמש עבור הדף הזה.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>משך המטמון (שניות)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>הזן את משך הזמן (בשניות) בו יתעדכן הדף. זה חייב להיות מספר שלם.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>כולל / חסר פרמטרים ברירת מחדל</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>אם נקבע ל-INCLUDE, כל שינויים בערכים של פרמטרי המחרוזת יגרמו ליצירתו של פריט חדש במטמון הפלט. אם נקבע EXCLUDE, פרמטרים של מחרוזת שאלות לא יהיו בשימוש כדי לשנות את הדף במטמון.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>כולל פרמטרים בבחינת הקבצים</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>רשימה של שמות פרמטרים של מחרוזת שאלות (מופרדים בנקודות) שיכללו בגרסה של דפים במטמון. ההגדרה הזו תקפה רק כאשר ברירת המחדל מעלה מוגדרת ל EXCLUDE פרמטרים של מחרוזת שאלות מתוך וריאציות דפים במטמון.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>הוצאת פרמטרים מהאישור של המטמון</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>רשימה של שמות פרמטרים של מחרוזת שאלות (מופרדים בנקודות) שיחולו על הוריאציות של דפי המטמון. ההגדרה הזו תקפה רק כאשר ברירת המחדל מעלה מוגדרת לINCLUDE פרמטרים של מחרוזת שאלות מהוריאציות דפים במטמון.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>שינוי לפי גבול</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>הזן את המספר המקסימלי של וריאציות למאגר עבור הדף הזה. זה חייב להיות מספר שלם. (שימו לב, התכונה הזו מונעת מתקפות מניעת שירות פוטנציאליות.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>מודולים בדף זה</value></data><data name="NoModules.Text" xml:space="preserve"><value>לדף זה אין מודולים.</value></data><data name="Advanced.Text" xml:space="preserve"><value>מתקדם</value></data><data name="Appearance.Text" xml:space="preserve"><value>מראה</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>העתק את המראה לדפים הבאים</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>העתק רשיונות לדפים הבאים</value></data><data name="Layout.Text" xml:space="preserve"><value>תצוגה מקדימה</value></data><data name="PageContainer.Text" xml:space="preserve"><value>מיכל דף</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>דף סגנון</value></data><data name="PageTheme.Text" xml:space="preserve"><value>נושא עמוד</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>הנושא שנבחר ייעשה שימוש בו בדף זה.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>התצוגה הנבחרת תיושם לדף זה.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>המכל שנבחר ייעשה שימוש בו בכל המודול בדף זה.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>תצוגת מקדימה של תכנון נושא ומכל</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>שדה זה נדרש</value></data><data name="AddPage.Text" xml:space="preserve"><value>הוסף דף</value></data><data name="PageSettings.Text" xml:space="preserve"><value>הגדרות עמוד</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>הוסף דפים רבים</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>מסננים מתקדמים</value></data><data name="Clear.Text" xml:space="preserve"><value>נקייה.</value></data><data name="Apply.Text" xml:space="preserve"><value>יישום</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>זה השם של הפייסבוק. הטקסט שאתה מקליד יתקבל במערכת הבחירה.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>הראה בתפריט</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>יש לך את הבחירה האם להכניס את הדף לתפריט הניווט הראשי או לא. אם דף לא מופיע בתפריט, עדיין ניתן ליצור קישור אליו על פי כתובת ה- URL של הדף.</value></data><data name="Name.Text" xml:space="preserve"><value>שם</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>הפעל לוח זמנים</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>הפעל לוח זמנים עבור הדף הזה.</value></data><data name="StartDate.Text" xml:space="preserve"><value>תאריך התחלה</value></data><data name="EndDate.Text" xml:space="preserve"><value>תאריך סיום</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>הזן כותרת לדף. הכותרת תוצג בכותרת חלון הדפדפן. עבור SEO מומלץ להשתמש 50 - 60 תווים</value></data><data name="Keywords.Text" xml:space="preserve"><value>מילות מפתח</value></data><data name="Tags.Text" xml:space="preserve"><value>תגיות</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>דף קיים</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>הפנייה לדף קיים באתר שלך.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>הפניית משוב לכתוביות מוחלטות או יחסיות.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>הפנייה חזרה קבועה</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>סמן את התיבה הזו אם אתה רוצה להזהיר את הלקוח שהדף הזה צריך להיחשב כזוז באופן קבוע. זה יאפשר למנועי חיפוש לשנות את כתובת ה-URL שלהם כדי להתחבר ישירות למשאבים. זה מתעלם אם LinkType הוא אף אחד.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>פתיחת קישור בחלון חדש</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>פתיחת קישור בחלון דפדפן חדש</value></data><data name="Save.Text" xml:space="preserve"><value>שמור</value></data><data name="Details.Text" xml:space="preserve"><value>פרטים</value></data><data name="Permissions.Text" xml:space="preserve"><value>רשימת הודעות</value></data><data name="Modules.Text" xml:space="preserve"><value>מודולים</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>עוד.</value></data><data name="Created.Text" xml:space="preserve"><value>נוצר</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] על ידי [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>עמוד אב</value></data><data name="Status.Text" xml:space="preserve"><value>מצב</value></data><data name="PageType.Text" xml:space="preserve"><value>סוג עמוד</value></data><data name="PageId.Text" xml:space="preserve"><value>תאריך</value></data><data name="Standard.Text" xml:space="preserve"><value>מצב סטנדרטי</value></data><data name="Existing.Text" xml:space="preserve"><value>קיים</value></data><data name="File.Text" xml:space="preserve"><value>קובץ</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>דף סגנון שיופעל רק עבור הדף הזה. הקובץ חייב להיות ממוקם בספריית הבית או בתת- ספריה של האתר הנוכחי.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>תא דף</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>הגדרת תצוגת דף</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>הגדרת נושא דף</value></data><data name="BackToPages.Text" xml:space="preserve"><value>בחזרה לדף</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>שינויים לא נשמרו</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>אוטומטי</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>הופעה הועתקה לדפים תורמים בהצלחה</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>הרשאות הועתקו בהצלחה לדפים צאצאיים</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>מודול[MODULETITLE]"המסמך הוסר בהצלחה</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>הגדרות דף קבוצתי</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>דפים להוספה בנפרד</value></data><data name="AddPages.Text" xml:space="preserve"><value>הוסף דף(ים)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>אישור דף(ים)</value></data><data name="NoContainers.Text" xml:space="preserve"><value>לנושא זה אין מיכלים</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>לנושא זה אין שום תכנון</value></data><data name="NoThemes.Text" xml:space="preserve"><value>לאתר שלך אין נושאים</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>בבקשה, בחר נושא לטעינה של מיכלים</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>בבקשה, בחר נושא לטעינה של תצוגות</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>בבקשה, עליך לבחור תכנון ומכל כדי לבצע את הפעולה הזו.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>אתה בטוח שאתה רוצה לסגור? שינויים נעשו ויאבד. האם אתה רוצה להמשיך? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>יש כבר דף עם אותו שם, {0} באותו נתיב כתובת {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>יש כבר דף עם אותו נתיב כתובת {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>שם הדף שבחרת כבר נמצא בשימוש עבור דף אחר באותו רמה של היררכיית הדפים.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>דף בשם זה קיים בסל הזבל.  כדי לשחזר את הדף הזה, השתמש בספל הזבל.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>עמוד אחד לכל שורה, מוקדמים ב- "&gt;" כדי ליצור היררכיה</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] של [PAGES_TOTAL] דפים נוצרו.</value></data><data name="System.Text" xml:space="preserve"><value>מערכת</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>שם הלשונית ריק</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} כותרת הדף אינה תקינה.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>הכתובת של הדף שנרשמה מכילה תווים שאינם ניתנים להשתמש בהם בכתובת או תווים בלתי חוקיים עבור כתובת.   דמויות אלה הוסר.  לחץ שוב על כפתור העדכון כדי לקבל את הכתובת ששונתה.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>בבקשה בחר שם עט נכון לאתר עבור הכתובת המותאמת אישית הזו.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>הכתובת היא כפולה של כתובת קיומה.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>הבקשה אינה תקינה</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>הוסף מחרוזת שאלות אפשרית לכתובת המרה כדי להתאים לכתוביות עם נתיב וכל פרמטרים של מחרוזת שאלות המתאימים. אתר האינטרנט הרשמי של אתר 12345678910111213141516171819202122232425262728293031323334344353637383940414243444546474849505152535455565758596061626364647647647764864864970626364776487648764980636488649907</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>מחרוזת שאלות</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>אם שם האתר הנבחר שונה משם האתר העיקרי, בחר את אפשרות השימוש.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>שימוש בשם האתר הנבחר</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>דף ודפי ילד</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>אותו הדבר כמו בדף הורה</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>רק הדף הזה</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>בחר את שם העט של הדף כדי להשתמש בשם עט ספציפי.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>אתר האינטרנט של אתר</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>הגדרת הנתיב לכתובת. אל תכניס http: // או את שם האתר.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>דרכי URL</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>בחר 'פעיל' או 'העברה'. פעיל אומר שהכתובת תהיה כתובת הדף, ותחזיר קוד מצב HTTP של 200. 'העברה' אומרת שהכתובת שנרשמה תהיה מועברת לכתובת הפעילה של הדף הנוכחי.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>סוג כתובת</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>הכתובת שנשלחה אינה זמינה.  אם אתה רוצה לקבל את האלטרנטיבה המוצעת, לחץ על "שמור".</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה להסיר את הכתובת הזו?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; לא הוצג &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>אין לך רשות להעתיק רשיונות לדפים צאצאיים</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>שמור כתבנית</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>בחזרה להגדרות הדף</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>כפתור מרכזי</value></data><data name="BranchParent.Text" xml:space="preserve"><value>ענף אב</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>הגדרות מודול</value></data><data name="TopPage.Text" xml:space="preserve"><value>דף ראשון</value></data><data name="Folder.Text" xml:space="preserve"><value>תיקיה</value></data><data name="TemplateName.Text" xml:space="preserve"><value>שם תבנית</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>כולל תוכן</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>בחר את התיקיה שבה יישמר התבנית.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>הזן שם לתבנית הדף.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>הזן תיאור של התבנית הזו.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>סמן את התיבה הזו כדי לכלול את תוכן המודול.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>תיקיות חיפוש</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>תבנית הדף נוצר כדי {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>דף לא יכול להיות מועבר לתרבות נייטרלית, כי ישנם דפי ילדים.</value></data><data name="Detached.Text" xml:space="preserve"><value>ניתוק {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>המודול הזה מוחזר, והוא נמצא בפח האשפה.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>מודול: {0}&lt;br/&gt;כותרת מודול: {1}&lt;br/&gt;אדוני: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>אין לך מספיק זכויות כדי לשנות את השם של המודול הזה.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>לא תורגם {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>תיאור {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>שפה ברירת המחדל {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>מתורגם {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>משהו השתבש בהודעה למתורגמים.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>מתרגמים הודו בהצלחה.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>בדף הבא יש תוכן חדש מוכן לתרגום&lt;br/&gt;דף: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>תוכן חדש מוכן לתרגום</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>הופך את הדף לניתן לתרגום</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>הופך את הדף לנייטרלי</value></data><data name="Site.Text" xml:space="preserve"><value>אתר</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>הדף שהופיע אינו מסמך XML תקין.  בבקשה בחר תבנית אחרת ונסי שוב.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>הוסף שפות חסר</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>הודעה למתרגם</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>עדכון המקומיות</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>זהו דף "שפה נייטרלית", כלומר הדף יהיה נראה בכל שפה של האתר. דפי שפה נייטרליים אינם ניתנים לתרגום.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>כדי לשנות את זה לדף ניתן לתרגום, לחץ על הכפתור כאן.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>שיתוף: נכון</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>שיתוף:</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>שלח הודעת הודעה למתרגם</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>הזן הודעה לשלוח למתרגמים</value></data><data name="CopyModule.Text" xml:space="preserve"><value>מודול העתק</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>מתורגם</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>פורסם</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>זה ימחק את כל הגרסה המתורגמת של הדף. רק גרסת התרבות ברירת המחדל של הדף תישאר. את בטוחה שאת רוצה לעשות את זה?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>הדף תוקן בהצלחה</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>הדף הוסר בהצלחה</value></data><data name="DisableLink.Text" xml:space="preserve"><value>חסום דף</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>אם הדף נכבה, לא ניתן ללחוץ עליו בכל תפריט ניווט. האפשרות הזו משמשת כדי לספק נקודות מקום עבור פריטים בתפריט הילד.</value></data><data name="Description.Text" xml:space="preserve"><value>תיאור</value></data><data name="Title.Text" xml:space="preserve"><value>כותרת</value></data><data name="AddRole.Text" xml:space="preserve"><value>הוסף</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>התחל להקליד כדי להוסיף תפקיד</value></data><data name="AddUser.Text" xml:space="preserve"><value>הוסף</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>התחילו להקליד כדי להוסיף משתמש</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>עריכת</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>הוסף תפקיד כדי להגדיר רשות לפי תפקיד</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>הוסף משתמש כדי להגדיר רשות לפי משתמש</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>מסנן לפי קבוצה:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>רשיונות לפי תפקיד</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>רשיונות לפי משתמש</value></data><data name="Role.Text" xml:space="preserve"><value>תפקיד</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>חבויה</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>נראה</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>נכבה</value></data><data name="User.Text" xml:space="preserve"><value>משתמש</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>ברירת המחדל של האתר</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>ניקוי המטמון - הדף הזה</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>מספר המטמון הנוכחי: {0} וריאציות לדף זה</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>משך המטמון חייב להיות מספר שלם.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Vary By Limit חייב להיות מספר שלם.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>הוסף תגיות</value></data><data name="On.Text" xml:space="preserve"><value>הוא</value></data><data name="Off.Text" xml:space="preserve"><value>כבה</value></data><data name="ParentPage.Text" xml:space="preserve"><value>דף אב</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>המשתמש לא רשאי לגשת לשיטה זו.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>לא נמצא.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>דף נמצא.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>עליך להזין מספר תקין עבור מזהה דף</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>לא הוזכר מזהה דף תקין</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>יש להזין את המספר או שם הדף עם הדגל -- name.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>אם אתה מפרט את...{0} דגל, הוא חייב להיות מוגדר ל True או False.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>כשאתה מפרט...{0}, אתה חייב לספק מזהה דף (טבלאות) מספרי תקין</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>לא נמצאו דפים.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>ה...{0} ערך הדגל חייב להיות מזהה דף (טבלאות) תקין;.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>הדף לא קיים.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>הדף נוצר</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>לא ניתן ליצור את הדף החדש</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} נדרש.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>אתה חייב לעבור אמת או שקר עבור...{0} דגל.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>לא ניתן למצוא את הדף המופיע עבור --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>ה...{0} ערך הדגל לא יכול להיות זהה לערך של הדף שאתה מנסה לעדכן</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>אין מה לעדכן! תגיד מה לעדכן עם דגלים כמו...{0} --{1} --{2} --{3}, וכו '.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>מחק דף בתוך הפורטל ושלח אותו לסל הזבל. כדי להבטיח בטיחות נוספת, שיטה זו לא תאפשר מחיקה של דפים עם ילדים, דפי מארחים או דפים בנתיב //Admin.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>קובעת באופן מפורש את המזהה של הדף שימוחק. השימוש בשם הדגל אינו נדרש. אתה יכול פשוט לספק את ערך המזהה כאריגום הראשון. דרוש אם &lt;span class="mono"&gt;--סימנים&lt;/span&gt; לא נקבע.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>השם (לא הכותרת) של הדף שעליו למחוק.</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>המזהה של דף/לוח של הדף האב בהיררכיית הדפים. נדרש רק אם --name מופיע כפרמטר למחיקה והדף אינו בשורש.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;מחיקת דף לפי מזהה דף&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;מחיקת דף לפי שם תחת אב אחר&lt;/h4&gt;
+    &lt;p&gt;הערה: ברגע זה, Prompt לא יאפשר לך למחוק דפים שיש להם ילדים&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;מספק מידע על הדף המוצג.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;עמודים נגד. טבלה&lt;/strong&gt;מסיבות היסטוריות, DNN
+        פנימית מתייחסת לדפים כ &amp;quot;טבלה&amp;quot;. אז, בכל פעם שאתה רואה התייחסות ל &lt;em&gt;טבלה&lt;/em&gt;
+        או &lt;em&gt;עמוד&lt;/em&gt;זכור שהם שווה ערך. ערכים המוחזרים מ- Prompt יהיו בדרך כלל
+        להשתמש בקונסוננסים הפנימיים של DNN (לכן &lt;em&gt;טבלה&lt;/em&gt;), אם כי הדקדוק של Prompt בדרך כלל משתמש במילה &lt;em&gt;עמוד&lt;/em&gt; במקום &lt;em&gt;טבלה&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>מפרט באופן מפורש את זיהוי הדף שעליו להחזיר. השימוש בדגל אינו נדרש. אתה יכול פשוט לספק את ערך המזהה כאריגום הראשון.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>השם (לא הכותרת) של הדף.</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>המזהה של דף/לוח של הדף האב בהיררכיית הדפים. נדרש רק אם --name מופיע כפרמטר get והדף אינו בשורש.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;קח את המזהה של דף- לדף (טבלה)&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;קח דף לפי שם דף&lt;/h4&gt;
+        &lt;p&gt;
+            הערה: אינך יכול לקבל דפי אורחים בעזרת שיטה זו, כיוון שהיא מחזירה רק דפים בתוך פורטל. דפי המארחים טכנית חיים מחוץ לפורטל. ניתן, עם זאת, לחזור עליהם באמצעות המזהה של הדף (TabID ב-DNN).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;טבלה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;הבית&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;כותרת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;אתר הבית של האתר&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;הוראת קוד&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;מיכל&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;אפס&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;נושא&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]פתח&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;רשת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;הבית&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;כולל בתפריט&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;נכון&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;כתובת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;מילות מפתח&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;אתר האינטרנט הרשמי של Prompt&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;תיאור&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;גנו, גנו על הטווח...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;קח דף לפי שם הדף והאב&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;טבלה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;עמוד 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;כותרת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;עמוד 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;הוראת קוד&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;מיכל&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;אפס&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;נושא&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;רשת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;. אתר האינטרנט הרשמי של קבוצת 1000&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;כולל בתפריט&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;נכון&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;כתובת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;מילות מפתח&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;תיאור&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;עמוד 1 הוא ההורה שלי. אני עמוד 1א.&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>מעבור לדף המוצג בתוך שער ה- DNNName</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>הגדירו את המזהה של הדף (Tab) של הדף אליו אתם רוצים לנוע. שימוש מפורש של &lt;span class="mono"&gt;-- id&lt;/span&gt; הדגל אינו נדרש. פשוט העביר את המזהה של הדף כאריגמט הראשון אחרי שם הפקודה</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>השם (לא הכותרת) של הדף.</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>המזהה של דף/לוח של הדף האב בהיררכיית הדפים. נדרש רק אם --name מופיע כפרמטר goto והדף אינו בשורש.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;ניווט לדף בתוך האתר&lt;/h4&gt;
+    &lt;p&gt;הפקודה הזו מכוונת את הדפדפן לדף עם המזהה של דף 74&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;מקבל רשימה של דפים בהתבסס על הקריטריונים המוגדרים&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;עמודים נגד. טבלה&lt;/strong&gt;מסיבות היסטוריות, DNN
+        פנימית מתייחסת לדפים כ &amp;quot;טבלה&amp;quot;. אז, בכל פעם שאתה רואה התייחסות ל &lt;em&gt;טבלה&lt;/em&gt;
+        או &lt;em&gt;עמוד&lt;/em&gt;זכור שהם שווה ערך. ערכים המוחזרים מ- Prompt יהיו בדרך כלל
+        להשתמש בקונסוננסים הפנימיים של DNN (לכן &lt;em&gt;טבלה&lt;/em&gt;), אם כי הדקדוק של Prompt בדרך כלל משתמש במילה &lt;em&gt;עמוד&lt;/em&gt; במקום &lt;em&gt;טבלה&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>אם &lt;span class="mono"&gt;נכון&lt;/span&gt;, רק דפים שהוחלפו (כמו לדוגמה בדף המזבלה של DNN) יוחזרו. אם &lt;span class="mono"&gt;שקר&lt;/span&gt; אז רק דפים שלא נמחקו יחזרו. אם הדגל נקבע אך אין לו ערך, אז &lt;span class="mono"&gt;נכון&lt;/span&gt; נניח. אם הדגל לא נקבע, גם הדפים הממוסרים וגם הדפים שלא נמחקו יוחזרו.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>קבל רק את הדפים ששמותיהם מתאימים לביטוי. ניתן להשתמש ב- wildcard הכוכב (&lt;span class="mono"&gt;*&lt;/span&gt;) כדי להתאים ל- 0 או יותר תווים.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>זיהוי הדף (זיהוי טבלה) של דף המבוגר שאותם דפי ילד אתה רוצה לקבל. אם ה- argument הראשון הוא מזהה דף תקין, אין צורך להשתמש באופן מפורש בדגל -- parentid</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>קבל רק את הדפים שהנתיב שלהם מתאים לביטוי. ניתן להשתמש ב- wildcard הכוכב (&lt;span class="mono"&gt;*&lt;/span&gt;) כדי להתאים ל- 0 או יותר תווים.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>קבל רק את הדפים שהעור שלהם מתאים לביטוי. ניתן להשתמש ב- wildcard הכוכב (&lt;span class="mono"&gt;*&lt;/span&gt;) כדי להתאים ל- 0 או יותר תווים.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>קבל רק את הדפים שכותרתם מתאימה לביטוי. ניתן להשתמש ב- wildcard הכוכב (&lt;span class="mono"&gt;*&lt;/span&gt;) כדי להתאים ל- 0 או יותר תווים.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;רשימת כל הדפים בפורטל הנוכחי&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;טבלה&lt;/th&gt;
+                    &lt;th&gt;שם&lt;/th&gt;
+                    &lt;th&gt;כותרת&lt;/th&gt;
+                    &lt;th&gt;הוראת קוד&lt;/th&gt;
+                    &lt;th&gt;נושא&lt;/th&gt;
+                    &lt;th&gt;רשת&lt;/th&gt;
+                    &lt;th&gt;כולל בתפריט&lt;/th&gt;
+                    &lt;th&gt;הוא מוחזק&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;הבית&lt;/td&gt;
+                    &lt;td&gt;בית 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]פתח&lt;/td&gt;
+                    &lt;td&gt;הבית&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;עמוד 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;עמוד 1&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;פעילות&lt;/td&gt;
+                    &lt;td&gt;פעילות&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//ActivityFeed&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;נמצאו 33 עמודים&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;רשימת דפי ילד של דף הורה&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;טבלה&lt;/th&gt;
+                    &lt;th&gt;שם&lt;/th&gt;
+                    &lt;th&gt;כותרת&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;הוראת קוד&lt;/th&gt;
+                    &lt;th&gt;נושא&lt;/th&gt;
+                    &lt;th&gt;רשת&lt;/th&gt;
+                    &lt;th&gt;כולל בתפריט&lt;/th&gt;
+                    &lt;th&gt;הוא מוחזק&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;הגדרות אתר&lt;/td&gt;
+                    &lt;td&gt;הגדרות אתר&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//מנהל//הגדרות האתר&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;הרחבות&lt;/td&gt;
+                    &lt;td&gt;הרחבות&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//מנהל//הרחבות&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;תפקידים של אבטחה&lt;/td&gt;
+                    &lt;td&gt;תפקידים של אבטחה&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//מנהל//תפקידים בביטחון&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;נמצאו 18 עמודים&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;רשימות כל הדפים בסל הזבל&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;טבלה&lt;/th&gt;
+                    &lt;th&gt;שם&lt;/th&gt;
+                    &lt;th&gt;כותרת&lt;/th&gt;
+                    &lt;th&gt;הוראת קוד&lt;/th&gt;
+                    &lt;th&gt;נושא&lt;/th&gt;
+                    &lt;th&gt;רשת&lt;/th&gt;
+                    &lt;th&gt;כולל בתפריט&lt;/th&gt;
+                    &lt;th&gt;הוא מוחזק&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;עמוד 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;עמוד 1&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;לא נמצאו תוצאות.&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;רשימת כל &amp;quot;ניהול&amp;quot; דפים בתפריט המנהל&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;טבלה&lt;/th&gt;
+                    &lt;th&gt;שם&lt;/th&gt;
+                    &lt;th&gt;כותרת&lt;/th&gt;
+                    &lt;th&gt;הוראת קוד&lt;/th&gt;
+                    &lt;th&gt;נושא&lt;/th&gt;
+                    &lt;th&gt;רשת&lt;/th&gt;
+                    &lt;th&gt;כולל בתפריט&lt;/th&gt;
+                    &lt;th&gt;הוא מוחזק&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;ניהול קבצים&lt;/td&gt;
+                    &lt;td&gt;ניהול קבצים&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;מנהלת.&lt;/span&gt;קובץ&lt;span class="bg-info"&gt;ניהול&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;ניהול הפניית אתר&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;מנהלת.&lt;/span&gt;אתר&lt;span class="bg-info"&gt;ניהול&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;ניהול תצוגת מקדימה של התקןName&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;מנהלת.&lt;/span&gt;כלי צפייה&lt;span class="bg-info"&gt;ניהול&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;לא נמצאו דפים&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>גודל הדף עבור הדף. מקסימום הוא 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>מספר דף להצגת רשומות.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>אם &lt;span class="mono"&gt;נכון&lt;/span&gt;, רק דפים הנראים בתפריט הניווט יוחזרו. אם &lt;span class="mono"&gt;שקר&lt;/span&gt; אז רק דפים שהם חבויים יחזרו. אם הדגל נקבע אך אין לו ערך, אז &lt;span class="mono"&gt;נכון&lt;/span&gt; נניח. אם הדגל לא נקבע, גם דפי הראייה וגם הדפים החבויים יוחזרו.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>יוצר דף חדש בתוך השער</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>תיאור השימוש בדף</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>מילות המפתח להשתמש עבור הדף</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>השם בו יש להשתמש עבור הדף. ה... &lt;code&gt;--name&lt;/code&gt; flag לא צריך להצהיר באופן מפורש אם הארגומנט הראשון הוא מחרוזת ולא דגל.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>אם אתה רוצה שזה יהיה ילד של דף, הגדירו את המזהה של הדף כ- &lt;span class="mono"&gt;--סימנים&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>כותרת ההצגה בה יש להשתמש עבור הדף</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>כתובת מותאמת אישית להשתמש עבור הדף. אם לא נקבע, ה &lt;span class="mono"&gt;-- name&lt;/span&gt; משתמשים בו על ידי DNN כאשר יוצרים את הכתובת</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>אם נכון, הדף יהיה נראה בתפריט הנהיגה של האתר</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;יצור דף חדש (תצורה מינימלית)&lt;/h4&gt;
+    &lt;h5&gt;שימוש מוחלט &lt;span class="mono"&gt;-- name&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;שימוש מפורש &lt;span class="mono"&gt;-- name&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;טבלה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;דף חדש שלי&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;כותרת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;הוראת קוד&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מיכל&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;אפס&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;נושא&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;רשת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;דף חדש&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;כולל בתפריט&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;כתובת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מילות מפתח&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;תיאור&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;יצור דף ילד עם אפשרויות נוספות&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;טבלה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;דף התחתון שלי&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;כותרת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;זהו כותרת התת- דף&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;הוראת קוד&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מיכל&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;אפס&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;נושא&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;רשת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//דף חדש שלי // דף תת-יחידתי&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;כולל בתפריט&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;כתובת&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מילות מפתח&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;דוגמה, תת- דף, הודעה, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;תיאור&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>מגדירה או מעדכנת את התכונות של הדף המוצג</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>תיאור השימוש בדף</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>המזהה של הדף שאתה רוצה לעדכן.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>מילות המפתח להשתמש עבור הדף</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>השם בו יש להשתמש עבור הדף</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>אם אתה רוצה שזה יהיה ילד של דף, הגדירו את המזהה של הדף כ- &lt;span class="mono"&gt;--סימנים&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>כותרת ההצגה בה יש להשתמש עבור הדף</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>כתובת מותאמת אישית להשתמש עבור הדף. אם לא נקבע, ה &lt;span class="mono"&gt;-- name&lt;/span&gt; משתמשים בו על ידי DNN כאשר יוצרים את הכתובת</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>אם נכון, הדף יהיה נראה בתפריט הנהיגה של האתר</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;תיקון התכונות של דף&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;טבלה&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;שם&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;עמוד 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;כותרת&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;כותרת הדף החדש שלי&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;הוראת קוד&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;מיכל&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;אפס&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;נושא&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;רשת&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;דף חדש&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;כולל בתפריט&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;נכון&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;כתובת&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;מילות מפתח&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;תיאור&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;שינוי אב של עמוד&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;טבלה&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;שם&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;עמוד 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;כותרת&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;עמוד 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;הוראת קוד&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;מיכל&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;אפס&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;נושא&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;רשת&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;אתר 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;כולל בתפריט&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;נכון&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;כתובת&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;מילות מפתח&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;דוגמה, תת- דף, הודעה, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;תיאור&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>פקודות עמוד</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>אין לך רשות להוסיף דף.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>אין לך רשות לערוך את הדף הזה</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>אין לך רשות להעתיק את הדף הזה.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>אין לך רשות לנהל את הדף</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>אין לך רשות לראות את הדף</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>אין לך רשות למחוק את הדף.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>אתה לא יכול למחוק דף מיוחד.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>חדש</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>העתק</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>תיאור</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>מסנן לפי טווח תאריך שונה</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>מסנן לפי סוג דף</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>מסנן לפי מצב פרסום</value></data><data name="lblDraft.Text" xml:space="preserve"><value>טיוטה</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>מסננים כלליים</value></data><data name="lblNone.Text" xml:space="preserve"><value>אף אחד</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>מצאתי את הדפים.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>פורסם</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>מסנני תגיות</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>קרועים כולם</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>התפשטות</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>אין דף נבחר כרגע.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>הדף נוצר בהצלחה</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>טווח תאריך</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>מתאריך</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>נמצא דף</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>תאריך פרסום</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>מצב פרסום</value></data><data name="lblAll.Text" xml:space="preserve"><value>כל</value></data><data name="lblFile.Text" xml:space="preserve"><value>קובץ</value></data><data name="lblNormal.Text" xml:space="preserve"><value>מצב סטנדרטי</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>תאריך שינוי</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>לא נמצא דף.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>תוצאות החיפוש בדף</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>התחל להקליד כדי למסנן לפי תגיות.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>טווח תאריך שונה</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>לחץ {save|[ENTER]} כדי להציל, או {cancel|[ESC]} לבטל</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>עיין במערכת הקבצים</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>תמונה</value></data><data name="DragDefault.Text" xml:space="preserve"><value>גרור והטיל קובץ או בחר אפשרות</value></data><data name="DragOver.Text" xml:space="preserve"><value>גרור והטיל קובץ</value></data><data name="LinkButton.Text" xml:space="preserve"><value>הזן קישור כתובת</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>לחץ {save|[ENTER]} כדי להציל, או {cancel|[ESC]} לבטל</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>קישור ל- URL</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>חיפוש קבצים...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>תיקיות חיפוש...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>העלאת קובץ</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>העלאה הושלמה</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>ההורדה נכשלה</value></data><data name="Uploading.Text" xml:space="preserve"><value>מעלה...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>פורמט שגוי</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>דרוש כתובת URL מוחלטת או יחסית.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>אין לך רשות לראות את דף ההפניה.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>דף להעברה מחדש הוא נדרש.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>דרוש קובץ תקין.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] דפים היו מאושרים.</value></data><data name="EditContent.Text" xml:space="preserve"><value>עריכת תוכן</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>אתה עומד להיות קבוע &lt;b&gt;הסר&lt;/b&gt; ה'&lt;b&gt;{0}&lt;/b&gt;תרגום של דף זה. האם אתה בטוח שאתה רוצה להמשיך?</value></data><data name="IconFile.Help" xml:space="preserve"><value>אייקון הדף הוא תמונה שעשויה להיות בשימוש על ידי הנושא או מערכת המזונות שלך עבור כל דף</value></data><data name="IconFile.Text" xml:space="preserve"><value>אייקון קטן</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>אייקון הדף הוא תמונה שעשויה להיות בשימוש על ידי הנושא או מערכת המזונות שלך עבור כל דף</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>אייקון גדול</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>לחץ כדי להפעיל את הלוקליזציה עבור המודול הזה</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>לחץ כדי להפעיל את הלוקליזציה עבור המודול הזה</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>סמוך על הדגל של המודול כמתורגם</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>סר את ההבחנה כדי להציג את המודול כמתורגם בשלבי תרגום</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>סמן כדי להדגיש את כל המודול כמתורגם</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>סר את ההבחנה כדי להציג את כל המודולים כמתורגמים בשלבי תרגום</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>לחץ כדי לאתר את כל המודול</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>לחץ כדי להפעיל את הלוקליזציה עבור כל המודול</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>סמן כדי להציג את הדף הזה כמתורגם בשפה זו</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>סר את הסמיכה כדי לסמן את הדף הזה כמתורגם בשלבי תרגום בשפה זו</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>סמן כדי להציג את הדף הזה כפורסם בשפה זו</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>סר את ההבחנה כדי להציג את הדף הזה כעתיד לפרסום בשפה זו</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>זהו מודול משותף מקומי</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>לא הוזכר דף אב</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>מסנן לפי תאריך פרסום</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>מסנן לפי זרם עבודה</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>זרימת עבודה</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>הגדרות זרימת עבודה</value></data><data name="EnabledVersioning" xml:space="preserve"><value>הפעל את ניהול גרסאות</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>כאשר מופעל, DNN יצור גרסה חדשה של הדף שפורסם במהלך העריכת וישמור מספר גרסאות ישנות בהיסטוריה.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>הפעל זרימת עבודה של תוכן</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>כאשר מופעל, DNN יפעיל את זרם העבודה של התוכן הנבחר במהלך תהליך הפרסום של עריכות דף.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>תצוגה</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>מאפשר לצפות בדף.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>הוסף</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>מאפשר להוסיף דפי ילדים.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>תוכן</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>מאפשרת עריכת תוכן הדף.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>העתק</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>מאפשר העתק של הדף.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>מחק</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>מאפשר למחוק את הדף.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>ייצוא</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>מאפשר יצוא של הדף.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>ייבוא</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>מאפשר ייבוא של הדף.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>ניהול</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>מאפשרת ניהול הגדרות הדף חוץ מהרשאות.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>ניווט</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>מאפשר לצפות בדף בתפריט הנהיגה.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>עריכת</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>מאפשר שליטה מלאה כולל הוספת מודול ושינוי הרשות.</value></data></root>

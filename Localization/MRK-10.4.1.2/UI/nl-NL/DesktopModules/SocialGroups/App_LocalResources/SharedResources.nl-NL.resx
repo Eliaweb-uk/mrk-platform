@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>Toegankelijkheid</value></data><data name="Cancel.Text" xml:space="preserve"><value>Annuleren</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>Een groep aanmaken</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>Groep aanmaken</value></data><data name="Description.Text" xml:space="preserve"><value>Beschrijving</value></data><data name="documents.Text" xml:space="preserve"><value>documenten</value></data><data name="GroupName.Required" xml:space="preserve"><value>Groepsnaam is verplicht. </value></data><data name="GroupName.Text" xml:space="preserve"><value>Groepsnaam</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>Selecteer een afbeelding van uw computer, maximale bestandsgrootte is 2.5MB</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>Groepsfoto van de dag</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;Lidmaatschap in behandeling&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>Aansluiten</value></data><data name="members.Text" xml:space="preserve"><value>leden</value></data><data name="photos.Text" xml:space="preserve"><value>Foto's</value></data><data name="posts.Text" xml:space="preserve"><value>posts</value></data><data name="Private.Help" xml:space="preserve"><value>(niemand kan zien, behalve leden)</value></data><data name="Private.Text" xml:space="preserve"><value>Privé</value></data><data name="Public.Help" xml:space="preserve"><value>(iedereen kan zien en meedoen)</value></data><data name="Public.Text" xml:space="preserve"><value>Openbaar</value></data><data name="Remove.Text" xml:space="preserve"><value>Verwijderen</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Geeft verplichte velden aan</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>De naam die u hebt ingevoerd is al in gebruik.</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;Naam van de groep:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Beschrijving: 100% polyester&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Type: 100% katoen &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Groep maker:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>De [groupitem:GroupName] Deze groep is in afwachting van goedkeuring.</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>Gefeliciteerd!  Uw groep is goedgekeurd! Klik op de link hieronder om naar uw groep te gaan.&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>De [groupitem:GroupName] De groep is goedgekeurd.</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;Naam van de groep:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Beschrijving: 100% polyester&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Type: 100% katoen &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Groep maker:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>De [groupitem:GroupName] Een nieuwe groep is aangemaakt.</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>U heeft verzocht om de pagina te maken. &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; Groep.  Het spijt ons u te moeten informeren dat we uw groepsverzoek op dit moment niet kunnen goedkeuren.</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>Je nieuwe groepsaanvraag is afgewezen.</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>Nieuwe groep aanmaken</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>De door u opgevraagde pagina kon niet worden gevonden.  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>Geen groepen gevonden.</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>Dit is de beschrijving voor de voorbeeldgroep.  Deze groep bestaat niet echt.  U ziet dit omdat u de module voor het eerst instelt of u bent een beheerder en bent naar deze pagina gegaan zonder een groeps-id.</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>Voorbeeld sociale groep</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>Sociale groepen instellen</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>De module Social Groups stelt gebruikers in staat om te bladeren, bekijken en groepen te maken.  De beste manier om de module te configureren is door een pagina aan te maken voor het weergeven van uw groepen en een andere pagina voor het bekijken van de groepsdetails.  U kunt de module-instellingen openen om de module zelf te configureren of u kunt op de onderstaande knop Auto configureren klikken.  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;We raden u aan de optie Automatisch configureren te gebruiken als u niet bekend bent met de module.&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>Deze groep weigeren</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;Nieuwe leden:&lt;/b&gt; Gebruikers moeten een verzoek indienen om lid te worden van deze groep en goedgekeurd worden door een groepsbeheerder.</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>Uw aanvraag om lid te worden &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; De aanvraag is goedgekeurd.</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>Welkom bij [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; heeft verzocht om lid te worden [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] Wilt u meedoen? [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>Wij betreuren het u te moeten meedelen dat uw aanvraag voor deelname &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; De aanvraag is geweigerd.</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>Antwoord op uw aanvraag om lid te worden [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>Groep verlaten</value></data><data name="Pending.Text" xml:space="preserve"><value>Lidmaatschap in behandeling</value></data><data name="RejectMember.Text" xml:space="preserve"><value>Afwijzen</value></data><data name="EditGroup.Text" xml:space="preserve"><value>Groep bewerken</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;Groep bewerken&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>Word lid van groep</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>Automatisch configureren</value></data><data name="SearchButton.Text" xml:space="preserve"><value>Zoeken</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>Zoekterm verplicht.</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>De naam is ongeldig - rollen mogen de volgende tekens niet bevatten: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

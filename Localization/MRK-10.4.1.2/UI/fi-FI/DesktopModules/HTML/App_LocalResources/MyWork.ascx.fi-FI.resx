@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;P&gt;Teksti/HTML-moduuli muodostaa tavallista tekstiä, Rich Text -tekstiä tai HTML:ää. Käytettävissä on viisi erilaista muokkausnäkymää: &lt;/P&gt;
+&lt;OL&gt;
+&lt;LI&gt;&lt;STRONG&gt;Perustekstiruutu / teksti&lt;/STRONG&gt;: Muodostaa perustekstin ja HTML-tunnisteet.  Uudelle riville kirjoitettu teksti muotoillaan rivinvaihdoksi. Tekstityyli on Normaali-tyyli, joka on määritetty tyylisivulla. 
+&lt;LI&gt;&lt;STRONG&gt;Perustekstiruutu / HTML&lt;/STRONG&gt;: Näyttää HTML-muotoisen perustekstin.
+&lt;LI&gt;&lt;STRONG&gt;Perustekstiruutu / Raaka&lt;/STRONG&gt;: Näyttää HTML-muotoisen perustekstin. Uudelle riville kirjoitettua tekstiä ei muotoilla rivinvaihdoksi.
+&lt;LI&gt;&lt;STRONG&gt;Rich Text Editor / HTML&lt;/STRONG&gt;: Voit liittää HTML-koodia muista lähteistä.
+&lt;LI&gt;&lt;STRONG&gt;Rich Text Editor / suunnittelu&lt;/STRONG&gt;: Täysi tekstinkäsittelyohjelma tai WYSIWYG (What You See is What You Get) -editori, jossa on toimintoja, kuten hyperlinkkejä, sähköpostilinkkejä, File Manager -kuvagalleria, luettelomerkit, oikeinkirjoituksen tarkistus ja paljon muuta.</value></data><data name="ControlTitle_mywork.Text" xml:space="preserve"><value>Minun työni</value></data><data name="lblMessage.Text" xml:space="preserve"><value>Seuraava sisältö vaatii tarkistuksen ennen kuin se voidaan julkaista:</value></data><data name="lblNoRecords.Text" xml:space="preserve"><value>Sinulla ei ole HTML-sisältöä liitettynä tiliisi. </value></data><data name="Page.Header" xml:space="preserve"><value>Sivu</value></data></root>

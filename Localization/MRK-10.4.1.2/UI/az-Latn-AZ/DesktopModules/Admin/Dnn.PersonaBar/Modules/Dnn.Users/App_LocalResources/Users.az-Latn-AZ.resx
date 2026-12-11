@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Hamısı</value></data><data name="Deleted.Text" xml:space="preserve"><value>_Sil</value></data><data name="nav_Users.Text" xml:space="preserve"><value>İstifadəçilər</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Qeyd edilmiş istifadəçilər</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Super istifadəçilər</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>_İzin verilməmişdir</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>İstifadəçiləri Axtar</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Hesab Qurğuları</value></data><data name="Add.Text" xml:space="preserve"><value>Əlavə Et</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Bu istifadəçiyə rol əlavə etmək üçün yazmağa başlayın.</value></data><data name="Approved.Help" xml:space="preserve"><value>Bu istifadəçinin sayta icazəli olub olmadığını göstər.</value></data><data name="Approved.Text" xml:space="preserve"><value>_Təsdiqlə</value></data><data name="Authorized.Header" xml:space="preserve"><value>_Vəziyyət:</value></data><data name="Authorized.Text" xml:space="preserve"><value>_Təsdiqlə</value></data><data name="btnApply.Text" xml:space="preserve"><value>_Tə'min Et</value></data><data name="btnCancel.Text" xml:space="preserve"><value>_Qeyd Et</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Yarat</value></data><data name="btnSave.Text" xml:space="preserve"><value>Qeyd Et</value></data><data name="Cancel.Text" xml:space="preserve"><value>_Qeyd Et</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Bu sayt istifadəçilərin Şifrəni xatırlatmaq üçün Sual və Cavab daxil etməsini tələb etmək üçün qurulub.  Bu qurğu idarəçilərin istifadəçiləri əlavə etməsi ilə uyğun gəlmir, buna görə də bu sayt üçün fəallaşdırılmamışdır.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Qurğularınız istifadəçinin Şifrəni xatırlatmaq üçün Sual və Cavab daxil etməsini tələb edir.  Bu qurğu tətbiq edildikdə İdarəçilər istifadəçinin şifrəsini dəyişə bilməz, buna görə də bu xüsusiyyət bu sayt üçün xaric edilmişdir.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Şifrəni dəyişdir</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Şifrənin dəyişdirilməsi müvəffəqiyyətlə başa çatmışdır</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>İstifadəçi Tanıt</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Şifrəni dəyişdir</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>İstifadəçiyə icazə verilmir</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Hesabın qıfılını aç</value></data><data name="Created.Header" xml:space="preserve"><value>Bağlan</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>Bu istifadəçi hesabının yaradıldığı tarix.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Yaradılış tarixi:</value></data><data name="Delete.Text" xml:space="preserve"><value>_Sil</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Siz əminsiniz ki, bu faylları silmək istəyirsiniz?{0}'role from'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Siz bu istifadəçini silmək istəyirsiniz?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>İstifadəçi _Sil</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Əsas İstifadəçi</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Göstərilən ad</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Göstərilən Ad:</value></data><data name="Email.Header" xml:space="preserve"><value>E-poçt</value></data><data name="Email.Help" xml:space="preserve"><value>Xahiş edirik, düzgün e-poçt ünvanını daxil edin.</value></data><data name="Email.Text" xml:space="preserve"><value>E-poçt Ünvanı:</value></data><data name="Expires.Header" xml:space="preserve"><value>_İstifadə et</value></data><data name="FirstName.Help" xml:space="preserve"><value>Ad daxil edin.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Ad:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Şifrəni dəyişdir</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Bu istifadəçinin silinib silinmədiyini göstər.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>_Sil</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>İstifadəçinin hazırda bağlantıda olub olmadığını göstər.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>İstifadəçi İnternetdədir:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>_Əsas</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>Bu istifadəçinin sonuncu aktiv saytı olduğu tarix.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Son Fəaliyyət Tarixi:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>Bu istifadəçinin sonuncu dəfə qeydə alınma səhvləri səbəbindən saytdan kənarlaşdırıldığı tarix.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Son Qovşaq Çıxarma Tarixi:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>Bu istifadəçinin sonuncu dəfə sayta daxil olduğu tarix.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Son Giriş Tarixi:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>Bu istifadəçinin şifrəsini son dəyişdiyi tarix.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Şifrənin son dəyişməsi:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>İstifadəçinin təkrarlanan səhv girişlərə görə saytdan kənarda qıfıllanıb-qıfıllanmadığını göstərir.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Qovşaq</value></data><data name="UserId.Text" xml:space="preserve"><value>İstifadəçi ID-si:</value></data><data name="UserId.Help" xml:space="preserve"><value>İstifadəçinin unikal identifikatoru.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Profil Qurğuları</value></data><data name="ManageRoles.title" xml:space="preserve"><value>İstifadəçi rolu</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Hesab Qurğuları</value></data><data name="Name.Header" xml:space="preserve"><value>_Ad</value></data><data name="Never.Text" xml:space="preserve"><value>Heç vaxt</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Heç rol tapıla bilmədi.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Şifrəni Yenidən Yüklə seçimi hazırda mövcud deyil.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Düzgün şifrə daxil edin.  Şifrənin tələblərini bilmirsinizsə, xahiş edirik sayt idarəçisi ilə əlaqə saxlayın.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Şifrələr İdarəetmə</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Yeni şifrəniz təhlükəsizlik səbəblərindən qəbul edilmədi.  Xahiş edirik, əvvəllər istifadə etmədiyiniz və saytın şifrənin mürəkkəbliyi tələblərinə cavab verən uzun və mürəkkəb bir şifrə daxil edin.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Yeni şifrəniz təhlükəsizlik səbəblərindən qəbul edilmədi. Xahiş edirik, əvvəllər istifadə edilməmiş şifrəni seçin.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Əgər daxil etdiyiniz istifadəçi adı doğrudursa, şifrənizi yenidən qurmaq üçün bir körpü ilə yeni bir e-poçt almalısınız.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Yeni Şifrə və Təsdiq Şifrə uyğun olmalıdır.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Təsdiqləmək üçün yeni şifrənizi yenidən daxil edin.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Şifrəni təsdiqlə</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Yeni şifrənizi daxil edin.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Şifrəni dəyişdir</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>_İdarəçi</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Siz bu istifadəçini daim olaraq silmək istəyirsiniz?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>İstifadəçini Daimi olaraq _Sil</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Şifrəni Yenidən Qurğula Körpünü Göndər</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>İstifadəçi</value></data><data name="Role.Header" xml:space="preserve"><value>Rolu</value></data><data name="Roles.Title" xml:space="preserve"><value>Rollar</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Səhifə {0} ya da {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Göstər {0}-{1} ya da {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>E-poçt göndər</value></data><data name="Start.Header" xml:space="preserve"><value>Başla</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Bu istifadəçinin şifrəsini yeniləmək məcburiyyətində qalmasını göstər.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Şifrəni Yenilə</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə tanındı.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə silinmişdir.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>Bu istifadəçinin fayllarını saxladığı qovluq.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>İstifadəçi Qovluğu:</value></data><data name="Username.Help" xml:space="preserve"><value>İstifadəçi adını daxil edin. Ən azı minimal qurulan uzunluğa malik olmalıdır və alfa-rəqəmli dəyər olmalıdır.</value></data><data name="Username.Text" xml:space="preserve"><value>İstifadəçi adı:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>İstifadəçi bir sonrakı girişdə şifrəni yeniləməli.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə bərpa edildi</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} istifadəçi</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Göstər {0}-{1} ya da {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə icazəsiz edildi.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə yeniləndi.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Profili Göstər</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>İstifadəçi Əlavə Et</value></data><data name="Confirm.Help" xml:space="preserve"><value>Təsdiqləmək üçün şifrəni yenidən daxil edin.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Şifrəni təsdiqlə</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Şifrələr və təsdiq şifrələri uyğun olmalıdır.</value></data><data name="LastName.Help" xml:space="preserve"><value>Soyad daxil edin.</value></data><data name="LastName.Text" xml:space="preserve"><value>Ad:</value></data><data name="Notify.Text" xml:space="preserve"><value>Yeni İstifadəciyə E-poçt Göndər</value></data><data name="Password.Help" xml:space="preserve"><value>Bu istifadəçi üçün şifrəni daxil edin.</value></data><data name="Password.Text" xml:space="preserve"><value>Şifrələr</value></data><data name="Random.Help" xml:space="preserve"><value>Rəsmi şifrəni yaratmaq üçün bu qutuyu işarə edin.</value></data><data name="Random.Text" xml:space="preserve"><value>Şərh:</value></data><data name="UserCreated.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə yaradıldı.</value></data><data name="Confirm.Required" xml:space="preserve"><value>Şifrəni təsdiqləməlisiniz.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Göstərmə adı səhvdir.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Göstərilən ad lazımlıdır.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Düzgün e-poçt ünvanı daxil edin.</value></data><data name="Email.Required" xml:space="preserve"><value>E-poçt tələb olunur.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Ad səhvdir.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Ad lazımlıdır.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Soyad səhvdir.</value></data><data name="LastName.Required" xml:space="preserve"><value>Soyad lazımlıdır.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>Şifrəni təsdiqləməlisiniz.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>Şifrənizi daxil edin</value></data><data name="Password.Required" xml:space="preserve"><value>Şifrənizi daxil edin</value></data><data name="Username.RegExError" xml:space="preserve"><value>Girilən istifadəçi adı səhvdir.</value></data><data name="Username.Required" xml:space="preserve"><value>İstifadəçi adı tələb olunur.</value></data><data name="noUsers.Text" xml:space="preserve"><value>İstifadəçi tapıla bilmədi.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Göstər </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Əsas İstifadəçi</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>Bu əmri yerinə yetirmək üçün kifayət qədər icazəniz yoxdur.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Şifrənin cavabı səhvdir.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>Qeydiyyat bacarılmadı. Xahiş edirik, sonra sınayın.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>İstifadəçi silinə bilmədi.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>İstifadəçi adı unikal olmalıdır.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>İstifadəçi tapıla bilmədi.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>İstifadəçi silinə bilmədi.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>İstifadəçi geri qaytarıla bilmədi.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Təsdiqlənməmiş rol təyin edilə bilməz.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>İstifadəçinin qıfılı açıla bilmədi.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>İstifadəçi</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>İstifadəçi müvəffəqiyyətlə qıfıl açıldı.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Hesab Məlumatları</value></data><data name="False.Text" xml:space="preserve"><value>_Fals</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>_Qap</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>On</value></data><data name="True.Text" xml:space="preserve"><value>Doğru</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>İlk olaraq silinməmiş istifadəçi təmizlənə bilməz. _Təcrübə delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>%s oxuna bilmədi: %s {0} Tarix{1}'. YYYY-MM-DD formatını istifadə et.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>İstifadəçiyə e-poçt göndərildi.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Əgər siz --{0} bayraq, doğru ya da yalan olaraq qurmalı.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Səhv bayraq '--'{0}'. Demək istəyirsiniz ki...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Yeniləmək üçün heç bir şey yoxdur. Xahiş edirik istifadəçidə yenilənmək üçün bir və ya daha çox bayraq dəyəri verin ya da 'help' yazın set-userDaha çox kömək</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>İstifadəçi ID-si verilməmişdir. Etmək üçün heç nə yoxdur.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Yalnız bir bayraq göstərməlisiniz:{0}, --{1}, ya da --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Şifrənin yenidən qoyulması</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Bu istifadəçi silinməmişdir. Qaytarılmaq üçün heç nə yoxdur.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles boş ola bilməz.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>İstifadəçi axtarmaq üçün --id (İstifadəçi ID-si), --email (İstifadəçi E-poçtu) və ya --name (İstifadəçi Adı) parametrlərini göstərməlisiniz.</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Başlanğıc tarixi son tarixdən kiçik ola bilməz.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>İstifadəçi artıq silinib. Sür'ətli sil \"purge-user\" istifadə et</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>İstifadəçi tapıldı, amma sistem onu silmək üçün imkan vermir.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>Siz ya ilk arqument kimi ya da --id bayrağı ilə düzgün İstifadəçi ID-si göstərməlisiniz.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>İstifadəçi saytın üzərinə çıxdı.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;İstifadəciyə rol əlavə et&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;İstifadəçiyə çox sözlü rol əlavə et&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Bir çox rol əlavə et&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>İstifadəçiyə bir və ya daha çox DNN təhlükəsizlik rolu əlavə et.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Rolu bitir</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Rollar əlavə ediləcək istifadəçinin istifadəçi ID-si. Əgər ilk arqument olaraq bir nömrə keçərsə, buna ehtiyac yoxdur
+            İstifadəçi &lt;span class="mono"&gt;_İd&lt;/span&gt; flag explicitly</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>İstifadəciyə tətbiq ediləcək DNN rolu adlarının vergüllə ayrılmış sırası.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Rolu işə salma tarixi.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Rolu tapıla bilmir{0} '{1}'. --roles parametri yalnız mövcud rolları qəbul edir.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Xüsusi istifadəçini portaldan sil. Sildikdən sonra istifadəçi hələ də geri qaytarıla bilər. İstifadəçini daim silmək üçün bu əmri və &lt;code&gt;purge-user&lt;/code&gt; əmr</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>İstifadəçinin İstifadəçi ID-si. Əgər bayraq istifadə edilmirsə, o zaman istifadəçinin ID-si ilk arqument olmalıdır.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Əgər doğrudursa, bu &amp;quot;İstifadəçi qeydini ləğv et&amp;quot; xəbərdarlıq e-poçtu göndəriləcəkdir (adətən saytın İdarəçisinə)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;İstifadəçi sil&lt;/h4&gt;
+    &lt;p&gt;Bu, 345 İstifadəçi ID-si olan istifadəçini silməkdir. İstifadəçi bu anda daimi olaraq silinməmişdir. Bu, bir növ rekursivdir. İstifadə edə bilərsiniz &lt;code&gt;get-user 345&lt;/code&gt; istifadəçi məlumatlarını görmək üçün və siz bu &lt;code&gt;IsDeleted&lt;/code&gt; xüsusiyyət indi doğrudur.  Bu səbəbdən, siz aşağıdakılardan istifadə edə bilərsiniz: &lt;code&gt;restore-user&lt;/code&gt; İstifadəçi qeydini geri almaq üçün əmr ver, ya da DNN-nin istifadəçi interfeysi ilə istifadəçini geri ala bilərsiniz. Əgər istifadəçini daim silmək istəyirsinizsə, ikinci əmri yerinə yetirməlisiniz: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Bu, yuxarıda qeyd olunan kodların daha açıq formasıdır.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;İstifadəçini sil və xəbərdarlıq göndər&lt;/h4&gt;
+    &lt;p&gt;Bu, 345 İstifadəçi ID-si olan istifadəçini silmək və e-poçt xəbərdarlığı göndərməkdir. Yuxarıda olduğu kimi, istifadəçi bu nöqtədə daimi olaraq silinmir. Əgər istifadəçini daim silmək istəyirsinizsə, ikinci əmri yerinə yetirməlisiniz: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Bu, yuxarıda qeyd olunan kodların daha açıq formasıdır.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>İstifadəçinin e-poçt ünvanı. Bu nömrəni istifadə edə bilərsiniz:&lt;span class="mono"&gt; * &lt;/span&gt;) wildcard olaraq
+          0 və ya daha çox xarakter göstərmək üçün.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Geri alınan istifadəçinin UserId-ni açıqca göstər.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Geri alınan istifadəçinin istifadəçi adı. Bu nömrəni istifadə edə bilərsiniz:&lt;span class="mono"&gt; * &lt;/span&gt;) wildcard olaraq
+          0 və ya daha çox xarakter göstərmək üçün.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Hazırkı İstifadəçi&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;İstifadəçi ID-si ilə istifadəçi əldə et&lt;/h4&gt;
+
+    &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;_İd&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər bu nömrə tamsa, Prompt onun İstifadəçi ID-si olduğunu güman edəcək&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Xüsusi istifadə &lt;span class="mono"&gt;_İd&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Siz açıq şəkildə istifadə edə bilərsiniz &lt;span class="mono"&gt;_İd&lt;/span&gt; hər hansı qarışıqlıqdan qorunmaq üçün bayraq&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi adı&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-poçt&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ekran&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Son Giriş&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Təsdiqlə&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;İstifadəçini E-poçtla Al&lt;/h4&gt;
+
+    &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər at simvolu varsa (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Sorğu e-poçt olduğunu güman edəcək&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Xüsusi İstifadə &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Siz açıq şəkildə istifadə edə bilərsiniz &lt;span class="mono"&gt;--email&lt;/span&gt; hər hansı qarışıqlıqdan qorunmaq üçün bayraq&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi adı&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-poçt&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ekran&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Son Giriş&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Təsdiqlə&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;İstifadəçini e-poçt vasitəsilə axtar&lt;/h4&gt;
+    &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;
+      Əmr adından sonra tək bir dəyər göstərildikdə, əgər at simvolu varsa (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt bu e-poçt olduğunu güman edəcək. Yalnız ilk uyğun istifadəçi qeydi geri qaytarılacaq. İstifadə et &lt;span class="mono"&gt;list-users&lt;/span&gt;      bütün uyğun istifadəçiləri tapmaq istəyirsinizsə.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Xüsusi İstifadə &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi adı&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-poçt&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ekran&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Son Giriş&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Təsdiqlə&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;İstifadəçi adından istifadə et&lt;/h4&gt;
+    &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər bu bir ədəd deyilsə və at simvolunu ehtiva etmirsə (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt bu ad bir İstifadəçi Adı olduğunu güman edəcək&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Xüsusi İstifadə &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Siz açıq şəkildə istifadə edə bilərsiniz &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; hər hansı qarışıqlıqdan qorunmaq üçün bayraq&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi adı&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-poçt&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ekran&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Son Giriş&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Təsdiqlə&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;İstifadəçi adından istifadə edərək istifadəçi axtar&lt;/h4&gt;
+    &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər bu bir ədəd deyilsə və at simvolunu ehtiva etmirsə (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt bu ad bir İstifadəçi Adı olduğunu güman edəcək&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Xüsusi İstifadə &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (mə'na @ simvolu ola bilməz və ya bu üçün tam nömrə kimi təfsir edilə bilməz)
+    iş)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İstifadəçi adı&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;E-poçt&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ekran&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ad&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Son Giriş&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Təsdiqlə&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>İstifadəçiləri e-poçt və ya istifadəçi adı ilə axtar E-poçt və ya İstifadəçi adı üzərində qismən uyğunlaşmanı dəstəkləyir. Bir anda yalnız bir bayraqla axtarırsınız. Bayraqlar birləşdirilə bilməz.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>İstifadəçinin e-poçt ünvanında axtarılacaq bir axtarış nümunəsi. Bu nömrəni istifadə edə bilərsiniz:&lt;span class="mono"&gt; * &lt;/span&gt;) 0 və ya daha çox xarakter göstərmək üçün wildcard olaraq</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Səhifənin səhifə ölçüsü. Maksimum 500-dür.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Göstəriləcək səhifə nömrəsi.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Üzvlərini siyahıya almaq istədiyiniz DNN Təhlükəsizlik Rolu'nun adı. MƏHƏLLƏ: bu bayrağa görə wildcard axtarışı hazırda fəallaşdırılmamışdır. Role adları böyük-kiçik hərflərə qarşı həssasdır, lakin boşluq uyğun olmalıdır.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>İstifadəçi adında axtarılacaq bir axtarış nümunəsi. Bu nömrəni istifadə edə bilərsiniz:&lt;span class="mono"&gt; * &lt;/span&gt;) 0 və ya daha çox xarakter göstərmək üçün wildcard olaraq</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Hazırkı portalda bütün istifadəçiləri siyahıya al&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;İstifadəçiləri e-poçt vasitəsilə axtar&lt;/h4&gt;
+        &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər at simvolu varsa (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt bu e- poçt olduğunu güman edəcək&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Xüsusi istifadə &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;İstifadəçi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;İstifadəçi adı&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E-poçt&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ekran&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Son Giriş&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;İstifadəçiləri e-poçt vasitəsilə axtar&lt;/h4&gt;
+        &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər at simvolu varsa (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt bu e- poçt olduğunu güman edəcək&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Xüsusi istifadə &lt;span class="mono"&gt;--email&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;İstifadəçi&lt;/th&gt;
+                    &lt;th&gt;İstifadəçi adı&lt;/th&gt;
+                    &lt;th&gt;E-poçt&lt;/th&gt;
+                    &lt;th&gt;Ekran&lt;/th&gt;
+                    &lt;th&gt;Ad&lt;/th&gt;
+                    &lt;th&gt;Ad&lt;/th&gt;
+                    &lt;th&gt;Son Giriş&lt;/th&gt;
+                    &lt;th&gt;_Təsdiqlə&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;John Smith&lt;/td&gt;
+                    &lt;td&gt;John&lt;/td&gt;
+                    &lt;td&gt;Smith&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;Jerry Smithson&lt;/td&gt;
+                    &lt;td&gt;Jerry&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;İstifadəçi adından istifadəçi axtar&lt;/h4&gt;
+        &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər bu bir ədəd deyilsə və at simvolunu ehtiva etmirsə (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt bu ad bir İstifadəçi Adı olduğunu güman edəcək&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Xüsusi İstifadə &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;İstifadəçi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;İstifadəçi adı&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;E-poçt&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ekran&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Son Giriş&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;_Təsdiqlə&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;doğru&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Yaradılmış&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;_Sil&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;səhv&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;İstifadəçi adından istifadə edərək istifadəçi axtar&lt;/h4&gt;
+        &lt;h5&gt;İmplisit İstifadəsi &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;p&gt;Əmr adından sonra tək bir dəyər göstərildikdə, əgər bu bir ədəd deyilsə və at simvolunu ehtiva etmirsə (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt bu ad bir İstifadəçi Adı olduğunu güman edəcək&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Xüsusi İstifadə &lt;span class="mono"&gt;_İstifadəçi&lt;/span&gt; bayraq&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;İstifadəçi&lt;/th&gt;
+                    &lt;th&gt;İstifadəçi adı&lt;/th&gt;
+                    &lt;th&gt;E-poçt&lt;/th&gt;
+                    &lt;th&gt;Son Giriş&lt;/th&gt;
+                    &lt;th&gt;_Sil&lt;/th&gt;
+                    &lt;th&gt;_Təsdiqlə&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;DNN təhlükəsizlik rolunda istifadəçiləri siyahıya al&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;İstifadəçi&lt;/th&gt;
+                    &lt;th&gt;İstifadəçi adı&lt;/th&gt;
+                    &lt;th&gt;E-poçt&lt;/th&gt;
+                    &lt;th&gt;Son Giriş&lt;/th&gt;
+                    &lt;th&gt;_Sil&lt;/th&gt;
+                    &lt;th&gt;_Təsdiqlə&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;admin&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;çərşənbə&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Portalda yeni bir İstifadəçi qeydi yaradır</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>İstifadəçi hesabının icazəli olub-olmadığını göstər. Əgər göstərilməyibsə, ön qurğulu olaraq true olaraq təyin edilir.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>İstifadəçinin e-poçt ünvanı</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>İstifadəçinin adının əvvəli</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>İstifadəçinin Soyadı</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Əgər bu seçilsə, sistem e-poçtu istifadəçinin e-poçt ünvanına göndəriləcəkdir. Poçt növü müəyyən edilmişdir
+            qeydiyyat növü ilə. Əgər bu keçilməsə, ön qurğulu portal qurğuları izlənəcəkdir. Əgər sayt
+            qeydiyyat modu Heç biri olaraq qurulmuşdur, e-poçt dəyərindən asılı olmayaraq heç bir e-poçt göndərilməyəcək &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>İstifadəçi hesabının Şifrəsi. Əgər göstərilməsə, rast gəlinməz şifrə yaradılacaq. Bu əmri istifadə etsəniz
+            istifadəçini şifrələrini yenidən qoymağa məcbur edirsiniz, bununla əmin olmalısınız &lt;em&gt;biri&lt;/em&gt; Şifrənin xəbərdar edilməsi.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>İstifadəçinin İstifadəçi Adı</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Yeni istifadəçi yarat&lt;/h4&gt;
+    &lt;p&gt;Bu, rast gəlinməz şifrəni yaradır və onu yeni yaradılan istifadəçiyə təyin edir. Göstərilən ad birləşmə ilə yaradılır
+      ad və soyad. "van Doorne" boşluq ehtiva etdiyi üçün, onu ikiqat-qətiliklərlə əhatə etməliyik. Bu
+      nəticə göstərilən göstərmə adı "Erik van Doorne" olacaq.&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>İstifadəçi üçün şifrəni yenidən qurma tokeni təyin edir. &lt;em&gt;İstifadəçinin şifrəsi avtomatik olaraq yenidən qurulmur&lt;/em&gt;. Ön qurğulu
+    bu əmr istifadəçiyə şifrəni yenidən qurma e-poçtunu göndərəcəkdir. Bu davranışı aşağıdakı əmrlə dəyişdirə bilərsiniz: &lt;code&gt;--notify&lt;/code&gt;    dəyəri olan bayraq &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Şifrəni Yenidən Qurma körpüsü göndəriləcək istifadəçinin istifadəçi ID-si.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Əgər bu seçilsə, sistem e-poçtu istifadəçinin e-poçt ünvanına göndəriləcəkdir.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Bu, sizə göstərilən istifadəçi ilə əlaqəli müxtəlif dəyərləri qurmağa imkan verir.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>İstifadəçinin təsdiq statusu.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>İstifadəçi üçün göstəriləcək ad.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>İstifadəçi üçün təyin ediləcək e-poçt ünvanı.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>İstifadəçinin adıdır.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>Yenilənən istifadəçinin UserId-i. Bu dəyər lazımlıdır, amma əgər dəyəri sonrakı ilk arqument kimi verərsinizsə
+                    əmr adı, siz açıq şəkildə istifadə etməli deyilsiniz &lt;span class="mono"&gt;_İd&lt;/span&gt; bayraq. (aşağıdakı nümunələri gör)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>İstifadəçinin soyadı.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>İstifadəçiyə veriləcək yeni şifrə. Şifrənin saytın şifrə qaydalarına uyğun olması lazımdır.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>İstifadəçi üçün təyin ediləcək istifadəçi adı.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;İstifadəçini Təsdiqlə/Təsdiqləmə&lt;/h4&gt;
+        &lt;p&gt;
+            İstifadəçi ID-si 345 olan istifadəçini təsdiqlə/təsdiqləməz. Bu nümunədə true bu əmr üçün keçiddir &lt;span class="mono"&gt;--approve&lt;/span&gt;            bayraq
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;İstifadəçinin İstifadəçi Adı&lt;/h4&gt;
+        &lt;p&gt;İstifadəçi ID-si 345 olan istifadəçinin istifadəçi adını dəyişdir &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;İstifadəçi Adının Xüsusiyyətlərini Dəyişdir&lt;/h4&gt;
+        &lt;p&gt;
+            ID-si 345 olan istifadəçi üçün ilk, son və göstərilən adları təyin edir. Bunu qeyd edin ki &lt;em&gt;John&lt;/em&gt; və &lt;em&gt;Smith&lt;/em&gt;            quotation marks ilə əhatə olunmaq lazım deyil amma &lt;em&gt;Johnny Smith&lt;/em&gt; Bu, bir sözdən çox olduğu üçün belədir.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Hazırkı istifadəçinin məlumatını göstərməyə və ya istifadəçini onun İstifadəçi ID, İstifadəçi adı və ya E-poçt ünvanı ilə tapmağa imkan verir.
+    Bölmə axtarışını dəstəkləyir. İlk tapılan istifadəçini geri qaytarır.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>İstifadəçi Əmrləri</value></data><data name="Answer.Help" xml:space="preserve"><value>Şifrənin cavabını daxil edin.</value></data><data name="Answer.Required" xml:space="preserve"><value>Şifrənizi daxil edin</value></data><data name="Answer.Text" xml:space="preserve"><value>Şifrənin cavabı:</value></data><data name="Question.Help" xml:space="preserve"><value>Şifrəni əldə edərkən istifadə ediləcək şifrə sualını daxil edin.</value></data><data name="Question.Required" xml:space="preserve"><value>Şifrənizi daxil edin</value></data><data name="Question.Text" xml:space="preserve"><value>Şifrənin Sualı:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Şərtlərə razıyam</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Şərtlərə razılaşmadı</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>İstifadəçi</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>İstifadəçi istifadə şərtlərini qəbul etmişdir</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>İstifadəçi istifadə şərtlərini qəbul etmədi</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>İstifadəçi saytın silinməsini istədi</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>İstifadəçi bu saytın istifadə şərtləri və gizlilik bəyanatı ilə məlumat razılaşma mexanizmi vasitəsilə razılaşdı</value></data><data name="LastConsented.Help" xml:space="preserve"><value>İstifadəçinin bu saytın şərtlərini sonuncu dəfə qəbul etdiyi vaxt. Əgər şərtlər dəyişdirilsə, istifadəçi razılaşmadığı kimi işarə oluna bilər</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Sonuncu qəbul edildi</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>_Sil</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Siz həqiqətən də sililmiş istifadəçiləri daim olaraq silmək istəyirsiniz? Bu əməliyyatı geri ala bilməzsiniz.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Bütün silinmiş istifadəçilər silinib</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Bütün istifadəçilər silinə bilmədi</value></data></root>

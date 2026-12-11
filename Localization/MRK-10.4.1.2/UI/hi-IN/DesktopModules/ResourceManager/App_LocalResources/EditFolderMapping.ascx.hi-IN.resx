@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} फ़ोल्डर क़िस्म</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>फ़ोल्डर मैपिंग संपादित करें</value></data><data name="Description.Text" xml:space="preserve"><value>नए फ़ोल्डर क़िस्म को पारिभाषित करने के लिए इस संवाद का उपयोग करें.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>इसी नाम का एक मैपिंग पहले से ही मौजूद है.  परिवर्तन सहेजे नहीं गए हैं.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>फ़ोल्डर प्रदाता विन्यास</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>सामान्य विन्यास</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>उपयोग के लिए फ़ोल्डर प्रदाता चुनें.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>फ़ोल्डर प्रदाता</value></data><data name="NameLabel.Help" xml:space="preserve"><value>इस फ़ोल्डर मैपिंग का नाम भरें.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>नाम</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>आवश्यक क्षेत्रों को इंगित करता है.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>फ़ोल्डर प्रदाता चुनें</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>फ़ोल्डर क़िस्म को अद्यतन करने के बाद, इस क़िस्म का उपयोग कर फ़ोल्डरों पर सिंक्रोनाइज़ेशन किया जाएगा.  यह कुछ समय ले सकता है, जो मानदंडों के साथ मेल खाते फ़ोल्डर की संख्या पर निर्भर करता है.</value></data><data name="Update.Text" xml:space="preserve"><value>अद्यतन</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>फ़ोल्डर प्रदाता आवश्यक है.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>नाम आवश्यक है.</value></data></root>

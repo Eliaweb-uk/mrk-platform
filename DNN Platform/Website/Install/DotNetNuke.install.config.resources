@@ -11,7 +11,7 @@
     <firstname>SuperUser</firstname>
     <lastname>Account</lastname>
     <username>host</username>
-    <password>dnnhost</password>
+    <password />
     <email>host@changeme.invalid</email>
     <locale>en-US</locale>
     <updatepassword>false</updatepassword>
@@ -88,7 +88,7 @@
         <firstname>Administrator</firstname>
         <lastname>Account</lastname>
         <username>admin</username>
-        <password>dnnadmin</password>
+        <password />
         <email>admin@changeme.invalid</email>
       </administrator>
       <description>My Website</description>

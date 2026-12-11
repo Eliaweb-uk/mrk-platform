@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Näytä aikataulun tila</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Näytä aikatauluhistoria</value></data><data name="plType.Text" xml:space="preserve"><value>Luokan nimi ja kokoonpano</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Ota aikataulu käyttöön</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Esiintyvyys</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Määritä aikaväli, jolla määritetään, kuinka usein tämä tehtävä suoritetaan.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Pöytäkirja</value></data><data name="Days.Text" xml:space="preserve"><value>Päivämäärä</value></data><data name="Hours.Text" xml:space="preserve"><value>Tuntia</value></data><data name="Weeks.Text" xml:space="preserve"><value>Viikkoa</value></data><data name="Months.Text" xml:space="preserve"><value>Kuukaudet</value></data><data name="Years.Text" xml:space="preserve"><value>Vuodet</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Yritä uudelleen Time Lapse</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Määritä aikaväli, jonka jälkeen tehtävä suoritetaan uudelleen virheen jälkeen.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Säilytä aikatauluhistoria</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Valitse, kuinka monta kohdetta haluat säilyttää aikatauluhistoriassa.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Juokse tapahtumassa</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Valitse Sovelluksen käynnistys, jos haluat suorittaa tämän tapahtuman verkkosovelluksen käynnistyessä. Huomaa, että APPLICATION_END-tapahtumat eivät ehkä toimi luotettavasti joissakin isännissä.</value></data><data name="None.Text" xml:space="preserve"><value>Ei mitään</value></data><data name="All.Text" xml:space="preserve"><value>Kaikki</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Catch Up tehtävät</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat suorittaa tapahtuman kerran jokaista palvelimen käyttökatkon aikana jäänyttä tapahtuma-aikaa kohden.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Objektin riippuvuudet</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Anna taulukot tai muut objektit, joista tämä tapahtuma on riippuvainen.  Esim. "Käyttäjät, KäyttäjätOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Muutokset on tallennettu.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Aikataulukohde on poistettu.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Aikataulukohdetta ei voitu poistaa. Yritä myöhemmin uudelleen.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Muokkaa tehtävää</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Tietoja Schedulesta&lt;/h1&gt;&lt;p&gt;Tämän avulla voit ajoittaa tehtäviä suoritettavaksi tietyillä aikaväleillä.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Tämä on luokan täydellinen nimi, jota seuraa kokoonpanon nimi.  Esimerkiksi "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Palvelimen nimi:</value></data><data name="plServers.Help" xml:space="preserve"><value>Suodata ajoitetut tehtävät yhden palvelimen mukaan tai valitse Kaikki, jos haluat tarkastella kaikkia tehtäviä.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Sekuntia</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat ottaa käyttöön työn aikataulutuksen.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Anna ajoitetun työn nimi.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Ystävällinen nimi</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Suorita nyt</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Poista</value></data><data name="RunNow.Text" xml:space="preserve"><value>Kohteesta lisätty aikataulu välitöntä toteutusta varten.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Aikataulukohteen tyyppi on pakollinen.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Taajuusalue on 1-999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Taajuus-arvo on asetettava 1:n ja 999999:n väliin.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Uudelleenyritystaajuus on 1–999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Aloituspäivämäärä/-aika</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Anna ajoitetun työn aloituspäivämäärä/-aika.  Huomautus: Jos palvelin ei ole käytettävissä ajoitetussa ajassa tai muita töitä on jo käynnissä, työ suoritetaan heti, kun palvelin on jälleen online-tilassa.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Taajuus- ja uudelleenyritysarvot ovat virheellisiä, koska uudelleenyritysten väli on pidempi kuin taajuusväli.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Lisää kohde aikatauluun</value></data><data name="Type.Header" xml:space="preserve"><value>Tyyppi</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Käytössä</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>RETRY TIME LOPETETTU</value></data><data name="NextStart.Header" xml:space="preserve"><value>Seuraava aloitus</value></data><data name="NextStart.Label" xml:space="preserve"><value>Seuraava aloitus</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Historia</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Joka</value></data><data name="Minute.Text" xml:space="preserve"><value>minuutti</value></data><data name="Hour.Text" xml:space="preserve"><value>Tunti</value></data><data name="Day.Text" xml:space="preserve"><value>Päivä</value></data><data name="n/a.Text" xml:space="preserve"><value>ei sovelleta</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Aikataulut</value></data><data name="Name.Header" xml:space="preserve"><value>Tehtävän nimi</value></data><data name="History.Text" xml:space="preserve"><value>Näytä historia</value></data><data name="Status.Text" xml:space="preserve"><value>Näytä tila</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Loki</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Ajastintila:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Ajastinmenetelmä ylläpitää erillistä säiettä, joka suorittaa ajoitettuja tehtäviä työprosessin ollessa aktiivinen. Vaihtoehtoisesti Request Method suorittaa tehtäviä, kun HTTP-pyyntöjä tehdään.  Voit myös poistaa ajoitustoiminnon käytöstä valitsemalla Poissa käytöstä.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Poissa käytöstä</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Ajastinmenetelmä</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Pyyntömenetelmä</value></data><data name="Settings.Text" xml:space="preserve"><value>Asetukset</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Aikataulu viive:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Tämä asetus määrittää, kuinka monta minuuttia järjestelmän on odotettava ennen ajoitettujen töiden suorittamista uudelleenkäynnistyksen jälkeen. Oletus on 1 min.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Arvon pitäisi olla minuutteina.</value></data><data name="Started.Header" xml:space="preserve"><value>Aloitettu</value></data><data name="Ended.Header" xml:space="preserve"><value>Loppunut</value></data><data name="Duration.Header" xml:space="preserve"><value>Kesto (sekuntia)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Onnistui</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Aloitus/lopetus/seuraava aloitus</value></data><data name="Notes.Header" xml:space="preserve"><value>Huomautukset</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Tehtävähistoria</value></data><data name="Description.Header" xml:space="preserve"><value>Kuvaus</value></data><data name="Start.Header" xml:space="preserve"><value>Aloitus/lopetus/seuraava</value></data><data name="Server.Header" xml:space="preserve"><value>Ran palvelimella</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Tila:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Max Threads: 100 kpl</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Aktiiviset ketjut: 1</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Vapaa Threads:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Komento:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Kohteet käsittelyssä</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Objektin riippuvuudet: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Käynnistetty: </value></data><data name="Thread.Header" xml:space="preserve"><value>Thread: </value></data><data name="Servers.Header" xml:space="preserve"><value>Palvelimet: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Kohteet jonoissa</value></data><data name="Overdue.Header" xml:space="preserve"><value>Myöhästynyt (sekuntia): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Jäljellä oleva aika: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Jonossa ei ole tehtäviä</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Aina kun sinulla on jonoissa tai prosessissa olevia tehtäviä, ne näkyvät tässä.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Ajastin on tällä hetkellä poistettu käytöstä.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Manuaalisesti pysäytetty ajastimen tilasivulta</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Aloitus</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Pysäytä</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Tallenna</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Aikataulun tila</value></data><data name="Stop.Header" xml:space="preserve"><value>Pysäytä</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>TÄYTÖSJONO</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Aikatauluhisto</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Tehtävähistoria: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Peruuta</value></data><data name="Update.Text" xml:space="preserve"><value>Päivitys</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>EI ASETTUU</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>Odottamassa avointa keskustelua</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>Juoksutapahtuman aikataulu</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>Running Timer -aikataulu</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>RUNNING REQUEST aikataulu</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>Odotan pyyntöä</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>Sulkeminen</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Ajastimen asetukset päivitetty onnistuneesti.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Aikataulun asetuksia ei voitu päivittää. Yritä myöhemmin uudelleen.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Ajastin käynnistyi onnistuneesti.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Ajastimen käynnistäminen epäonnistui. Yritä myöhemmin uudelleen.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Ajastin pysähtyi onnistuneesti.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Ajastimen pysäyttäminen epäonnistui. Yritä myöhemmin uudelleen.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Aloita aikataulu</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Pysäytä aikataulu</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Vikojen välttämiseksi on erittäin suositeltavaa asettaa tämä ajastin toimimaan seuraavilla web-palvelimilla:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Jatketaanko silti?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Aikataulussa käynnistyksen viive (min):</value></data><data name="processing.Text" xml:space="preserve"><value>Käsitellään...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Tätä kohdetta ei voitu lisätä aikatauluun. Yritä myöhemmin uudelleen.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Palvelimella</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>Kesto (sekuntia)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Ajastin</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Aikataulukohde päivitetty onnistuneesti.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Aikataulukohdetta ei voitu päivittää. Yritä myöhemmin uudelleen.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Aikataulutuote luotiin onnistuneesti.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Aikataulukohdetta ei voitu luoda. Yritä myöhemmin uudelleen.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Haluatko varmasti poistaa tämän aikataulukohteen?</value></data><data name="Yes.Text" xml:space="preserve"><value>Kyllä</value></data><data name="No.Text" xml:space="preserve"><value>Ei</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Haluatko varmasti peruuttaa muutokset?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Palvelimen aika:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Lisää tehtävä</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} 1 tulosta per sivu</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Näytetään {0}-{1} tai {2} tulokset</value></data><data name="Servers.Text" xml:space="preserve"><value>Palvelimet</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>Alle minuutti</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>minuutti</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>minuuttia</value></data><data name="HourSingular.Text" xml:space="preserve"><value>tunti</value></data><data name="HourPlural.Text" xml:space="preserve"><value>tuntia</value></data><data name="DaySingular.Text" xml:space="preserve"><value>päivä</value></data><data name="DayPlural.Text" xml:space="preserve"><value>päivää</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Tehtävän tietojen noutaminen epäonnistui. Katso tapahtumaloki saadaksesi lisätietoja.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Kun määritetään, --{0} Lippu ei voi olla tyhjä.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Kun määritetään, --{0} Lipun on oltava numero.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Kun määritetään, --{0} Lipun on oltava Tosi tai Epätosi.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>- Se...{0} Lippu on pakollinen.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Ajoitetun kohteen tunnus on määritettävä käyttämällä --{0} Lippu tai siirtämällä numero ensimmäisenä argumenttina.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Tehtävä on jo poistettu käytöstä.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Tehtävä on jo käytössä.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Tehtävää ei löytynyt {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Tehtävä {0} Sivua ei löytynyt.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Ei tehtäviä löytynyt.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Tehtävä päivitetty onnistuneesti.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Tehtävän päivittäminen epäonnistui.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Noutaa määritetyn Ajastintehtävän tiedot. DNN viittaa näihin nimellä aikataulut tai ajastinkohteet. Kehote viittaa niihin tehtävinä.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Noudettavan kohteen aikataulutunnus. Jos ID-tunnus välitetään ensimmäisenä arvona komennon nimen jälkeen, sinun ei tarvitse nimenomaisesti käyttää tunnusta. &lt;span class="mono"&gt;-- id&lt;/span&gt; Lipun nimi.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Hanki tehtävä&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Tulokset&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;YstävällinenName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Viestien lähetys&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Tyyppi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Tämän tiedoston nimi on DotNteNuke.Services.Social.Messaging.Scheduler.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;SeuraavaAloitus&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Käytössä&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Luotu&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aloituspäivä&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Haetaan ajoitettujen tehtävien luettelo määritettyjen ehtojen perusteella. DNN viittaa näihin nimellä aikataulut tai ajastinkohteet. Kehote viittaa niihin tehtävinä.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Kun määritetään, Kehote palauttaa tehtävät, jotka ovat käytössä (jos tämän lipun arvoksi on määritetty tosi) tai poissa käytöstä (jos tämän arvoksi on määritetty epätosi). Jos tätä lippua ei määritetä, Kehote palauttaa tehtävät riippumatta siitä, onko niiden tila käytössä.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Kun määritetään, Kehote palauttaa tehtävät, joiden helppolukuinen nimi vastaa lauseketta. Tämä tukee jokerimerkkien vastaavuutta tähden ( &lt;span class="mono"&gt;*&lt;/span&gt; ) edustaa nollaa (0) tai useampaa merkkiä.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Luettelo kaikista tehtävistä&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Tulokset&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;YstävällinenName&lt;/th&gt;
+      &lt;th&gt;SeuraavaAloitus&lt;/th&gt;
+      &lt;th&gt;Käytössä&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Viestit&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Tyhjennä välimuisti&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Asiakkaan riippuvuustiedostojen poistaminen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Puhdista lokipuskuri&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Purge Module Cache -ohjelma&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 tehtävää löytyi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Luettelo kaikista käytössä olevista tehtävistä&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Tulokset&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;YstävällinenName&lt;/th&gt;
+      &lt;th&gt;SeuraavaAloitus&lt;/th&gt;
+      &lt;th&gt;Käytössä&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Viestit&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Purge Module Cache -ohjelma&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Purge-aikatauluhistoria&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Haku: Sivuston indeksointi&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 tehtävää löytyi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Luettelo kaikista tehtävistä, joiden nimi alkaa &amp;quot;puhdista&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Tulokset&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;YstävällinenName&lt;/th&gt;
+      &lt;th&gt;SeuraavaAloitus&lt;/th&gt;
+      &lt;th&gt;Käytössä&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tyhjennä välimuisti&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Asiakkaan riippuvuustiedostojen poistaminen&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Puhdista lokipuskuri&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge Module Cache -ohjelma&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Puhdista tulostusvälimuisti&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge-aikatauluhistoria&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Puhdista käyttäjät verkossa&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 tehtävää löytyi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Luettelo kaikista käytössä olevista tehtävistä, joiden nimi alkaa kirjaimella &amp;quot;puhdista&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Tulokset&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;YstävällinenName&lt;/th&gt;
+      &lt;th&gt;SeuraavaAloitus&lt;/th&gt;
+      &lt;th&gt;Käytössä&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge Module Cache -ohjelma&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge-aikatauluhistoria&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 tehtävää löytyi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Määrittää tai päivittää määritetyn Ajoitetun tehtävän ominaisuudet.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Jos asetus on tosi, määritetty tehtävä otetaan käyttöön. Jos arvo on epätosi, määritetty tehtävä poistetaan käytöstä.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Päivitettävän tehtävän aikataulutunnus. Voit välttää nimenomaisesti kirjoittamalla &lt;span class="mono"&gt;-- id&lt;/span&gt; Lippu voidaan muuttaa vain siirtämällä Schedule ID ensimmäisenä argumenttina.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Poista käytöstä &amp;quot;Purge-aikatauluhistoria&amp;quot; Tehtävä&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Tulokset&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;YstävällinenName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Purge-aikatauluhistoria&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Tyyppi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE-palvelun käyttöönotto&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;SeuraavaAloitus&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Käytössä&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;epätosi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Luotu&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aloituspäivä&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 tehtävä päivitetty
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Ajastimen komennot</value></data></root>

@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>د څانګې امستنې</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;د کنسول رغبېلګه د ماشوم مخونه لکه انځورنونه او تړنې، يا ټولۍ ښيي چې په لټون کې مرسته وکړي.  د کنسول ماډل لري 4 مختلفو ښودنې موډونه:
+&lt;ul&gt;&lt;li&gt;(کوچني انځورنونه، ساده ليد) د توکو په توګه د جزياتو سره کوچنۍ انځورنونه&lt;/li&gt;
+&lt;li&gt;د توکو په توګه لوی انځورنونه تفصیلات (لوی انځورنونه، ساده ليد)&lt;/li&gt;
+&lt;li&gt;د جزياتو سره کوچني انځورنونه لړ (کوچني انځورنونه، تفصيلي ليد)&lt;/li&gt;
+&lt;li&gt;د جزياتو سره لوی انځورن لړ (لوی انځورنونه، تفصیلي لید)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;:د مخ امستنې چې د کنسول رغبېلګې پر بنسټ&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;مخ نوم&lt;/td&gt;&lt;td&gt;د مخ نوم د تړنې سرليک په توګه ښودل کيږي.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;مخ سپړاوی&lt;/td&gt;&lt;td&gt;د مخ سپړاوی لکه د توکو يا جزياتو په توګه ښودل کيږي.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ناتوانول شوی&lt;/td&gt;&lt;td&gt;.که چېرې مخ 'ناکړ' وټاکل شي نو د ټولۍ سرليکونه ښودل کيږي د ناتوانول شوي مخ ماشوم مخونه به د سرليک لاندې ښودل کيږي.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;انځورن دوتنه&lt;/td&gt;&lt;td&gt;دا انځورن په وړو انځورن ليدونو کې کارول کيږي.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;د انځورن دوتنه&lt;/td&gt;&lt;td&gt;دا انځورن په لويو انځورن ليدونو کې کارول کيږي.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;.تبصره: د 'په غورنۍ کې شاملول' امستنې مخونه به له غورنۍ نه پټ کړي خو کنسول نه&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;د څانګې امستنې&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;د ماشوم ښودل&lt;/td&gt;&lt;td&gt;.د مخ ټاکل به د دې مخ ټول ماشوم مخونه وښيي د اوسني مخ لپاره د ټولو ماشوم مخونو ښودلو لپاره دا ډګر تش پرېښل&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;د تلواله انځورن کچ&lt;/td&gt;&lt;td&gt;د انځورن کچ ټاکي.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;انځورن بياکچ پرېښل&lt;/td&gt;&lt;td&gt;کارن ته د انځورنونو بياکچول پرېښل&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;تلواله ليد&lt;/td&gt;&lt;td&gt;تلواله ليد ټاکي. ساده ليد به انځورنونه د مخ سپړنې سره لکه توک نکتې وښيي. .د هر توکي لپاره به د سپړنې سره يو لړ وښيي&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ليد بدلون پرېښل&lt;/td&gt;&lt;td&gt;د کارونکي ته اجازه ورکړئ چې د تفصيلي او ساده ليدونو تر منځ بدل شي.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;توک نکته ښودل&lt;/td&gt;&lt;td&gt;کله چې په ساده ليد کې د انځورنونو پر سر ځري وټاکل شي نو يو توک نکته د بشپړ سپړاوي سره ښودل&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;پلنوالی&lt;/td&gt;&lt;td&gt;.دا ډګر تش پرېښﺉ چې انځورنونه په هر اړخيز ډول وغځول شي يا د کانسول پلنوالي کمولو لپاره يو پېکسل ارزښت وليکﺉ  د بېلګې په توګه د انځورنونو د 2 ستن لپاره دا ارزښت ته 400 ټاکل.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;ټکی: تاسو کولای شي د کاروونکو څخه د مخ د طرز بدلولو د unchecking 'د اجازه آیکون Resize' او 'د اجازه View Change'.&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>د کارنانو د انځورنونو د بيا کچولو لپاره دا بکس وټاکﺉ.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>انځورن بياکچ پرېښل</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>دا بکس وټاکﺉ چې کارن ته د تفصيلي او ساده ليدونو ترمنځ ونجول پرېښودو ته اجازه ورکړﺉ.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>ليد بدلون پرېښل</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>د انځورن کچ ټاکي.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>د تلواله انځورن کچ</value></data><data name="DefaultView.Help" xml:space="preserve"><value>تلواله ليد ټاکي. ساده ليد به انځورنونه د مخ سپړنې سره لکه توک نکتې وښيي. .د هر توکي لپاره به د سپړنې سره يو لړ وښيي</value></data><data name="DefaultView.Text" xml:space="preserve"><value>تلواله ليد</value></data><data name="ParentTab.Help" xml:space="preserve"><value>.د مخ ټاکل به د دې مخ ټول ماشوم مخونه وښيي د اوسني مخ لپاره د ټولو ماشوم مخونو ښودلو لپاره دا ډګر تش پرېښل</value></data><data name="ParentTab.Text" xml:space="preserve"><value>د ماشومانو ښودل</value></data><data name="Hide.Text" xml:space="preserve"><value>ساده ليد</value></data><data name="IconFile.Text" xml:space="preserve"><value>کوچني انځورنونه (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>لوی انځورنونه (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>لنډيز ليد</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>. دا بکس وټاکﺉ چې کله په ساده ليد کې د انځورنونو پر سر ځري واچوﺉ نو يو بشپړ سپړاوی وښيﺉ</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>توک نکته ښودل</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>.د انځورنونو د پرانيستل کېدو لپاره تش پرېښل يا د څانګې پلنوالی کمولو لپاره يو پېکسل ارزښت وليکﺉ  د بېلګې په توګه ننوتل د انځورنونو د 2 ستنو لپاره دا ارزښت ته 400 جوړ کړئ.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>پلنوالی</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>د پلرين مخ شاملولو لپاره دا بکس وټاکﺉ.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>پلرين شاملول</value></data><data name="Group.Text" xml:space="preserve"><value>ډله</value></data><data name="Normal.Text" xml:space="preserve"><value>:نورمال_</value></data><data name="Profile.Text" xml:space="preserve"><value>پېژنيال</value></data><data name="Mode.Help" xml:space="preserve"><value>د رغبېلګې اکر وټاکﺉ.</value></data><data name="Mode.Text" xml:space="preserve"><value>:ا_ډال</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>تاسو کولای شئ د انفرادي مخونو د ليدلو سمبال.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>د مخ د ليدلو امستنې:</value></data><data name="Friends.Text" xml:space="preserve"><value>ملګري</value></data><data name="User.Text" xml:space="preserve"><value>کارن</value></data><data name="IconNone.Text" xml:space="preserve"><value>هېڅ انځورنونه</value></data><data name="Members.Text" xml:space="preserve"><value>غړي</value></data><data name="Owner.Text" xml:space="preserve"><value>خاوند</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>د مخ لړ بيا ترتيبولو لپاره دا بکس وټاکﺉ چې د مور او ماشوم مخونه د لړ په پای کې وښيي.  دا اجازه مور او ماشوم مخونه ته په ورته سيمه کې د کنسول وښيي.  . په بدل کې، دا بکس بې کاره کړئ چې ټول مخونه په الفبا ډول وښيﺉ</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>توکي په ټولګې اڼل</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>د هغو مخونو شاملولو لپاره چې په غورنۍ کې پټ دي دا بکس وټاکﺉ.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>پټ مخونه شاملول</value></data></root>

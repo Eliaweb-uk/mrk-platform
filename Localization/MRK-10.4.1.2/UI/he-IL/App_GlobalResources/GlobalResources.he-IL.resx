@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>סינדיקט</value></data><data name="ExportModule.Action" xml:space="preserve"><value>ייצוא תוכן</value></data><data name="ImportModule.Action" xml:space="preserve"><value>ייבוא תוכן</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>עזרה ברשת</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>עזרה</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>הגדרות</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>מחק</value></data><data name="PrintModule.Action" xml:space="preserve"><value>הדפסה</value></data><data name="ClearCache.Action" xml:space="preserve"><value>רענן</value></data><data name="MoveTop.Action" xml:space="preserve"><value>עלה</value></data><data name="MoveUp.Action" xml:space="preserve"><value>למעלה.</value></data><data name="MoveDown.Action" xml:space="preserve"><value>למטה</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>מטה</value></data><data name="MovePane.Action" xml:space="preserve"><value>זה</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>זז</value></data><data name="//Admin.String" xml:space="preserve"><value>מנהל</value></data><data name="//Host.String" xml:space="preserve"><value>מארח</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>דגל</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>מיקרו- כפתורים</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>כפתור</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>בלוק</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>גורדי שחקים</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>טקסט</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>תסריט</value></data><data name="View.Permission" xml:space="preserve"><value>מודול תצוגה</value></data><data name="Edit.Permission" xml:space="preserve"><value>עריכה של מודול</value></data><data name="View Tab.Permission" xml:space="preserve"><value>צפייה בדף</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>עריכת דף</value></data><data name="View Folder.Permission" xml:space="preserve"><value>פתיחת קבצים בתיקיה</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>כתיבה לתיקיה</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>צפייה בקבצים בתיקיה</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] בדוק את הגדרות SMTP מ [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] היא מחויבת להגן על הפרטיות שלך ולפתח טכנולוגיה
+        שנותן לך את החוויה החזקה והבטוחה ביותר ברשת. הצהרת פרטיות זו
+        מתייחס ל [Portal:PortalName] אתר ושולט איסוף נתונים ושימוש.
+        בעזרת [Portal:PortalName] בעת שימוש באתר, אתה מסכים לנהלי המידע המתוארים
+        בהצהרה הזו.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;איסוף המידע האישי שלך&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] אוסף מידע אישי, כמו דואר אלקטרוני שלך
+        כתובת, שם, כתובת בית או עבודה או מספר טלפון. [Portal:PortalName] גם
+        אוסף מידע דמוגרפיה אנונימי, אשר אינו ייחודי לך, כגון
+        קוד המדינה שלך, גיל, מגדר, העדפות, תחומי עניין ומועדפים.&lt;/p&gt;
+        &lt;p&gt;ישנם גם מידע על החומרה והתוכנה של המחשב שלך, אשר מועבר אוטומטית
+        אוסף על ידי [Portal:PortalName]. מידע זה יכול לכלול: כתובת ה-IP שלך,
+        סוג הדפדפן, שמות תחום, זמן הגישה וכתובת האתר הממליץ. זה
+        המידע משמש [Portal:PortalName] לפעול בשירות,
+        לשמור על איכות השירות, ולספק סטטיסטיקה כללית בקשר לשימוש
+        של [Portal:PortalName] אתר.&lt;/p&gt;
+        &lt;p&gt;בבקשה זכור שאם אתה מגלה באופן ישיר מידע אישי לזיהוי
+        או מידע אישי רגיש דרך [Portal:PortalName] לוחות הודעות ציבוריים,
+        מידע זה יכול להיות נאסף ונעשה בו שימוש על ידי אחרים. הערה: [Portal:PortalName]
+        לא קורא כל אחד מהתקשורת הפרטית שלך באינטרנט.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] מעודדת אותך לבחון את הצהרות הפרטיות של אתרי האינטרנט
+        אתה בוחר לקשר אל מ [Portal:PortalName] כך שתוכלו להבין איך אלה
+        אתרי אינטרנט אוספים, משתמשים ומשתפים את המידע שלך. [Portal:PortalName] הוא לא אחראי
+        לא נוכל להיות אחראים להצהרות הפרטיות או לתוכן אחר באתרים מחוץ לרשת. [Portal:PortalName]
+        ו [Portal:PortalName] משפחה של אתרי אינטרנט.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;שימוש במידע האישי שלך&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] אוספת ומשתמשת במידע האישי שלך כדי לפעול [Portal:PortalName]
+        אתר האינטרנט ולספק את השירותים שאתה ביקש. [Portal:PortalName] גם משתמש
+        מידע אישי המזהה אותך כדי ליידע אותך על מוצרים או שירותים אחרים
+        זמין מ [Portal:PortalName] והחברות הקשורות לה. [Portal:PortalName] יכול גם
+        ליצור איתך קשר באמצעות סקרים כדי לבצע מחקר על דעתך לגבי השירותים הנוכחיים
+        או של שירותים חדשים פוטנציאליים שעשויים להציע.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] "לא מוכרת, משכירה או משכירה את רשימת הלקוחות שלה לצדדים שלישיים.
+        [Portal:PortalName] יכול, מעת לעת, ליצור קשר איתך בשם עסקים חיצוניים
+        שותפים על הצעה מסוימת שעשויה להיות מעניינת עבורך. במקרים האלה,
+        מידע אישי ייחודי המזהה אותך (דואר אלקטרוני, שם, כתובת, טלפון
+        מספר) לא מועבר לצד שלישי. בנוסף, [Portal:PortalName]
+        ניתן לחלוק מידע עם שותפים אמינים כדי לעזור לנו לבצע ניתוח סטטיסטי, לשלוח
+        אתה שולח דואר אלקטרוני או דואר, מספק תמיכה ללקוחות, או מארגן משלוחים. כל
+        צדדים שלישיים כאלו נאסרים על השימוש במידע האישי שלך מלבד
+        להעניק את השירותים הללו [Portal:PortalName], והם חייבים לשמור על
+        הסודיות של המידע שלך.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] לא משתמש או מגלה מידע אישי רגיש, כגון
+        כגזע, דת או קשרים פוליטיים, ללא הסכמתם המפורשת.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] שומר על עקבות של אתרי האינטרנט ודפים הלקוחות שלנו מבקרים בתוך
+        [Portal:PortalName]כדי לקבוע מה [Portal:PortalName] שירותים הם
+        הפופולרי ביותר. נתונים אלה משמשים להעברת תוכן מותאם אישית ופרסום
+        בתוך [Portal:PortalName] ללקוחות שההתנהגות שלהם מצביעת על כך שהם מעוניינים
+        בנושא מסוים.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] אתרי אינטרנט יגלשו את המידע האישי שלך, ללא הודעה מוקדמת,
+        רק אם נדרש לעשות זאת על פי החוק או בנאמנות האמונה שפעולות כאלה
+        נדרש כדי: (א) להתאים את הצו של החוק או לציית לתהליך משפטי
+        שירות ב [Portal:PortalName] או האתר; (ב) להגן ולהגן על הזכויות או
+        תכונה של [Portal:PortalName]; ו, (ג) לפעול בנסיבות דחופות כדי להגן על
+        בטיחותם האישית של המשתמשים [Portal:PortalName]או הציבור.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;שימוש בעוגיות&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;ה... [Portal:PortalName] אתר האינטרנט משתמש בעוגיות כדי לעזור לך לבחור את האתר שלך באופן אישי.
+        ניסיון. עוגייה היא קובץ טקסט שמוצמד לדיסק הקשיח שלך על ידי דף אינטרנט
+        שרת. לא ניתן להשתמש בעוגיות כדי להריץ תוכנות או להעביר נגיפים למחשב שלך.
+        עוגיות נקראות על שםך באופן ייחודי, וניתן לקרוא אותן רק על ידי שרת אינטרנט במחשב שלך.
+        דומיין שהעביר לך את העוגייה.&lt;/p&gt;
+        &lt;p&gt;אחת המטרות העיקריות של עוגיות היא לספק תכונה נוחות כדי לשמור
+        עכשיו הזמן שלך. מטרת העוגייה היא לספר לשרת הרשת שאתה חזר לאתר
+        לדף מסוים. לדוגמה, אם אתה מפרט אישית [Portal:PortalName] דפים, או
+        רשומה עם [Portal:PortalName] אתר או שירות, עוגייה עוזרת [Portal:PortalName]
+        כדי לזכור את המידע הספציפי שלך בביקורים הבאים. זה מפשט את התהליך
+        של רישוי המידע האישי שלך, כמו כתובת החשבונית, כתובת השליחויות,
+        וכך הלאה. כשאתה חוזר לאותה [Portal:PortalName] אתר האינטרנט, המידע
+        ניתן לשחזר את המידע שסיפקת בעבר, כך שתוכל להשתמש בקלות ב- [Portal:PortalName]
+        תכונות שהתאמת.&lt;/p&gt;
+        &lt;p&gt;יש לך את היכולת לקבל או לדחות עוגיות. רוב דפדפני הרשת אוטומטית
+        לא מקבל עוגיות, אבל בדרך כלל ניתן לשנות את ההגדרות של הדפדפן כדי לדחות עוגיות
+        אם אתה מעדיף. אם תבחרו לסרב לעוגיות, ייתכן שלא תוכלו להשתמש במגוון האפשרויות של האתר.
+        התכונות האינטראקטיביות של [Portal:PortalName] שירותים או אתרי אינטרנט שאתה מבקרים.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;אבטחת המידע האישי שלך&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] מגן על המידע האישי שלך מגישה בלתי מורשית,
+        שימוש או חשיפה. [Portal:PortalName] מגן על המידע הזהה אישית
+        אתה מספק על שרתים של מחשבים בסביבה מבוטלת, בטוחה, מוגן מ
+        גישה בלתי מורשית, שימוש או חשיפה. כאשר מידע אישי (כמו כרטיס אשראי)
+        מספר הכרטיס) מועבר לאתר אחר, הוא מוגן באמצעות השימוש ב-
+        של הצפנה, כמו פרוטוקול שכבת הסיכה המוגנת (SSL).&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;שינויים בהצהרה זו&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ניתן לעדכן את ההצהרה הזו מעת לעת כדי לשקף את
+משוב של החברה והלקוחות. [Portal:PortalName] מעודד אותך לפעמים
+        סקירה של ההצהרה הזו כדי להיות מודע לכך כיצד [Portal:PortalName] הוא מגנה עליך.
+        מידע.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;מידע קשר&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] מקבלים בברכה את התגובות שלך בנוגע להצהרת הפרטיות הזו.
+        אם אתה מאמין ש [Portal:PortalName] לא הצטרף להצהרה זו, בבקשה
+        קשר [Portal:PortalName] ב &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        אנו נשתמש במאמצים מסחריים סבירים כדי לקבוע ולתקן את הבעיה במהירות.
+        בעיה.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] אתר האינטרנט של אתר האינטרנט</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+האתר שלך נוצר. אנא קראו את המידע הבא בזהירות ותוודאו ששמרתם את ההודעה הזו במקום בטוח לשימוש בעתיד.
+
+כתובת אתר: [Portal:URL]
+שם משתמש: [User:UserName]
+קוד אישור: [User:VerificationCode]
+
+בבקשה, נצלו את ההזדמנות לבקר באתר כדי לבדוק את תוכנו ולהשתמש בתכונותיו הרבות.
+
+תודה, אנחנו מעריכים את התמיכה שלך...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;הסכמים בין המשתמש לבין [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;ה... [Portal:PortalName] אתר האינטרנט מורכב מדפי אינטרנט שונים המנוהלים על ידי [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;ה... [Portal:PortalName] אתר האינטרנט מציע לך תנאי על קבלתך
+        ללא שינוי של התנאים, התנאים וההודעות המופיעים כאן. שלך
+        שימוש ב [Portal:PortalName] אתר האינטרנט מהווה את ההסכמה שלך לכל התנאים הללו,
+        תנאים, והצהרות.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;תנאי השימוש&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] שומרת על הזכות לשנות את התנאים, התנאים וההודעות
+        תחתיה [Portal:PortalName] אתר האינטרנט מציע, כולל אבל לא מוגבל
+        לטענות הקשורות בשימוש ב [Portal:PortalName] אתר האינטרנט.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;קישורים לאתר של צד שלישי&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;ה... [Portal:PortalName] האתר עשוי לכלול קישורים לאתר אינטרנט אחר ("אתרים מקושרים").
+        האתרים המחוברים אינם תחת שליטה של [Portal:PortalName] ו [Portal:PortalName]
+        לא אחראי לתוכן של כל אתר מקושר, כולל ללא הגבלה
+        כל קישור המופיע באתר מקושר, או כל שינוי או עדכון לאתר מקושר.
+        [Portal:PortalName] לא אחראי לשידור ברשת או כל צורה אחרת של שידור
+        קיבל מכל אתר מקושר. [Portal:PortalName] מספק את הקישוריות האלה לך
+        רק כנוחות, והכללת כל קישור לא אומרת תמיכה באתרים או שירותים של
+        על ידי [Portal:PortalName] של האתר או כל קשר עם המפעילים שלו.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;אין שימוש בלתי חוקי או אסור&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;כתנאי לשימוש שלך ב- [Portal:PortalName] אתר האינטרנט, אתה מבטיח [Portal:PortalName]
+        שזה לא יעשה שימוש ב [Portal:PortalName] אתר אינטרנט לכל מטרה שאינה חוקית
+        או אסור על פי התנאים, התנאים וההודעות האלה. אתה לא יכול להשתמש ב [Portal:PortalName]
+        אתר האינטרנט בכל דרך שעשויה להזיק, להפעיל, להטיל עומס יתר או להפר את [Portal:PortalName]
+        אתר האינטרנט או להתערב בשימוש של כל צד אחר והנאה מהאתר [Portal:PortalName]
+        אתר האינטרנט. אתה לא יכול להשיג או לנסות להשיג כל חומר או מידע דרך
+        כל אמצעי שלא בכוונה זמינים או מספקים באמצעות [Portal:PortalName]
+        אתר האינטרנט.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;שימוש בשירותי תקשורת&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;ה... [Portal:PortalName] אתר האינטרנט עשוי לכלול שירותים של לוח מודעות, אזורי צ'אט,
+        קבוצות חדשות, פורומים, קהילות, דפי אינטרנט אישיים, לוח שנה ו/ או הודעות אחרות
+        או מתקנים לתקשורת שתוכננו כדי לאפשר לך לתקשר עם הציבור
+        בדרך כלל או עם קבוצה (בהתאם, "שירותי תקשורת"), אתה מסכים
+        השתמש בשירותי התקשורת רק כדי לפרסם, לשלוח ולקבל הודעות וחומרים
+        שמתאימים ומתקשרים לשירות התקשורת המסוים. לדוגמה,
+        ואין להתייחס אליו כאל הגבלה, אתה מסכים שבעת השימוש בשירות תקשורת, אתה
+        לא:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;לשקר, להשתמש לרעה, להטריד, לרדוף, לאיים או אחרת להפר את הזכויות החוקיות (כגון
+                כזכויות של פרטיות ופרסום) של אחרים.&lt;/li&gt;
+            &lt;li&gt;לפרסם, לשלוח, להעלות, להפיץ או להפיץ כל דבר לא מתאים, חמור, משפיל,
+                הפרה, גס רוח, לא נאות או בלתי חוקי נושא, שם, חומר או מידע.&lt;/li&gt;
+            &lt;li&gt;העלאת קבצים המכילים תוכנה או חומר אחר המוגן על ידי קניין רוחני
+                חוקים (או על ידי זכויות פרטיות של פרסום) אלא אם כן אתה בעל או שולט בזכויות
+                או קיבלו את כל ההסכמות הנדרשות.&lt;/li&gt;
+            &lt;li&gt;העלאת קבצים המכילים וירוסים, קבצים פגומים או כל תוכנה דומה אחרת
+                או תוכניות שעלולות להזיק לפעילות של מחשב אחר.&lt;/li&gt;
+            &lt;li&gt;לפרסם או להציע למכור או לקנות כל סחורה או שירות לכל מטרה עסקה,
+                אלא אם כן שירות התקשורת מאפשר בפרט הודעות כאלה.&lt;/li&gt;
+            &lt;li&gt;לערוך או להעביר סקרים, תחרות, תוכניות פירמידה או מכתבי שרשרת.&lt;/li&gt;
+            &lt;li&gt;להוריד כל קובץ שפורסם על ידי משתמש אחר של שירות תקשורת שאתה יודע,
+                או שצריך לדעת, לא ניתן להפיץ באופן חוקי בדרך כזו.&lt;/li&gt;
+            &lt;li&gt;זיוף או מחיקת כל התייחסות לכותב, הוראות משפטיות או אחרות או זכויות קניין
+                תוויות או סימני מקור או מקור של תוכנה או חומר אחר המצוי באתר
+                בקובץ שמעלה.&lt;/li&gt;
+            &lt;li&gt;להגביל או למנוע מכל משתמש אחר להשתמש ולהנות משירותי התקשורת.&lt;/li&gt;
+            &lt;li&gt;הפרת כל קוד התנהגות או הוראות אחרות שעשויות להיות תקפות עבור כל שירות תקשורת מסוים.&lt;/li&gt;
+            &lt;li&gt;לאסוף או לשמור מידע על אחרים, כולל כתובת דואר אלקטרוני, ללא הסכמתם.&lt;/li&gt;
+            &lt;li&gt;הפרה של כל חוקים או תקנות מתאימים.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] אין לו חובה לפקח על שירותי התקשורת. עם זאת,
+        [Portal:PortalName] שמרה על הזכות לבדוק את החומרים שפורסמו באתר.
+        שירות ולהסיר כל חומר לפי שיקול דעתה הבלעדי. [Portal:PortalName]
+        שומרת על הזכות לפטר אתכם מכל שירות תקשורת או מחלק ממנו, בכל זמן ובלא הודעה מוקדמת.
+        בכל עת ללא הודעה מראש, מכל סיבה שהיא.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] שומרת על הזכות בכל עת לגלות כל מידע
+        כנדרש כדי לעמוד בכל חוק, תקנה, תהליך משפטי או צו ממשלתי.
+        לערוך, לסרב לפרסם או להסיר כל מידע או חומר, בתנאי שזה לא יזיק לצדדים שלישיים.
+        שלם או חלקי, [Portal:PortalName]לפי שיקול דעתו הבלעדי.&lt;/p&gt;
+        &lt;p&gt;תמיד תהיו זהירים כשאתם נותנים מידע אישי אודות
+        את עצמך או את ילדיך בכל שירות תקשורת. [Portal:PortalName] כן
+        לא לשלוט או לתמוך בתוכן, הודעות או מידע שנמצא בכל תקשורת
+        שירות ולכן, [Portal:PortalName] ,במיוחד מכחיש כל אחריות
+        ביחס לשירותי התקשורת וכל פעולה הנובעת מההשתתפות שלך
+        בכל שירות תקשורת. מנהלים ומארחים אינם מוסמכים [Portal:PortalName]
+        ודעותיהם אינן בהכרח משקפות את אלו של [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;חומר שמועבר לשירות תקשורת עשוי להיות כפוף למגבלות פרסום.
+        על שימוש, שידורים ו/או הפצה. אתה אחראי על הקפדה על
+        מגבלות כאלה אם אתה מורידים את החומרים.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;חומר שניתן ל [Portal:PortalName] או הודעה בכל [Portal:PortalName]
+            אתר האינטרנט&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] לא טוען לבעלות על החומרים שאתה מספק ל [Portal:PortalName]
+        (כולל משוב והצעות) או לפרסם, להעלות, להקליד או להגיש לכל [Portal:PortalName]
+        אתר האינטרנט או השירותים הקשורים אליו (בהתאם ל"הרשמה"). עם זאת, על ידי פרסום,
+        העלאת, הקלדה, מתן או הגשת הרשמה שלך אתה מספק [Portal:PortalName],
+        חברות השותפות שלה ובעלי רישיון משנה הנדרשים לקבל אישור להשתמש בהודעה שלך
+        בקשר לפעולתם של עסקי האינטרנט שלהם כולל, ללא
+        הגבלה, הזכות להעתיק, להפיץ, לשדר, להציג בציבור,
+        לבצע, לשכפל, לערוך, לתרגם ולשנות את צורתה של ההודעה שלך; ולפרסם
+        השם שלך בקשר להגשתך.&lt;/p&gt;
+        &lt;p&gt;לא ישולם פיצוי בקשר לשימוש בהודעה שלך, כפי שנקבע
+        כנס. [Portal:PortalName] אין בידי החברה כל חובה לפרסם או להשתמש בכל חומר שהוגשה.
+        אתה יכול לספק ולסלק כל הודעה בכל זמן בתוך [Portal:PortalName]אה, זה...
+        לפי שיקול דעתי.&lt;/p&gt;
+        &lt;p&gt;בכך שאתה מפרסם, מעלה, מקליד, מספק או משלח את ההודעה שלך אתה מבטיח
+        ואתה מאשר שאתה בעל או אחרת שולט בכל הזכויות לחומרים שהעלית.
+        כפי שמתואר בסעיף זה, כולל, ללא הגבלה, כל הזכויות הנדרשות
+        כדי שתספק, תפרסם, תעלה, תכניס או תשלח את הרשימות.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;הצהרת אחריות&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;המידע, התוכנה, המוצרים והשירותים המופיעים באתר או הזמינים דרך
+        THE [Portal:PortalName] האתר עשוי לכלול אי-דיוק או שגיאות טיפוגרפיות.
+        שינויים אלה מתבצעים באופן תקופתי על ידי הוספת מידע. [Portal:PortalName] AND/OR
+        הספקים שלה עשויים לבצע שיפורים ו/או שינויים בתוכנה. [Portal:PortalName] WEB
+        אתר בכל עת. ייעוץ קיבל דרך [Portal:PortalName] אתר האינטרנט לא צריך
+        ניתן להסתמך על המידע בהחלטות אישיות, רפואות, משפטיות או פיננסיות ואתה צריך
+        התייעץ עם מקצוען מתאימה עבור עצה ספציפית מותאמת למצב שלך.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ו/או הספקים שלה לא מספקים שום הצהרה לגבי ההתאמה,
+        אמינות, זמינות, זמן, ודייקות של המידע, תוכנה,
+        מוצרים, שירותים וגרפיקה הקשורים [Portal:PortalName] WEB
+        אתר לכל מטרה. במידה המקסימלית המותר על פי החוק, כל סוג של
+        מידע, תוכנה, מוצרים, שירותים וגרפיקה קשורים נמסרים "כפי שהם".
+        הוא "ללא אחריות או תנאי מכל סוג שהוא. [Portal:PortalName] ו/או הספקים שלה
+        כאן אני דוחה את כל הבטחות ותנאים בקשר למידע הזה, תוכנה,
+        מוצרים, שירותים וגרפיקה קשורה, כולל כל הבטחות או תנאים
+        של יכולת מכירה, מתאימה למטרה מסוימת, זכויות ואין הפרה.&lt;/p&gt;
+        &lt;p&gt;במידה המקסימלית המותר על פי החוק, בשום מקרה לא [Portal:PortalName]
+        ו/או הספקים שלה יהיו אחראים לכל נזק ישיר, עקיף, עונשי, תאונתי, מיוחד,
+        נזק תוצאתי או כל נזק אחר, כולל, ללא הגבלה, נזק
+        עבור אובדן שימוש, נתונים או רווחים, הנובעים מ או בדרך כלשהי הקשורים עם
+        שימוש או ביצוע של [Portal:PortalName] אתר האינטרנט, עם איחור או חוסר יכולה
+        להשתמש ב [Portal:PortalName] אתר האינטרנט או שירותים קשורים, הספקת או
+        כשל בספקת שירותים, או כל מידע, תוכנה, מוצרים, שירותים
+        וגרפיקה הקשורה לכך, שנאספו דרך [Portal:PortalName] אתר אינטרנט, או אחרת
+        עולה מהשימוש ב [Portal:PortalName] אתר האינטרנט, אם מבוססת על חוזה,
+        פגיעה, רשלנות, אחריות יסודית או אחרת, אפילו אם [Portal:PortalName] OR
+        כל אחד מהספקים שלה הודיע על האפשרות של נזק. כי חלקם
+        מדינות/שיפוטיות לא מאפשרות את ההפרדה או הגבלה של אחריות עבור נזק תוצאתי
+        או נזק תוצאתי, המגבלה הקודמת עלולה לא להתייחס אליך. אם אתה לא מרוצה
+        עם כל חלק של [Portal:PortalName] אתר האינטרנט, או עם כל אחד מהתנאים הללו
+        אם אתה משתמש באתר, הטיפול היחיד שלך הוא להפסיק להשתמש באתר. [Portal:PortalName]
+        אתר האינטרנט.&lt;/p&gt;
+        &lt;p&gt;שירות קשר: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;סגירה/הגבלה על גישה&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] שומרת על הזכות, לפי שיקול דעתה הבלעדי, לפטר אתכם
+        גישה ל [Portal:PortalName] אתר האינטרנט והשירותים הקשורים או כל חלק
+        בכל עת, ללא הודעה מוקדמת. בסדר, גנרל.
+        חוק, ההסכם הזה נשלט על ידי החוקים של מדינת וושינגטון, ארצות הברית ו
+        אתה מסכים לסמכות בלעדית ולמקום המשפט של בתי המשפט במחוז סן מתאו,
+        קליפורניה, ארצות הברית בכל הסכסוך הנובע או הקשור לשימוש באתר זה.
+        [Portal:PortalName] אתר האינטרנט. שימוש ב [Portal:PortalName] אתר האינטרנט אינו מאושר
+        בכל מדינה שאינה מאפשרת את הפעלת כל ההנחיות של התנאים הללו,
+        תנאים, כולל ללא הגבלה את הסעיף הזה. אתה מסכים שאף אחד לא
+        שותפות, עבודה, או יחסים של סוכנות קיימים בין אתה לבין
+        [Portal:PortalName] כתוצאה מהסכם זה או השימוש באתר [Portal:PortalName]
+        אתר האינטרנט. [Portal:PortalName]ביצוע ההסכם הזה מותנה בתנאי השימוש הקיימים.
+        חוקים ותהליך משפטי, ושום דבר המצוי בהסכם זה אינו מנוגד לחוקים.
+        של [Portal:PortalName]זכותה של החברה לציית לחוקים הממשלתיים, בתי המשפט ואכיפת החוק.
+        בקשה או דרישה הקשורה לשימוש שלך באתר. [Portal:PortalName] אתר האינטרנט
+        או מידע שניתן או נאסף על ידי [Portal:PortalName] ביחס לכך
+        שימוש. אם כל חלק מההסכם הזה נקבע כבלתי-חוקי או בלתי-מחייב,
+        לפי החוק הקיים, כולל, אבל לא מוגבל ל, הצהרות אחריות
+        והגבלות אחריות שהוצגו לעיל, אז הסעיף הבלתי תקין או בלתי ניתן לאכיפה
+        יינתן חילוף על ידי תנאי תקף, ניתן לאכיפה שמתאים הכי טוב
+        המטרה של ההסכם המקורי ושאר ההסכם ימשיך
+        למעשה. אלא אם כן נקבע אחרת, ההסכם הזה מהווה את כל
+        הסכם בין המשתמש לבין [Portal:PortalName] ביחס ל [Portal:PortalName]
+        אתר האינטרנט והוא מחליף את כל התקשורת הקודמת או הנוכחית והצעות,
+        בין אם אלקטרוני, מילולי או כתוב, בין המשתמש [Portal:PortalName] עם
+        ביחס ל... [Portal:PortalName] אתר האינטרנט. גרסה מודפסת של ההסכם הזה
+        וכל הודעת הודעה שנמסרה בצורת אלקטרונית תהיה מקובלת במשפט או במנהל.
+        הליכים המבוססים על או הקשורים להסכם זה באותה מידה כנושא
+        באותו תנאי כמו מסמכים עסקיים אחרים ורשומות שנוצרו במקור
+        ונשארו בצורתם המודפסת. זהו רצון מפורש של הצדדים שזה
+        ההסכם וכל המסמכים הקשורים אליו יכתבו באנגלית.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;זכויות יוצרים וסימני מסחר:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;כל תוכן של [Portal:PortalName] אתר האינטרנט של: [Portal:FooterText] ו/או
+        הספקים שלה. כל הזכויות שמורות.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;שמות של חברות ומוצרים אמיתיים המוזכר כאן עשויים להיות סימני מסחר של
+        של הבעלים שלהם.&lt;/p&gt;
+        &lt;p&gt;דוגמאות לחברות, ארגונים, מוצרים, אנשים ואירועים המתוארים כאן
+        הם דמיוניים. אין קשר עם כל חברה אמיתית, ארגון, מוצר, אדם,
+        או אירוע הוא בכוונת או צריך להסיק.&lt;/p&gt;
+        &lt;p&gt;כל זכויות שלא הוענקו כאן בבירור נשארות.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;הודעות והליך להגשת תביעות של הפרת זכויות יוצרים&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;לפי סעיף 17, קוד ארצות הברית, סעיף 512(c)(2), הודעת תביעה
+        הפרת זכויות יוצרים לפי חוק זכויות היוצרים של ארצות הברית צריך לשלוח לשירות
+        סוכן ממונה של הספק. כל הבדיקות שאינן רלוונטיות לתהליך הבא
+        לא תקבל תשובה. ראו הודעת תהליך להגשת תביעות זכויות יוצרים
+        הפרה.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] רישום משתמש חדש</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>תאריך: [Date:Current]
+שם תצוגה: [User:DisplayName]
+דוא" ל: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] רישום משתמש חדש</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+תודה על ההרשמה. [Portal:PortalName]. אנא קראו את המידע הבא בזהירות ותוודאו ששמרתם את ההודעה הזו במקום בטוח לשימוש בעתיד.
+
+כתובת אתר: [Portal:URL]
+שם משתמש: [User:UserName]
+
+פרטים של החשבון שלך יבוצעו על ידי מנהל האתר ואתה תקבל הודעה בעת הפעלת החשבון.
+
+תודה, אנחנו מעריכים את התמיכה שלך...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] עדכון חשבון משתמש</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+חשבון המשתמש שלך ב [Portal:PortalName] עברה עדכון לאחרונה כדי לכלול גישה לתפקידי האבטחה הבאים:
+
+תפקיד: [Custom:0]
+תיאור: [Custom:1]
+תאריך כניסה לתוקף: [Custom:2]
+תאריך תום: [Custom:3]
+
+תודה, אנחנו מעריכים את התמיכה שלך...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] עדכון חשבון משתמש</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+חשבון המשתמש שלך ב [Portal:PortalName] עברה עדכון לאחרונה כדי להגביל גישה לתפקידי האבטחה הבאים:
+
+תפקיד: [Custom:0]
+תיאור: [Custom:1]
+
+תודה, אנחנו מעריכים את התמיכה שלך...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>כדי לקבל את הסיסמה שלך, תצטרך לספק את שם המשתמש שלך, ואת הסיסמה של
+			תשובה לשאלה של הסיסמה.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] תזכורת סיסמה</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+ביקשתם תוסף לשחזור הסיסמה מ [Portal:PortalName].
+
+בבקשה, כנס בעזרת המידע הבא:
+
+כתובת אתר: [Portal:URL]
+שם משתמש:   [User:Username]
+
+קישור לאפס סיסמה: [Portal:PASSWORDREMINDERURL]? ctl= passwordReset&amp; resetToken=[Membership:PasswordResetToken]
+
+בכנות,
+[Portal:PortalName]
+
+* הערה: אם לא ביקשתם תוסף לשחזור הסיסמה, אנא התעלמו מההודעה הזו.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>הרשמה אושרה עבור [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+תודה על ההרשמה. [Portal:PortalName]. הרשמה שלך אושרה, והחשבון שלך הוא עכשיו פעיל.
+
+כתובת אתר: [Portal:URL]
+שם משתמש: [User:UserName]
+
+תודה, אנחנו מעריכים את התמיכה שלך.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] הודעה על עדכון פרופיל</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+הפרופיל שלך ב [Portal:PortalName] התוכנית תועדף בהצלחה.
+
+בכנות,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] ביטול רישום המשתמש</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>תאריך: [Date:Current]
+שם פרטי: [Profile:FirstName]
+שם משפחה: [Profile:LastName]
+יחידה: [Profile:Unit]
+רחוב: [Profile:Street]
+עיר: [Profile:City]
+אזור: [Profile:Region]
+מדינה: [Profile:Country]
+קוד דואר: [Profile:PostalCode]
+טלפון: [Profile:Telephone]
+דוא" ל: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] רישום משתמש חדש</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+אנו שמחים להודיע לך שהוספת אותך כמשתמש רשום ל- [Portal:PortalName]. אנא קראו את המידע הבא בזהירות ותוודאו ששמרתם את ההודעה הזו במקום בטוח לשימוש בעתיד.
+
+כתובת האתר: [Portal:URL]
+שם משתמש: [User:UserName]
+
+אתה יכול להשתמש בקישורים הבאים כדי להשלים את הרשמה מאושרת:
+
+[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]קוד אישור[Custom:1]
+
+תודה, אנחנו מעריכים את התמיכה שלך...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] רישום משתמש חדש</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+אנו שמחים להודיע לך שהוספת אותך כמשתמש רשום ל- [Portal:PortalName]. אנא קראו את המידע הבא בזהירות ותוודאו ששמרתם את ההודעה הזו במקום בטוח לשימוש בעתיד.
+
+כתובת האתר: [Portal:URL]
+שם משתמש: [User:UserName]
+
+אם אינך יודע או לא יכול לזכור את הסיסמה שלך, בבקשה עבר ל [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] כדי לאתחל אותו.
+תודה, אנחנו מעריכים את התמיכה שלך...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] הודעה על שותף</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>יקר. [Custom:0],
+
+החשבון שלך ל... [Portal:PortalName] תוכנית שותפים נוצר.
+
+כדי להתחיל להרוויח פרסים, בבקשה השתמשו בכתובת הבאה כדי להתחבר לאתר שלנו:
+
+[Custom:1]
+
+תודה לך,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>דגל: [Custom:0]
+תיאור: [Custom:1]
+תמונה: [Custom:2]
+עלות: [Custom:3]
+רשימות: [Custom:4]
+תאריך התחלה: [Custom:5]
+תאריך סיום: [Custom:6]
+צפיות: [Custom:7]
+לחיצות: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>תאריך: [Custom:0]
+שם היצרן: [Custom:1]
+שם פרטי: [Custom:2]
+שם משפחה: [Custom:3]
+יחידה: [Custom:4]
+רחוב: [Custom:5]
+עיר: [Custom:6]
+אזור: [Custom:7]
+מדינה: [Custom:8]
+קוד דואר: [Custom:9]
+טלפון: [Custom:10]
+פקס: [Custom:11]
+תא: [Custom:12]
+דוא" ל: [Custom:13]
+אתר האינטרנט: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] תוכנת היצרן</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>יקר. [Custom:0] [Custom:1],
+
+ [Custom:2], הורשמה בהצלחה ב [Portal:PortalName].
+
+ תודה לך,
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] תוכנת היצרן</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] אזהרה על נעילה של חשבון משתמש</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>נעשה ניסיון לגשת לחשבון משתמש נעול (שם משתמש: [Custom:0] ) על [Date:Current]. אולי תרצו לחקור את העניין הזה יותר...
+
+תודה לך,
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;שם דומיין {0} לא קיים בבסיס הנתונים&lt;/p&gt;
+   &lt;p&gt;מערכת זו תומכת באתרים רבים ממאגר נתונים/קודבסיס אחד. הוא מבצע זאת על ידי הפיכת כתובת ה-URL של בקשה לדפדפן הלקוח לשורה פורטל תקינה בטבלה של בסיס הנתונים Portals. הצעד הבא מתאר את התהליך:&lt;/p&gt;
+    צד שמאל list-style-type: עשרוני; list-style-position: מחוץ;"&gt;
+        &lt;li&gt;&lt;strong&gt;עיבוד שרת רשת&lt;/strong&gt;&lt;br /&gt;
+            תאריךlist-style-type: disc;"&gt;
+                &lt;li&gt;כאשר שרת אינטרנט מקבל בקשה מדפדפן הלקוח, הוא משווה את סיומת שם הקובץ במשאבי ה-URL של היעד למיפוי הרחבת התוכנית שלו המוגדר ב-IIS.&lt;/li&gt;
+                &lt;li&gt;בהתבסס על ההתאמה המתאימה, IIS שולח את הבקשה לנתיב ביצוע המוגדר (aspnet_isapi.dll במקרה של בקשות ASP.NET).&lt;/li&gt;
+                &lt;li&gt;המנוע aspnet_isapi.dll מעבד את הבקשה בסדרה מסודרת של אירועים התחיל עם Application_BeginRequest.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule. URLRewrite OnBeginRequest (UrlRewriteModule. vb)&lt;/strong&gt;&lt;br /&gt;
+            תאריךlist-style-type: disc;"&gt;
+                &lt;li&gt;הכתובת של הבקשה נחלקה בהתבסס על התווית "/"&lt;/li&gt;
+                &lt;li&gt;שם דומיין בנוי בעזרת כל אחד מהחלקים המתאימים של URL המפורטים.&lt;br /&gt;
+                    &lt;br /&gt;
+                    דוגמאות:&lt;br /&gt;
+
+                    URL: אתר האינטרנטwww.domain.com/default.aspx שם דומיין: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx שם דומיין:&lt;br /&gt;
+                    URL: אתר האינטרנטlocalhost/DotNetNuke/default.aspx שם דומיין: localhost/DotNetNuke&lt;br /&gt;
+                    URL: אתר האינטרנטwww.domain.com/virtualdirectory/default.aspx שם דומיין: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: אתר האינטרנטwww.domain.com/directory/default.aspx שם דומיין: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;בעזרת שם הדומיין, התוכנה מבקשת את הבסיס הנתונים (PortalAlias table - column HTTPAlias) כדי למצוא רשומה המתאימה.&lt;br /&gt;
+                    &lt;br /&gt;
+                    הערה: אם אתה מתקין את התוכנה על שרת מרוחק, עליך לשנות את ערך שדה HTTPAlias בטבלה PortalAlias עבור הקלט עם PortalID הנכון, לפי הכללים המוגדר למעלה. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;שגיאת הגדרות DNN&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;נראה שלמערכת ה- DNN שלך יש בעיה בהגדרות אבטחה (ככל הנראה ברשויות). ל-DNN יש יכולות העלאת קבצים נרחבות עבור תוכן, מודולרים ונושאים. תכונות אלה דורשות הגדרות אבטחה מותאם אישית כך שהיישום יהיה מסוגל ליצור ולהסיר קבצים באתר האינטרנט שלך.&lt;/p&gt;     &lt;p&gt;על שרת האינטרנט שלך, בקר בתיקיית השורש של האתר (C:\DotNetNuke ברירת המחדל) בעזרת Windows Explorer. לחץ ימינה על התיקיה ובחר "שיתוף ואבטחה" מתוך תפריט הפופ-אפ. בחר את הכרטיסייה "ביטחון". הוסף את חשבון המשתמש המתאים והגדיר רשות מתאימה למשתמש ASP. Net, המופיע בהגדרות מתקדמות של אגר התוכניות של IIS שמארח את האתר שלך.&lt;/p&gt;     צד שמאל list-style-type: אף אחד; list-style-position: מחוץ;"&gt;         &lt;li&gt;&lt;strong&gt;אם אתה משתמש בחשבון בשם כמו "NT AUTHORITY\Nשירות ETWORK"&lt;/strong&gt;&lt;br/&gt;             תאריךlist-style-type: circle;"&gt;                 &lt;li&gt;חשבון המשתמש חייב לקבל רשות קריאה, כתיבה, קריאה והפעלה, ושינוי.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;אם משתמשים ב"ApplicationPoolIdentity" (מומלץ)&lt;/strong&gt;&lt;br/&gt;             תאריךlist-style-type: circle;"&gt;                 &lt;li&gt;חשבון משתמש IIS AppPool\[AppPool Name] (החליף [AppPool Name] על ידי השם האמיתי של אגר התוכניות של IIS) חייב להיות מקבל רשות קריאה, כתיבה, קריאה והפעלה, ושינוי.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>התרחשה שגיאה.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>דוח דואר אלקטרוני המוני עבור '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;דוח דואר ענק&lt;/h1&gt;
+    הפעולה החלה ב: [Custom:0]&lt;br /&gt;
+    מקבלי דוא" ל: [Custom:1]&lt;br /&gt;
+    הודעות דוא" ל: [Custom:2]&lt;br /&gt;
+    הפעולה הושלמה: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    דוח מצב: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>הפעולה החלה ב: [Custom:0]
+מקבלי דוא" ל:      [Custom:1]
+הודעות דוא" ל:        [Custom:2]
+הפעולה הושלמה:  [Custom:3]
+
+מספר שגיאות:     {0}
+דוח מצב:
+[Custom:5]
+--------------------------------
+מקבלים:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>לא התרחשו שגיאות במהלך השליחה.</value></data><data name="Return.Text" xml:space="preserve"><value>חזור לאתר</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>התרחשה שגיאה לא ניתנת לטיפול.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>שגיאה בעת הגישה [{0}:{1}], {0} זהו תוסף מקור אובייקט לא ידוע.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>שגיאה בעת הגישה [{0}:{1}], גישה ל {1} הוא מוגבל למקור נתונים {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>שגיאה בעת הגישה [{0}:{1}], {1} לא ידוע עבור מקור הנתונים {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>הפעל מודול</value></data><data name="Authentication.String" xml:space="preserve"><value>אימות</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;רישיון MIT (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;זכויות יוצרים (c) קרן .NET ותורמים&lt;/h3&gt;
+&lt;p&gt;כל הזכויות שמורות.&lt;/p&gt;
+
+&lt;p&gt;הרשות מוענקת כאן, ללא תשלום, לכל אדם שמקבל עותק
+של התוכנה הזו וקבצי התעודה הקשורים לה ("התוכנה"), כדי
+בתוכנה ללא הגבלה, כולל ללא הגבלה את הזכויות
+להשתמש, להעתיק, לשנות, למשולב, לפרסם, להפיץ, לספק רישיון משנה, ולמכור
+עותקים של התוכנה, ולאפשר לאנשים שאליהם התוכנה מיועדת
+ניתן לעשות זאת, בהתאם לתנאי הבאים:&lt;/p&gt;
+
+&lt;p&gt;ההצהרה על זכויות היוצרים וההצהרה על הרשות הזו יישמרו בכל
+עותקים או חלקים משמעותיים של התוכנה.&lt;/p&gt;
+
+&lt;p&gt;התוכנה ניתנת "כפי שהיא", ללא כל אחריות, מפורשת או
+כולן, כולל אבל לא מוגבל לכך, הבטחות של יכולת מכירה,
+מתאימות למטרה מסוימת ולא הפרת זכויות יוצרים. בשום אופן לא יתקבלו
+כותבים או בעלי זכויות יוצרים יהיו אחראים לכל טענה, נזק או אחר
+אחריות, בין אם בפעולות של חוזה, פגיעה או אחרת, הנובעים מ,
+מתוך או בקשר עם התוכנה או השימוש או עסקים אחרים באתר.
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>לא ניתן להעלות את הנושא: {0}שגיאה: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] עדכון חשבון משתמש</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+חשבון המשתמש שלך ב [Portal:PortalName] עברה עדכון לאחרונה כדי לשנות את הגישה לתפקידי האבטחה הבאים:
+
+תפקיד: [Custom:0]
+תיאור: [Custom:1]
+תאריך כניסה לתוקף: [Custom:2]
+תאריך תום: [Custom:3]
+
+תודה, אנחנו מעריכים את התמיכה שלך...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>ספק המטמון הזה לא דורש את האפשרות PurgeCache.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>הועברת לדף ההרשמה ברירת המחדל הזה מכיוון שדף ההרשמה שהוגדר עבור האתר הזה לא מכיל מודול תקין להרשמה לחשבון DNN, או שההרשאות לא הוגשו נכון.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+שינית את הסיסמה שלך ב [Portal:PortalName].
+
+בבקשה, כנס בעזרת המידע הבא:
+
+כתובת אתר: [Portal:URL]
+שם משתמש:   [User:Username]
+
+בכנות,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] סיסמה חדשה</value></data><data name="ViewSource.Action" xml:space="preserve"><value>פיתוח</value></data><data name="EnglishName.Text" xml:space="preserve"><value>שם אנגלי</value></data><data name="NativeName.Text" xml:space="preserve"><value>שם מקומי</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>תרבות נייטרלית</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>דה- לוקליזציה</value></data><data name="Localize.Action" xml:space="preserve"><value>אתר</value></data><data name="Translate.Action" xml:space="preserve"><value>סימן מתורגם</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>סימן שלא תורגם</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>מנהל SearchCrawler</value></data><data name="Manage.Text" xml:space="preserve"><value>ניהול</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>מנהל</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>עריכת</value></data><data name="//AboutUs.String" xml:space="preserve"><value>עלינו</value></data><data name="//Home.String" xml:space="preserve"><value>הבית</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>מנהל עורך HTML</value></data><data name="//SearchResults.String" xml:space="preserve"><value>תוצאות החיפוש</value></data><data name="//UserProfile.String" xml:space="preserve"><value>פרופיל משתמש</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>משתמש {1} הודעה חדשה{0}-בסדר. {2} מקבלים. בבקשה, ראו את דוח המשלוח לגבי שידור כושל ותיבת הדואר של השליחים לגבי חזרה.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>דואר ענק{0}' נשלח</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>חדשות וקידום</value></data><data name="//OurProducts.String" xml:space="preserve"><value>המוצרים שלנו</value></data><data name="//Modules.Text" xml:space="preserve"><value>מודולים</value></data><data name="//Pages.Text" xml:space="preserve"><value>דפים</value></data><data name="//Tools.Text" xml:space="preserve"><value>כלים</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>הוסף סוג יחסים {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>סוג יחסים ממוחק {0} : זיהוי {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>סוג יחסים מעודכן {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>יחס הוסף {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>יחסים {0} : זיהוי {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>יחסים חדשים {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>הוסף UserRelationshipPreference ID {0} עבור מזהה משתמש {1} קשר {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>הודעה חדשה {0} עבור מזהה משתמש {1} קשר {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>שונה UserRelationshipPreference ID {0} עבור מזהה משתמש {1} קשר {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>הוסף מזהה UserRelationship {0} עבור מזהה משתמש {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>מזהה UserRelationship מנוקה {0} עבור מזהה משתמש {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>הודעה חדשה {0} עבור מזהה משתמש {1}, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} רוצה להיות חברים</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} רוצה להיות חבר שלך</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} עוקב אחריך עכשיו</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>אתה עכשיו עוקב אחרי {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>פעילות</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>חברים.</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>הודעות</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>הפרופיל שלי</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>הודעה חדשה מ@ info: whatsthis {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>נושא: {0}
+
+{1}
+
+בבקשה אל תענה למייל הזה.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>קישורים פנימיים</value></data><data name="LogClicks.Text" xml:space="preserve"><value>רשומות המשתמש, תאריך ושעה עבור כל לחיצה</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>עקוב אחר מספר הפעמים שבהן נלחץ על קישור זה</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>שדרוג תוכנות</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>ביצוע שדרוג כללי</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>תיבת הדו- שיח</value></data><data name="LogStart.Text" xml:space="preserve"><value>התחל </value></data><data name="LogEnd.Text" xml:space="preserve"><value>סוף </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>רשימת הודעות</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>זה {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>זרוק את המודול כאן</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>גורר את המודול הזה למקום חדש</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>הזיזו את העכבר מעל אזור הפחתה.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>שחרר את כפתור העכבר כדי להטיל את המודול כאן.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>מדריך סגנון</value></data><data name="//ContactUs.String" xml:space="preserve"><value>קשר אלינו</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>ניהול קבצים</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>הכתובת של הדף שנרשמה מכילה תווים שאינם ניתנים להשתמש בהם בכתובת או תווים בלתי חוקיים עבור כתובת.   דמויות אלה הוסר.  לחץ שוב על הכפתור 'עדכן' כדי לקבל את כתובת ה- URL שונה.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>הכתובת שנשלחה אינה זמינה.  אם אתה רוצה לקבל את האלטרנטיבה המוצעת, לחץ על "שמור".</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;בעיה בהצגת דואר אלקטרוני? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;לחץ כאן כדי לצפות בסרטון.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;הודעות&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; ניהול המנויים שלך&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; ראו באתר&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;זכויות יוצרים [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; כל הזכויות שמורות.&lt;/p&gt;
+                                    &lt;p&gt;אם אינך רוצה לקבל יותר דוא" ל בעתיד, בבקשה &lt;a href="[UNSUBSCRIBEURL]"&gt;הודעה חדשה&lt;/a&gt; הנה.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+הסיסמה שלך [Portal:PortalName] שונה.
+
+בבקשה צור קשר עם מנהל האתר בכתובת הדואר האלקטרוני הבאה: [Portal:Email]
+
+בכנות,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] סיסמה חדשה</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>ניהול קבצים</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>הרחבה זו דורשת אמון מלא.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>הרחבה זו דורשת רשות Reflection.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>התוספת הזו דורשת רשות אינטרנט.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;קבלת&lt;/a&gt; | &lt;a href="{1}"&gt;צפייה בפרופיל&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;עקוב אחריי.&lt;/a&gt; | &lt;a href="{1}"&gt;צפייה בפרופיל&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>בבקשה וודאו את שינוי כתובת הדואר האלקטרוני שלכם על ידי הקלדה מחדש של הסיסמה.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+ביקשתם תוסף לשחזור הסיסמה מ [Portal:PortalName]אבל החשבון שלך ממתין לאישור.
+המנהל של [Portal:PortalName] הודעת ביקורת נשלחה, ואנחנו נקבל דוא"ל אחר לאישור הסיסמה אם החשבון שלך יאושר.
+
+בכנות,
+[Portal:PortalName]
+
+* הערה: אם לא ביקשתם תוסף לשחזור הסיסמה, אנא התעלמו מההודעה הזו.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] תזכורת סיסמה</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+המשתמש הבא ביקש תוסף לשחזור הסיסמה מ [Portal:PortalName]אבל חשבון המשתמש ממתין לאישור.
+שם משתמש: [User:UserName]
+שם תצוגה: [User:DisplayName]
+
+לאחר ביקורת המשתמש הזה, אם החשבון מאושר, שלח מחדש למשתמש דוא" ל לאיתור מחדש של הסיסמה.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] התזכורת לסיסמה נדרשת עבור משתמש שלא אושר [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 השירות אינו זמין</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>אין כיום אתרים זמינים עבור התקנה זו.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>האתר נגיש בזמן שהתקנה/שיפור התרחש.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>יש התקנה בתהליך. בבקשה נסה שוב מאוחר יותר.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>יקר. [User:DisplayName],
+
+החשבון שלך ל [Portal:PortalName] לא מורשה.
+
+כתובת אתר: [Portal:URL]
+שם משתמש: [User:UserName]
+
+אם יש לך שאלות, תהנה ליצור קשר עם המנהל ב [Portal:Email]
+
+בכנות,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>החשבון שלך לא אושר למשך [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>ו, הם, אבל, עבור, לא, כזה, ש, ה, שלהם, אז, שם, אלה, הם, זה, היה, יהיה, עם</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>-כן, בן דוד.</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>הבנתי!</value></data><data name="cc_link.Text" xml:space="preserve"><value>למד עוד</value></data><data name="cc_message.Text" xml:space="preserve"><value>האתר הזה משתמש בעוגיות כדי להבטיח לך את החוויה הטובה ביותר באתר שלנו.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>דף נשלח</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>דף{0}' הוא ב'{1}'מצב ומחכה להגשת.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>אישור דף</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>דף{0}' הוא ב'{1}המצב צפוי להידחות עד לקבלת אישור.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>דף נדחה</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>העריכת דף{0}"נדחית, ועכשיו היא ב"{1}מדינה.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>דף פורסם</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>דף{0}"פורסם ועכשיו הוא חי.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>דף נטול</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>עריכה של דף{0}'זרקתי אותם.</value></data><data name="Administrators.Role" xml:space="preserve"><value>מנהל</value></data><data name="All Users.Role" xml:space="preserve"><value>כולם.</value></data><data name="Superuser.Role" xml:space="preserve"><value>משתמשים עיקריים</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>משתמשים לא מאושרים</value></data><data name="Registered Users.Role" xml:space="preserve"><value>משתמשים רשומים</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>משתמשים לא מאושרים</value></data><data name="Subscribers.Role" xml:space="preserve"><value>מנויים</value></data><data name="Content Editors.Role" xml:space="preserve"><value>עורכים של תוכן</value></data><data name="Content Managers.Role" xml:space="preserve"><value>מנהלי תוכןName</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>מנהל יכול לגשת ולשנות את כל התוכן של האתר ולשלוט בכל ההגדרות של האתר. הם יכולים לנהל גישה של משתמשים לאתר ולנהל גם מנהלים אחרים.  משתמשים מסוג זה אינם יכולים לבצע שינויים ברמת המערכת או לבצע משימות ניהול בעלי זכויות שהמשתמשים העליון יכולים לעשות.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>זהו תפקיד הנשלט על ידי הפלטפורמה (כלומר, אינך יכול להוסיף או להסיר משתמשים מהתפקיד הזה). תפקיד זה מייצג כל מבקרים באתר ללא קשר למצב ההרשמה / החשבון שלהם.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>עורכי תוכן רשאים להוסיף ולשנות תוכן באתר זה. השימושיות המדויקת תלויה במה שהמודולים בהם משתמשים באתר זה תומכים.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>מנהלי תוכן יכולים להחליט מה מופיע באתר. הם יכולים לשנות את התוכן שעורכי תוכן תרמו ולהחליט אם זה יפורסם או לא. השימושיות המדויקת תלויה במה שהמודולים בהם משתמשים באתר זה תומכים.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>המנויים מאפשרים לעצמם ליצור קשר באמצעות דואר אלקטרוני מהאתר הזה. המשתמשים יכולים להסיר את עצמם מתפקיד זה כדי שיוכלו לשלוט בזה.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>משתמשים בעלי כוח (לפעמים נקראים משתמשי מארח) יש גישה "מארח" לאתר, כלומר הם יכולים לגשת ולשנות כל תוכן מכל אחד מהאתרים של התקנה זו. כולל הוספת והסרת מנהל ומשתמשים נוספים. הם יכולים גם לבצע משימות ברמת המערכת כגון ניעור המטמון, התחלת מחדש של היישום, ניהול קבצי הגדרות והגדרת הגדרות גלובליות.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>זהו תפקיד הנשלט על ידי הפלטפורמה (כלומר, אינך יכול להקצות משתמשים לתפקיד זה). זה אמור להצביע על משתמשים שאינם מחוברים.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>אם האתר משתמש באימות חשבון, אז כל משתמש שמרשם הוא חלק ראשון של תפקיד זה ולא "משתמשים רשומים". ברגע שהם אושרו (תלוי בהגדרה, או על ידי לחיצה על קישור דואר אלקטרוני או על ידי מנהל) אז המשתמש כבר אינו חבר בתפקיד זה והופך ל"משתמש רשום" רגיל.</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>כל המשתמשים שיש להם חשבון באתר זה ו(במקרה שהאישור הופעל) אושרו.</value></data></root>

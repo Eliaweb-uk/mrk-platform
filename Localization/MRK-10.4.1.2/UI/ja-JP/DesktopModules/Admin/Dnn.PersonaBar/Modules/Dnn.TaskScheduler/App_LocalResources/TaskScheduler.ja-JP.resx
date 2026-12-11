@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>スケジュールの状態を表示</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>スケジュール履歴を表示</value></data><data name="plType.Text" xml:space="preserve"><value>クラス名とアセンブリの全体</value></data><data name="plEnabled.Text" xml:space="preserve"><value>スケジュールを有効にする</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>周波数</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>このタスクを実行する頻度を決める時間間隔を設定します。</value></data><data name="Minutes.Text" xml:space="preserve"><value>分</value></data><data name="Days.Text" xml:space="preserve"><value>日</value></data><data name="Hours.Text" xml:space="preserve"><value>時間</value></data><data name="Weeks.Text" xml:space="preserve"><value>週</value></data><data name="Months.Text" xml:space="preserve"><value>月</value></data><data name="Years.Text" xml:space="preserve"><value>年</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>タイムラプスを再試行</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>失敗した後にタスクを再実行する時間を設定します。</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>スケジュール履歴を保持</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>スケジュール履歴に保存するアイテムの数を選択します。</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>イベントで実行</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>ウェブアプリケーションが起動するときにこのイベントを実行するには、「アプリケーション開始」を選択してください。 APPLICATION_END で実行されるイベントは、ホストによっては信頼できない場合があります。</value></data><data name="None.Text" xml:space="preserve"><value>なし</value></data><data name="All.Text" xml:space="preserve"><value>すべて</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>追加タスク</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>サーバのダウンタイム中にミスした周波数ごとにこのイベントを一度実行するには、このボックスをチェックします。</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>オブジェクト依存関係</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>このイベントが依存するテーブルや他のオブジェクトを入力してください。  例えば、ユーザ、ユーザオンライン</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>変更は保存されました。</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>スケジュールアイテムが削除されました。</value></data><data name="DeleteError.Text" xml:space="preserve"><value>スケジュールアイテムを削除できませんでした。 後で試してください。</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>タスクを編集</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;スケジュールについて&lt;/h1&gt;&lt;p&gt;指定した間隔で実行するタスクをスケジュールできます。&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>これはクラス名の全体であり、アセンブリ名が続きます。  例えば、DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE</value></data><data name="plServers.Text" xml:space="preserve"><value>サーバ名:</value></data><data name="plServers.Help" xml:space="preserve"><value>スケジュールされたタスクを一つのサーバでフィルタリングするか、すべてのタスクを表示するには すべてを選択してください。</value></data><data name="Seconds.Text" xml:space="preserve"><value>秒</value></data><data name="plEnabled.Help" xml:space="preserve"><value>このジョブのスケジューリングを有効にするには、このボックスをチェックしてください。</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>スケジュールされたジョブの名前を入力してください。</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>フレンドリーネーム</value></data><data name="cmdRun.Text" xml:space="preserve"><value>すぐに実行</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>削除</value></data><data name="RunNow.Text" xml:space="preserve"><value>すぐに実行するスケジュールに追加した項目。</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>スケジュール項目の種類が必要です。</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>周波数範囲は１〜９９９９９９である。</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>周波数値は 1 から 999999 までの範囲で設定しなければなりません。</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>再試行周波数は１から９９９９９９までである。</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>スケジュール開始日/時間</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>スケジュールされたジョブの開始日時を入力します。  注意: スケジュールされた時間にサーバがダウンしているか、他のジョブが既に実行中の場合、サーバが再びオンラインになったら、ジョブはすぐに実行されます。</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>周波数と再試行の値は，再試行間隔が周波数間隔を超えるため無効である。</value></data><data name="AddContent.Action" xml:space="preserve"><value>スケジュールにアイテムを追加</value></data><data name="Type.Header" xml:space="preserve"><value>タイプ</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>有効</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>時間をかけて</value></data><data name="NextStart.Header" xml:space="preserve"><value>次の開始</value></data><data name="NextStart.Label" xml:space="preserve"><value>次の開始</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>歴史</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>毎回</value></data><data name="Minute.Text" xml:space="preserve"><value>分</value></data><data name="Hour.Text" xml:space="preserve"><value>時間</value></data><data name="Day.Text" xml:space="preserve"><value>日</value></data><data name="n/a.Text" xml:space="preserve"><value>未使用</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>スケジュール</value></data><data name="Name.Header" xml:space="preserve"><value>タスク名</value></data><data name="History.Text" xml:space="preserve"><value>履歴を表示</value></data><data name="Status.Text" xml:space="preserve"><value>状態を表示</value></data><data name="ViewLog.Header" xml:space="preserve"><value>ログ</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>スケジューラモード:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>タイマ法は，ワーカープロセスが生きている間にスケジュールされたタスクを実行するための別々のスレッドを維持する。 また，ＨＴＰ要求が行われたときにタスクを実行するリクエストメソッドもある。  スケジューラを無効にするには、 無効を選択してください。</value></data><data name="Disabled.Text" xml:space="preserve"><value>障害</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>タイマーメソッド</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>リクエストメソッド</value></data><data name="Settings.Text" xml:space="preserve"><value>設定</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>スケジュール遅延:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>再起動後にスケジュールされたジョブを実行する前にシステムが待つ時間の分数。 標準は 1 分です。</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>値は分であるべきです。</value></data><data name="Started.Header" xml:space="preserve"><value>開始</value></data><data name="Ended.Header" xml:space="preserve"><value>終了</value></data><data name="Duration.Header" xml:space="preserve"><value>持続時間 (秒)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>成功</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>開始/終了/次の開始</value></data><data name="Notes.Header" xml:space="preserve"><value>ノート</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>タスクの履歴</value></data><data name="Description.Header" xml:space="preserve"><value>説明</value></data><data name="Start.Header" xml:space="preserve"><value>開始/終了/次へ</value></data><data name="Server.Header" xml:space="preserve"><value>サーバ上で実行</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>ステータス:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>スレッドの最大数:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>アクティブなスレッド:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>空のスレッド:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>コマンド:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>アイテム処理中</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>オブジェクト依存関係: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>トリガ: </value></data><data name="Thread.Header" xml:space="preserve"><value>スレッド: </value></data><data name="Servers.Header" xml:space="preserve"><value>サーバ: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>キュー中のアイテム</value></data><data name="Overdue.Header" xml:space="preserve"><value>遅延 (秒): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>残り時間: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>キューにジョブがありません</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>キューまたは処理中のタスクがある場合、これらはここに表示されます。</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>スケジューラは現在無効です。</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>スケジューラの状態ページから手動で停止</value></data><data name="cmdStart.Text" xml:space="preserve"><value>スタート</value></data><data name="cmdStop.Text" xml:space="preserve"><value>停止</value></data><data name="cmdSave.Text" xml:space="preserve"><value>保存</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>スケジュール状態</value></data><data name="Stop.Header" xml:space="preserve"><value>停止</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>タスクキュー</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>スケジュール履歴</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>タスクの履歴: </value></data><data name="Cancel.Text" xml:space="preserve"><value>キャンセル</value></data><data name="Update.Text" xml:space="preserve"><value>更新</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>設定されていません</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>スレッドの開きを待っています</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>ランニングイベントスケジュール</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>ランニングタイマー</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>ランニング・リクエスト・スケジュール</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>要求を待つ</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>シャットダウン</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>スケジューラの設定を更新しました。</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>スケジュール設定を更新できませんでした。 後で試してください。</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>スケジューラを成功的に開始しました。</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>スケジューラを開始できませんでした。 後で試してください。</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>スケジューラを成功的に停止しました。</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>スケジューラを停止できませんでした。 後で試してください。</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>開始スケジュール</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>停止スケジュール</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>失敗を避けるために、このスケジューラを以下のウェブサーバで実行するように設定することを強く推奨します。&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;とにかく続けますか？</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>スケジュール開始遅延 (分):</value></data><data name="processing.Text" xml:space="preserve"><value>処理中...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>このアイテムをスケジュールに追加できませんでした。 後で試してください。</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>サーバにラン</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>持続時間 (秒)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>スケジューラ</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>スケジュールアイテムを成功的に更新しました。</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>スケジュールアイテムを更新できませんでした。 後で試してください。</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>スケジュールアイテムを成功的に作成しました。</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>スケジュールアイテムを作成できませんでした。 後で試してください。</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>本当にこのスケジュールアイテムを削除しますか？</value></data><data name="Yes.Text" xml:space="preserve"><value>はい</value></data><data name="No.Text" xml:space="preserve"><value>いや</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>本当に変更をキャンセルしますか？</value></data><data name="ServerTime.Text" xml:space="preserve"><value>サーバ時間:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>タスクを追加</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} ページ当たりの結果</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>ショー {0}-{1} あの {2} 結果は</value></data><data name="Servers.Text" xml:space="preserve"><value>サーバ</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>1分もしないうちに</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>分</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>分</value></data><data name="HourSingular.Text" xml:space="preserve"><value>1時間</value></data><data name="HourPlural.Text" xml:space="preserve"><value>時間</value></data><data name="DaySingular.Text" xml:space="preserve"><value>日</value></data><data name="DayPlural.Text" xml:space="preserve"><value>日</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>タスクの詳細を取得できませんでした。 詳細はイベントログを参照してください。</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>指定された場合、--{0} 旗は空でない\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>指定された場合、--{0} 旗は数字でなければなりません\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>指定された場合、--{0} flag は True か False でなければなりません。\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>あの...{0} 旗が必要です\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>スケジュールされたアイテムの ID を --{0} 数字を引数として渡すことで実行します\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>タスクは既に無効になっています。</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>タスクは既に有効になっています。</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>id があるタスクが見つかりません {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>タスク {0} 見つかりました</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} タスクが見つかった</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>タスクを成功的に更新しました。</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>タスクの更新に失敗しました。</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>指定されたスケジューラタスクの詳細を取得します。 ＤＮＮはこれらをスケジュールまたはスケジューラ項目と呼ぶ。 プロンプトはこれらをタスクと呼ぶ。</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>検索するアイテムのスケジュール ID。 これは、コマンド名の後にIDを最初の値として渡すと、コマンド名を明示的に使う必要がありません。 &lt;span class="mono"&gt;--id は、ユーザ名を指定します。&lt;/span&gt; 旗の名前</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;タスクを取得&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;結果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;スケジュールID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;友好的&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;メッセージングディスパッチ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;タイプ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,ドットネットヌーク&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;次のスタート&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;有効&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;キャッチアップ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;作成日&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 あなたは私を愛していますか？&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;開始日&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 あなたは私を愛していますか？&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>指定した条件に基づいてスケジュールされたタスクのリストを取得します。 ＤＮＮはこれらをスケジュールまたはスケジューラ項目と呼ぶ。 プロンプトはこれらをタスクと呼ぶ。</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>指定すると、プロンプトは有効な (このフラグが true に設定されている場合) または無効な (これが false に設定されている場合) タスクを返します。 このフラグを指定しないと、プロンプトはタスクの有効化状態に関係なくタスクを返します。</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>指定すると、プロンプトはフレンドリーネームが表現に一致するタスクを返します。 これはアスターリック () を使ってワードキャラクタのマッチングをサポートします。 &lt;span class="mono"&gt;*&lt;/span&gt; 文字を0以上の数で表すために、文字列を分割する。</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;すべてのタスクをリスト&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;結果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;スケジュールID&lt;/th&gt;
+      &lt;th&gt;友好的&lt;/th&gt;
+      &lt;th&gt;次のスタート&lt;/th&gt;
+      &lt;th&gt;有効&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;メッセージングディスパッチ&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;パージキャッシュ&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;クライアント依存関係ファイルを削除&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;パージログバッファ&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;モジュールキャッシュを消去&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 件のタスクが見つかりました&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;有効にしたすべてのタスクをリスト表示&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;結果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;スケジュールID&lt;/th&gt;
+      &lt;th&gt;友好的&lt;/th&gt;
+      &lt;th&gt;次のスタート&lt;/th&gt;
+      &lt;th&gt;有効&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;メッセージングディスパッチ&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;モジュールキャッシュを消去&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;スケジュール履歴を削除&lt;/td&gt;
+      &lt;td&gt;2017年1月3日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;検索:サイトクロール&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 つのタスクが見つかりました&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;名前が以下で始まるすべてのタスクを表示 &amp;quot;パージ&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;結果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;スケジュールID&lt;/th&gt;
+      &lt;th&gt;友好的&lt;/th&gt;
+      &lt;th&gt;次のスタート&lt;/th&gt;
+      &lt;th&gt;有効&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;パージキャッシュ&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;クライアント依存関係ファイルを削除&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;パージログバッファ&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;モジュールキャッシュを消去&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;出力キャッシュを消去&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;スケジュール履歴を削除&lt;/td&gt;
+      &lt;td&gt;2017年1月3日&lt;/td&gt;
+      &lt;td&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ユーザをオンラインに&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 つのタスクが見つかりました&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;名前が以下で始まる有効なタスクをすべてリストします &amp;quot;パージ&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;結果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;スケジュールID&lt;/th&gt;
+      &lt;th&gt;友好的&lt;/th&gt;
+      &lt;th&gt;次のスタート&lt;/th&gt;
+      &lt;th&gt;有効&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;モジュールキャッシュを消去&lt;/td&gt;
+      &lt;td&gt;2017年1月2日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;スケジュール履歴を削除&lt;/td&gt;
+      &lt;td&gt;2017年1月3日&lt;/td&gt;
+      &lt;td class="bg-info"&gt;真実だ&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 つのタスクが見つかりました&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>指定したスケジュールタスクのプロパティを設定または更新します。</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>true なら、指定したタスクを有効にします。 false なら、指定されたタスクを無効にします。</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>更新するタスクのスケジュール ID。 これは、 プログラムの実行時に 必要な &lt;span class="mono"&gt;--id は、ユーザ名を指定します。&lt;/span&gt; のみを指定します。</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;ファイルを削除 &amp;quot;スケジュール履歴を削除&amp;quot; タスク&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;結果&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;スケジュールID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;友好的&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;スケジュール履歴を削除&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;タイプ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory のようなサービスを提供する。&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;次のスタート&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;有効&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;キャッチアップ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;偽&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;作成日&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00 あなたは私を愛していますか？&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;開始日&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;あなたはどう思いますか？&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 タスクを更新しました
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>スケジューラコマンド</value></data></root>

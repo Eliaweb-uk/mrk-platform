@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Изменить содержимое</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Модуль Text/HTML отображает текст, богатый текст или HTML. Доступно пять различных представлений редактирования: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Основной текстовый блок / Текст&lt;/strong&gt;: Отображает базовый текст и HTML-теги.  Текст, введенный на новой строке, отображается как перерыв строки. Текстовый стиль - это Нормальный стиль, как установлено в вашей таблице стилей.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Основной текстовый блок / HTML&lt;/strong&gt;: Отображает базовый текст в формате HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Основной текстовый блок / Raw&lt;/strong&gt;: Отображает базовый текст в формате HTML. Текст, введенный на новой строке, не отображается как перерыв строки.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Рич текстовый редактор / HTML&lt;/strong&gt;: Позволяет вставлять HTML из других источников.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Рич текстовый редактор / дизайн&lt;/strong&gt;: Полный текстовый процессор или WYSIWYG (что вы видите, что вы получаете) редактор с функциональными возможностями, такими как гиперссылки, ссылки электронной почты, галерея изображений File Manager, пункты, проверка правописания и многое другое.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Кроме того, модуль также поддерживает управление версиями и рабочий процесс.  В Community Edition доступны два режима рабочего процесса - Прямая публикация и Контент-стажировка.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Нажмите здесь, чтобы ввести свой контент</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Выберите "Изменить содержание" из меню действий Редактировать (иконка карандаша).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Для ввода содержимого необходимо находиться в режиме редактирования, а затем использовать Меню действий модуля или Кнопки действий модуля для управления содержимым</value></data><data name="Workflow.Action" xml:space="preserve"><value>Рабочий процесс</value></data><data name="MyWork.Action" xml:space="preserve"><value>Моя работа</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Жирный шрифт</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Отступ</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Курсив</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Выдвинутые</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Подчеркнуть</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Отменить</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Создать ссылку</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Изменить</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Центр оправдания</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Развернуть влево</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Обоснование права</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Упорядоченный список</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Сохранить</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Неупорядоченный список</value></data></root>

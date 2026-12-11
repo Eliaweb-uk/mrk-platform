@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} Kansion tyyppi</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>Muokkaa kansiomääritystä</value></data><data name="Description.Text" xml:space="preserve"><value>Tässä valintaikkunassa voit määrittää uuden kansiotyypin.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>Samalla nimellä varustettu yhdistäminen on jo olemassa.  Muutoksia ei ole tallennettu.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>Kansion palveluasetukset</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>Yleiset asetukset</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>Valitse käytettävä kansiopalvelu.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>Kansion tarjoaja</value></data><data name="NameLabel.Help" xml:space="preserve"><value>Kirjoita tämän kansioyhdistelmän nimi.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>Nimi</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Osoittavat pakolliset kentät.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- Valitse kansiopalveluntarjoaja -</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>Kun kansiotyyppi on päivitetty, synkronointi suoritetaan kansioissa, jotka käyttävät tätä tyyppiä.  Tämä voi kestää jonkin aikaa riippuen siitä, kuinka monta kansiota vastaa ehtoja.</value></data><data name="Update.Text" xml:space="preserve"><value>Päivitys</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>Kansiopalvelu on pakollinen.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>Nimi on pakollinen.</value></data></root>

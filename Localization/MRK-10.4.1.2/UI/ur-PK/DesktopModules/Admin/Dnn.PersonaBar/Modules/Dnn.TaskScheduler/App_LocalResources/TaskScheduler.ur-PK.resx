@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>شائدہ فہرست کی حالت دیکھیں</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>تاریخِ شیڈول دیکھیں</value></data><data name="plType.Text" xml:space="preserve"><value>کلس کا پورا نام اور اسمبل</value></data><data name="plEnabled.Text" xml:space="preserve"><value>شیڈول فعال کریں</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>فریکوئنسي</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>اس کام کو کتنی بار چلانا چاہیے اسکے تعین کے لیے وقت کی مدت مقرر کریں.</value></data><data name="Minutes.Text" xml:space="preserve"><value>منٹ</value></data><data name="Days.Text" xml:space="preserve"><value>دن</value></data><data name="Hours.Text" xml:space="preserve"><value>گھنٹے</value></data><data name="Weeks.Text" xml:space="preserve"><value>ہفتے</value></data><data name="Months.Text" xml:space="preserve"><value>ماہ</value></data><data name="Years.Text" xml:space="preserve"><value>سال</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>وقت کے وقفے کی دوبارہ کوشش</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>فشل ہونے کے بعد اس کام کو دوبارہ چلانے کے لیے وقت کی مدت مقرر کریں.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>تاریخِ شیڈول محفوظ رکھیں</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>شیڈول تاریخے میں محفوظ رکھنے کے لیے آیٹموں کی تعداد منتخب کریں.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>واقعہ پر چلاؤ</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>جب ویب ایپلیکیشن شروع ہو تو اس واقعے کو چلانے کے لیے "اعمالیات شروع" منتخب کریں. یاد رکھیں کہ APPLICATION_END پر چلنے والے واقعات کچھ میزبانوں پر قابل اعتماد طور پر نہیں چل سکتے.</value></data><data name="None.Text" xml:space="preserve"><value>کوئی نہیں</value></data><data name="All.Text" xml:space="preserve"><value>سب</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>کام حاصل کریں</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>اس واقعہ کو ہر فریکوئنسی کے لیے ایک بار چلانے کے لیے یہ باکس چیک کریں جو سرور کی سست وقت کے دوران نہیں چلایا گیا تھا.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>چیزوں پر انحصار</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>ٹیبل یا دوسرے اشیا داخل کریں جس پر یہ واقعہ انحصار کرتا ہے.  مثال "سوئیرز،سوئیرزآن لائن"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>آپ کی تبدیلیوں کو محفوظ کیا گیا ہے.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>شیڈول آئٹم حذف کر دیا گیا ہے.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>شیڈول ایٹم حذف نہیں کیا جاسکتا بعد میں کوشش کریں.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>کام کا تغیر</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;شیڈول کے بارے میں&lt;/h1&gt;&lt;p&gt;آپ کو کاموں کا وقت مقرر کرنے کی اجازت دیتی ہے جو کہ مقررہ مدت کے درمیان چلتے ہیں.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>یہ اسمبلے کے نام کے بعد پورے کلاس کا نام ہے.  مثال "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>سرور کا نام:</value></data><data name="plServers.Help" xml:space="preserve"><value>ایک سرور کے ذریعے منصوبہ بندی شدہ کاموں کو فلٹر کریں یا تمام کاموں کو دیکھنے کے لیے سب کو منتخب کریں.</value></data><data name="Seconds.Text" xml:space="preserve"><value>سیکنڈ</value></data><data name="plEnabled.Help" xml:space="preserve"><value>اس کام کے لیے شیڈول کو فعال کرنے کے لیے اس باکس کو چیک کریں.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>منصوبہ بندی شدہ کام کے لیے نام داخل کریں.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>دوست نام</value></data><data name="cmdRun.Text" xml:space="preserve"><value>اب چلاؤ</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>حذف</value></data><data name="RunNow.Text" xml:space="preserve"><value>جلدی سے عمل میں لانے کے لیے شیڈول میں اضافہ کیا گیا.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>شیڈول ایٹم کی قسم ضروری ہے.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>فريکوئنسي رينج 1 سے 999999 تک هے</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>آپ کو 1 سے 999999 تک فریکوئنسي قدر مقرر کرني چاہیے</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>1 سے 999999 تک فریکوئنسي رينج کي دوباري کوشش کريں</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>شروع کی تاریخ/وقت</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>منصوبہ بندی شدہ کام کے لیے شروعاتی تاریخ/وقت داخل کریں.  یادداشت: اگر سرور مقررہ وقت پر بند ہو یا دوسرے کام پہلے سے چل رہے ہوں تو کام چلے گا جتنا جلد سرور آن لائن واپس آئے گا.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>فریکوئنسی اور دوبارہ کوشش کے لیے اقدار غیر معتبر ہیں کیونکہ دوبارہ کوشش کی مدت فریکوئنسی مدت سے زیادہ ہے.</value></data><data name="AddContent.Action" xml:space="preserve"><value>شیڈول میں آئٹم شامل کریں</value></data><data name="Type.Header" xml:space="preserve"><value>قسم</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>فعال</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>وقت ختم ہو گیا</value></data><data name="NextStart.Header" xml:space="preserve"><value>اگلا شروع</value></data><data name="NextStart.Label" xml:space="preserve"><value>اگلا شروع</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>تاریخ</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>ہر</value></data><data name="Minute.Text" xml:space="preserve"><value>منٹ</value></data><data name="Hour.Text" xml:space="preserve"><value>گھڑی</value></data><data name="Day.Text" xml:space="preserve"><value>دن</value></data><data name="n/a.Text" xml:space="preserve"><value>نہیں</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>شیڈول</value></data><data name="Name.Header" xml:space="preserve"><value>کام کا نام</value></data><data name="History.Text" xml:space="preserve"><value>تاریخِ نظر</value></data><data name="Status.Text" xml:space="preserve"><value>حالت دیکھیں</value></data><data name="ViewLog.Header" xml:space="preserve"><value>لاگ</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>شیڈولر موڈ:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>ٹائمر طریقہ کار ایک الگ تھلگ کو قائم رکھتا ہے تا کہ وقت بندی شدہ کاموں کو جاری کر سکے جبکہ ورکر عمل زندہ ہے۔ متبادل طور پر، درخواست طریقے کاموں کو اجرا کرتا ہے جب HTTP درخواستیں کی جاتی ہیں.  آپ شیڈولر کو بھی غیر فعال کر سکتے ہیں غیر فعال منتخب کر کے.</value></data><data name="Disabled.Text" xml:space="preserve"><value>غیر فعال</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>ٹائمر طریقہ</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>درخواست کا طریقہ</value></data><data name="Settings.Text" xml:space="preserve"><value>ترتیبات</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>شیڈول وقفہ:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>منٹ کی تعداد جس کے بعد نظام کو انتظار کرنا چاہیے اس سے پہلے کہ وہ دوبارہ شروع کرنے کے بعد کسی بھی منصوبہ بندی شدہ کام کو چلاتا ہے. 1 منٹ</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>قدر منٹ میں ہونا چاہئے.</value></data><data name="Started.Header" xml:space="preserve"><value>شروع</value></data><data name="Ended.Header" xml:space="preserve"><value>ختم</value></data><data name="Duration.Header" xml:space="preserve"><value>مدت (سیکنڈ)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>کامیاب</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>شروع/انجام/آنے والا آغاز</value></data><data name="Notes.Header" xml:space="preserve"><value>یادداشتیں</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>کام کی تاریخ</value></data><data name="Description.Header" xml:space="preserve"><value>بیان</value></data><data name="Start.Header" xml:space="preserve"><value>شروع/انجام/بعدی</value></data><data name="Server.Header" xml:space="preserve"><value>سرور پر چلایا گیا</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>حالت:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>زیادہ تر</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>فعال تسلسل:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>مفت تسلسل:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>کمانڈ:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>چیزیں پروسیسنگ</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>اشیا ئے پر انحصار: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>ترينکل: </value></data><data name="Thread.Header" xml:space="preserve"><value>تار: </value></data><data name="Servers.Header" xml:space="preserve"><value>سرور: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>فہرست میں آیٹم</value></data><data name="Overdue.Header" xml:space="preserve"><value>وقفہ (سیکنڈ): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>باقی وقت: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>قطار میں کوئی کام نہیں</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>جب بھی آپ کے پاس کام کی قطار میں یا پروسیسنگ میں کام ہوں گے، وہ یہاں دکھائی دیں گے۔</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>شیڈولر اب غیر فعال ہے.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>شیڈولر اسٹیٹس صفحے سے ہاتھ سے روکا گیا</value></data><data name="cmdStart.Text" xml:space="preserve"><value>شروع</value></data><data name="cmdStop.Text" xml:space="preserve"><value>بند</value></data><data name="cmdSave.Text" xml:space="preserve"><value>محفوظ کریں</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>حالت</value></data><data name="Stop.Header" xml:space="preserve"><value>بند</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>کام کی قطار</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>تاریخِ شیڈول</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>کام کی تاریخ: </value></data><data name="Cancel.Text" xml:space="preserve"><value>منسوخ</value></data><data name="Update.Text" xml:space="preserve"><value>اپڈیٹ</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>نہیں مقرر کیا گیا</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>کھولے ہوئے تھرڈ کے لیے انتظار</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>واقعہ شیڈول چل رہا ہے</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>چلنے والا ٹائمر شیڈول</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>درخواست کے شیڈول کو چلا رہے ہیں</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>درخواست کی انتظار</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>بند</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>شیڈولر تنظیمات کامیابی سے اپڈیٹ کی گئی.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>شیڈول ترتیبات کو تازه نہیں کیا جاسکتا. بعد میں کوشش کریں.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>شیڈولر کامیابی سے شروع ہوا.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>شیڈولر نہیں چلایا جاسکتا بعد میں کوشش کریں.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>شیڈولر کامیابی سے بند ہوا.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>شیڈولر بند نہیں کیا جاسکتا بعد میں کوشش کریں.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>شروع کیے جانے والے</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>شیڈول بند کریں</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>ناکامی سے بچنے کے لیے، یہ بہت ہی سفارش کی جاتی ہے کہ اس شیڈولر کو ذیل ویب سرور(س) پر چلنے کے لئے ترتیب دیا جائے:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;کسی طرح بھی جاری؟</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>شروع میں تاخیر کا شیڈول (منٹ):</value></data><data name="processing.Text" xml:space="preserve"><value>پروسیسنگ...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>اس آیٹم کو شیڈول میں شامل نہیں کیا جاسکتا. بعد میں کوشش کریں.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>سرور پر چل رہا ہے</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>مدت (سیکنڈ)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>شیڈولر</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>شیڈول آیٹم کامیابی سے اپڈیٹ کی گئی.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>شیڈول ایٹم کو تازه نہیں کیا جاسکتا. بعد میں کوشش کریں.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>شیڈول آیٹم کامیابی سے بنائی گئی.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>شیڈول ایٹم نہیں بنایا جاسکتا بعد میں کوشش کریں.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>کیا آپ اس شیڈول آیٹم کو حذف کرنا چاہتے ہیں؟</value></data><data name="Yes.Text" xml:space="preserve"><value>ہاں</value></data><data name="No.Text" xml:space="preserve"><value>نہیں</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>کیا آپ یقینا اپنی تبدیلیوں کو منسوخ کرنا چاہتے ہیں؟</value></data><data name="ServerTime.Text" xml:space="preserve"><value>سرور وقت:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>کام شامل کریں</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} صفحہ</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>دکھائی دے رہا ہے {0}-{1} يا {2} نتيجے</value></data><data name="Servers.Text" xml:space="preserve"><value>سرور</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>ایک منٹ سے کم</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>منٹ</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>منٹ</value></data><data name="HourSingular.Text" xml:space="preserve"><value>½آ ئ</value></data><data name="HourPlural.Text" xml:space="preserve"><value>گھنٹے</value></data><data name="DaySingular.Text" xml:space="preserve"><value>دن</value></data><data name="DayPlural.Text" xml:space="preserve"><value>دن</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>کام کی تفصیلات حاصل کرنے میں ناکام. مزید تفصیلات کے لیے لطفاً ایوینٹ لاگ دیکھیں.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>جب واضح کیا گیا،{0} فلگ خالی نہیں ہو سکتا.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>جب واضح کیا گیا،{0} فلگ کو نمبر ہونا چاہئے\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>جب واضح کیا گیا،{0} فلگ صحيح يا غلط ہونا چاہیے\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>یہ -{0} فلگ لازمي هے\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>آپ کو شائد شیڈول کردہ آیٹم کے ID کو -- کے استعمال سے بیان کرنا چاہیے{0} نمبر کو پہلی آرگومنٹ کے طور پر گزار کر کے فلگ یا\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>کام پہلے ہی غیر فعال ہے.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>کام پہلے ہی فعال ہے.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>کوئی کام نہیں ملا id کے ساتھ {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>کام {0} مل گیا ہے.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} کام ملے</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>کام کو کامیابی سے اپڈیٹ کیا گیا.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>کام کو اپڈیٹ کرنے میں ناکام.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>مختص کردہ شیڈولر کام کے لیے تفصیلات حاصل کرتے ہیں. DNN ان کو شیڈول یا شیڈولر ایٹم کے طور پر اشارہ کرتا ہے. پرومنٹ ان کو کام کے طور پر بیان کرتا ہے.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>اس آیٹم کے لیے شیڈول ID جو آپ واپس لینا چاہتے ہیں. اگر آپ کمانڈ نام کے بعد ID کو پہلے قدر کے طور پر گزرائیں تو آپ کو واضح طور پر استعمال کرنے کی ضرورت نہیں ہے &lt;span class="mono"&gt;--id&lt;/span&gt; فلگ نام</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;ایک کام حاصل کریں&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتيجے&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;شیڈول ID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;دوستي&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;پیغامات بھیجنا&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;قسم&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;اگلا&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;فعال&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;کٹ اپ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;بنائی گئی&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;شروع کی تاریخ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>مقرر کردہ کاموں کی فہرست کو واپس لاتا ہے جو کہ مختص شدہ معیار پر مبنی ہے. DNN ان کو شیڈول یا شیڈولر ایٹم کے طور پر اشارہ کرتا ہے. پرومنٹ ان کو کام کے طور پر بیان کرتا ہے.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>جب مختص کیا گیا، پروموشن کاموں کو واپس کرے گا جو فعال ہیں (اگر یہ فلگ صحیح ہے) یا غیرفعال ہیں (اگر یہ غلط ہے). اگر یہ فلگ مقرر نہیں کیا گیا تو پرو موٹ کاموں کو واپس کرے گا خواہ ان کا حال فعال ہو یا نہیں.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>جب مختص کیا گیا تو، پرو موٹ وہ کام واپس کرے گا جن کا دوست نام ایکسپریشن سے ملتا ہے. اس ميں وايلد کارڈ ميچنگ کو ستارک (کے ذریعے مدد ديے جا تا هے &lt;span class="mono"&gt;*&lt;/span&gt; صفر (0) يا زیادہ حروف کو نمائش دينے کے ليے</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;تمام کاموں کی فهرست&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتيجے&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;شیڈول ID&lt;/th&gt;
+      &lt;th&gt;دوستي&lt;/th&gt;
+      &lt;th&gt;اگلا&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;پیغامات&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;کلائنٹ انحصار فائلیں صاف کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;لاگ بفر پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;ماڈول کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 کام ملے&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;تمام فعال کاموں کی فہرست&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتيجے&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;شیڈول ID&lt;/th&gt;
+      &lt;th&gt;دوستي&lt;/th&gt;
+      &lt;th&gt;اگلا&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;پیغامات&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;ماڈول کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;تاریخِ شیڈول پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;تلاش:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 کام ملے&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;تمام کاموں کی فهرست جن کا نام اس سے شروع ہوتا ہے &amp;quot;صاف&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتيجے&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;شیڈول ID&lt;/th&gt;
+      &lt;th&gt;دوستي&lt;/th&gt;
+      &lt;th&gt;اگلا&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;کلائنٹ انحصار فائلیں صاف کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;لاگ بفر پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ماڈول کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;آؤٹ پٹ کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تاریخِ شیڈول پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;استعمال کنندگان آن لائن صاف کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 کام ملے&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;تمام فعال کاموں کی فهرست جس کا نام اس سے شروع ہوتا ہے &amp;quot;صاف&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتيجے&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;شیڈول ID&lt;/th&gt;
+      &lt;th&gt;دوستي&lt;/th&gt;
+      &lt;th&gt;اگلا&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ماڈول کیش پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تاریخِ شیڈول پاک کریں&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;صحیح&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 کام ملے&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>مقرر کردہ وقت پر عمل پر خصوصیات قائم یا اپڈیٹ کریں.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>اگر صحیح ہو تو، مختص کردہ کام فعال کیا جائے گا. اگر غلط، تو مختص کردہ کام غیرفعال ہو گا.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>اس کام کا شیڈول ID جسے آپ اپڈیٹ کرنا چاہتے ہیں. آپ واضح طور پر ٹائپ کرنے سے بچ سکتے ہیں &lt;span class="mono"&gt;--id&lt;/span&gt; صرف اسکیم ID کو پہلے آرگومنٹ کے طور پر منتقل کر کے فلگ</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;سست &amp;quot;تاریخِ شیڈول پاک کریں&amp;quot; کام&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتيجے&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;شیڈول ID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;دوستي&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;تاریخِ شیڈول پاک کریں&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;قسم&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ڈیٹ نیٹ نیوک. سروسز. شیڈولنگ. پرج شیڈول تاریخ، ڈیٹ نیٹ نیوک&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;اگلا&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;فعال&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;کٹ اپ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;غلط&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;بنائی گئی&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;شروع کی تاریخ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 کام اپڈیٹ کیا گیا
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>شیڈولر کمانڈز</value></data></root>

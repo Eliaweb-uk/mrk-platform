@@ -1,0 +1,106 @@
+@import "~@dnnsoftware/dnn-react-common/styles/index";
+.extensions-app {
+    * {
+        box-sizing: border-box;
+    }
+    .dnn-persona-bar-page-header {
+        button {
+            margin-left: 12px;
+        }
+    }
+    .dnn-persona-bar-page.hidden {
+        display: none;
+    }
+    .svg-active {
+        > svg {
+            fill: @curiousBlue !important;
+        }
+    }
+    .dnn-ui-common-tooltip {
+        .tooltip-text {
+            max-width: 255px;
+            text-align: center;
+            padding: 7px 15px;
+        }
+    }
+    .row-opened{
+        border-top: 2px solid @curiousBlue !important;
+        border-bottom: 2px solid @curiousBlue !important;
+    }
+}
+
+.extension-form {
+    padding: 40px 25px 25px;
+    .dnn-grid-cell {
+        padding: 10px 25px 15px;
+        box-sizing: border-box;
+        &.modal-footer {
+            text-align: center;
+            button {
+                min-width: 100px;
+                margin-right: 10px;
+            }
+        }
+        .version-dropdown {
+            width: 31.1%;
+            box-sizing: border-box;
+            margin-right: 8px;
+            vertical-align: bottom;
+            &:last-child {
+                margin-right: 0;
+            }
+        }
+    }
+    .dnn-grid-system.with-right-border {
+        &.bottom-half {
+            padding-top: 25px;
+        }
+        &.top-half {
+            padding-bottom: 25px;
+        }
+        > .dnn-grid-cell:first-child {
+            border-right: 1px solid @alto;
+        }
+    }
+}
+
+
+// START Persian-DnnSoftware
+.rtl .extensions-app {
+  .dnn-persona-bar-page-header {
+    button {
+      margin-left: unset;
+      margin-right: 12px;
+    }
+  }
+  .dnn-ui-common-tooltip {
+    .tooltip-text {
+      text-align: right;
+    }
+  }
+}
+
+.rtl .extension-form {
+  .dnn-grid-cell {
+    &.modal-footer {
+      button {
+        margin-right: unset;
+        margin-left: 10px;
+      }
+    }
+    .version-dropdown {
+      margin-right: unset;
+      margin-left: 8px;
+      &:last-child {
+        margin-left: 0;
+      }
+    }
+  }
+  .dnn-grid-system.with-right-border {
+    > .dnn-grid-cell:first-child {
+      border-right: none;
+      border-left: 1px solid @alto;
+    }
+  }
+}
+// END Persian-DnnSoftware

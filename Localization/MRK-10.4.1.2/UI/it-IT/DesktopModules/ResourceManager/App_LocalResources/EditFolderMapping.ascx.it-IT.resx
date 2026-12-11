@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} Tipo di cartella</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>Modifica mappatura cartelle</value></data><data name="Description.Text" xml:space="preserve"><value>Utilizzare questa finestra di dialogo per definire un nuovo tipo di cartella.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>Esiste già una mappatura con lo stesso nome.  Le modifiche non sono state salvate.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>Impostazioni del provider di cartelle</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>Impostazioni generali</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>Selezionare il provider di cartelle da utilizzare.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>Provider di cartelle</value></data><data name="NameLabel.Help" xml:space="preserve"><value>Immettere il nome di questa mappatura di cartelle.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>Nome</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Indica i campi obbligatori.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- Seleziona un provider di cartelle -</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>Dopo aver aggiornato il tipo di cartella, verrà eseguita una sincronizzazione sulle cartelle che utilizzano questo tipo.  Questa operazione può richiedere del tempo, a seconda del numero di cartelle che corrispondono ai criteri.</value></data><data name="Update.Text" xml:space="preserve"><value>Aggiornamento</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>Il provider di cartelle è obbligatorio.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>Nome è obbligatorio.</value></data></root>

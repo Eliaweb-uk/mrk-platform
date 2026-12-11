@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Takvim Durumu Görüntüle</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Takvim Geçmişini Göster</value></data><data name="plType.Text" xml:space="preserve"><value>Tam Sınıf Adı ve Birleştirme</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Takvim Etkinleştir</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Frekans</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Bu görevin ne sıklıkla çalıştırılacağını belirlemek için zaman aralığını ayarlayınız.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Dakikalar</value></data><data name="Days.Text" xml:space="preserve"><value>Günler</value></data><data name="Hours.Text" xml:space="preserve"><value>Saatler</value></data><data name="Weeks.Text" xml:space="preserve"><value>Haftalar</value></data><data name="Months.Text" xml:space="preserve"><value>Aylar</value></data><data name="Years.Text" xml:space="preserve"><value>Yıllar.</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Zaman aşımı tekrarla</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Bu görevin başarısızlıktan sonra tekrar yürütülmesi için zaman aralığını belirleyin.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Planlama Geçmişini Sağla</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Planlama geçmişinde tutulacak öğe sayısını seçin.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Olayda çalıştır</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Web uygulaması başlatıldığında bu olayı yürütmek için "Uygulama Başlat"ı seçin. APPLICATION_END üzerinde çalışan olayların bazı hostlarda güvenilir bir şekilde çalışamayacağına dikkat edin.</value></data><data name="None.Text" xml:space="preserve"><value>Hiçbiri</value></data><data name="All.Text" xml:space="preserve"><value>Hepsi</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Görevleri Alın</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Bu olayı herhangi bir sunucu durgunluğu sırasında kaçırılmış her frekans için bir kez çalıştırmak için bu kutuyu işaretleyin.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Nesne Bağımlılığı</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Bu olayın bağlı olduğu tabloları veya diğer nesneleri giriniz.  Örneğin "Kullanıcılar, KullanıcılarÇevrimiçi"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Değişiklikleriniz kaydedildi.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Planlama öğesi silinmiştir.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Planlama öğesi silinmedi. Lütfen daha sonra deneyin.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Görev Düzenle</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Takvim Hakkında&lt;/h1&gt;&lt;p&gt;Belirli aralıklarla yürütülecek görevleri planlamana izin verir.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Bu, assembly adı izleyen tam sınıf adı.  Örneğin "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Sunucu Adı:</value></data><data name="plServers.Help" xml:space="preserve"><value>Planlanmış görevleri tek bir sunucuya göre filtreleyin veya tüm görevleri görmek için Tüm'ü seçin.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Saniyeler</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Bu iş için planlamayı etkinleştirmek için bu kutuyu işaretleyin.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Planlanan iş için bir isim giriniz.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Dostça Ad</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Şimdi Yürüt</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Sil</value></data><data name="RunNow.Text" xml:space="preserve"><value>Derhal uygulanması için planlamaya eklenmiş bir madde.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Planlama öğesinin türü gereklidir.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Frekans aralığı 1 ile 999999 arasındadır.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Frekans değerini 1 ile 999999 arasında ayarlamak zorundasınız.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Tekrar Deneme Frekansı aralığı 1 ile 999999 arasındadır.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Planlama Başlama Tarihi/Saati</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Planlanan görev için başlangıç tarihi/saatini giriniz.  Not: Eğer sunucu planlanan zamanda kapalı ise veya başka işler zaten çalışıyorsa, o zaman iş sunucu çevrimiçi olduğunda hemen başlayacaktır.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Frekans ve tekrarlama için değerler geçersizdir çünkü tekrarlama aralığı frekans aralığını aşar.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Bir Nesneyi Takvim' e Ekle</value></data><data name="Type.Header" xml:space="preserve"><value>Tipi</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Etkinleştirildi</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>Yeniden Deneme Zamanı Bitti</value></data><data name="NextStart.Header" xml:space="preserve"><value>Bir sonraki Başlama</value></data><data name="NextStart.Label" xml:space="preserve"><value>Bir sonraki Başlama</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Tarih</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Her</value></data><data name="Minute.Text" xml:space="preserve"><value>dakika</value></data><data name="Hour.Text" xml:space="preserve"><value>Saat</value></data><data name="Day.Text" xml:space="preserve"><value>Gün</value></data><data name="n/a.Text" xml:space="preserve"><value>Uygun değil</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Takvim</value></data><data name="Name.Header" xml:space="preserve"><value>Görev Adı</value></data><data name="History.Text" xml:space="preserve"><value>Geçmişi Gör</value></data><data name="Status.Text" xml:space="preserve"><value>Durum Görünümü</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Log</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Planlayıcı modu:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Timer Method, çalışan süreci canlı iken planlanmış görevleri gerçekleştirmek için ayrı bir iplik tutar. Alternatif olarak, İstek Metodu HTTP Talepleri yapıldığında görevleri yürütür.  Planlayıcıyı Devre dışı seçerek de etkisiz hale getirebilirsiniz.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Engellenmiş</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Zamanlayıcı Yöntemi</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>İstek Yöntemi</value></data><data name="Settings.Text" xml:space="preserve"><value>Ayarları</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Planlama Gecikmesi:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Sistemin yeniden başlatmadan sonra herhangi bir planlanmış işi çalıştırmadan önce beklemesi gereken dakika sayısı. Öntanımlı 1 dakika.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Değer dakikalar içinde olmalı.</value></data><data name="Started.Header" xml:space="preserve"><value>Başladı</value></data><data name="Ended.Header" xml:space="preserve"><value>Bitti</value></data><data name="Duration.Header" xml:space="preserve"><value>Süre (saniyede)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Başardı</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Başlat/Son/Sonraki Başlat</value></data><data name="Notes.Header" xml:space="preserve"><value>Notlar</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Görev Geçmişi</value></data><data name="Description.Header" xml:space="preserve"><value>Açıklama</value></data><data name="Start.Header" xml:space="preserve"><value>Başlat/Son/Sonraki</value></data><data name="Server.Header" xml:space="preserve"><value>Sunucuda çalıştır</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Durum:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Maksimum &amp; diziler:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Aktif Diziler:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Bedava Konular:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Komut:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Nesneler İşleniyor</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Nesne Bağımlılığı: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Tetikleyici: </value></data><data name="Thread.Header" xml:space="preserve"><value>Konu: </value></data><data name="Servers.Header" xml:space="preserve"><value>Sunucu: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Kuyruğa Ekle</value></data><data name="Overdue.Header" xml:space="preserve"><value>Geç (saniye): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Geride Kalan Zaman: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Kuyruğa konulan görev yok</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Kuyruğa ya da işleme konulacak görevleriniz ne zaman olursa olsun, burada görüntülenecektir.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Planlayıcı şu anda engellenmiştir.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Planlayıcı durumunun sayfasından elle durduruldu</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Başlat</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Dur!</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Kaydet</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Planlama Durumu</value></data><data name="Stop.Header" xml:space="preserve"><value>Dur!</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>GÖREV KUYRUĞU</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Takvim Tarihi</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Görev Geçmişi: </value></data><data name="Cancel.Text" xml:space="preserve"><value>İptal Et</value></data><data name="Update.Text" xml:space="preserve"><value>Güncelle</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>AYARLANMIŞ DEĞİL</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>AÇIK İPLİK BEKLENİYOR</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>RUNNING EVENT SCHEDULE</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>ÇALIŞAN SAATLERİN TALEPLERİ</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>RUNNING REQUEST SCHEDULE</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>İSTENİLENİ BEKLİYORUM</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>Kapatıyor</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Planlayıcı ayarları başarıyla güncellendi.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Planlama ayarları güncellenemedi. Lütfen daha sonra deneyin.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Planlayıcı başarıyla başladı.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Planlayıcı başlatılamadı. Lütfen daha sonra deneyin.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Planlayıcı başarıyla durduruldu.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Planlayıcı durdurulamadı. Lütfen daha sonra deneyin.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Başlat</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Takvim</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Hatalardan kaçınmak için, bu planlayıcıyı aşağıdaki web sunucu( ları) nda çalışmak üzere ayarlamak çok tavsiye edilir:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Yine de devam edelim mi?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Planlama Başlama Gecikmesi (dakika):</value></data><data name="processing.Text" xml:space="preserve"><value>İşleniyor...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Bu öğe planlamaya eklenemedi. Lütfen daha sonra deneyin.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>SUnucuda çalıştır</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>SÜRESİ (SANİYE)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Planlayıcı</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Takvim öğesi başarıyla güncellendi.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Planlama öğesi güncellenemedi. Lütfen daha sonra deneyin.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Takvim öğesi başarıyla oluşturuldu.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Planlama öğesi oluşturulamadı. Lütfen daha sonra deneyin.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Bu planlama öğesini silmek istediğinizden emin misiniz?</value></data><data name="Yes.Text" xml:space="preserve"><value>Evet</value></data><data name="No.Text" xml:space="preserve"><value>Hayır.</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Değişiklikleri iptal etmek istediğinizden emin misiniz?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Sunucu Zamanı:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Görev Ekle</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} sayfa başına sonuçlar</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Göster {0}-{1} veya {2} sonuçlar</value></data><data name="Servers.Text" xml:space="preserve"><value>Sunucu</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>Bir dakikadan az</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>dakika</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>dakika</value></data><data name="HourSingular.Text" xml:space="preserve"><value>saat</value></data><data name="HourPlural.Text" xml:space="preserve"><value>saat</value></data><data name="DaySingular.Text" xml:space="preserve"><value>gün</value></data><data name="DayPlural.Text" xml:space="preserve"><value>gün</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Görev ayrıntıları alınamadı. Lütfen daha fazla ayrıntı için olay log'una bakınız.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Belirlendiğinde, --{0} bayrak boş olamaz.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Belirlendiğinde, --{0} bayrak bir sayı olmalı.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Belirlendiğinde, --{0} flag doğru veya yanlış olmalıdır.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>- Bu...{0} bayrak gereklidir.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Planlanan öğenin ID'sini -- kullanarak belirtmeniz gerekir.{0} flag veya sayıyı ilk argüman olarak vererek.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Görev zaten engellenmiş.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Görev zaten etkinleştirildi.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>İşlem ID'si bulunamıyor {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Görev {0} Bulunmuştur.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Görevler bulunmadı.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Görev başarıyla güncellendi.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Görev güncellenemedi.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Belirlenen Planlayıcı Görev için ayrıntıları alır. DNN bunlara programlar veya planlayıcı öğeleri olarak atıfta bulunur. Prompt bunlara görevler olarak hitap eder.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Almak istediğiniz öğenin Planlama ID'si. Eğer komut adı sonrasında ilk değer olarak ID'yi verirseniz, açıkça kullanmanıza gerek yok. &lt;span class="mono"&gt;--id&lt;/span&gt; bayrak adı.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Bir Görev Al&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Sonuçlar&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;DostçaName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Mesaj Gönderme&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Tip&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DoNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,DotNetNuke&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Önceki&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Etkinleştirildi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Karşılaşma&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Yaratılmış&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Başlangıç Tarihi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Belirlenen kriterlere göre planlanmış görevlerin bir listesini alır. DNN bunlara programlar veya planlayıcı öğeleri olarak atıfta bulunur. Prompt bunlara görevler olarak hitap eder.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Belirlendiğinde, Prompt (Soru) etkinleştirilmiş (bu bayrağın doğru olması halinde) veya etkisizleştirilmiş (bu bayrağın yanlış olması halinde) görevleri geri getirecektir. Eğer bu bayrağı belirlemezseniz, Prompt görevleri etkinleştirilmiş durumlarından bağımsız olarak geri döndürecektir.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Belirlendiğinde, Prompt Friendly Name ifadeye uyan görevleri geri döndürecektir. Bu, yıldız ( &lt;span class="mono"&gt;*&lt;/span&gt; ) sıfır (0) veya daha fazla karakteri temsil etmek için.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Tüm Görevleri Listele&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Sonuçlar&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;DostçaName&lt;/th&gt;
+      &lt;th&gt;Önceki&lt;/th&gt;
+      &lt;th&gt;Etkinleştirildi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Mesajlaşma&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Önbelleği temizle&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;İstemci Bağımlılığı Dosyalarını Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Log arabirimini temizle&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Modül Önbelleği' ni Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 görev bulundu&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Tüm Etkinleştirilmiş Görevleri Listele&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Sonuçlar&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;DostçaName&lt;/th&gt;
+      &lt;th&gt;Önceki&lt;/th&gt;
+      &lt;th&gt;Etkinleştirildi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Mesajlaşma&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Modül Önbelleği' ni Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Takvim Geçmişini Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Arama: Site Crawler&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 görev bulundu&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Adları şuyla başlayan tüm görevleri listele &amp;quot;temizle&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Sonuçlar&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;DostçaName&lt;/th&gt;
+      &lt;th&gt;Önceki&lt;/th&gt;
+      &lt;th&gt;Etkinleştirildi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Önbelleği temizle&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;İstemci Bağımlılığı Dosyalarını Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Log arabirimini temizle&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Modül Önbelleği' ni Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Çıkış Önbelleği' ni Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Takvim Geçmişini Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Kullanıcıları Çevrimiçi Olarak Temizle&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 görev bulundu&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Adları şuyla başlayan tüm etkinleştirilmiş görevleri listele &amp;quot;temizle&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Sonuçlar&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;DostçaName&lt;/th&gt;
+      &lt;th&gt;Önceki&lt;/th&gt;
+      &lt;th&gt;Etkinleştirildi&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Modül Önbelleği' ni Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Takvim Geçmişini Sil&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 görev bulundu&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Belirlenen Planlanmış görevin özelliklerini ayarlayabilir veya güncelleyebilirsiniz.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Eğer doğru ise, belirtilen görev etkinleştirilir. Eğer yanlış ise, belirtilen görev engellenecektir.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Güncellemek istediğiniz görevin Planlama ID' si. Bu komutu yazmaktan kaçınabilirsiniz. &lt;span class="mono"&gt;--id&lt;/span&gt; flag'ı sadece Schedule ID'yi ilk argüman olarak vererek kullanabilirsiniz.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;- Ne? &amp;quot;Takvim Geçmişini Sil&amp;quot; Görev&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Sonuçlar&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;DostçaName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Takvim Geçmişini Sil&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Tip&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Doç. Dr. Necati Erdem, Tarih-Coğrafya Profesörü, Ankara Üniversitesi&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Önceki&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Etkinleştirildi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Karşılaşma&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;yanlış&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Yaratılmış&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Başlangıç Tarihi&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 görev güncellendi
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Planlayıcı Komutları</value></data></root>

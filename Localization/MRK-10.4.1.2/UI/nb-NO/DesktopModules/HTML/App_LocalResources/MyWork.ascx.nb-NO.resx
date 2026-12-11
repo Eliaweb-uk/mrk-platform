@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;P&gt;Tekst / HTML-modulen gjengir ren tekst, rik tekst eller HTML. Fem forskjellige redigeringsvisninger er tilgjengelige: &lt;/P&gt;
+&lt;OL&gt;
+&lt;LI&gt;&lt;STRONG&gt;Enkel tekstboks / Tekst&lt;/STRONG&gt;: Gjengir grunnleggende tekst og HTML-koder.  Tekst som skrives inn på en ny linje, gjengis som et linjeskift. Tekststilen er Normal-stilen, som angitt i stilmalen. 
+&lt;LI&gt;&lt;STRONG&gt;Enkel tekstboks / HTML&lt;/STRONG&gt;: Viser grunnleggende tekst i HTML-format.
+&lt;LI&gt;&lt;STRONG&gt;Enkel tekstboks / Rå&lt;/STRONG&gt;: Viser grunnleggende tekst i HTML-format. Tekst som skrives inn på en ny linje, gjengis ikke som et linjeskift.
+&lt;LI&gt;&lt;STRONG&gt;Rik tekstredigering / HTML&lt;/STRONG&gt;: Lar deg lime inn HTML fra andre kilder.
+&lt;LI&gt;&lt;STRONG&gt;Rik tekstredigerer / Design&lt;/STRONG&gt;: En full tekstbehandler eller WYSIWYG (What You See er hva du får) editor med funksjonalitet som hyperkoblinger, e-postkoblinger, File Manager bildegalleri, punkttegn, stavekontroll og mer.</value></data><data name="ControlTitle_mywork.Text" xml:space="preserve"><value>Mitt arbeid</value></data><data name="lblMessage.Text" xml:space="preserve"><value>Følgende innhold krever gjennomgang før det kan publiseres:</value></data><data name="lblNoRecords.Text" xml:space="preserve"><value>Du har ikke HTML-innhold knyttet til kontoen din. </value></data><data name="Page.Header" xml:space="preserve"><value>Side</value></data></root>

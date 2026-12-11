@@ -1,0 +1,296 @@
+/* MRK Platform setup (R3 design). Requested by InstallWizard.aspx and UpgradeWizard.aspx only,
+   never by a public page. Eliaweb palette, Inter + Vazirmatn (OFL, shipped in Install/fonts). */
+@font-face { font-family:"MRK Inter"; src:url(fonts/Inter-Variable.woff2) format("woff2"); font-weight:100 900; font-style:normal; font-display:swap; }
+@font-face { font-family:"MRK Vazirmatn"; src:url(fonts/Vazirmatn-Arabic.woff2) format("woff2"); font-weight:100 900; font-style:normal; font-display:swap;
+    unicode-range:U+0600-06FF,U+0750-077F,U+0870-08FF,U+FB50-FDFF,U+FE70-FEFF,U+200C-200F,U+2010-2011,U+204F,U+2E41; }
+
+:root {
+    color-scheme:light;
+    --mrk-violet:#8121DD; --mrk-violet-strong:#6A14BC; --mrk-violet-soft:#F3EBFD; --mrk-violet-text:#5E12A8;
+    --mrk-blue:#1536F1; --mrk-magenta:#D611CE; --mrk-plum:#4F004C;
+    --bg:#F5F4F8; --surface:#FFFFFF; --surface-2:#FAF9FC; --sunken:#F0EDF5;
+    --ink:#1A1328; --text-2:#463F55; --muted:#6A6478; --line:#E5E1EC; --control:#B9B2C7;
+    --info-bg:#EEF1FE; --info-ink:#1B2A7A; --warn-bg:#FFF5E0; --warn-ink:#6B4A00; --error-bg:#FDEDEC; --error-ink:#8E1F17; --error:#C4320A;
+    --ring:0 0 0 4px rgba(129,33,221,.18);
+    --shadow:0 1px 2px rgba(26,19,40,.05),0 16px 40px -12px rgba(26,19,40,.14);
+    --ease:cubic-bezier(.23,1,.32,1);
+    --gutter:clamp(20px,4.2vw,48px);
+    --font:"MRK Inter","MRK Vazirmatn",system-ui,"Segoe UI",Tahoma,Arial,sans-serif;
+    --mono:ui-monospace,"Cascadia Mono",Consolas,monospace;
+    /* DNN's shared form styles read these variables. */
+    --dnn-color-primary:var(--mrk-violet); --dnn-color-primary-dark:var(--mrk-violet-strong); --dnn-color-primary-light:var(--mrk-violet-strong); --dnn-color-primary-contrast:#fff;
+    --dnn-color-background:var(--surface); --dnn-color-foreground:var(--ink); --dnn-color-foreground-light:var(--control);
+    --dnn-color-danger:var(--error); --dnn-color-danger-contrast:#fff; --dnn-controls-radius:10px;
+}
+/* Dark is the default. The header button stores the visitor's choice (data-theme on <html>). */
+:root:not([data-theme=light]) {
+        color-scheme:dark;
+        --mrk-violet-soft:#2A1A3F; --mrk-violet-text:#C9A6F5;
+        --bg:#0F0B16; --surface:#17121F; --surface-2:#1C1626; --sunken:#231C2E;
+        --ink:#F2EEF8; --text-2:#D3CCDE; --muted:#A79FB5; --line:#2E2739; --control:#544B63;
+        --info-bg:#18203F; --info-ink:#C9D3FF; --warn-bg:#2D2410; --warn-ink:#F5D48A; --error-bg:#331616; --error-ink:#FFC2BA; --error:#FF7A5C;
+        --ring:0 0 0 4px rgba(184,138,240,.28);
+        --shadow:0 1px 2px rgba(0,0,0,.4),0 16px 40px -12px rgba(0,0,0,.6);
+}
+
+*, *::before, *::after { box-sizing:border-box; }
+html { -webkit-text-size-adjust:100%; }
+html body { margin:0; background:var(--bg); color:var(--ink); font:400 15px/1.6 var(--font); -webkit-font-smoothing:antialiased; text-rendering:optimizeLegibility; }
+body #form1 { max-width:820px; width:calc(100% - 32px); margin:28px auto 48px; }
+body #form1 > br { display:none; }
+body #form1 a { color:var(--mrk-violet-text); }
+body #form1 :focus-visible { outline:2px solid var(--mrk-violet); outline-offset:2px; }
+
+/* Card */
+body #form1 .install { position:relative; width:100%; max-width:none; margin:0; padding:0; background:var(--surface); border:1px solid var(--line); border-radius:20px; box-shadow:var(--shadow); text-align:start; overflow:clip; }
+
+/* Header: brand, release, language */
+.install .mrk-brand { position:relative; display:flex; align-items:center; flex-wrap:wrap; gap:12px 14px; padding:22px var(--gutter) 18px; border-bottom:1px solid var(--line); background:var(--surface); color:var(--ink); }
+.install .mrk-brand::before { content:""; position:absolute; inset-inline:0; top:0; height:3px; background:linear-gradient(90deg,var(--mrk-violet),var(--mrk-blue) 58%,var(--mrk-magenta)); background-size:200% 100%; }
+html[dir=rtl] .install .mrk-brand::before { background-image:linear-gradient(270deg,var(--mrk-violet),var(--mrk-blue) 58%,var(--mrk-magenta)); }
+.install .mrk-brand > img { flex:none; width:40px; height:40px; border-radius:11px; }
+.install .mrk-brand > div { display:grid; gap:1px; min-width:0; }
+.install .mrk-brand strong { font-size:16px; line-height:1.35; font-weight:700; letter-spacing:-.005em; color:var(--ink); }
+.install .mrk-brand > div > span { font-size:13px; line-height:1.5; color:var(--muted); }
+.install .mrk-release { margin-inline-start:auto; direction:ltr; padding:4px 10px; border-radius:999px; background:var(--mrk-violet-soft); color:var(--mrk-violet-text); font:600 12px/1.5 var(--font); font-variant-numeric:tabular-nums; white-space:nowrap; }
+
+/* Theme button */
+.install .mrk-theme-toggle { flex:none; display:grid; place-items:center; width:38px; height:38px; margin:0; padding:0; border:1px solid var(--line); border-radius:10px; background:var(--surface-2); color:var(--muted); cursor:pointer; transition:border-color .16s var(--ease),color .16s var(--ease),box-shadow .16s var(--ease); }
+.install .mrk-theme-toggle:hover { border-color:var(--control); color:var(--ink); }
+.install .mrk-theme-toggle:focus-visible { outline:none; border-color:var(--mrk-violet); box-shadow:var(--ring); }
+.install .mrk-theme-toggle::before { content:""; width:18px; height:18px; background:currentColor;
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E") center/contain no-repeat;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='4'/%3E%3Cpath d='M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4'/%3E%3C/svg%3E") center/contain no-repeat; }
+html[data-theme=light] .install .mrk-theme-toggle::before {
+    -webkit-mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z'/%3E%3C/svg%3E");
+            mask-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linejoin='round'%3E%3Cpath d='M20 14.5A8 8 0 019.5 4a8 8 0 1010.5 10.5z'/%3E%3C/svg%3E"); }
+
+body #form1 #languageFlags { display:flex; align-items:center; gap:8px; margin:0; padding:0; }
+#languageFlags > label { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+.wizard-language-control { position:relative; display:flex; align-items:center; max-width:100%; }
+.wizard-language-control::before { content:""; position:absolute; inset-inline-start:11px; width:16px; height:16px; pointer-events:none; background:var(--muted);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z'/%3E%3C/svg%3E") center/contain no-repeat;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z'/%3E%3C/svg%3E") center/contain no-repeat; }
+body #form1 #wizardLanguagePicker { appearance:none; -webkit-appearance:none; max-width:min(300px,100%); min-height:38px; margin:0; padding-block:6px; padding-inline:34px 32px; border:1px solid var(--line); border-radius:10px; background-color:var(--surface-2); color:var(--ink); font:500 13px/1.4 var(--font); cursor:pointer; transition:border-color .16s var(--ease),box-shadow .16s var(--ease); }
+body #form1 #wizardLanguagePicker:hover { border-color:var(--control); }
+body #form1 #wizardLanguagePicker:focus-visible { outline:none; border-color:var(--mrk-violet); box-shadow:var(--ring); }
+
+/* Shared select chevron */
+body #form1 #wizardLanguagePicker, body #form1 .install .dnnFormItem select {
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%236A6478' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 8l4 4 4-4'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-size:16px; background-position:right 12px center; }
+html[dir=rtl] body #form1 #wizardLanguagePicker, html[dir=rtl] body #form1 .install .dnnFormItem select { background-position:left 12px center; }
+
+/* Title */
+body #form1 .install h2 { margin:0; padding:30px var(--gutter) 6px; color:var(--ink); font:700 clamp(24px,2.6vw,32px)/1.25 var(--font); letter-spacing:-.015em; }
+html[dir=rtl] body #form1 .install h2 { letter-spacing:0; }
+.install h2 hr { display:none; }
+body #form1 .install h2 h5 { margin:6px 0 0; color:var(--muted); font:400 14px/1.6 var(--font); letter-spacing:0; }
+body #form1 .install h2 h5:empty, body #form1 .install h2 h5:has(> span:empty) { display:none; }
+.install > .dnnFormMessage, .install > #dnnInstall, .install > #permissionCheckMessage { margin-inline:var(--gutter); }
+.install > br { display:none; }
+/* The upgrade page nests h5 in h2, so browsers move the version lines out of the heading. */
+body #form1 .install > h5 { margin:4px 0 0; padding:0 var(--gutter); color:var(--muted); font:500 14px/1.6 var(--font); }
+body #form1 .install > h5:empty, body #form1 .install > h5:has(> span:empty) { display:none; }
+body #form1 .install > #dnnInstall { width:auto; max-width:none; margin-block:18px 0; padding:16px 20px; border-radius:14px; background:var(--surface-2); border:1px solid var(--line); color:var(--text-2); font-size:14px; line-height:1.7; overflow-wrap:anywhere; }
+body #form1 .install > #dnnInstall ul { margin:8px 0 0; padding-inline-start:20px; }
+body #form1 .install > #dnnInstall li { margin:2px 0; }
+body #form1 #upgradeAccountInfo > .dnnFormItem { margin-bottom:18px; }
+.install > #dnnInstall hr { display:none; }
+.install > .dnnFormMessage.dnnFormError:not(:empty) { margin-block:14px 0; }
+#permissionCheckMessage .promptMessage, #permissionCheckMessage .promptMessageError { display:block; margin-block:14px 0; padding:12px 16px; border-radius:12px; background:var(--warn-bg); color:var(--warn-ink); text-align:start; font-weight:500; }
+#permissionCheckMessage .promptMessageError { background:var(--error-bg); color:var(--error-ink); }
+#permissionCheckMessage span:empty { display:none !important; }
+
+/* Stepper */
+body #form1 .install #tabs { display:block; margin:0; padding:0; border:0; background:none; }
+body #form1 .install #tabs > ul { display:flex; align-items:stretch; gap:6px; width:auto; margin:22px var(--gutter) 0; padding:0; border:0; border-bottom:1px solid var(--line); background:none !important; list-style:none; }
+body #form1 .install #tabs > ul > li { flex:0 1 auto !important; float:none; min-width:0; margin:0; padding:0; border:0; background:none; opacity:1; white-space:normal; }
+body #form1 .install #tabs > ul > li:last-child { flex-grow:0 !important; }
+body #form1 .install #tabs > ul > li a { float:none; display:block; height:100%; color:var(--muted); text-decoration:none; outline-offset:-2px; }
+body #form1 .install #tabs > ul > li .dnnWizardStep { display:flex; align-items:center; gap:10px; height:auto; min-height:48px; margin:0 0 -1px; padding:10px 14px 12px 6px; border-bottom:2px solid transparent; background:none; }
+html[dir=rtl] body #form1 .install #tabs > ul > li .dnnWizardStep { padding:10px 6px 12px 14px; }
+body #form1 .install #tabs > ul .dnnWizardStepNumber,
+body #form1 .install #tabs > ul > li:last-child .dnnWizardStep > span:first-child { flex:none; display:grid; place-items:center; width:26px; height:26px; margin:0; border:1.5px solid var(--control); border-radius:50%; background:var(--surface); color:var(--muted); font:600 12.5px/1 var(--font); font-variant-numeric:tabular-nums; transition:background-color .2s var(--ease),border-color .2s var(--ease),color .2s var(--ease); }
+body #form1 .install #tabs #finishImage { display:block; width:12px; height:auto; margin:0; padding:0; border:0; opacity:.7; }
+.install #tabs .dnnWizardStepTitle { font-size:14px; font-weight:500; line-height:1.4; overflow-wrap:anywhere; }
+body .install #tabs .dnnWizardStepArrow { display:none; }
+body #form1 .install #tabs > ul > li.ui-tabs-active a { color:var(--ink); }
+body #form1 .install #tabs > ul > li.ui-tabs-active .dnnWizardStep { border-bottom-color:var(--mrk-violet); }
+body #form1 .install #tabs > ul > li.ui-tabs-active .dnnWizardStepTitle { font-weight:650; }
+body #form1 .install #tabs > ul > li.ui-tabs-active .dnnWizardStepNumber,
+body #form1 .install #tabs > ul > li.ui-tabs-active:last-child .dnnWizardStep > span:first-child { border-color:var(--mrk-violet); background:var(--mrk-violet); color:#fff; }
+body #form1 .install #tabs > ul > li.ui-tabs-active:last-child #finishImage { filter:brightness(0) invert(1); opacity:1; }
+body #form1 .install #tabs > ul > li:has(~ li.ui-tabs-active) a { color:var(--text-2); }
+body #form1 .install #tabs > ul > li:has(~ li.ui-tabs-active) .dnnWizardStepNumber { position:relative; border-color:transparent; background:var(--mrk-violet-soft); color:transparent; }
+body #form1 .install #tabs > ul > li:has(~ li.ui-tabs-active) .dnnWizardStepNumber::after { content:""; position:absolute; width:5px; height:10px; border:solid var(--mrk-violet-text); border-width:0 2px 2px 0; transform:translateY(-1px) rotate(45deg); }
+
+/* Panels */
+body #form1 .install #tabs > div { min-width:0; padding:28px var(--gutter) 36px; border:0; background:none; }
+body #form1 .installAccountInfo, body #form1 .installInstallation, body #form1 .upgradeAccountInfo { padding-top:28px; }
+body #form1 .install .installIntro, body #form1 #lblAccountInfoIntro { display:block; max-width:68ch; color:var(--text-2); font-size:15px; font-weight:400; line-height:1.7; }
+#lblIntroDetail { display:block; margin-top:4px; color:var(--text-2); }
+body #form1 #lblIntroDetail a.videoLink { display:inline-flex; align-items:center; gap:6px; height:auto; margin:6px 0 0; padding:0; background:none; color:var(--mrk-violet-text); font-weight:600; text-decoration:none; }
+body #form1 #lblIntroDetail a.videoLink::after { content:"\2197"; font-size:13px; }
+html[dir=rtl] body #form1 #lblIntroDetail a.videoLink::after { content:"\2196"; }
+body #form1 #lblIntroDetail a.videoLink:hover { text-decoration:underline; text-underline-offset:3px; }
+body #form1 .install #tabs > div > p:has(> span:empty) { display:none; }
+body #form1 .install #tabs hr { height:0; margin:28px 0 0; border:0; border-top:1px solid var(--line); background:none; }
+
+/* Sections and fields */
+body #form1 .install .dnnForm { max-width:none; }
+body #form1 .install #installInstallationPanel, body #form1 .install #upgrade { max-width:none; }
+body #form1 .install .dnnForm > .dnnLabel { float:none; display:flex; align-items:center; gap:8px; width:auto; margin:26px 0 16px; padding:0 0 10px; border-bottom:1px solid var(--line); text-align:start; }
+body #form1 .install .dnnForm > .dnnLabel .tabSubTitle { display:inline; margin:0; padding:0; border:0; color:var(--ink); font-size:16px; font-weight:700; line-height:1.4; }
+body #form1 .install .dnnFormItem { position:relative; float:none; clear:both; display:block; width:100%; margin:0; text-align:start; }
+body #form1 .install .dnnFormItem .dnnFormItem { margin:0 0 18px; }
+body #form1 .install .dnnFormItem > .dnnLabel,
+body #form1 .install .dnnFormItem > label.dnnLabel,
+body #form1 .install .dnnFormItem > span.dnnLabel { position:relative; float:none; display:flex; align-items:center; flex-wrap:wrap; gap:6px; width:auto; margin:0 0 7px; padding:0; color:var(--text-2); font-size:14px; font-weight:600; line-height:1.45; text-align:start; }
+body #form1 .install .dnnLabel label { display:inline; margin:0; color:inherit; font:inherit; }
+body #form1 .install .dnnLabel > span, body #form1 .install .dnnLabel label > span { text-align:start; }
+body #form1 .install .dnnLabel:empty { display:none; }
+body #form1 span.dnnFormRequired::after, body #form1 div.dnnFormItem.dnnFormRequired > div.dnnLabel span::after { content:"*"; margin:0; margin-inline-start:3px; color:var(--mrk-magenta); font-size:14px; font-weight:700; }
+
+/* Help: an inline "i" button and a tooltip under the label. */
+body #form1 .install a.dnnFormHelp { position:static; flex:none; display:inline-block; width:16px; height:16px; margin:0 !important; padding:0 !important; border-radius:50%; background:var(--control);
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5a8.5 8.5 0 110 17 8.5 8.5 0 010-17zm0 7.3a1 1 0 00-1 1v4.4a1 1 0 102 0V9.8a1 1 0 00-1-1zm0-3.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z'/%3E%3C/svg%3E") center/contain no-repeat;
+            mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 1.5a8.5 8.5 0 110 17 8.5 8.5 0 010-17zm0 7.3a1 1 0 00-1 1v4.4a1 1 0 102 0V9.8a1 1 0 00-1-1zm0-3.6a1.2 1.2 0 100 2.4 1.2 1.2 0 000-2.4z'/%3E%3C/svg%3E") center/contain no-repeat;
+    transition:background-color .16s var(--ease); }
+body #form1 .install a.dnnFormHelp:hover, body #form1 .install a.dnnFormHelp:focus-visible { background:var(--mrk-violet); }
+body #form1 .install .dnnTooltip { position:absolute !important; top:calc(100% + 6px); z-index:30; width:auto; margin:0; }
+html[dir=ltr] body #form1 .install .dnnTooltip { left:0 !important; right:auto !important; }
+html[dir=rtl] body #form1 .install .dnnTooltip { right:0 !important; left:auto !important; }
+body #form1 .install .dnnTooltip .dnnFormHelpContent { width:min(340px,calc(100vw - 64px)); padding:10px 12px; border:0; border-radius:10px; background:#1A1328; box-shadow:0 12px 32px rgba(26,19,40,.28); color:#F2EEF8; font-size:13px; font-weight:400; line-height:1.65; text-align:start; overflow-wrap:anywhere; }
+body #form1 .install .dnnTooltip .dnnFormHelpContent a.pinHelp { display:none; }
+
+/* Controls */
+body #form1 .install .dnnFormItem :is(input[type=text],input[type=password],input[type=email],select,textarea) {
+    display:block; width:100%; max-width:100%; min-height:46px; margin:0; padding:10px 14px; border:1px solid var(--control); border-radius:12px; background-color:var(--surface); box-shadow:none; color:var(--ink); font:400 15px/1.4 var(--font); transition:border-color .16s var(--ease),box-shadow .16s var(--ease); }
+body #form1 .install .dnnFormItem select { appearance:none; -webkit-appearance:none; padding-inline-end:40px; cursor:pointer; }
+body #form1 .install .dnnFormItem :is(input[type=text],input[type=password],input[type=email],select,textarea):hover { border-color:var(--muted); }
+body #form1 .install .dnnFormItem :is(input[type=text],input[type=password],input[type=email],select,textarea):focus { outline:none; border-color:var(--mrk-violet); box-shadow:var(--ring); background-color:var(--surface); }
+body #form1 .install .dnnFormItem input:invalid { background-color:var(--surface); }
+html[dir=rtl] body #form1 .install #txtWebsiteName { text-align:start; }
+body #form1 .install :is(#txtEmail,#txtDatabaseServerName,#txtDatabaseFilename,#txtDatabaseName,#txtDatabaseUsername) { direction:ltr; text-align:left; }
+html[dir=rtl] body #form1 .install :is(#txtEmail,#txtDatabaseServerName,#txtDatabaseFilename,#txtDatabaseName,#txtDatabaseUsername) { text-align:right; }
+body #form1 .install .password-strength-container { width:100%; max-width:100%; }
+body #form1 .install .dnnFormItem input[type=checkbox] { flex:none; width:20px; height:20px; margin:0; vertical-align:middle; accent-color:var(--mrk-violet); cursor:pointer; }
+body #form1 .install .dnnFormItem input[type=checkbox] ~ label { margin-inline-start:8px; color:var(--text-2); font-weight:400; vertical-align:middle; }
+body #form1 .install .NormalBold { display:block; font-weight:500; }
+body #form1 .install .NormalRed:not(:empty) { display:block; margin:0 0 14px; padding:10px 14px; border-radius:10px; background:var(--error-bg); color:var(--error-ink); font-weight:500; }
+
+/* Radio groups as segmented choices */
+body #form1 .install .dnnFormItem table { display:block; width:auto; margin:0; border:0; border-collapse:separate; background:none; }
+body #form1 .install .dnnFormItem table :is(tbody,tr) { display:flex; flex-wrap:wrap; gap:8px; }
+body #form1 .install .dnnFormItem table td { position:relative; display:block; padding:0; border:0; }
+/* DNN draws its own radio and checkbox marks (span.dnnRadiobutton / span.dnnCheckbox). The labels below
+   replace the radio marks; checkboxes go back to the native control so the state stays visible. */
+body #form1 .install .dnnFormItem table td input[type=radio] { position:absolute !important; inset-block-start:50%; inset-inline-start:16px; width:14px; height:14px; margin:0; opacity:0 !important; z-index:-1 !important; }
+body #form1 .install .dnnFormItem :is(span.dnnRadiobutton,span.dnnCheckbox) { display:none !important; }
+body #form1 .install .dnnFormItem input[type=checkbox] { position:static !important; opacity:1 !important; z-index:auto !important; }
+body #form1 .install .dnnFormItem table td label { cursor:pointer;  display:inline-flex; align-items:center; gap:9px; float:none; width:auto; min-height:42px; margin:0; padding:9px 16px; border:1px solid var(--line); border-radius:999px; background:var(--surface); color:var(--text-2); font-size:14px; font-weight:500; line-height:1.3; text-align:start; transition:border-color .16s var(--ease),background-color .16s var(--ease),color .16s var(--ease); }
+body #form1 .install .dnnFormItem table td label::before { content:""; flex:none; width:14px; height:14px; border:1.5px solid var(--control); border-radius:50%; background:var(--surface); transition:border-color .16s var(--ease),box-shadow .16s var(--ease); }
+body #form1 .install .dnnFormItem table td:hover label { border-color:var(--control); }
+body #form1 .install .dnnFormItem table td input:checked ~ label { border-color:var(--mrk-violet); background:var(--mrk-violet-soft); color:var(--mrk-violet-text); }
+body #form1 .install .dnnFormItem table td input:checked ~ label::before { border-color:var(--mrk-violet); background:var(--mrk-violet); box-shadow:inset 0 0 0 3px var(--surface); }
+body #form1 .install .dnnFormItem table td input:focus-visible ~ label { box-shadow:var(--ring); }
+body #form1 .install .dnnFormItem table td input:disabled ~ label { opacity:.55; cursor:not-allowed; }
+
+/* Messages */
+body #form1 .install .dnnFormMessage:not(.dnnFormError) { display:block; margin:0; padding:12px 16px; border:0; border-radius:12px; background:var(--info-bg); color:var(--info-ink); font-size:14px; line-height:1.65; text-align:start; }
+body #form1 .install .dnnFormItem span.dnnFormMessage.dnnFormError { position:static; width:auto; margin:8px 0 0; padding:8px 12px; border:0; border-radius:10px; background:var(--error-bg); color:var(--error-ink); font-size:13px; text-align:start; }
+body #form1 .install .dnnFormItem span.dnnFormMessage.dnnFormError::after { display:none; }
+body #form1 .install .databaseCheck:not(:empty) { display:block; margin-bottom:14px; padding:10px 14px; border-radius:10px; background:var(--warn-bg); color:var(--warn-ink); text-align:start; }
+
+/* Buttons */
+body #form1 .install .dnnActions { display:flex; flex-wrap:wrap; justify-content:flex-end; gap:10px; margin:0; padding:20px 0 0; list-style:none; }
+body #form1 .install .dnnActions li { float:none; margin:0; }
+body #form1 .install :is(.dnnPrimaryAction,.dnnSecondaryAction) { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-width:132px; min-height:46px; margin:0; padding:0 22px; border:1px solid transparent; border-radius:12px; box-shadow:none; text-shadow:none; font:600 15px/1 var(--font); text-decoration:none; cursor:pointer; transition:background-color .16s var(--ease),border-color .16s var(--ease),color .16s var(--ease),transform .16s var(--ease); }
+body #form1 .install .dnnPrimaryAction { background:var(--mrk-violet); border-color:var(--mrk-violet); color:#fff; }
+body #form1 .install .dnnPrimaryAction:not(.dnnDisabledAction):hover { background:var(--mrk-violet-strong); border-color:var(--mrk-violet-strong); color:#fff; }
+body #form1 .install .dnnSecondaryAction { background:var(--surface); border-color:var(--control); color:var(--ink); }
+body #form1 .install .dnnSecondaryAction:not(.dnnDisabledAction):hover { background:var(--sunken); color:var(--ink); }
+body #form1 .install :is(.dnnPrimaryAction,.dnnSecondaryAction):not(.dnnDisabledAction):active { transform:scale(.98); }
+body #form1 .install :is(.dnnPrimaryAction,.dnnSecondaryAction):focus-visible { outline:none; box-shadow:var(--ring); }
+body #form1 .install a.dnnDisabledAction, body #form1 .install a.dnnDisabledAction:is(:link,:visited,:hover,:active) { opacity:1; background:var(--sunken); border-color:var(--line); color:var(--muted); cursor:not-allowed; }
+
+/* Installation progress */
+body #form1 #installInstallationPanel, body #form1 #upgrade { margin-top:22px; }
+body #form1 #installInstallationPanel > .dnnFormItem, body #form1 #upgrade > .dnnFormItem { display:grid; grid-template-columns:minmax(0,1.5fr) minmax(250px,1fr); align-items:start; gap:18px; margin:0; }
+body #form1 #installation-progress, body #form1 #installation-steps { float:none; width:auto; min-width:0; margin:0; }
+body #form1 #installation-progress { padding:22px 24px; border:1px solid var(--line); border-radius:16px; background:var(--surface-2); color:var(--ink); }
+body #form1 #installation-progress > hr { display:none; }
+.mrk-progress-meta { display:flex; flex-wrap:wrap; align-items:baseline; justify-content:space-between; gap:6px 16px; }
+body #form1 #percentage { order:-1; color:var(--ink); font-size:16px; font-weight:600; font-style:normal; line-height:1.5; overflow-wrap:anywhere; }
+body #form1 #timer { direction:ltr; color:var(--muted); font:500 13px/1.5 var(--font); font-style:normal; font-variant-numeric:tabular-nums; }
+body #form1 #installation-progress .dnnProgressbar { display:block; width:100%; height:auto; margin:16px 0 4px; padding:0; border:0; background:transparent; box-shadow:none; }
+body #form1 #installation-progress .dnnProgressbar progress { position:static; display:block; width:100%; height:10px; margin:0; padding:0; border:0; border-radius:999px; background:var(--sunken); overflow:hidden; appearance:none; -webkit-appearance:none; }
+body #form1 .dnnProgressbar progress::-webkit-progress-bar { background:var(--sunken); border-radius:999px; }
+body #form1 .dnnProgressbar progress::-webkit-progress-value { background:linear-gradient(90deg,var(--mrk-violet),var(--mrk-blue)); border-radius:999px; transition:width .4s var(--ease); }
+body #form1 .dnnProgressbar progress::-moz-progress-bar { background:linear-gradient(90deg,var(--mrk-violet),var(--mrk-blue)); border-radius:999px; }
+html[dir=rtl] body #form1 .dnnProgressbar progress::-webkit-progress-value { background:linear-gradient(270deg,var(--mrk-violet),var(--mrk-blue)); }
+html[dir=rtl] body #form1 .dnnProgressbar progress::-moz-progress-bar { background:linear-gradient(270deg,var(--mrk-violet),var(--mrk-blue)); }
+body #form1 .dnnProgressbar progress.stoppedProgress::-webkit-progress-value { background:var(--error); }
+body #form1 .dnnProgressbar progress.stoppedProgress::-moz-progress-bar { background:var(--error); }
+body #form1 #installation-buttons { display:flex; flex-wrap:wrap; gap:10px; margin:18px 0 0; }
+body #form1 #installation-buttons #visitSite { margin-inline-start:auto; }
+body #form1 #installation-log-container { margin-top:16px; max-height:320px; padding:12px 14px; border:0; border-radius:12px; background:#120D1C; color:#E9E4F2; font:12.5px/1.7 var(--mono); overflow:auto; overflow-wrap:anywhere; text-align:left; direction:ltr; }
+body #form1 #installation-steps { display:flex; flex-direction:column; padding:8px 0; border:1px solid var(--line); border-radius:16px; background:var(--surface); white-space:normal; }
+body #form1 #installation-steps p { display:flex; align-items:center; gap:12px; min-height:44px; margin:0; padding:8px 18px; color:var(--muted); font-size:14px; line-height:1.45; white-space:normal; transition:color .2s var(--ease); }
+body #form1 #installation-steps .states-icons { position:relative; display:grid; place-items:center; flex:0 0 20px; width:20px; height:20px; margin:0; border:2px solid var(--line); border-radius:50%; background:none; }
+body #form1 #installation-steps p.step-running { color:var(--ink); font-weight:600; }
+body #form1 #installation-steps p.step-running .states-icons { border-color:var(--mrk-violet-soft); border-top-color:var(--mrk-violet); animation:mrk-turn .9s linear infinite; }
+body #form1 #installation-steps p.step-done { color:var(--text-2); }
+body #form1 #installation-steps p.step-done .states-icons { border-color:var(--mrk-violet); background:var(--mrk-violet); }
+body #form1 #installation-steps p.step-done .states-icons::after { content:""; width:4px; height:8px; border:solid #fff; border-width:0 2px 2px 0; transform:translateY(-1px) rotate(45deg); }
+body #form1 #installation-steps p.step-error { color:var(--error-ink); font-weight:600; }
+body #form1 #installation-steps p.step-error .states-icons { border-color:var(--error); background:var(--error); }
+body #form1 #installation-steps p.step-error .states-icons::after { content:"!"; color:#fff; font:700 12px/1 var(--font); }
+@keyframes mrk-turn { to { transform:rotate(360deg); } }
+
+/* Upgrade security check */
+body #form1 #upgradeSecurityView { display:flex; align-items:center; gap:12px; color:var(--text-2); }
+body #form1 .install .wizspinner { width:22px; height:22px; }
+body #form1 .install .wizspinner .path { stroke:var(--mrk-violet); }
+
+/* While the new site opens, the brand line moves. */
+@keyframes mrk-flow { from { background-position:100% 0; } to { background-position:-100% 0; } }
+.mrk-opening-home .install .mrk-brand::before { animation:mrk-flow 1.6s linear infinite; }
+@media (min-width:600px) { .mrk-opening-home .install .mrk-brand { position:sticky; top:0; z-index:3; } }
+
+/* Tablet and phone */
+@media (max-width:820px) {
+    body #form1 #installInstallationPanel > .dnnFormItem, body #form1 #upgrade > .dnnFormItem { grid-template-columns:minmax(0,1fr); }
+}
+@media (max-width:640px) {
+    body #form1 { width:calc(100% - 24px); margin:12px auto 32px; overflow-x:clip; }
+    body #form1 .install { border-radius:16px; }
+    .install .mrk-brand { padding:18px var(--gutter) 16px; }
+    .install .mrk-release { margin-inline-start:0; }
+    .install .mrk-theme-toggle { margin-inline-start:auto; }
+    body #form1 #languageFlags { flex:1 1 100%; order:5; }
+    body #form1 #languageFlags .wizard-language-control { flex:1; }
+    body #form1 #wizardLanguagePicker { width:100%; max-width:100%; }
+    body #form1 .install h2 { padding-top:24px; }
+    body #form1 .install #tabs > ul { gap:2px; margin-top:18px; }
+    body #form1 .install #tabs > ul > li:not(.ui-tabs-active) .dnnWizardStepTitle { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap; }
+    body #form1 .install #tabs > ul > li { flex:0 0 auto !important; }
+    body #form1 .install #tabs > ul > li.ui-tabs-active { flex:1 1 0 !important; min-width:0; }
+    body #form1 .install #tabs > ul > li .dnnWizardStep, html[dir=rtl] body #form1 .install #tabs > ul > li .dnnWizardStep { padding:8px 8px 10px; }
+    body #form1 .install #tabs > div { padding:22px var(--gutter) 28px; }
+    body #form1 .install .dnnActions li { flex:1 1 auto; }
+    body #form1 .install .dnnActions .dnnPrimaryAction { width:100%; }
+    body #form1 #installation-progress { padding:18px; }
+    body #form1 #installation-buttons > * { flex:1 1 auto; }
+    body #form1 #installation-buttons #visitSite { margin-inline-start:0; }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    .install .mrk-brand::before, .mrk-opening-home .install .mrk-brand::before { animation:none; }
+    body #form1 #installation-steps p.step-running .states-icons, .install .wizspinner, .install .wizspinner .path { animation:none !important; }
+    body #form1 *, body #form1 *::before, body #form1 *::after { transition-duration:.01ms !important; }
+}
+@media (forced-colors:active) {
+    .install .mrk-brand::before { background:CanvasText; }
+}

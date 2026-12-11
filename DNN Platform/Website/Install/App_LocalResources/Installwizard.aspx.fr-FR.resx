@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -301,10 +301,10 @@
     <value>Procéder à l'installation</value>
   </data>
   <data name="InstallationComplete.Text" xml:space="preserve">
-    <value>Installation complète !</value>
+    <value>MRK Platform (DNN) a été installé avec succès.</value>
   </data>
   <data name="InstallationDone.Text" xml:space="preserve">
-    <value>Accompli</value>
+    <value>MRK Platform (DNN) a été installé avec succès.</value>
   </data>
   <data name="InstallationIntroInfo.Text" xml:space="preserve">
     <value>Le produit est en cours d'installation. Merci pour votre patience...</value>
@@ -325,13 +325,13 @@
     <value>Installation des scripts de base de données liés au "Membership"</value>
   </data>
   <data name="InstallTitle.Text" xml:space="preserve">
-    <value>Installation</value>
+    <value>Installer MRK Platform (DNN)</value>
   </data>
   <data name="InstallVersion.Text" xml:space="preserve">
     <value>Ajout de la version lors de l'installation</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;a class="videoLink" href="https://www.dnnsoftware.com/Resources/Training/Training-Videos/Installation.aspx" target="new"&gt;Voir le tutoriel vidéo dédié à l’installation&lt;/a&gt;</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Visiter Eliaweb&lt;/a&gt;</value>
   </data>
   <data name="InvalidQualifier.Text" xml:space="preserve">
     <value>"Object Qualifier" doit commencer par une lettre et ne pas dépasser les 20 caractères.</value>
@@ -394,7 +394,7 @@
     <value>Chargement des journaux d'installation, veuillez patienter...</value>
   </data>
   <data name="PageTitle.Text" xml:space="preserve">
-    <value>Installation</value>
+    <value>Installer MRK Platform (DNN)</value>
   </data>
   <data name="Password.Help" xml:space="preserve">
     <value>Le mot de passe pour le compte de super utilisateur (hôte).</value>
@@ -482,7 +482,7 @@
     <value>Changer de site</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Visiter le site web</value>
+    <value>Visiter le site</value>
   </data>
   <data name="WebsiteCreation.Text" xml:space="preserve">
     <value>Création du site web</value>
@@ -525,5 +525,11 @@
   </data>
   <data name="DotNetVersion48Required.Text" xml:space="preserve">
     <value>.Net Framework 4.8 est requis. Vérifiez les mises à jour Windows avant de continuer.</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Dans quelle langue souhaitez-vous commencer ?</value>
   </data>
 </root>

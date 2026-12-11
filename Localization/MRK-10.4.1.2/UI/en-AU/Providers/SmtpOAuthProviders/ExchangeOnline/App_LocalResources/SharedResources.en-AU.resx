@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ClientId.Help" xml:space="preserve"><value>The client id of your app registration.</value></data><data name="ClientId.Text" xml:space="preserve"><value>Client Id</value></data><data name="ClientSecret.Help" xml:space="preserve"><value>The client secret of your app registration.</value></data><data name="ClientSecret.Text" xml:space="preserve"><value>Client Secret</value></data><data name="ExchangeOnline.Text" xml:space="preserve"><value>Exchange Online</value></data><data name="TenantId.Help" xml:space="preserve"><value>The teant id of your Microsoft account.</value></data><data name="TenantId.Text" xml:space="preserve"><value>Tenant Id</value></data></root>

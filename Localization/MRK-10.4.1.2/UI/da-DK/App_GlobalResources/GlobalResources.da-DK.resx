@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Syndikat</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Eksportér indhold</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Importér indhold</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>Online hjælp</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Hjælp</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Indstillinger</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>Slet</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Udskriv</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Opdater</value></data><data name="MoveTop.Action" xml:space="preserve"><value>Top</value></data><data name="MoveUp.Action" xml:space="preserve"><value>Op</value></data><data name="MoveDown.Action" xml:space="preserve"><value>Ned</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>Bund</value></data><data name="MovePane.Action" xml:space="preserve"><value>To</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>Flyt</value></data><data name="//Admin.String" xml:space="preserve"><value>Administrator</value></data><data name="//Host.String" xml:space="preserve"><value>Vært</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Banner</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>Mikroknap</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>Knap</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Blok</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Skyskraber</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Tekst</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Script</value></data><data name="View.Permission" xml:space="preserve"><value>Vis modul</value></data><data name="Edit.Permission" xml:space="preserve"><value>Rediger modul</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Vis side</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Rediger side</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Åbn filer i mappe</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Skriv til mappe</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Gennemse filer i mappe</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP-konfigurationstest fra [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] Vi er forpligtet til at beskytte dine personlige oplysninger og udvikle teknologi der gør det muligt for os at:
+        GHT Vandværk giver dig den mest kraftfulde og sikre online oplevelse. Denne erklæring om beskyttelse af personlige oplysninger
+        gælder for [Portal:PortalName] Denne fortrolighedserklæring gælder for Bjergby Mark Vandværk web-stedet og opretholder reglerne for dataindsamling og brugen af personlige oplysninger.
+        Ved at bruge [Portal:PortalName] Ved at fortsætte med at bruge webstedet, accepterer du de datapraksisser, der er beskrevet i denne erklæring.
+        i denne erklæring.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Indsamling af dine personlige oplysninger&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk indsamler personlig identificerende information, så som din e-mail adresse, navn, hjemme- og arbejdsadresse samt telefonnumre m.m.
+        adresse, navn, hjemme- eller arbejdsadresse eller telefonnummer. [Portal:PortalName] også
+        Bjergby Mark Vandværk indsamler anonyme demografiske informationer, der ikke er unikke til Dem som person, dette inkluderer dit postnummer, alder, køn, præferencer, interesser og favoritter.
+        dit postnummer, alder, køn, præferencer, interesser og favoritter.&lt;/p&gt;
+        &lt;p&gt;Informationer vedrørende din computers hardware (elektronisk indhold men ikke data) og software bliver automatisk indsamlet af Bjergby Mark Vandværk når de besøger web-stedet.
+        Indsamlet af [Portal:PortalName]. Disse oplysninger kan omfatte: din IP-adresse,
+        browser type, domænenavne, adgangstider og henvisende webstedsadresser. Dette
+        Oplysningerne bruges af [Portal:PortalName] for driften af tjenesten, til
+        opretholde kvaliteten af tjenesten og til at levere generelle statistikker om brug
+        af [Portal:PortalName] websted.&lt;/p&gt;
+        &lt;p&gt;Husk, at hvis du direkte videregiver personligt identificerbare oplysninger til os,
+        eller personligt følsomme data gennem [Portal:PortalName] offentlige opslagstavler,
+        Disse oplysninger kan indsamles og bruges af andre. Bemærk: [Portal:PortalName]
+        Bjergby Mark Vandværk læser eller overvåger IKKE din private online kommunikation.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk opfordrer dig til at gennemlæse informationer vedr. private oplysninger på de eksterne web-steder du vælger at linke (oprette genvej til) fra Bjergby Mark Vandværk web-stedet.
+        Du vælger at linke til fra [Portal:PortalName] så du kan forstå, hvordan disse
+        Websteder indsamler, bruger og deler dine oplysninger. [Portal:PortalName] er ikke ansvarlig
+        Bjergby Mark Vandværk er ikke ansvarlig for indhold og behandling af personlige oplysninger på web-steder udenfor Bjergby Mark Vandværk og Bjergby Mark Vandværk tilhørende web-steder. [Portal:PortalName]
+        og [Portal:PortalName] familie af websteder.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Brug af dine personlige oplysninger&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk indsamler og bruger dine personlige oplysninger til at varetage driften af Bjergby Mark Vandværk web-stedet. [Portal:PortalName]
+        Vi bruger cookies til at forbedre din oplevelse af vores websted og levere de tjenester, du har anmodet om. [Portal:PortalName] Bruger også:
+        Bjergby Mark Vandværk anvender også personlig identificerende information for at kunne informere Dig om andre produkter og tjenester tilgængelige via Bjergby Mark Vandværk og dets partnere.
+        Tilgængelig fra [Portal:PortalName] og dets associerede selskaber. [Portal:PortalName] kan også
+        at kontakte dig via undersøgelser for at undersøge din mening om vores tjenester;
+        eller af potentielle nye tjenester, der kan tilbydes.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Under ingen omstændigheder vil Bjergby Mark Vandværk sælge, udleje, lease eller videregive sin kundeliste til tredjepart.
+        [Portal:PortalName] Bjergby Mark Vandværk kan, fra tid til anden, kontakte dig på vegne af eksterne forretningsforbindelser omkring særlige tilbud der kan have din interesse.
+        Vi kan også kontakte vores partnere om et bestemt tilbud, der kan være af interesse for dig. I disse tilfælde,
+        Dine unikke personlige identificerbare oplysninger (e-mail, navn, adresse, telefonnummer
+        nummer) overføres ikke til tredjepart. Derudover [Portal:PortalName]
+        Som tilføjelse til dette, kan Bjergby Mark Vandværk dele data med troværdige partnere, til statistisk analyse, sende og returnere beskeder eller e-mails.
+        Vi kan bruge dine personlige oplysninger til at sende dig e-mail eller post, yde kundesupport eller arrangere leveringer. Alle
+        Sådanne tredjeparter er forbudt at bruge dine personlige oplysninger undtagen til at levere de tjenester, der er angivet i disse vilkår.
+        levere disse tjenester til [Portal:PortalName], og de er forpligtet til at opretholde
+        fortroligheden af dine oplysninger.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi bruger ikke eller videregiver følsomme personlige oplysninger, såsom
+        Vi vil ikke bruge personlige oplysninger om dig som race, religion, eller politiske overbevisninger uden dit udtrykkelige samtykke.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk registrer vores kunders besøg på sider indenfor Bjergby Mark Vandværk web-stedet, for at kunne fastslå hvilke Bjergby Mark Vandværk tjenester der er bedst.
+        [Portal:PortalName], for at afgøre, hvad [Portal:PortalName] Tjenesterne er gratis.
+        de mest populære. Denne data bruges til at levere tilpasset indhold og annoncer.
+        inden for [Portal:PortalName] til kunder, hvis adfærd indikerer, at de er interesserede
+        i et bestemt fagområde.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Fjelsted Vandværk vil udlevere dine personlige oplysninger, uden varsel,
+        kun hvis det kræves ved lov eller i god tro om, at en sådan handling er nødvendig for at opfylde vores juridiske forpligtelser.
+        (a) overholde lovgivningen eller overholde en juridisk proces, der kræver, at vi videregiver dine oplysninger;
+        serveret på [Portal:PortalName] (b) beskytte og forsvare rettighederne for eller ejendomsretten til vores hjemmeside;
+        ejendom af [Portal:PortalName]; og, (c) handle under presserende omstændigheder for at beskytte
+        den personlige sikkerhed for brugerne af [Portal:PortalName], eller offentligheden.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Brug af cookies&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Bjergby Mark Vandværk web-stedet anvender "cookies" for at hjælpe dig med at personliggøre din online oplevelse.
+        erfaring. En cookie er en tekstfil, der placeres på din harddisk af en webside
+        server. Cookies kan ikke bruges til at køre programmer eller overføre vira til din computer.
+        Cookies er unikt tildelt dig, og kan kun læses af en webserver i det land, hvor du befinder dig.
+        Det domæne, der udstedte cookien til dig.&lt;/p&gt;
+        &lt;p&gt;Et af de primære formål med cookies er at give en bekvemmelighedsfunktion til at gemme dine præferencer.
+        - Tak for din tid. Formålet med en cookie er at fortælle webserveren, at du har returneret til vores hjemmeside.
+        til en bestemt side. Hvis du f.eks. tilpasser [Portal:PortalName] sider, eller
+        Registrer dig med [Portal:PortalName] En cookie hjælper os med at forbedre vores hjemmeside. [Portal:PortalName]
+        at huske dine specifikke oplysninger ved efterfølgende besøg. Dette forenkler processen
+        Vi indsamler dine personlige oplysninger, såsom faktureringsadresser, leveringsadresser, telefonnumre og e-mail adresser.
+        og så videre. Når du vender tilbage til det samme [Portal:PortalName] Web site, oplysningerne
+        Du kan nemt bruge vores hjemmeside uden at skulle logge ind eller oprette en konto. [Portal:PortalName]
+        funktioner, som du har tilpasset.&lt;/p&gt;
+        &lt;p&gt;Du har mulighed for at acceptere eller afvise cookies. De fleste webbrowsere automatisk
+        Du kan normalt ændre din browserindstilling til at afvise cookies.
+        hvis du foretrækker det. Hvis du vælger at afvise cookies, kan du muligvis ikke fuldt ud opleve alle funktionerne på vores hjemmeside.
+        Brug af de interaktive funktioner i [Portal:PortalName] tjenester eller websteder du besøger.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Sikkerhed af dine personlige oplysninger&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] sikrer dine personlige oplysninger fra uautoriseret adgang,
+        brug eller videregivelse. [Portal:PortalName] Sikkerhed af personligt identificerbare oplysninger
+        du giver på computerservere i et kontrolleret, sikkert miljø, beskyttet mod
+        uautoriseret adgang, brug eller videregivelse. Når personlige oplysninger (såsom kreditkortnummer)
+        Når dine personlige oplysninger (f.eks. dit kreditkortnummer) overføres til andre websteder, beskyttes de ved hjælp af
+        Vi bruger kryptering, såsom Secure Socket Layer (SSL) protokollen.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ændringer af denne erklæring&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk vil lejlighedsvist opdatere denne erklæring om personlige oplysninger i henhold til kunders tilbagemeldinger og ønsker.
+virksomhed og kundefeedback. [Portal:PortalName] opfordrer dig til regelmæssigt at
+        Gennemgå denne erklæring for at blive informeret om, hvordan vi bruger dine personlige oplysninger. [Portal:PortalName] Beskytter din computer.
+        information.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Kontaktoplysninger for virksomheden&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk modtager gerne dine kommentarer vedrørende denne erklæring om personlige oplysninger.
+        Hvis du tror på det [Portal:PortalName] Har du spørgsmål til denne erklæring, så kontakt venligst:
+        kontakt [Portal:PortalName] at &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Vi vil gøre kommercielt rimelige bestræbelser på straks at fastslå og afhjælpe fejlen.
+        - Det er et problem.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Portal tilmelding</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din hjemmeside er blevet oprettet. Læs følgende oplysninger omhyggeligt, og sørg for at gemme denne meddelelse på et sikkert sted til fremtidig reference.
+
+Din e-mail adresse: [Portal:URL]
+Brugernavn: [User:UserName]
+Indtast venligst koden: [User:VerificationCode]
+
+Benyt venligst lejligheden til at besøge hjemmesiden for at gennemgå dens indhold og udnytte dens mange funktioner.
+
+Tak, fordi du indsendte en redigering.
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;AFTALE MELLEM BRUGER OG Næsby Vandværk [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Bjergby Mark Vandværk web-stedet består af diverse websider der opretholdes af Bjergby Mark Vandværk. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Hjemmesiden tilbydes til dig betinget af din accept af disse vilkår.
+        uden at ændre vilkårene og betingelserne for, hvordan de anvendes. Din
+        Brug af hjemmesiden [Portal:PortalName] Din fortsatte brug af Fjelsted Vandværk web-stedet bekræfter derfor Din accept på alle disse vilkår og betingelser.
+        vilkår, betingelser og meddelelser.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ændring af disse brugsbetingelser&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk forbeholder sig ret til at ændre vilkårene og betingelserne for hvordan Bjergby Mark Vandværk web-stedet tilbydes.
+        under hvilken [Portal:PortalName] Hjemmesiden tilbydes, herunder men ikke begrænset til
+        til de afgifter, der er forbundet med brugen af [Portal:PortalName] Web Site.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Links til tredjeparts websteder&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Bjergby Mark Vandværk web-stedet kan indeholde genveje til andre web-steder ("Links").
+        Disse web-steder er ikke kontrolleret af Bjergby Mark Vandværk. [Portal:PortalName] og [Portal:PortalName]
+        Bjergby Mark Vandværk er heller ikke ansvarlig for indholdet på disse web-steder, dette inkluderer uden undtagelse alle genveje til eksterne web-steder.
+        ethvert link indeholdt i et linket websted eller ændringer eller opdateringer til et linket websted.
+        [Portal:PortalName] er ikke ansvarlig for webcasting eller nogen anden form for transmission
+        modtaget fra en linket web-side. [Portal:PortalName] Vi leverer disse links til dig
+        Vi leverer kun linkene som en service, og inkluderingen af et link betyder ikke, at vi godkender det.
+        af [Portal:PortalName] af webstedet eller nogen tilknytning til dets operatører.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ingen ulovlig eller forbudt brug&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Som betingelse af Deres brug af webstedet [Portal:PortalName] Hjemmeside, som du garanterer at [Portal:PortalName]
+        at du ikke vil bruge [Portal:PortalName] Webstedet til ethvert formål, der er ulovligt
+        eller er forbudt i henhold til disse vilkår og betingelser. Du må ikke bruge [Portal:PortalName]
+        Brug af vores websted på en måde, der kan skade, deaktivere, overbelaste eller forringe vores websted. [Portal:PortalName]
+        Brug af webstedet eller forstyrre andre brugeres besøg på webstedet. [Portal:PortalName]
+        Web Site. De må ikke skaffe adgang eller forsøge på at skaffe adgang til materiale der ikke med vilje er lagt ud på Hvalsø Vandværk web-stedet.
+        ethvert middel, der ikke med vilje er gjort tilgængeligt eller leveret gennem [Portal:PortalName]
+        Websteder.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Brug af kommunikationstjenester&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Bjergby Mark Vandværk web-stedet kan indeholde opslagstavler, chat områder, nyhedsbreve osv.
+        nyhedsgrupper, fora, fællesskaber, personlige websider, kalendere og/eller andre meddelelsestjenester
+        eller kommunikationsfaciliteter, der er designet til at gøre det muligt for dig at kommunikere med offentligheden
+        Kommunikationstjenester, der er tilgængelige via Fjelsted Vandværk web-stedet eller ved hjælp af en gruppe (kollektivt, "Kommunikationstjenester"), accepterer du at være uafhængig af
+        Brug kommunikationstjenesterne til at opslå, sende og modtage beskeder og materiale
+        som er passende og relateret til den pågældende kommunikationstjeneste. Som et eksempel,
+        Du accepterer, at du ved brug af en kommunikationstjeneste ikke vil:
+        Du vil ikke:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;Ærekrænke, misbruge, chikanere, stalke, true eller på anden måde krænke de juridiske rettigheder (såsom
+                som f.eks. privatlivets fred og offentlighedsrettigheder) tilhørende andre.&lt;/li&gt;
+            &lt;li&gt;Offentliggøre, sende, uploade, distribuere eller udbrede upassende, blasfemisk, ærekrænkende,
+                krænkende, uanstændigt, usømmeligt eller ulovligt emne, navn, materiale eller information.&lt;/li&gt;
+            &lt;li&gt;Upload filer, der indeholder software eller andet materiale, der er beskyttet af intellektuel ejendomsret
+                love (eller af rettigheder til privatlivets fred eller offentliggørelse), medmindre du ejer eller kontrollerer rettighederne
+                eller har modtaget alle nødvendige samtykker.&lt;/li&gt;
+            &lt;li&gt;Upload filer, der indeholder virus, beskadigede filer eller anden lignende software
+                eller programmer, der kan skade driften af en andens computer.&lt;/li&gt;
+            &lt;li&gt;Annoncere eller tilbyde at sælge eller købe varer eller tjenester til forretningsformål,
+                medmindre en sådan kommunikationstjeneste specifikt tillader sådanne beskeder.&lt;/li&gt;
+            &lt;li&gt;Gennemføre eller videresende undersøgelser, konkurrencer, pyramidespil eller kædebreve.&lt;/li&gt;
+            &lt;li&gt;Downloade enhver fil, der er indsendt af en anden bruger af en kommunikationstjeneste, som du kender,
+                eller med rimelighed burde vide, ikke lovligt kan distribueres på en sådan måde.&lt;/li&gt;
+            &lt;li&gt;Forfalske eller slette forfatterskab, juridiske eller andre relevante meddelelser eller ejendomsretlige meddelelser.
+                betegnelser eller etiketter for oprindelsen eller kilden til software eller andet materiale, der
+                i en fil, der er uploadet.&lt;/li&gt;
+            &lt;li&gt;Begrænse eller forhindre andre brugere i at bruge og nyde kommunikationstjenesterne.&lt;/li&gt;
+            &lt;li&gt;Overtræde enhver adfærdskodeks eller andre retningslinjer, der kan være gældende for en bestemt kommunikationstjeneste.&lt;/li&gt;
+            &lt;li&gt;Indsamle eller på anden måde indsamle oplysninger om andre, herunder e-mailadresser, uden deres samtykke.&lt;/li&gt;
+            &lt;li&gt;Overtræde gældende love eller bestemmelser.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] Bjergby Mark Vandværk har ingen forpligtigelse til at overvåge kommunikationstjenesterne. Men
+        [Portal:PortalName] Vi forbeholder os ret til at gennemgå materiale, der er indsendt til en kommunikationstjeneste.
+        Bjergby Mark Vandværk forbeholder sig ret til at ekskludere eller forhindre Deres adgang til enhver eller alle dele af dette web-sted eller enhver tjeneste ydet i forbindelse med dette web-sted. [Portal:PortalName]
+        Bjergby Mark Vandværk forbeholder sig ret til at ekskludere eller forhindre Deres adgang til enhver eller alle kommunikationstjenester på ethvert tidspunkt, og uden besked herom samt uden oplysning om grundlaget for eksklusionen.
+        Vi kan til enhver tid ændre disse vilkår uden varsel.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi forbeholder os ret til til enhver tid at ændre disse vilkår.
+        som nødvendigt for at overholde gældende lovgivning, bestemmelser, retslige procedurer eller myndighedskrav.
+        GHT Vandværk forbeholder sig ret til uden varsel at, redigerer eller fjerne informationer eller materiale.
+        Helt eller delvist, i [Portal:PortalName]- Det er op til dig.&lt;/p&gt;
+        &lt;p&gt;Vær altid forsigtig, når du giver personligt identificerbare oplysninger om dig selv.
+        Du må ikke bruge nogen kommunikationstjeneste til at sende spam. [Portal:PortalName] gør
+        Vi kontrollerer ikke og godkender ikke indholdet, meddelelserne eller oplysningerne i nogen kommunikation.
+        Service og derfor [Portal:PortalName] fraskriver sig specifikt ethvert ansvar
+        med hensyn til kommunikationstjenesterne og enhver handling, der følger af Deres deltagelse
+        i enhver kommunikationstjeneste. Managere og værter er ikke autoriserede [Portal:PortalName]
+        talsmænd, og deres synspunkter afspejler ikke nødvendigvis dem af [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Materialer uploadet til en kommunikationstjeneste kan være underlagt begrænsninger i forhold til opslag.
+        om brug, reproduktion og/eller formidling. Du er ansvarlig for at overholde
+        Du må ikke overtræde sådanne begrænsninger, hvis du downloader materialerne.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Materialer leveret til [Portal:PortalName] eller sendt til enhver [Portal:PortalName]
+            WEBSTED&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi gør ikke krav på ejerskab af de materialer, du leverer til os. [Portal:PortalName]
+        (inklusive tilbagemeldinger og forslag) eller postere, uploade, indrykke, indlæse eller sende materiale til [Portal:PortalName]
+        Fjelsted Vandværk web-stedet eller en af vores associerede tjenester eller partnere. Men ved at sende,
+        Levering af din indlæg, ved upload, indtastning, levering eller indsendelse af dit indlæg [Portal:PortalName],
+        Tilladelse til at bruge din indsendelse
+        i forbindelse med driften af deres internetforretninger, herunder uden begrænsning
+        begrænsning, rettighederne til at: kopiere, distribuere, transmittere, offentligt vise, offentligt
+        udføre, reproducere, redigere, oversætte og omformatere dit indlæg; og at offentliggøre
+        dit navn i forbindelse med din indsendelse.&lt;/p&gt;
+        &lt;p&gt;Der vil ikke blive udbetalt nogen kompensation for brugen af dit indlæg, som angivet i denne aftale.
+        - Kom ind. [Portal:PortalName] Bjergby Mark Vandværk er aldrig forpligtiget til at postere eller anvende materiale der ikke er tilgængeligt/tilgængeligt på dette web-sted.
+        Fjelsted Vandværk kan fjerne ethvert indlæg til enhver tid uden varsel. [Portal:PortalName]10 mg
+        efter eget skøn.&lt;/p&gt;
+        &lt;p&gt;Ved at poste, uploade, indtaste, levere eller sende dit materiale, garanterer du:
+        og erklærer, at du ejer eller på anden måde kontrollerer alle rettighederne til dit indlæg
+        som beskrevet i dette afsnit, herunder uden begrænsning alle rettigheder, der er nødvendige for at
+        Vi giver dig mulighed for at levere, poste, uploade, indtaste eller sende materialet.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ansvarsfraskrivelse og ansvarsbegrænsning&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Oplysninger, software, produkter og tjenester inkluderet i eller tilgængelige via webstedet
+        THE [Portal:PortalName] Hjemmesiden kan indeholde unøjagtigheder eller typografiske fejl.
+        Ændringer tilføjes regelmæssigt til oplysningerne heri. [Portal:PortalName] AND/OR
+        Dets leverandører kan foretage forbedringer og/eller ændringer i web-stedet [Portal:PortalName] WEB
+        SITE til enhver tid. RÅDGIVNING, DER ER MODTAGET VIA [Portal:PortalName] Hjemmesiden bør ikke
+        informationer bør ikke anvendes til at træffe personlige, medicinske, retslige eller økonomiske beslutninger, og du bør ikke desuden konsultere eksterne kilder til indhold, som ikke er autoriseret til at indlæse eller sende via web-stedet.
+        Rådfør dig med en professionel for at få specifikke råd, der er skræddersyet til din situation.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] GHT Vandværk og/eller dets leverandører fremsætter ingen erklæringer om, at de vil overholde
+        Pålidelighed, tilgængelighed, aktualitet og nøjagtighed af oplysninger, software,
+        Produkter, tjenester og relateret grafik indeholdt på webstedet [Portal:PortalName] WEB
+        SITE til ethvert formål. I det omfang, det er tilladt i henhold til gældende lovgivning,
+        Alle oplysninger, software, produkter, tjenester og relateret grafik leveres "som de er og forefindes" uden garantier af nogen art.
+        Er "som den er" uden garanti eller betingelse af nogen art. [Portal:PortalName] Asserbo Vandværk og/eller dets leverandører
+        Vi fraskriver os hermed alle garantier og betingelser vedrørende disse oplysninger, software,
+        Produkter, tjenester og relateret grafik, herunder alle underforståede garantier eller betingelser
+        10.2 Vi fraskriver os alle garantier, herunder, men ikke begrænset til, garantier for salgbarhed, egnethed til et bestemt formål og ikke-krænkelse.&lt;/p&gt;
+        &lt;p&gt;I det omfang, det er tilladt i henhold til gældende lovgivning, kan [Portal:PortalName]
+        og/eller dets leverandører være ansvarlige for direkte, indirekte, straffende, hændelige, særlige,
+        Følgeskader eller skader af nogen art, herunder, uden begrænsning, skader
+        tab af brug, data eller fortjeneste, der opstår som følge af eller på nogen måde er forbundet med brugen af
+        Brug af hjemmesiden [Portal:PortalName] Hjemmesiden, med forsinkelse eller manglende evne
+        Sådan bruger du [Portal:PortalName] Hjemmesiden eller relaterede tjenester, levering af eller
+        Manglende levering af tjenester eller for oplysninger, software, produkter, tjenester
+        OG RELATEREDE GRAFIK OPHØRT VIA [Portal:PortalName] Hjemmeside eller andet
+        Brug af hjemmesiden [Portal:PortalName] Hjemmesiden, uanset om den er baseret på kontrakt,
+        skadevoldende handling, uagtsomhed, objektivt ansvar eller på anden måde, selvom [Portal:PortalName] OR
+        Enhver af dets leverandører er blevet informeret om muligheden for skader. Fordi nogle
+        Nogle jurisdiktioner tillader ikke udelukkelse eller begrænsning af ansvar for følgeskader.
+        I visse jurisdiktioner gælder ovenstående begrænsning muligvis ikke for dig. Hvis du er utilfreds
+        Med enhver del af produktet [Portal:PortalName] Brugervilkår for hjemmesiden
+        Hvis du ikke kan acceptere Brugervilkårene, skal du straks ophøre med at gøre brug af Hjemmesiden og/eller Tjenesterne. [Portal:PortalName]
+        Hjemmeside.&lt;/p&gt;
+        &lt;p&gt;Servicekontakt: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Opsigelse/begrænsning af adgang&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi forbeholder os ret til til enhver tid og løbende at ændre eller midlertidigt eller permanent nedlægge Hjemmesiden eller Tjenesterne (eller dele heraf) eller til at lancere nye tjenester med eller uden varsel.
+        adgang til huset [Portal:PortalName] Otterup Vandværk web-stedet og de relaterede tjenester eller dele heraf
+        heraf til enhver tid uden varsel. GENERELT I det omfang, det er tilladt i henhold til
+        lovgivning, er denne aftale underlagt lovgivningen i staten Washington, U.S.A. og
+        Du accepterer hermed domstolenes eksklusive jurisdiktion og værneting i San Mateo County, Californien.
+        Alle tvister, der opstår som følge af eller i forbindelse med brugen af webstedet, skal afgøres af domstolene i København.
+        [Portal:PortalName] Web Site. Brug af hjemmesiden [Portal:PortalName] Webstedet er uautoriseret
+        i enhver jurisdiktion, der ikke giver effekt til alle bestemmelser i disse vilkår og
+        betingelser, herunder uden begrænsning dette afsnit. Du accepterer, at ingen fælles
+        Der findes ingen venture, partnerskab, ansættelse eller agenturforhold mellem dig og os.
+        [Portal:PortalName] som følge af denne aftale eller brug af webstedet. [Portal:PortalName]
+        Web Site. [Portal:PortalName]'s udførelse af denne aftale er underlagt eksisterende
+        og retslig proces, og intet i denne aftale er udtryk for afvigelse fra gældende dansk lovgivning eller
+        af [Portal:PortalName]retten til at overholde myndigheds-, domstols- og retshåndhævelseskrav
+        anmodninger eller krav vedrørende din brug af webstedet. [Portal:PortalName] Websted
+        eller oplysninger, der leveres til eller indsamles af [Portal:PortalName] med hensyn til sådanne
+        brug. Hvis nogen del af denne aftale er ugyldig eller ikke kan håndhæves,
+        i henhold til gældende lovgivning, herunder, men ikke begrænset til, garantifraskrivelserne
+        og ansvarsbegrænsningerne angivet ovenfor, så den ugyldige eller ikke-håndhævelige bestemmelse
+        vil blive anset for at være erstattet af en gyldig, håndhævelig bestemmelse, der tættest matcher
+        Hensigten med den oprindelige bestemmelse og resten af aftalen skal fortsætte
+        i kraft. Medmindre andet er angivet heri, udgør denne aftale hele
+        Aftale mellem bruger og Børkop Vandværk [Portal:PortalName] med hensyn til den [Portal:PortalName]
+        Webstedet, og det erstatter alle tidligere eller samtidige meddelelser og forslag,
+        uanset om det er elektronisk, mundtligt eller skriftligt, mellem brugeren og [Portal:PortalName] med
+        med hensyn til [Portal:PortalName] Web Site. En trykt udgave af denne aftale
+        og af enhver meddelelse givet i elektronisk form skal være tilladt i retslige eller administrative
+        retssager baseret på eller vedrørende denne aftale i samme omfang som en sag, der er genstand for
+        på samme vilkår som andre forretningsdokumenter og optegnelser, der oprindeligt blev genereret
+        og vedligeholdes i trykt form. Det er parternes udtrykkelige ønske, at denne aftale skal
+        aftalen og alle relaterede dokumenter skal udarbejdes på engelsk.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ophavsret og varemærker:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Alt indhold af hjemmesiden [Portal:PortalName] Vores hjemmeside er: [Portal:FooterText] og/eller
+        og dets leverandører. Alle rettigheder forbeholdes.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Navnene på faktiske virksomheder og produkter, der nævnes heri, kan være varemærker tilhørende
+        varemærker tilhørende deres respektive ejere.&lt;/p&gt;
+        &lt;p&gt;Eksempler på virksomheder, organisationer, produkter, personer og begivenheder, der er afbildet heri
+        er fiktive. Ingen forbindelse med nogen reel virksomhed, organisation, produkt, person,
+        eller begivenhed er tilsigtet eller bør udledes.&lt;/p&gt;
+        &lt;p&gt;Alle rettigheder, der ikke udtrykkeligt er givet heri, forbeholdes.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Meddelelser og procedure for fremsættelse af krav om krænkelse af ophavsret&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;I henhold til Title 17, United States Code, Section 512(c)(2), meddelelser om påståede
+        Meddelelser om krænkelse af ophavsret i henhold til amerikansk lov om ophavsret skal sendes til Service
+        Udbyderens udpegede agent. ALLE FORHØRINGER, DER IKKE ER RELEVANTE FOR DEN FØLGENDE PROCEDURE
+        Vil modtage noget svar. Se Meddelelse og procedure for fremsættelse af krav om ophavsret
+        Overtrædelse.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering af ny bruger</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Dato: [Date:Current]
+Dit fulde navn: [User:DisplayName]
+E- mail: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering af ny bruger</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Tak for din tilmelding. [Portal:PortalName]. Læs følgende oplysninger omhyggeligt, og sørg for at gemme denne meddelelse på et sikkert sted til fremtidig reference.
+
+Din e-mail adresse: [Portal:URL]
+Brugernavn: [User:UserName]
+
+Dine kontooplysninger vil blive gennemgået af hjemmesidens administrator, og du vil modtage en meddelelse ved aktivering af kontoen.
+
+Tak, fordi du indsendte en redigering.
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Opdatering af brugerkonto</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din brugerkonto på [Portal:PortalName] Microsoft Office 365 er for nylig blevet opdateret til at omfatte adgang til følgende sikkerhedsrolle:
+
+Rolle: [Custom:0]
+Beskrivelse: [Custom:1]
+Ikrafttrædelsesdato: [Custom:2]
+Udløbsdato: [Custom:3]
+
+Tak, fordi du indsendte en redigering.
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Opdatering af brugerkonto</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din brugerkonto på [Portal:PortalName] Denne sikkerhedsopdatering er for nylig blevet opdateret for at begrænse adgangen til følgende sikkerhedsrolle:
+
+Rolle: [Custom:0]
+Beskrivelse: [Custom:1]
+
+Tak, fordi du indsendte en redigering.
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>For at få tilsendt dit kodeord, skal du oplyse dit brugernavn og e-mailadresse.
+			Indtast dit svar på adgangskodespørgsmålet.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Påmindelse om adgangskode</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Du har anmodet om en adgangskode nulstilling token fra [Portal:PortalName].
+
+Log venligst ind ved hjælp af følgende oplysninger:
+
+Din e-mail adresse: [Portal:URL]
+Brugernavn:   [User:Username]
+
+Link til nulstilling af adgangskode: [Portal:PASSWORDREMINDERURL]PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+
+Med venlig hilsen,
+[Portal:PortalName]
+
+*Bemærk: Hvis du ikke har anmodet om et token til nulstilling af adgangskode, skal du ignorere denne meddelelse.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Registreringen er blevet godkendt til [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Tak for din tilmelding. [Portal:PortalName]. Din registrering er blevet godkendt, og din konto er nu aktiv.
+
+Din e-mail adresse: [Portal:URL]
+Brugernavn: [User:UserName]
+
+Tak, fordi du indsendte en redigering.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Meddelelse om profilopdatering</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din profil på Facebook [Portal:PortalName] Din konto er blevet opdateret.
+
+Med venlig hilsen,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Afregistrer bruger</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Dato: [Date:Current]
+Dit fornavn: * [Profile:FirstName]
+Dit efternavn: * [Profile:LastName]
+Enhed: [Profile:Unit]
+Gade: [Profile:Street]
+By: [Profile:City]
+Region: [Profile:Region]
+Land: [Profile:Country]
+Postnummer: [Profile:PostalCode]
+Telefon: [Profile:Telephone]
+E- mail: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering af ny bruger</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Vi er glade for at kunne meddele, at du er blevet tilføjet som registreret bruger til vores [Portal:PortalName]. Læs følgende oplysninger omhyggeligt, og sørg for at gemme denne meddelelse på et sikkert sted til fremtidig reference.
+
+Din e-mailadresse: [Portal:URL]
+Brugernavn: [User:UserName]
+
+Du kan bruge følgende link til at fuldføre din verificerede registrering:
+
+[Portal:FULLURL]Log ind med dit brugernavn og adgangskode.[Custom:0]&amp; Verifikationskode=[Custom:1]
+
+Tak, fordi du indsendte en redigering.
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering af ny bruger</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Vi er glade for at kunne meddele, at du er blevet tilføjet som registreret bruger til vores [Portal:PortalName]. Læs følgende oplysninger omhyggeligt, og sørg for at gemme denne meddelelse på et sikkert sted til fremtidig reference.
+
+Din e-mailadresse: [Portal:URL]
+Brugernavn: [User:UserName]
+
+Hvis du ikke kender eller kan huske dit kodeord, så gå til [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] for at nulstille den.
+Tak, fordi du indsendte en redigering.
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Meddelelse til affiliate</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Kære [Custom:0],
+
+Din konto for den [Portal:PortalName] Affiliate Program er blevet oprettet.
+
+For at begynde at tjene belønninger, skal du bruge følgende URL til at linke til vores hjemmeside:
+
+[Custom:1]
+
+Tak for din hjælp!
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Banner: [Custom:0]
+Beskrivelse: [Custom:1]
+Billede: [Custom:2]
+CPM/omkostninger: [Custom:3]
+Indtryk: [Custom:4]
+Startdato: [Custom:5]
+Slutdato: [Custom:6]
+Visninger: [Custom:7]
+Klik gennem: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Dato: [Custom:0]
+Forhandlerens navn: [Custom:1]
+Dit fornavn: * [Custom:2]
+Dit efternavn: * [Custom:3]
+Enhed: [Custom:4]
+Gade: [Custom:5]
+By: [Custom:6]
+Region: [Custom:7]
+Land: [Custom:8]
+Postnummer: [Custom:9]
+Telefon: [Custom:10]
+Fax: [Custom:11]
+Celle: [Custom:12]
+E- mail: [Custom:13]
+Websted: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Ansøgning om leverandør</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>Kære [Custom:0] [Custom:1],
+
+ [Custom:2]Dette domæne er blevet registreret. [Portal:PortalName].
+
+ Tak for din hjælp!
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Ansøgning om leverandør</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Brugerkonto låst op</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>Der blev forsøgt at få adgang til en låst brugerkonto (brugernavn: [Custom:0] ) på [Date:Current]. Du kan undersøge denne sag yderligere...
+
+Tak for din hjælp!
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Domænenavn {0} Siden findes ikke i databasen&lt;/p&gt;
+   &lt;p&gt;Dette system understøtter flere hjemmesider fra en enkelt database / kodebase. Det gøres ved at konvertere URL-adressen for klientbrowseranmodningen til en gyldig portalrække i databasetabellen Portaler. Følgende trin beskriver processen:&lt;/p&gt;
+    &lt;ol style="text-align: left; list-style-type: decimal list-style-position: udenfor;"&gt;
+        &lt;li&gt;&lt;strong&gt;Webserverbehandling&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disk;"&gt;
+                &lt;li&gt;Når en webserver modtager en anmodning fra en klientbrowser, sammenligner den filtypenavnet på destinations-URL-ressourcen med dens tilknytninger af programudvidelser, der er defineret i IIS.&lt;/li&gt;
+                &lt;li&gt;Baseret på det tilsvarende match sender IIS derefter anmodningen til den definerede eksekverbare sti (aspnet_isapi.dll i tilfælde af ASP.NET-anmodninger).&lt;/li&gt;
+                &lt;li&gt;Motoren aspnet_isapi.dll behandler anmodningen i en ordnet serie af hændelser, der begynder med Application_BeginRequest.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Hvad er URLRewrite OnBeginRequest (UrlRewriteModule.vb)?&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disk;"&gt;
+                &lt;li&gt;URL-adressen til anmodningen analyseres ud fra tegnet "/"&lt;/li&gt;
+                &lt;li&gt;Et domænenavn er konstrueret ved hjælp af hvert af de relevante analyserede URL-segmenter.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Eksempler:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Dit domænenavn: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx Domænenavn: 209.75.24.131&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Dit domænenavn: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Dit domænenavn: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Dit domænenavn: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Ved hjælp af domænenavnet forespørger programmet databasen (PortalAlias-tabellen - kolonnen HTTPAlias) for at finde en matchende post.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Bemærk: Hvis du installerer programmet på en fjernserver, skal du ændre HTTPAlias-feltets værdi i tabellen PortalAlias for posten med korrekt PortalID i henhold til de regler, der er defineret ovenfor. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN konfigurationsfejl&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;Din DNN-installation ser ud til at have et problem med sikkerhedsindstillingerne (mest sandsynligt tilladelser). DNN har omfattende fil upload kapaciteter til indhold, moduler og temaer. Disse funktioner kræver brugerdefinerede sikkerhedsindstillinger, så programmet kan oprette og fjerne filer på dit websted.&lt;/p&gt;     &lt;p&gt;På din webserver skal du gå til rodmappen for webstedet (C:\DotNetNuke som standard) ved hjælp af Windows Stifinder. Højreklik på mappen, og vælg "Deling og sikkerhed" i pop op-menuen. Vælg fanen "Sikkerhed". Tilføj den relevante brugerkonto, og angiv de korrekte tilladelser for ASP.Net-brugeren, der er angivet i avanceret indstilling af IIS-programgruppen, der er vært for dit websted.&lt;/p&gt;     &lt;ul style="text-align: left; list-style-type: ingen; list-style-position: udenfor;"&gt;         &lt;li&gt;&lt;strong&gt;Hvis du bruger en navngivet konto som indbygget "NT AUTHORITY\N"ETWORK SERVICE"&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: cirkel;"&gt;                 &lt;li&gt;Brugerkontoen skal have tilladelse til at læse, skrive, læse og udføre og ændre.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;Hvis du bruger "ApplicationPoolIdentity" (anbefales)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: cirkel;"&gt;                 &lt;li&gt;Brugerkonto | Danske Spil[AppPool Name] (erstatning [AppPool Name] Tilladelsen Læs, Skriv, Læs og kør og Rediger skal være tildelt en IIS-programgruppe (ved det faktiske navn på IIS-programgruppen).&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Der er opstået en fejl.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>Bulk Email Rapport for '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Bulkmail- rapport&lt;/h1&gt;
+    Operationen startede ved: [Custom:0]&lt;br /&gt;
+    EmailModtagere: [Custom:1]&lt;br /&gt;
+    E- mail- beskeder: [Custom:2]&lt;br /&gt;
+    Operationen er afsluttet: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Statusrapport: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>Operationen startede ved: [Custom:0]
+EmailModtagere:      [Custom:1]
+E- mail- beskeder:        [Custom:2]
+Operationen er afsluttet:  [Custom:3]
+
+Antal fejl:     {0}
+Statusrapport:
+[Custom:5]
+--------------------------------
+[Brugerdefineret: 6|Modtagere:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Der opstod ingen fejl under afsendelse.</value></data><data name="Return.Text" xml:space="preserve"><value>Tilbage til hjemmesiden</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>Der er opstået en fejl.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Fejl ved adgang [{0}:{1}], {0} er et ukendt objektkilde-token.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Fejl ved adgang [{0}:{1}], adgang til {1} er begrænset til datakilden {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Fejl ved adgang [{0}:{1}], {1} er ukendt for datakilden {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Implementeringsmodul</value></data><data name="Authentication.String" xml:space="preserve"><value>Godkendelse</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MIT-licensen (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;Ophavsret (c) .NET Foundation og bidragydere&lt;/h3&gt;
+&lt;p&gt;Alle rettigheder forbeholdes.&lt;/p&gt;
+
+&lt;p&gt;Tilladelse gives hermed, gratis, til enhver person, der får en kopi af
+af denne software og tilhørende dokumentationsfiler ("Softwaren"), for at håndtere
+i Softwaren uden begrænsning, herunder uden begrænsning rettighederne til
+at bruge, kopiere, ændre, fusionere, offentliggøre, distribuere, underlicensere og/eller sælge
+kopier af Softwaren, og at tillade personer, som Softwaren er
+der er indrettet til dette, på følgende betingelser:&lt;/p&gt;
+
+&lt;p&gt;Ovenstående copyright-meddelelse og denne tilladelse skal inkluderes i alle kopier af
+kopier eller væsentlige dele af Softwaren.&lt;/p&gt;
+
+&lt;p&gt;Softwaren leveres "som den er og forefindes" uden garanti af nogen art, hverken udtrykkelig eller underforstået.
+GARANTIER, HERUNDER MEN IKKE BEGRÆNSET TIL GARANTIER FOR SALGBARHED,
+Egnethed til et bestemt formål og ikke-krænkelse. I intet tilfælde må den
+Forfattere eller indehavere af ophavsret kan ikke holdes ansvarlige for krav, skader eller andre
+Ansvar, uanset om det er i en handling af kontrakt, tort eller på anden måde, der opstår fra,
+UD AF ELLER I FORBINDELSE MED SOFTWAREN ELLER BRUG ELLER ANDRE FORRETNINGER I
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Kunne ikke indlæse tema: {0}, Fejl: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Opdatering af brugerkonto</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din brugerkonto på [Portal:PortalName] Denne sikkerhedsopdatering er for nylig blevet opdateret for at ændre adgangen til følgende sikkerhedsrolle:
+
+Rolle: [Custom:0]
+Beskrivelse: [Custom:1]
+Ikrafttrædelsesdato: [Custom:2]
+Udløbsdato: [Custom:3]
+
+Tak, fordi du indsendte en redigering.
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Denne cacheprovider kræver ikke funktionen PurgeCache.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Du er blevet omdirigeret til denne standard loginside, fordi loginsiden for dette websted ikke indeholder et gyldigt DNN-konto loginmodul, eller tilladelserne ikke er indstillet korrekt.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Du har ændret din adgangskode på [Portal:PortalName].
+
+Log venligst ind ved hjælp af følgende oplysninger:
+
+Din e-mail adresse: [Portal:URL]
+Brugernavn:   [User:Username]
+
+Med venlig hilsen,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Adgangskode opdateret</value></data><data name="ViewSource.Action" xml:space="preserve"><value>Udvikling</value></data><data name="EnglishName.Text" xml:space="preserve"><value>Engelsk navn</value></data><data name="NativeName.Text" xml:space="preserve"><value>Indfødt navn</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Neutral kultur</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>Aflokalisér</value></data><data name="Localize.Action" xml:space="preserve"><value>Lokaliser</value></data><data name="Translate.Action" xml:space="preserve"><value>Markér som oversat</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Markér ikke oversat</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler Admin</value></data><data name="Manage.Text" xml:space="preserve"><value>Administrer</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>Administrator</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Rediger</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Læs mere om os</value></data><data name="//Home.String" xml:space="preserve"><value>Hjem</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML Editor Manager</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Søgeresultater for:</value></data><data name="//UserProfile.String" xml:space="preserve"><value>Brugerprofil - DK</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>Bruger {1} Indsendt Bulkmail '{0}10 mg {2} modtagere. Gennemgå venligst udsendelsesrapporten for mislykkede transmissioner og afsenderens indbakke for returneringer.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail{0}' indsendt</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>Nyheder &amp; tilbud</value></data><data name="//OurProducts.String" xml:space="preserve"><value>Vores produkter og tjenester</value></data><data name="//Modules.Text" xml:space="preserve"><value>Moduler</value></data><data name="//Pages.Text" xml:space="preserve"><value>Sider</value></data><data name="//Tools.Text" xml:space="preserve"><value>Værktøjer</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>Tilføjet RelationshipType {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>Slettet relation {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Opdateret RelationshipType {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Tilføjet relation {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Slettet relation {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Opdateret relation {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>Tilføjet UserRelationshipPreference ID {0} Bruger-id: {1} Familie- og forholds-ID {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>Slettet UserRelationshipPreference- id {0} Bruger-id: {1} Familie- og forholds-ID {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>Opdateret UserRelationshipPreference ID {0} Bruger-id: {1} Familie- og forholds-ID {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>Tilføjet UserRelationship ID {0} Forkert brugernavn eller adgangskode {1}, på engelsk, 128 sider, [Flere oplysninger] {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>Slettet UserRelationship- id {0} Forkert brugernavn eller adgangskode {1}, på engelsk, 128 sider, [Flere oplysninger] {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>Opdateret UserRelationship ID {0} Forkert brugernavn eller adgangskode {1}, på engelsk, 128 sider, [Flere oplysninger] {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} Jeg vil gerne være venner</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} Han vil være venner med dig</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} følger nu dig</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Du bliver nu fulgt af {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Aktivitetsstrøm</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Venner</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>Beskeder</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Min profil - DK</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Ny besked fra {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Emne: {0}
+
+{1}
+
+Svar venligst ikke på denne e-mail.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Portal links</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Log brugeren, dato og klokkeslæt for hvert klik</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Spore antallet af gange, der klikkes på dette link</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>Opgraderinger af applikationer</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Udførelse af generelle opgraderinger</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Udfører script</value></data><data name="LogStart.Text" xml:space="preserve"><value>Start </value></data><data name="LogEnd.Text" xml:space="preserve"><value>Afslut </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>Tilladelser</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>To {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Slip modul her</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Træk dette modul til en ny placering</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Flyt musen over en dropzone.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Slip museknappen for at slippe Module her.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Stilguide til tryk</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Kontakt os for mere information</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Filhåndtering og fildeling</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Den indtastede sideadresse indeholder tegn, der ikke kan bruges i en webadresse, eller som er ulovlige tegn for en webadresse.   Disse tegn er blevet fjernet.  Klik på knappen 'Opdater' igen for at acceptere den ændrede URL.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Den indsendte URL er ikke tilgængelig.  Hvis du ønsker at acceptere det foreslåede alternativ, skal du klikke på Gem.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Problemer med at se e-mail? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Klik her for at se online.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Meddelelser&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Administrer dine abonnementer&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Se online&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Copyright [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Alle rettigheder forbeholdes.&lt;/p&gt;
+                                    &lt;p&gt;Hvis du ikke længere ønsker at modtage e-mails i fremtiden, skal du &lt;a href="[UNSUBSCRIBEURL]"&gt;Afmeld&lt;/a&gt; - Her.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din adgangskode på [Portal:PortalName] er blevet ændret.
+
+Kontakt venligst webstedets administrator på følgende e-mailadresse - [Portal:Email]
+
+Med venlig hilsen,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Adgangskode opdateret</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Filhåndtering og fildeling</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Denne udvidelse kræver fuld tillid.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Denne udvidelse kræver Reflection tilladelse.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Denne udvidelse kræver web tilladelse.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Acceptér&lt;/a&gt; | &lt;a href="{1}"&gt;Vis profil »&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Følg tilbage&lt;/a&gt; | &lt;a href="{1}"&gt;Vis profil »&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Bekræft venligst din e-mailadresseændring ved at indtaste dit kodeord igen.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Du har anmodet om en adgangskode nulstilling token fra [Portal:PortalName], men din konto afventer godkendelse.
+Administratoren for denne hjemmeside [Portal:PortalName] Vi har modtaget din anmodning om gennemgang og vil sende dig en ny e-mail til nulstilling af adgangskode, hvis din konto godkendes.
+
+Med venlig hilsen,
+[Portal:PortalName]
+
+*Bemærk: Hvis du ikke har anmodet om et token til nulstilling af adgangskode, skal du ignorere denne meddelelse.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Påmindelse om adgangskode</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Følgende bruger har anmodet om et token til nulstilling af adgangskode fra [Portal:PortalName], men brugerkontoen afventer godkendelse.
+Brugernavn: Adgangskode: [User:UserName]
+Dit fulde navn: [User:DisplayName]
+
+Når du har gennemgået denne bruger, og hvis kontoen er godkendt, skal du sende brugeren en e-mail til nulstilling af adgangskoden igen.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Adgangskodepåmindelse anmodet for ikke-godkendt bruger [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Servicen er ikke tilgængelig</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Der findes i øjeblikket ingen websteder for denne installation.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Der blev opnået adgang til webstedet, mens en installation/opgradering var i gang.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>Der er en installation i gang. Prøv venligst igen senere.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>Kære [User:DisplayName],
+
+Din konto for [Portal:PortalName] Denne side er blevet fjernet.
+
+Din e-mail adresse: [Portal:URL]
+Brugernavn: [User:UserName]
+
+Hvis du har spørgsmål, er du velkommen til at kontakte admin på [Portal:Email]
+
+Med venlig hilsen,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Din konto er blevet uautoriseret til [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>og,er,men,for,ind,ikke,sådan,at,de,deres,så,der,disse,de,dette,var,vil,med</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>- Det er en god ide.</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>- Jeg har den!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Læs mere om</value></data><data name="cc_message.Text" xml:space="preserve"><value>Denne hjemmeside bruger cookies til at sikre, at du får den bedste oplevelse på vores hjemmeside.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Side indsendt</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Side{0}' er i '{1}' status og venter på at blive indsendt.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Godkendelse af side</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Side{0}' er i '{1}' tilstand og afventer gennemgang og godkendelse.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Side afvist</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Redigeringen af siden '{0}» blev forkastet, og det er nu i »{1}- Staten.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Side udgivet</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Side{0}' er blevet offentliggjort og er nu live.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Side kasseret</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Redigeringer for side '{0}' er blevet kasseret.</value></data><data name="Administrators.Role" xml:space="preserve"><value>Administratorer</value></data><data name="All Users.Role" xml:space="preserve"><value>Alle</value></data><data name="Superuser.Role" xml:space="preserve"><value>Superbrugere</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Ikke- godkendte brugere</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Registrerede brugere</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Ikke verificerede brugere</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Abonnenter</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Redaktører af indhold</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Indholdsforvaltere</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>Administratorer kan få adgang til og ændre alt indhold på dette websted og styre alle webstedsindstillinger. De kan administrere brugeradgang til webstedet og administrere andre administratorer så godt.  Denne brugertype kan ikke foretage ændringer på systemniveau eller udføre privilegierede administrationsopgaver, som superbrugere kan.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Dette er en platformsstyret rolle (dvs. du kan ikke tilføje eller fjerne brugere fra denne rolle). Denne rolle repræsenterer alle besøgende på hjemmesiden, uanset deres login/konto status.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Indholdsredaktører har lov til at tilføje og ændre indhold på dette websted. Den nøjagtige funktionalitet afhænger af, hvad de moduler, der bruges på dette websted understøtter.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>Content managers kan bestemme, hvad der skal vises på hjemmesiden. De kan ændre, hvad indholdsredaktører har bidraget med og beslutte, om dette bliver offentliggjort eller ej. Den nøjagtige funktionalitet afhænger af, hvad de moduler, der bruges på dette websted understøtter.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Abonnenter tillader sig selv at blive kontaktet via e-mail fra denne hjemmeside. Brugere kan fjerne sig selv fra denne rolle, så de kan styre dette.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>Superbrugere (nogle gange omtalt som værtsbrugere) har "værts"-adgang til webstedet, hvilket betyder, at de kan få adgang til og ændre indhold fra alle websteder i denne installation. Herunder tilføje og fjerne administratorer og andre superbrugere. De kan også udføre opgaver på systemniveau, f.eks. rydning af cache, genstart af programmet, administration af konfigurationsfiler og konfiguration af globale indstillinger.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Dette er en platform-administreret rolle (dvs. du kan ikke tildele brugere til denne rolle). Det er meningen at det skal vise brugere, der ikke er logget ind.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Hvis dette websted bruger kontobekræftelse, så er enhver bruger, der registrerer sig, den første del af denne rolle og ikke "registrerede brugere". Så snart de er blevet verificeret (afhængigt af indstillingen enten ved at klikke på et e-maillink eller af en administrator) så brugeren ikke længere er medlem af denne rolle og bliver en almindelig "registreret bruger".</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Alle brugere, der har en konto på dette websted og (hvis verificering er aktiveret) er blevet verificeret.</value></data></root>

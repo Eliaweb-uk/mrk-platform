@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Dossier</value></data><data name="plFolder.Help" xml:space="preserve"><value>Sélectionnez le dossier d'importation</value></data><data name="plFile.Text" xml:space="preserve"><value>Fichier</value></data><data name="plFile.Help" xml:space="preserve"><value>Sélectionnez le fichier d'importation</value></data><data name="cmdImport.Text" xml:space="preserve"><value>Importation</value></data><data name="ControlTitle_importmodule.Text" xml:space="preserve"><value>Module d'importation</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Module d'importation&lt;/h1&gt;&lt;p&gt;Importer le contenu exporté précédemment dans le module spécifié.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Une erreur s'est produite lors de l'importation.</value></data><data name="ImportNotSupported.Text" xml:space="preserve"><value>Le module sélectionné ne prend pas en charge l'importation de contenu.</value></data><data name="NotCorrectType.Text" xml:space="preserve"><value>Le contenu du module n'est pas du type correct pour ce module.</value></data><data name="NotValidXml.Text" xml:space="preserve"><value>Le contenu du module n'a pas de structure XML valide.</value></data><data name="Root.Text" xml:space="preserve"><value>Root</value></data><data name="ImportFile.Text" xml:space="preserve"><value>Importer un fichier</value></data><data name="ModuleContent.Text" xml:space="preserve"><value>Contenu du module</value></data></root>

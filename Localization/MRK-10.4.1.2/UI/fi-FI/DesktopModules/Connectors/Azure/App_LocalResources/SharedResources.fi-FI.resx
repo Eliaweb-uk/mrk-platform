@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>Tallennustili Nimi:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>Tallennustiliavain:</value></data><data name="Container.Text" xml:space="preserve"><value>Säiliön nimi:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>Todennusvirhe tapahtui.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>Pääsy evätty.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>Määriteltyä tiliä ei löytynyt.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>Syötetty säiliön nimi ei ole kelvollinen.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>-Valitse kontti-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>Tallennustila Käyttöavain ja Tallennustila Tilin nimi vaaditaan.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>Yhteyden nimi on jo olemassa.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>Syöte ei ole kelvollinen tallennustilin avain.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>Syöte ei ole kelvollinen Tallennustilinimi.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Tallennustilinimi ei voi olla tyhjä.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>Tallennustiliavain ei voi olla tyhjä.</value></data></root>

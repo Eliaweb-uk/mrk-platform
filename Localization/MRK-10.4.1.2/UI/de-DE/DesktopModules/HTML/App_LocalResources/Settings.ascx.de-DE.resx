@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>Token ersetzen:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>Aktivieren &lt;strong&gt;Erweiterte Funktion zum Ersetzen&lt;/strong&gt; Token wie "[object:property|format]" für Objekte Tab, Module, PortalSettings oder User mit den entsprechenden Umgebungswerten.&lt;br /&gt;
+        Hinweis: Inline-Editing und Modul-Caching werden deaktiviert, wenn Token-Ersatz verwendet wird.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>Workflows verwalten</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>Workflow</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>Auswählen eines Workflows für die Inhaltsveröffentlichung</value></data><data name="chkReplace.Text" xml:space="preserve"><value>Bestehende Einstellungen ersetzen?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>Hilfe zu Einstellungen</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>HTML Moduleinstellungen</value></data><data name="Module.Text" xml:space="preserve"><value>Modul</value></data><data name="Page.Text" xml:space="preserve"><value>Page</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>Wählen Sie das Objekt aus, auf das dieser Workflow angewendet wird.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>Workflow anwenden auf:</value></data><data name="Site.Text" xml:space="preserve"><value>Site</value></data><data name="plDecorate.Help" xml:space="preserve"><value>Ob die HTML-Steuerelemente im Inhalt dekoriert werden, um dieselbe Ansicht in der gesamten Website zu behalten.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>Verwenden Sie Formdekoration:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>Definieren Sie die maximale Länge der Beschreibung, die in der Kernsuche verwendet wird.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>Max. Länge der Beschreibung in der Suche:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>Sie müssen eine Anzahl der maximalen Beschreibungslänge eingeben.</value></data></root>

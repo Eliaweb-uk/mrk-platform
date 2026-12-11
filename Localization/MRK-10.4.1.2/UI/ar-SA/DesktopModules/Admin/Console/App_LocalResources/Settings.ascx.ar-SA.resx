@@ -1,0 +1,41 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>إعدادات الواجهة</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;ويعرض نموذج الإدارة الصفحات الفرعية كأيقونات ووصلات أو فئات للمساعدة في التصفح.  وحدة العرض تحتوي على 4 طرائق عرض مختلفة:
+&lt;ul&gt;&lt;li&gt;أيقونات صغيرة مع تفاصيل كعنصر أداة (أيقونات صغيرة، عرض بسيط)&lt;/li&gt;
+&lt;li&gt;تفاصيل الأيقونات الكبيرة كعنصر من عناصر الأدوات (الأيقونات الكبيرة، العرض البسيط)&lt;/li&gt;
+&lt;li&gt;قائمة الأيقونات الصغيرة مع التفاصيل (الأيقونات الصغيرة، العرض التفصيلي)&lt;/li&gt;
+&lt;li&gt;قائمة كبيرة بالأيقونات مع التفاصيل (الأيقونات الكبيرة، العرض التفصيلي)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;الصفحة إعدادات وحدة العرض تعتمد على:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;اسم الصفحة&lt;/td&gt;&lt;td&gt;اسم الصفحة يظهر كعنوان الرابط.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;الصفحة وصف&lt;/td&gt;&lt;td&gt;ويظهر وصف الصفحة كعنصر أو تفصيل.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;المعوقون&lt;/td&gt;&lt;td&gt;عناوين الفئات تُظهر إذا كانت الصفحة لديها 'المعطل' مؤشر. وستظهر الصفحات الفرعية للصفحة المعطلة تحت العنوان.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ملف الأيقونة&lt;/td&gt;&lt;td&gt;هذا الأيقونة تستخدم في أعين الأيقونات الصغيرة.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;ملف الأيقونات الكبير&lt;/td&gt;&lt;td&gt;هذا الأيقونة تستخدم في عروض الأيقونات الكبيرة.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;نصيحة: 'الإدراج في القائمة' الوضع سوف تخفي الصفحات من القائمة ولكن ليس اللعبة.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;إعدادات وحدة المعالجة المركزية&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;أطفال&lt;/td&gt;&lt;td&gt;واختيار صفحة ما سيعرض جميع الصفحات الفرعية لهذه الصفحة. اترك هذا الحقل فارغا لعرض جميع الصفحات الفرعية للصفحة الحالية.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;حجم الأيقونة الافتراضي&lt;/td&gt;&lt;td&gt;يحدد حجم الأيقونة.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;السماح بتغيير حجم الأيقونة&lt;/td&gt;&lt;td&gt;السماح للمستخدم بإعادة قياس الأيقونات.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;العرض الافتراضي&lt;/td&gt;&lt;td&gt;يحدد العرض الافتراضي. العرض البسيط سيظهر الأيقونات مع وصف الصفحة كعنصر من عناصر الأدوات. وسيظهر العرض التفصيلي قائمة تتضمن وصفا لكل بند.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;السماح بتغيير العرض&lt;/td&gt;&lt;td&gt;السماح للمستخدم بالتبديل بين الرؤى التفصيلية والبسيطة.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;أظهر نصيحة أداة&lt;/td&gt;&lt;td&gt;أظهر نصيحة مع وصف مفصل عند وضع المؤشر فوق الأيقونات في العرض البسيط.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;العرض&lt;/td&gt;&lt;td&gt;اترك هذا الحقل فارغاً للسماح للأيقونات بالتوسع أفقياً أو أدخل قيمة بكسلة لتقليل عرض الواجهة.  على سبيل المثال حدد هذه القيمة إلى 400 لعمودين من الأيقونات.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;نصيحة: يمكنك منع المستخدمين من تغيير تصميم الصفحة عن طريق إزالة علامة التبويب 'السماح بإعادة حجم الأيقونة' و 'السماح بتغيير العرض'.&lt;/i&gt;</value></data><data name="AllowResize.Help" xml:space="preserve"><value>حدد هذا المربع للسماح للمستخدمين بتغيير حجم الأيقونات.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>السماح بتغيير حجم الأيقونة</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>حدد هذا المربع للسماح للمستخدمين بالتحول بين الرؤى التفصيلية والبسيطة.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>السماح بتغيير العرض</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>يحدد حجم الأيقونة.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>حجم الأيقونة الافتراضي</value></data><data name="DefaultView.Help" xml:space="preserve"><value>يحدد العرض الافتراضي. العرض البسيط سيظهر الأيقونات مع وصف الصفحة كعنصر من عناصر الأدوات. وسيظهر العرض التفصيلي قائمة تتضمن وصفا لكل بند.</value></data><data name="DefaultView.Text" xml:space="preserve"><value>العرض الافتراضي</value></data><data name="ParentTab.Help" xml:space="preserve"><value>إن اختيار صفحة سيعرض جميع الصفحات الفرعية لهذه الصفحة. اترك هذا الحقل فارغا لعرض جميع الصفحات الفرعية للصفحة الحالية.</value></data><data name="ParentTab.Text" xml:space="preserve"><value>أطفال</value></data><data name="Hide.Text" xml:space="preserve"><value>عرض بسيط</value></data><data name="IconFile.Text" xml:space="preserve"><value>الأيقونات الصغيرة (16 بكسل)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>الأيقونات الكبيرة (32 بكسل)</value></data><data name="Show.Text" xml:space="preserve"><value>نظرة تفصيلية</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>حدد هذا المربع لعرض وصف مفصل عند وضع المؤشر فوق الأيقونات في العرض البسيط.</value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>أظهر نصيحة أداة</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>اتركه فارغا للسماح للأيقونات بالتوسع أفقيا أو أدخل قيمة بكسلة لتقليل عرض الواجهة إلى أدنى حد.  على سبيل المثال انتقل إلى وضع هذه القيمة إلى 400 لعمودين من الأيقونات.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>العرض</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>حدد هذا المربع لإدراج الصفحة الأم.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>تشمل الأب</value></data><data name="Group.Text" xml:space="preserve"><value>المجموعة</value></data><data name="Normal.Text" xml:space="preserve"><value>المعدل العادي</value></data><data name="Profile.Text" xml:space="preserve"><value>موجز</value></data><data name="Mode.Help" xml:space="preserve"><value>انتقِ طريقةَ عمل الوحدة.</value></data><data name="Mode.Text" xml:space="preserve"><value>الشكل</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>يمكنك إدارة رؤية صفحات فردية.</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>إعدادات عرض الصفحة:</value></data><data name="Friends.Text" xml:space="preserve"><value>الأصدقاء</value></data><data name="User.Text" xml:space="preserve"><value>المستعمل</value></data><data name="IconNone.Text" xml:space="preserve"><value>لا أيقونات</value></data><data name="Members.Text" xml:space="preserve"><value>الأعضاء</value></data><data name="Owner.Text" xml:space="preserve"><value>المالك</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>حدد هذا المربع لإعادة ترتيب قائمة الصفحات لعرض الصفحات الأم والصفحات الوليدة لها في نهاية القائمة.  وهذا يسمح بعرض الصفحات الأم والطفلة في نفس المنطقة من الواجهة.  أو، بدلاً من ذلك، أزل علامة التبويب هذه لعرض جميع الصفحات بالترتيب الأبجدي.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>ترتيب البنود حسب التسلسل الهرمي</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>حدد هذا المربع لإدراج الصفحات المخفية في القائمة.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>الصفحات المخفية</value></data></root>

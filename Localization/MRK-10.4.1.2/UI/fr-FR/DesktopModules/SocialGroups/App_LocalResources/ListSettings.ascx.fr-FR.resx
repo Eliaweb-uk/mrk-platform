@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Paramètres du module Groupe</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Sélectionnez le groupe de rôles qui contient les rôles que vous souhaitez afficher.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Groupe de rôle par défaut</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Sélectionnez la page où les utilisateurs vont créer de nouveaux groupes.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Cochez cette case pour autoriser les utilisateurs à filtrer les groupes.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Activer la recherche de groupe</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Entrez le nombre de groupes affichés par page.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Taille de la page</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Choisissez le sens de tri pour la liste des groupes.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Direction de tri</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Choisissez le champ qui sera utilisé pour trier la liste des groupes.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Trier la liste par</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Vous pouvez modifier le modèle par défaut afin de personnaliser l'affichage de la liste des groupes.  Les jetons communs sont: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Modèle de liste de groupe</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Cochez cette case pour afficher uniquement les groupes auxquels l'utilisateur actuel appartient.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Afficher les groupes d'utilisateurs uniquement</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Cochez cette case si vous souhaitez que les nouveaux groupes nécessitent l'approbation d'un modérateur de groupe.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>La création de groupe nécessite une approbation</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Sélectionnez la page où les utilisateurs vont aller pour afficher un groupe particulier.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Vous pouvez modifier le modèle par défaut afin de personnaliser l'affichage de la liste des groupes.  Les jetons communs sont: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Taille de page non valide spécifiée. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Sélectionnez le mode dans lequel le module doit s'afficher.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Mode de vue du module</value></data></root>

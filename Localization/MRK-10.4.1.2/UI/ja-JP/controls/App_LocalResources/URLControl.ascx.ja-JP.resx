@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Type.Text" xml:space="preserve"><value>リンクタイプ:</value></data><data name="URLType.Text" xml:space="preserve"><value>URL (外部リソースへのリンク)</value></data><data name="TabType.Text" xml:space="preserve"><value>ページ (あなたのサイトのページ)</value></data><data name="FileType.Text" xml:space="preserve"><value>ファイル (サイト上のファイル)</value></data><data name="UserType.Text" xml:space="preserve"><value>ユーザ (あなたのサイトのメンバー)</value></data><data name="NoneType.Text" xml:space="preserve"><value>なし</value></data><data name="URL.Text" xml:space="preserve"><value>場所 (リンクのアドレスを入力):&lt;br/&gt;</value></data><data name="Select.Text" xml:space="preserve"><value>既存の URL を選択</value></data><data name="Add.Text" xml:space="preserve"><value>新しい URL を追加</value></data><data name="Delete.Text" xml:space="preserve"><value>リストから選択した URL を削除&lt;br/&gt;</value></data><data name="Tab.Text" xml:space="preserve"><value>ページ:</value></data><data name="Folder.Text" xml:space="preserve"><value>ファイルの場所:&lt;br/&gt;</value></data><data name="File.Text" xml:space="preserve"><value>ファイル名:&lt;br/&gt;</value></data><data name="Upload.Text" xml:space="preserve"><value>新しいファイルをアップロード</value></data><data name="Save.Text" xml:space="preserve"><value>選択したファイルをアップロード</value></data><data name="Cancel.Text" xml:space="preserve"><value>既存のファイルを選択</value></data><data name="Track.Text" xml:space="preserve"><value>このリンクがクリックされた回数を追跡&lt;br/&gt;</value></data><data name="Log.Text" xml:space="preserve"><value>リンクをクリックするたびにユーザ、日付、時間をログに記録&lt;br/&gt;</value></data><data name="NewWindow.Text" xml:space="preserve"><value>リンクを新しいブラウザウィンドウで開く&lt;br/&gt;</value></data><data name="UploadError.Text" xml:space="preserve"><value>ファイルタイプ {1} これは正しくないと思います 有効なファイルタイプは以下のとおりです: {0}</value></data><data name="NoPermission.Text" xml:space="preserve"><value>あなたはこのサイトのファイルを見る権限がありません。</value></data><data name="Root.Text" xml:space="preserve"><value>ルート</value></data><data name="User.Text" xml:space="preserve"><value>サイトのメンバーのユーザ名を入力:&lt;br/&gt;</value></data><data name="NoUser.Text" xml:space="preserve"><value>入力されたユーザ名は、このサイトのユーザと一致しません。</value></data><data name="NoWritePermission.Text" xml:space="preserve"><value>あなたにはこのサイトにファイルをアップロードする権限がありません。</value></data><data name="ImageType.Text" xml:space="preserve"><value>システムイメージ</value></data><data name="Image.Text" xml:space="preserve"><value>画像:&lt;br/&gt;</value></data></root>

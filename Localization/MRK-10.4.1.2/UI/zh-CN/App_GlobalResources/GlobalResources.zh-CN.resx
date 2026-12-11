@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>辛迪加</value></data><data name="ExportModule.Action" xml:space="preserve"><value>导出内容</value></data><data name="ImportModule.Action" xml:space="preserve"><value>导入内容</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>在线帮助</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>帮助</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>设置</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>删除</value></data><data name="PrintModule.Action" xml:space="preserve"><value>印刷</value></data><data name="ClearCache.Action" xml:space="preserve"><value>刷新</value></data><data name="MoveTop.Action" xml:space="preserve"><value>顶部</value></data><data name="MoveUp.Action" xml:space="preserve"><value>上</value></data><data name="MoveDown.Action" xml:space="preserve"><value>下</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>底部</value></data><data name="MovePane.Action" xml:space="preserve"><value>二</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>移动</value></data><data name="//Admin.String" xml:space="preserve"><value>管理员</value></data><data name="//Host.String" xml:space="preserve"><value>宿主</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>旗幟</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>微按钮</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>按钮</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>块</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>摩天大楼</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>案文</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>脚本</value></data><data name="View.Permission" xml:space="preserve"><value>查看模块</value></data><data name="Edit.Permission" xml:space="preserve"><value>编辑模块</value></data><data name="View Tab.Permission" xml:space="preserve"><value>查看页面</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>编辑页面</value></data><data name="View Folder.Permission" xml:space="preserve"><value>文件夹中打开的文件</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>写入文件夹</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>浏览文件夹中的文件</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] 配置测试 [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] 我们致力于保护您的隐私,并开发新技术。
+        为您提供最强大、最安全的在线体验。 隐私声明的修改
+        适用于 [Portal:PortalName] 数据收集和使用的目的
+        使用该 [Portal:PortalName] 您在使用 Gerber Technology 网站时,即同意了本《隐私政策》中所述的数据处理方式。
+        这个声明。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;个人信息的收集&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 收集个人可识别信息,如您的电子邮件地址
+        地址、姓名、家庭或工作地址或电话号码。 [Portal:PortalName] 还
+        我们收集匿名人口统计信息,这些信息并非您独有的。
+        您的邮政编码、年龄、性别、偏好、兴趣和喜好。&lt;/p&gt;
+        &lt;p&gt;我们还会收集有关您的电脑硬件和软件的信息。
+        收集的资料 [Portal:PortalName]. 您的IP地址和浏览器类型。
+        浏览器类型、域名、访问时间和引用网站地址。 这个
+        信息是由 [Portal:PortalName] 服务的运行,以
+        维护服务质量,并提供有关使用的一般统计数据
+        会议 [Portal:PortalName] 网站。&lt;/p&gt;
+        &lt;p&gt;请注意,如果您直接披露个人身份信息
+        通过电子邮件发送个人敏感数据 [Portal:PortalName] 公共信息板,
+        您的信息可能会被其他人收集和使用。 注： [Portal:PortalName]
+        派锐 不会阅读您的任何私人在线交流.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 我们鼓励您查看网站的隐私声明
+        您选择链接的网站 [Portal:PortalName] 让你能够理解这些
+        网站收集、使用和共享您的信息。 [Portal:PortalName] 是不是不负责任
+        对于本网站以外的网站的隐私声明或其他内容,我们不承担任何责任。 [Portal:PortalName]
+        以及 [Portal:PortalName] 网站的家族。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;个人信息的使用&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 派锐收集和使用您的个人信息,以运行和改进网站。 [Portal:PortalName]
+        我们使用cookies来帮助我们提供您所请求的服务。 [Portal:PortalName] 也使用
+        向您提供有关我们产品和服务的信息;
+        从 [Portal:PortalName] 及其附属公司。 [Portal:PortalName] 可能还包括
+        通过调查与您联系,以便调查您对当前服务的意见;
+        可能提供的潜在新服务。&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 派锐 不会将其客户信息出售、租赁或出租给第三方。
+        [Portal:PortalName] 我们可能会不时代表外部业务联系您。
+        我们可能会向您发送有关您可能感兴趣的特定产品或服务的信息。 在这些情况下，
+        您的个人信息(姓名、地址、电话号码、电子邮件地址)
+        您的个人信息不会转移给第三方。 此外， [Portal:PortalName]
+        我们可能会与受信任的合作伙伴共享数据,以帮助我们进行统计分析,发送电子邮件或推广服务。
+        向您发送电子邮件或信函,提供客户支持,或安排交付。 所有
+        我们禁止这些第三方使用您的个人信息,除非为了:
+        提供这些服务 [Portal:PortalName]他们被要求保持
+        您的信息的安全性&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 我们不会使用或披露敏感的个人信息,如:
+        未经您明确同意,我们不会将您的个人信息用于任何商业目的。&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 追踪我们的客户在我们的网站上访问的网站和页面。
+        [Portal:PortalName]为了确定什么 [Portal:PortalName] 服务
+        最受欢迎的。 该数据用于提供定制内容和广告
+        内部 [Portal:PortalName] 向其行为表明他们对您感兴趣的客户
+        一个特定的主题领域。&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 我们可能会在不通知您的情况下,披露您的个人信息。
+        我们仅在法律要求或善意相信此类行为是合理的情况下才会披露您的个人信息。
+        为了遵守法律、法规或法律程序所必需的用途。
+        执行日期 [Portal:PortalName] (b) 保护和捍卫本网站及其关联公司的权利或财产;
+        财产 [Portal:PortalName]3. 为保护公民的利益而采取的行动
+        用户个人安全 [Portal:PortalName]或者公众。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;使用条款&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;该 [Portal:PortalName] 博兴传媒使用 Cookie 来帮助您实现您的联机体验的个性化。
+        经验。 Cookie 是由网页放置在您硬盘上的文本文件。
+        服务器。 Cookie不能用于运行程序或向您的计算机传输病毒。
+        Cookie 是唯一分配给您的,只能由网站服务器在您的计算机上读取。
+        向您发布 cookie 的域名。&lt;/p&gt;
+        &lt;p&gt;Cookie 的主要目的是提供一个便利功能,以保存您的个人信息。
+        时间。 Cookie的目的是告诉Web服务器您已返回网站。
+        到一个特定的页面。 例如,如果您个性化 [Portal:PortalName] 页数，或
+        注册 与 [Portal:PortalName] 网站或服务,cookie有助于 [Portal:PortalName]
+        回顾您在后续访问时的特定信息。 这简化了流程
+        您的个人信息,例如帐单地址、送货地址、电话号码和电子邮件地址。
+        等等。 当你回到同样的 [Portal:PortalName] 网站,信息
+        您可以通过以下方式联系我们,请求我们提供服务。 [Portal:PortalName]
+        您自定义的功能。&lt;/p&gt;
+        &lt;p&gt;您可以选择接受或拒绝cookies。 大多数Web浏览器自动
+        您可以通过浏览器设置拒绝接受cookies,但这样做可能会影响您的体验。
+        要是你喜欢的话 如果您选择拒绝cookies,您可能无法充分体验我们的网站。
+        2016年12月1日 星期一 [Portal:PortalName] 您访问的服务或网站。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;您的个人信息的安全性&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 保护您的个人信息免受未经授权的访问,
+        使用或披露。 [Portal:PortalName] 保护个人身份信息
+        您在计算机服务器上提供的信息,在一个受控的安全环境中,受到保护
+        未经授权的访问、使用或披露。 个人信息(如信用卡信息)
+        您的个人信息(包括信用卡号码)传输到其他网站时,通过使用
+        安全套接层(SSL)协议是一种加密技术。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;本声明的更改&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 我们会不定期更新本隐私声明,以反映
+公司和客户反馈。 [Portal:PortalName] 鼓励您定期
+        请查看本声明以了解我们如何 [Portal:PortalName] 保护您的隐私
+        信息。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;联系信息&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 派锐欢迎您对本隐私声明的评论。
+        如果你相信 [Portal:PortalName] 请注意,本声明不适用于:
+        联系人 [Portal:PortalName] 2006年1月1日至 &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        我们将尽商业合理的努力,迅速确定并纠正错误。
+        问题。&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] 门户网站注册</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的网站已被创建。 请仔细阅读以下信息,并将此消息保存在安全位置,以供日后参考。
+
+网站地址: [Portal:URL]
+用户名: [User:UserName]
+验证码: 验证码: [User:VerificationCode]
+
+请您利用访问网站的机会查看其内容并利用其许多功能。
+
+感谢您发送编修。
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;用户与网站之间的协议 [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;该 [Portal:PortalName] 网站由由龙舌兰合作伙伴运营的各种网页组成 [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;该 [Portal:PortalName] 您同意将通过由秒杀网所提供的界面而非任何其它途径使用本服务。
+        您同意不会对任何资料作商业性利用,包括但不限于在未经本公司事先书面批准的情况下,复制在本网站上展示的任何资料。 你的
+        使用的 [Portal:PortalName] 您同意按照本协议的约定向我们提供服务。
+        条款和条件&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;使用条款的修改&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 我们保留随时修改本网站条款、条件和通知的权利。
+        根据该决议， [Portal:PortalName] 您同意,您不得对任何资料作商业性利用,包括但不限于在未经批准的情况下,复制在网上展示的任何资料。
+        与使用相关的费用 [Portal:PortalName] 网站。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;第三方网站的链接&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;该 [Portal:PortalName] 网站可能包含其他网站(以下简称“链接网站 ” ) 的链接。
+        链接网站不在本公司的控制之下。 [Portal:PortalName] 以及 [Portal:PortalName]
+        对于任何链接网站的内容,包括但不限于,本网站不承担任何责任。
+        链接网站中包含的任何链接,或链接网站的任何更改或更新。
+        [Portal:PortalName] 对于任何其他形式的传输,我们不承担责任。
+        从任何链接网站获得的信息。 [Portal:PortalName] 为您提供这些链接
+        我们提供这些链接仅为方便起见,不代表我们对其认可。
+        由 [Portal:PortalName] 网站的网站或与其运营商的任何关联。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;禁止非法或违禁使用&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;您使用本网站的条件 [Portal:PortalName] 您授予本公司的许可使用权。 [Portal:PortalName]
+        您不会使用该服务。 [Portal:PortalName] 您不得将本网站用于任何非法目的。
+        您同意遵守本协议的所有条款和条件。 您不得使用 [Portal:PortalName]
+        您不得以任何方式损害、禁用、过载或损害本网站的安全。 [Portal:PortalName]
+        您同意,您不得对任何资料作商业性利用,包括但不限于在未经中国地暖网授权高层管理人员事先书面批准的情况下,复制在中国地暖网网站上展示的任何资料。 [Portal:PortalName]
+        网站。 您不得通过任何方式获取或试图获取本网站的任何材料或信息。
+        任何未经本公约有意提供或规定的手段 [Portal:PortalName]
+        网站。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;使用条款&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;该 [Portal:PortalName] 网站可能包含公告板服务,聊天区,
+        新闻组、论坛、社区、个人网页、日历和/或其他消息
+        为了使您能够与公众沟通,我们可能会提供某些服务。
+        您同意不会: 1. 使用本网站提供的通信服务,包括但不限于以下通信服务:
+        仅使用通信服务发布、发送和接收消息和材料;
+        适当且与特定通信服务相关的内容。 例如，
+        您同意,在使用本服务时,您将遵守所适用之附加条款及条件。
+        将不会:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;诽谤、辱骂、骚扰、跟踪、威胁或以其他方式侵犯合法权利(如
+                侵犯他人隐私权和公开权。&lt;/li&gt;
+            &lt;li&gt;发布、张贴、上传、分发或传播任何不适当、&lt;0xE4&gt;&lt;0xBA&gt;&lt;0xB5&gt;&lt;0xE6&gt;&lt;0xB8&gt;&lt;0x8E&gt;、诽谤、侵犯隐私或侵犯他人权利的内容。
+                侵权、淫秽、不雅或非法的主题、名称、材料或信息。&lt;/li&gt;
+            &lt;li&gt;上传包含受知识产权保护的软件或其他材料的文件
+                除非您拥有或控制该等权利,否则您不得以任何方式使用该等内容。
+                已获得所有必要的同意。&lt;/li&gt;
+            &lt;li&gt;上传包含病毒、损坏文件或任何其他类似软件的文件
+                可能损害他人计算机运行的程序。&lt;/li&gt;
+            &lt;li&gt;为任何商业目的广告或提供出售或购买任何商品或服务;
+                除非该通信服务特别允许此类消息。&lt;/li&gt;
+            &lt;li&gt;进行或转发调查、竞赛、金字塔计划或连锁信件。&lt;/li&gt;
+            &lt;li&gt;下载您所知的通信服务其他用户发布的任何文件;
+                或者应该合理地知道,不能以这种方式合法分发。&lt;/li&gt;
+            &lt;li&gt;伪造或删除任何作者归属、法律或其他适当通知或专有信息;
+                软件或其他材料的原产地或来源的标识或标签
+                上传的文件中。&lt;/li&gt;
+            &lt;li&gt;限制或阻止任何其他用户使用和享受通信服务。&lt;/li&gt;
+            &lt;li&gt;违反任何行为守则或其他指导方针,可能适用于任何特定的通信服务。&lt;/li&gt;
+            &lt;li&gt;未经他人同意,收集或以其他方式收集关于他人的信息,包括电子邮件地址。&lt;/li&gt;
+            &lt;li&gt;违反任何适用法律或法规。&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] 龙舌兰合作伙伴没有义务监控通信服务. 然而，
+        [Portal:PortalName] 保留在任何时间取消任何投注的权利。
+        服务和删除任何材料在其自行决定。 [Portal:PortalName]
+        龙舌兰合作伙伴保留终止您访问任何或所有通信服务的权利
+        我们可能随时修改本网站的内容,恕不另行通知。&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 保留在任何时间以任何理由修改或终止本协议的权利。
+        为了遵守任何适用的法律、法规、条例或规章制度,我们可能会公开您的个人信息。
+        我们有权在任何时间修改、拒绝发布或删除任何信息或材料。
+        整个或部分 [Portal:PortalName]独家裁量权。&lt;/p&gt;
+        &lt;p&gt;提供任何个人身份信息时,请务必谨慎。
+        您不得在任何通信服务中出售、出租或出借您的个人信息。 [Portal:PortalName] 是
+        我们不控制或认可任何通信中发现的内容、消息或信息。
+        服务,因此, [Portal:PortalName] 特别免除任何责任
+        您对本网站的使用和任何由此产生的任何损失或损害。
+        任何通信服务。 管理员和主机未授权 [Portal:PortalName]
+        他们的观点不一定反映本网站的观点。 [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;上传到通信服务的材料可能受到发布限制。
+        使用、复制和/或传播。 您对本网站的使用是自愿的。
+        如果您下载材料,则可能会受到此类限制。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;向委员会提供的材料 [Portal:PortalName] 任何其他地方 [Portal:PortalName]
+            网站&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 您对本网站的使用将受到本条款的约束。 [Portal:PortalName]
+        您可以在任何网站上张贴、上传、输入或提交您的个人信息。 [Portal:PortalName]
+        网站或其相关服务(统称为"提交 " ) 。 然而,通过张贴,
+        上传,输入,提供或提交您的提交材料,您授予 [Portal:PortalName],
+        授权其附属公司和必要的分许可方使用您的提交内容
+        与其互联网业务运营有关的任何损失,包括但不限于
+        您授予本公司的许可使用权,使本公司得以继续使用您的帐号及密码。
+        执行、复制、编辑、翻译和重新格式化您的提交内容;以及发布
+        您的姓名与您的提交内容相关。&lt;/p&gt;
+        &lt;p&gt;您同意,根据本协议的任何规定终止您使用“服务”之措施可在不发出事先通知的情况下实施,并承认和同意,中国机械商务网可立即使您的帐户无效,或撤销您的帐户以及在您的帐户内的所有相关资料和档案,和/或禁止您进一步接入该等档案或“服务 ” 。
+        进去 [Portal:PortalName] 我们没有义务发布或使用任何提交内容。
+        您可以在任何时间提供和删除任何提交 [Portal:PortalName]1998年12月31日终了的两年期收支
+        独家酌情决定。&lt;/p&gt;
+        &lt;p&gt;通过发布、上传、输入、提供或提交您的提交,您保证:
+        您声明并担保您拥有或以其它方式控制您所张贴内容的权利,内容是准确的。
+        您同意,您不得对任何资料作商业性利用,包括但不限于在未经中国地暖网授权高层管理人员事先书面批准的情况下,复制在中国地暖网网站上展示的任何资料并用于商业用途。
+        您提供、发布、上传、输入或提交提交内容。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;免责声明&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;网站所包含或可通过网站获得的信息、软件、产品和服务
+        THE [Portal:PortalName] 网站可能包含不准确或印刷错误。
+        我们会定期更新本网站上的信息。 [Portal:PortalName] AND/OR
+        供应商可能会对网站内容进行改进和/或更改。 [Portal:PortalName] WEB
+        任何时候都可以。 通过联合国系统收到的咨询意见 [Portal:PortalName] 网站应该不
+        您不应依赖本网站所提供的信息作出个人、医疗、法律或财务决策。
+        请咨询适当的专业人士,以获得针对您的情况而定制的具体建议。&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 对于本网站的内容及/或其供应商不作任何陈述。
+        信息、软件、产品和服务的可靠性、可用性、及时性和准确性
+        产品、服务和相关图片 [Portal:PortalName] WEB
+        任何目的的网站。 适用法律允许的最大范围内,所有此类
+        信息,软件,产品,服务和相关图表提供"按现状"
+        您同意,您不得对任何资料作商业性利用,包括但不限于在未经中国地暖网授权高层管理人员事先书面批准的情况下,复制在中国地暖网网站上展示的任何资料。 [Portal:PortalName] 对本网站及/或其供应商的责任
+        特此放弃与本信息、软件、产品和服务有关的所有保证和条件。
+        产品、服务和相关图形,包括所有暗示保证或条件
+        适销性、适合特定用途、所有权和不侵权。&lt;/p&gt;
+        &lt;p&gt;您同意,在适用法律允许的最大范围内,您不得对任何 [Portal:PortalName]
+        任何直接、间接、惩罚性、附带、特殊、偶然或后果性损害。
+        您同意,您不得对任何资料作商业性利用,包括但不限于在未经中国地暖网授权高层管理人员事先书面批准的情况下,复制在中国地暖网网站上展示的任何资料并用于商业用途。
+        您同意,对于因任何该等业务往来或因在“服务”上出现该等刊登广告人士而发生的任何种类的任何损失或损毁,中国机械商务网无需负责或承担任何责任。
+        网站的使用 [Portal:PortalName] 网站,延迟或无法
+        使用的 [Portal:PortalName] 网站或相关服务,提供或
+        未能提供服务,或任何信息、软件、产品、服务
+        图表的报告 [Portal:PortalName] 网站或服务的使用
+        使用的资料 [Portal:PortalName] 网站,无论是基于合同,
+        侵权行为、疏忽、严格责任或其他,即使 [Portal:PortalName] OR
+        任何其供应商已被告知损害的可能性。 因为有些
+        某些司法管辖区不允许排除或限制偶然或间接损失的责任。
+        上述限制可能不适用于您。 如果你不满意
+        网站的任何部分 [Portal:PortalName] 网站,或与这些条款的任何
+        您唯一的救济是停止使用本网站。 [Portal:PortalName]
+        网站地图&lt;/p&gt;
+        &lt;p&gt;联系人: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;终止/访问限制&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 您同意,根据本协议的任何规定终止您使用“服务”之措施可在不发出事先通知的情况下实施,并承认和同意,中国机械商务网可立即使您的帐户无效,或撤销您的帐户以及在您的帐户内的所有相关资料和档案,和/或禁止您进一步接入该等档案或“服务 ” 。
+        进入网站 [Portal:PortalName] 网站和相关服务或任何部分
+        我们保留随时修改或更新本网站的权利。 一般性意见
+        您同意,根据本协议的任何规定终止您使用“服务”之措施可在不发出事先通知的情况下实施,并承认和同意,中国地暖网可立即使您的帐户无效,或撤销您的帐户以及在您的帐户内的所有相关资料和档案,和/或禁止您进一步接入该等档案或“服务 ” 。
+        您同意美国加利福尼亚州法院的专属管辖权和地点。
+        因使用本服务而引起或与其有关的任何争议应向中国济南市人民法院提起诉讼,并以中华人民共和国法律为管辖法律。
+        [Portal:PortalName] 网站。 使用的 [Portal:PortalName] 网站正在建设中
+        任何不使本条款的所有规定生效的司法管辖区;
+        包括但不限于本条款。 您同意不会:
+        您与中国地坪漆网仅为独立订约人关系。
+        [Portal:PortalName] 您使用本网站的行为将受到本协议的约束。 [Portal:PortalName]
+        网站。 [Portal:PortalName]您同意本协议的约定。
+        本协议的任何条款均不得违反任何适用的法律、法规或规章。
+        的 [Portal:PortalName]遵守政府、法院和执法机构的要求
+        您使用本网站的行为 [Portal:PortalName] 网站
+        提供或收集的资料 [Portal:PortalName] 关于这种
+        使用。 如本协议的任何条款被裁定无效或不可强制执行,该条款将被视为非本协议所规定的。
+        您同意,您不得对任何资料作商业性利用,包括但不限于在未经中国地暖网授权高层管理人员事先书面批准的情况下,复制在中国地暖网网站上展示的任何资料。
+        上述规定和责任限制,则无效或不可执行的条款
+        将被视为由最接近的有效、可执行条款所取代。
+        协议的其余部分应继续有效。
+        实际上。 除非另有规定,本协议构成您和中国地坪漆网之间的全部协议。
+        用户与网站之间的协议 [Portal:PortalName] 关于联合国 [Portal:PortalName]
+        该协议取代所有之前或同时的通信和提议,
+        您与中国机械商务网仅为独立订约人关系。 [Portal:PortalName] 与
+        关于联合国 [Portal:PortalName] 网站。 本协议的打印版本
+        任何通知应当以电子形式发出,并且在司法或行政诉讼中可以接受。
+        您同意,根据本协议的任何规定终止您使用“服务”之措施可在不发出事先通知的情况下实施,并承认和同意,您将受到该项规定的约束。
+        与其他商业文件和记录一样,在同样的条件下
+        并以印刷形式保存。 双方明确希望这一进程能够顺利进行。
+        协议及所有相关文件应以英文编写。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;版权和商标声明:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;所有内容 [Portal:PortalName] 网站的内容包括: [Portal:FooterText] 和/或
+        供应商。 版权所有: 华夏网络&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;此处提及的实际公司和产品名称可能是其商标。
+        所有权利均属于其各自的所有者。&lt;/p&gt;
+        &lt;p&gt;此处描述的公司、组织、产品、人员和事件示例
+        是虚构的。 与任何真实公司、组织、产品、人员、
+        应该是这样的。&lt;/p&gt;
+        &lt;p&gt;我们保留本协议未明确授予的任何权利。&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;版权侵权索赔通知和程序&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;根据《美国法典》第17章第512(c)(2)节,索赔通知
+        根据美国版权法,版权侵权通知应发送至服务
+        提供商的指定代理。 与下列程序无关的所有查询
+        将不会收到任何回复。 请参阅版权索赔通知和程序
+        侵权行为。&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户注册</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>日期： [Date:Current]
+用户名: [User:DisplayName]
+电子邮件： [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户注册</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+感谢您的关注! [Portal:PortalName]. 请仔细阅读以下信息,并将此消息保存在安全位置,以供日后参考。
+
+网站地址: [Portal:URL]
+用户名: [User:UserName]
+
+您的帐户详情将由网站管理员审查,并且您将在帐户激活后收到通知。
+
+感谢您发送编修。
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户帐号:</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的用户帐号: [Portal:PortalName] 已更新以包括对以下安全角色的访问:
+
+作用： [Custom:0]
+说明： [Custom:1]
+生效日期： [Custom:2]
+到期日期： [Custom:3]
+
+感谢您发送编修。
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户帐号:</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的用户帐号: [Portal:PortalName] 已更新以限制访问以下安全角色:
+
+作用： [Custom:0]
+说明： [Custom:1]
+
+感谢您发送编修。
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>为了恢复您的密码,您需要提供您的用户名和密码。
+			密码问题的答案。
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 密码提醒</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您已经从以下网站请求密码重置令牌: [Portal:PortalName].
+
+请使用以下信息登录:
+
+网站地址: [Portal:URL]
+用户名:   [User:Username]
+
+重置密码: [Portal:PASSWORDREMINDERURL]请输入密码[Membership:PasswordResetToken]
+
+诚挚地祝贺，
+[Portal:PortalName]
+
+*注意: 如果您没有请求密码重置令牌,请忽略此消息。
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>已批准登记 [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+感谢您的关注! [Portal:PortalName]. 您的注册已被批准,您的帐户现在是活跃的。
+
+网站地址: [Portal:URL]
+用户名: [User:UserName]
+
+谢谢您,我们感谢您的支持。
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 个人资料更新通知</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的个人资料 [Portal:PortalName] 您访问的页面已更新。
+
+诚挚地祝贺，
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 取消注册用户</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>日期： [Date:Current]
+您的姓名: [Profile:FirstName]
+姓名: 电子邮件: [Profile:LastName]
+单位： [Profile:Unit]
+街道： [Profile:Street]
+城市： [Profile:City]
+区域： [Profile:Region]
+国家： [Profile:Country]
+邮政编码: [Profile:PostalCode]
+电话： [Profile:Telephone]
+电子邮件： [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户注册</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您已被添加为注册用户 登录 注册 [Portal:PortalName]. 请仔细阅读以下信息,并将此消息保存在安全位置,以供日后参考。
+
+网站地址: [Portal:URL]
+用户名: [User:UserName]
+
+您可以使用以下链接完成验证注册:
+
+[Portal:FULLURL]登录 用户名: 密码:[Custom:0]验证码[Custom:1]
+
+感谢您发送编修。
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户注册</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您已被添加为注册用户 登录 注册 [Portal:PortalName]. 请仔细阅读以下信息,并将此消息保存在安全位置,以供日后参考。
+
+网站地址: [Portal:URL]
+用户名: [User:UserName]
+
+如果您不想收到这些信息,请点击这里 . [Portal:FULLURL]您的位置:首页 &gt; 关于我们 &gt; 联系我们[Membership:PasswordResetToken] 要重置它。
+感谢您发送编修。
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 联盟通知</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>亲爱的 [Custom:0],
+
+您的帐户 [Portal:PortalName] 联盟计划已经创建。
+
+要开始赚取奖励,请使用以下 URL 链接到我们的网站:
+
+[Custom:1]
+
+谢谢你,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>标志： [Custom:0]
+说明： [Custom:1]
+图片： [Custom:2]
+每人费用/费用： [Custom:3]
+印象： [Custom:4]
+开始日期： [Custom:5]
+结束日期： [Custom:6]
+意见： [Custom:7]
+点击次数： [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>日期： [Custom:0]
+公司名称: [Custom:1]
+您的姓名: [Custom:2]
+姓名: 电子邮件: [Custom:3]
+单位： [Custom:4]
+街道： [Custom:5]
+城市： [Custom:6]
+区域： [Custom:7]
+国家： [Custom:8]
+邮政编码: [Custom:9]
+电话： [Custom:10]
+传真： [Custom:11]
+细胞： [Custom:12]
+电子邮件： [Custom:13]
+网站： [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 供应商申请</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>亲爱的 [Custom:0] [Custom:1],
+
+ [Custom:2]您访问的域名已经过期 [Portal:PortalName].
+
+ 谢谢你,
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 供应商申请</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户帐号:</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>已尝试访问被锁定的用户帐户 (用户名: [Custom:0] ) 关于 [Date:Current]. 你可能想进一步调查这件事 . . .
+
+谢谢你,
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;域名注册 {0} 404 - 页面不存在 页面不存在.&lt;/p&gt;
+   &lt;p&gt;该系统支持从单个数据库/代码基多个网站。 为了实现这一点,它将客户端浏览器请求的 URL 转换为 Portals 数据库表中的有效 Portal 行。 下面的步骤描述了该过程:&lt;/p&gt;
+    1. 关于《公约》的决定 list-style-type: 十进制; list-style-position: 外部;"&gt;
+        &lt;li&gt;&lt;strong&gt;网络服务器处理&lt;/strong&gt;&lt;br /&gt;
+            1. 关于《公约》的决定list-style-type: 光盘;"&gt;
+                &lt;li&gt;当 Web 服务器收到客户端浏览器的请求时,它会将目标 URL 资源上的文件名扩展名与 IIS 中定义的应用程序扩展映射进行比较。&lt;/li&gt;
+                &lt;li&gt;根据相应匹配,IIS 然后将请求发送到定义的可执行路径(ASP.NET 请求的情况下为 aspnet_isapi.dll ) 。&lt;/li&gt;
+                &lt;li&gt;aspnet_isapi.dll 引擎在从 Application_BeginRequest 开始的有序事件系列中处理请求。&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;请求的内容(请求的内容)&lt;/strong&gt;&lt;br /&gt;
+            1. 关于《公约》的决定list-style-type: 光盘;"&gt;
+                &lt;li&gt;请求URL是根据"/"字符解析的&lt;/li&gt;
+                &lt;li&gt;域名是使用每个相关的解析URL段构建的。&lt;br /&gt;
+                    &lt;br /&gt;
+                    例如：&lt;br /&gt;
+
+                    网址：www.domain.com/default.aspx 域名注册 www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx 域名: 华夏网络&lt;br /&gt;
+                    网址：localhost/DotNetNuke/default.aspx 域名注册 localhost/DotNetNuke&lt;br /&gt;
+                    网址：www.domain.com/virtualdirectory/default.aspx 域名注册 www.domain.com/virtualdirectory&lt;br /&gt;
+                    网址：www.domain.com/directory/default.aspx 域名注册 www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;使用域名,应用程序查询数据库(PortalAlias 表 - HTTPAlias 列)以找到匹配的记录。&lt;br /&gt;
+                    &lt;br /&gt;
+                    注意: 如果您要将应用程序安装到远程服务器,则必须根据上面定义的规则修改表 PortalAlias 中具有正确 PortalID 的记录的 HTTPAlias 字段值。 &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;配置错误&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;您的 DNN 安装似乎有安全设置问题(最可能是权限 ) 。 DNN 具有广泛的文件上传功能,可用于内容、模块和主题。 这些功能需要自定义安全设置,以便应用程序能够在您的网站上创建和删除文件。&lt;/p&gt;     &lt;p&gt;在您的网络服务器上,使用 Windows Explorer 浏览到网站的根文件夹(默认情况下为 C : \ DotNetNuke ) 。 右键单击文件夹,并从弹出菜单中选择"共享和安全 " 。 选择"安全"标签。 添加相应的用户帐户,并为 ASP.Net 用户设置适当的权限,该权限在托管您网站的 IIS 应用程序池的高级设置中指定。&lt;/p&gt;     标签:左边; list-style-type: 无; list-style-position: 外部;"&gt;         &lt;li&gt;&lt;strong&gt;如果使用一个名为"NT AUTHORITY"的内置帐户\N服务中心"&lt;/strong&gt;&lt;br/&gt;             1. 关于《公约》的决定list-style-type: 圆圈;"&gt;                 &lt;li&gt;用户帐户必须被授予读取、写入、读取和执行以及修改权限。&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;如果使用"ApplicationPoolIdentity " ( 推荐)&lt;/strong&gt;&lt;br/&gt;             1. 关于《公约》的决定list-style-type: 圆圈;"&gt;                 &lt;li&gt;首页 » 用户帐户[AppPool Name] (取代 [AppPool Name] 必须授予 IIS 应用程序池的实际名称)读取、写入、读取和执行以及修改权限。&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>发生错误了!</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>批量电子邮件报告 '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;批量邮件报告&lt;/h1&gt;
+    开始运行时间： [Custom:0]&lt;br /&gt;
+    电子邮件收件人： [Custom:1]&lt;br /&gt;
+    电子邮件： [Custom:2]&lt;br /&gt;
+    完成的行动： [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    状态报告： &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>开始运行时间： [Custom:0]
+电子邮件收件人：      [Custom:1]
+电子邮件：        [Custom:2]
+完成的行动：  [Custom:3]
+
+错误数: 1     {0}
+状态报告:
+[Custom:5]
+--------------------------------
+收件人: 您的电子邮件地址:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>发送过程中没有出现错误。</value></data><data name="Return.Text" xml:space="preserve"><value>返回上一页</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>发生了一个未处理的错误。</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>访问错误 [{0}:{1}], {0} 是未知对象源令牌。</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>访问错误 [{0}:{1}], 进入 {1} 数据源的限制 {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>访问错误 [{0}:{1}], {1} 数据源未知 {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>部署模块</value></data><data name="Authentication.String" xml:space="preserve"><value>认证</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MIT许可证 (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;版权所有 (c) .NET基金会和贡献者&lt;/h3&gt;
+&lt;p&gt;版权所有: 华夏网络&lt;/p&gt;
+
+&lt;p&gt;任何人获得本网站副本,均可免费使用本网站。
+软件和相关文档文件(以下简称“软件 ” ) ,以处理
+您同意,您不得对任何资料作商业性利用,包括但不限于在未经中国机械网授权高层管理人员事先书面批准的情况下,复制在中国机械网网站上展示的任何资料。
+使用、复制、修改、合并、出版、分发、再授权和/或出售
+软件的副本,并允许向其提供软件的人员
+1. 根据下列条件:&lt;/p&gt;
+
+&lt;p&gt;上述版权声明和本许可声明应包含在所有
+软件的副本或实质性部分。&lt;/p&gt;
+
+&lt;p&gt;软件按"原样"提供,不作任何形式的保证,明示或暗示的。
+包括但不限于适销性、适用于某一特定用途和无侵权行为等方面的保证。
+适合特定用途和非侵权。 无论如何，
+作者或版权所有者不对任何索赔、损害或其他
+赔偿责任，不论是合同、侵权行为还是其他行动，
+您同意,根据本协议的任何规定终止您使用“服务”之措施可在不发出事先通知的情况下实施,并承认和同意,中国地暖网可立即使您的帐户无效,或撤销您的帐户以及在您的帐户内的所有相关资料和档案,和/或禁止您进一步接入该等档案或“服务 ” 。
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>无法加载模块: {0}错误: 您访问的页面不存在 {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 用户帐号:</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的用户帐号: [Portal:PortalName] 已更新以修改对以下安全角色的访问权限:
+
+作用： [Custom:0]
+说明： [Custom:1]
+生效日期： [Custom:2]
+到期日期： [Custom:3]
+
+感谢您发送编修。
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>此缓存提供程序不需要 PurgeCache 功能。</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>您被重定向到默认登录页面,因为为此网站设置的登录页面不包含有效的 DNN 帐户登录模块,或者权限未正确设置。</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您已经更改密码了 [Portal:PortalName].
+
+请使用以下信息登录:
+
+网站地址: [Portal:URL]
+用户名:   [User:Username]
+
+诚挚地祝贺，
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 密码更新</value></data><data name="ViewSource.Action" xml:space="preserve"><value>发展</value></data><data name="EnglishName.Text" xml:space="preserve"><value>英文名称</value></data><data name="NativeName.Text" xml:space="preserve"><value>原住民姓名</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>中立文化</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>去地理化</value></data><data name="Localize.Action" xml:space="preserve"><value>地方化</value></data><data name="Translate.Action" xml:space="preserve"><value>馬克·翻譯</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>未翻译的标记</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>搜索引擎爬虫管理员</value></data><data name="Manage.Text" xml:space="preserve"><value>管理</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>管理员</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>编辑</value></data><data name="//AboutUs.String" xml:space="preserve"><value>关于我们 联系我们</value></data><data name="//Home.String" xml:space="preserve"><value>家庭</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML编辑器管理器</value></data><data name="//SearchResults.String" xml:space="preserve"><value>搜索结果 搜索</value></data><data name="//UserProfile.String" xml:space="preserve"><value>用户档案</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>用户 {1} 提交的批量邮件 '{0}2004年1月1日至2005年12月31日期间收到的来文 {2} 受益人。 请查看发送报告以了解传输失败的情况,并查看发件人收件箱以了解退回的情况。</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>批量邮件{0}提交</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>新闻&amp;促销</value></data><data name="//OurProducts.String" xml:space="preserve"><value>我们的产品</value></data><data name="//Modules.Text" xml:space="preserve"><value>模块</value></data><data name="//Pages.Text" xml:space="preserve"><value>页数</value></data><data name="//Tools.Text" xml:space="preserve"><value>工具</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>增加了RelationshipType {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>已删除的关系类型 {0} : ID 身份证 {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>更新的关系类型 {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>增加关系 {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>已删除的关系 {0} : ID 身份证 {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>更新的关系 {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>添加 UserRelationshipPreference ID 标识符 {0} 用户ID {1} 关系 ID {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>已删除的 UserRelationshipPreference ID {0} 用户ID {1} 关系 ID {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>更新的 UserRelationshipPreference ID {0} 用户ID {1} 关系 ID {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>添加 UserRelationship ID {0} 用户ID {1}, 相关用户ID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>删除的 UserRelationship ID {0} 用户ID {1}, 相关用户ID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>更新的 UserRelationship ID {0} 用户ID {1}, 相关用户ID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} 想要成为朋友</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} 想要和你做朋友</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} 现在正在跟随你</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>您现在正在被关注 {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>活动提要</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>朋友</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>信息</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>我的个人资料</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>新消息 {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>主题： {0}
+
+{1}
+
+请不要回复此邮件。</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>门户链接</value></data><data name="LogClicks.Text" xml:space="preserve"><value>记录用户,日期和时间的每一次点击</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>跟踪此链接被点击的次数</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>应用程序升级</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>执行一般升级</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>执行脚本</value></data><data name="LogStart.Text" xml:space="preserve"><value>起点 </value></data><data name="LogEnd.Text" xml:space="preserve"><value>结束 </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>权限</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>二 {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>将模块放在这里</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>将此模块拖动到新位置</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>将鼠标移动到一个放置区域。</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>释放鼠标按钮在这里放置模块。</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>风格指南</value></data><data name="//ContactUs.String" xml:space="preserve"><value>联系我们 联系我们</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>文件管理</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>输入的页面URL包含了不能在URL中使用的字符或URL中的非法字符。   这些字符已被移除。  再次点击"更新"按钮,接受修改后的 URL。&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>您访问的页面不存在  如果您希望接受建议的替代方案,请单击保存。</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+请点击这里 :www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;查看电子邮件时出现问题? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;点击这里查看在线。&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;通知&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; 管理您的订阅&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; 在线查看&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;版权 [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; 版权所有: 华夏网络&lt;/p&gt;
+                                    &lt;p&gt;如果您不想再收到电子邮件,请退出。 &lt;a href="[UNSUBSCRIBEURL]"&gt;退订&lt;/a&gt; 来&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的密码: [Portal:PortalName] 已经更改。
+
+请联系网站管理员,并提供您的问题。 [Portal:Email]
+
+诚挚地祝贺，
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 密码更新</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>文件管理</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>此扩展需要完全信任。</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>此扩展需要 Reflection 权限。</value></data><data name="WebPermission.Text" xml:space="preserve"><value>此扩展需要 Web 权限。</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;接受&lt;/a&gt; | &lt;a href="{1}"&gt;查看个人资料&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;跟随回来&lt;/a&gt; | &lt;a href="{1}"&gt;查看个人资料&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>请重新输入密码,验证您的电子邮件地址更改。</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您已经从以下网站请求密码重置令牌: [Portal:PortalName],但您的帐户正在等待批准。
+管理员的职责 [Portal:PortalName] 您的帐户已被通知审核,如果您的帐户获得批准,我们将发送另一封密码重置邮件。
+
+诚挚地祝贺，
+[Portal:PortalName]
+
+*注意: 如果您没有请求密码重置令牌,请忽略此消息。
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 密码提醒</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+下面的用户已经请求密码重置令牌 [Portal:PortalName],但用户帐户正在等待批准。
+用户名: 密码: [User:UserName]
+用户名: [User:DisplayName]
+
+审查此用户后,如果帐户已授权,请重新向该用户发送密码重置电子邮件。
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] 密码提醒请求 密码提醒请求 [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} 503服务不可用</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>目前没有适用于此安装的站点。</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>网站在安装/升级过程中被访问。</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>目前正在进行安装。 请稍后再试!</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>亲爱的 [User:DisplayName],
+
+您的帐户 [Portal:PortalName] 已被删除 返回上一页
+
+网站地址: [Portal:URL]
+用户名: [User:UserName]
+
+如果您对本站有任何疑问,请随时联系我们。 [Portal:Email]
+
+诚挚地祝贺，
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>您的帐户已被禁用 [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,他们,</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>是的，我知道</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>拿到了！</value></data><data name="cc_link.Text" xml:space="preserve"><value>了解更多信息</value></data><data name="cc_message.Text" xml:space="preserve"><value>我们使用cookies来确保您在我们的网站上获得最佳体验。</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>提交的页数</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>页次{0}2016年05月中国农业机械展会{1}请求状态和等待提交。</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>页面核准</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>页次{0}2016年05月中国农业机械展会{1}已进入"待审查和批准"状态。</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>拒绝</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>页面找不到{0}现在,这是我的第一次。{1}国家。</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>已发表页数</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>页次{0}已发布并且现在是活的。</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>弃用的页数</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>页面编辑{0}已经被丢弃了。</value></data><data name="Administrators.Role" xml:space="preserve"><value>行政人员</value></data><data name="All Users.Role" xml:space="preserve"><value>所有人</value></data><data name="Superuser.Role" xml:space="preserve"><value>超级用户</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>未经身份验证的用户</value></data><data name="Registered Users.Role" xml:space="preserve"><value>注册用户</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>未经验证的用户</value></data><data name="Subscribers.Role" xml:space="preserve"><value>订阅者</value></data><data name="Content Editors.Role" xml:space="preserve"><value>内容编辑</value></data><data name="Content Managers.Role" xml:space="preserve"><value>内容管理员</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>管理员可以访问和更改本网站的所有内容,并控制所有网站设置。 他们可以管理用户对网站的访问,并管理其他管理员。  此用户类型无法进行系统级别更改或执行超级用户可以执行的特权管理任务。</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>这是一个平台管理的角色(即您无法从此角色中添加或删除用户 ) 。 这个角色代表网站的任何访问者,无论他们的登录/帐户状态。</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>内容编辑器允许添加和更改本网站的内容。 确切的功能取决于本站使用的模块支持。</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>内容管理员可以决定网站上显示的内容。 他们可以更改内容编辑者贡献的内容,并决定是否发布。 确切的功能取决于本站使用的模块支持什么。</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>订阅者允许自己通过电子邮件从本网站联系。 用户可以将自己从此角色中移除,以便他们可以控制此功能。</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>超级用户(有时称为主机用户)对站点拥有"主机"访问权限,这意味着他们可以访问和更改安装中任何站点的任何内容。 包括添加和删除管理员和其他超级用户。 他们还可以执行系统级任务,例如清除缓存、重新启动应用程序、管理配置文件和配置全局设置。</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>这是一个平台管理的角色(即您无法将用户分配给此角色 ) 。 它是用来表示未登录的用户。</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>如果本网站使用帐户验证,那么任何注册的用户是这个角色的第一部分,而不是"注册用户 " 。 一旦他们被验证(根据设置,通过点击电子邮件链接或由管理员 ) , 那么用户不再是这个角色的成员,并成为一个普通的"注册用户 " 。</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>所有在本网站上拥有账户的用户(如果验证已激活)都已被验证。</value></data></root>

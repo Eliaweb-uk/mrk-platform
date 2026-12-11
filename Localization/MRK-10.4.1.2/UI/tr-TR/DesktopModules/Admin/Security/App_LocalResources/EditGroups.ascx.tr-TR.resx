@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plRoleGroupName.Text" xml:space="preserve"><value>Grup Adı:</value></data><data name="plRoleGroupName.Help" xml:space="preserve"><value>Rol grubunun adını girin.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Açıklama:</value></data><data name="plDescription.Help" xml:space="preserve"><value>Rol grubunun bir tanımını giriniz.</value></data><data name="valRoleGroupName.Text" xml:space="preserve"><value>Geçerli bir isim girmeniz gerekiyor.</value></data><data name="ControlTitle_editgroup.Text" xml:space="preserve"><value>Rol Grubu Düzenle</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Rol Gruplarını Düzenle Hakkında&lt;/h1&gt;&lt;p&gt;Yöneticiler, web siteleri için tanımlanmış güvenlik rol gruplarını yönetebilir. Bu modül yeni gruplar ekleme, mevcut grupları değiştirme ve grupları silme olanağı sunar.&lt;/p&gt;</value></data><data name="DuplicateRoleGroup.Text" xml:space="preserve"><value>Aynı isimli bir rol grubu zaten mevcuttur. Yeni grup eklenmemiştir.</value></data></root>

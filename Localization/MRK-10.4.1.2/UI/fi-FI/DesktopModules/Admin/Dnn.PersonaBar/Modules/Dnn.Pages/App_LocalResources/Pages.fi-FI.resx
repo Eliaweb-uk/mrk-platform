@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>Sinun on valittava vähintään yksi sivu, joka viedään.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Sivut</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Sivut</value></data><data name="Description.Label" xml:space="preserve"><value>Kuvaus</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Kotihakemisto</value></data><data name="Title.Label" xml:space="preserve"><value>Otsikko</value></data><data name="Delete.Text" xml:space="preserve"><value>Poista</value></data><data name="Edit.Text" xml:space="preserve"><value>Muokkaa</value></data><data name="Settings.Text" xml:space="preserve"><value>Asetukset</value></data><data name="View.Text" xml:space="preserve"><value>Näytä</value></data><data name="Hidden.Text" xml:space="preserve"><value>Sivu on piilotettu valikkoon</value></data><data name="Cancel.Text" xml:space="preserve"><value>Peruuta</value></data><data name="Continue.Text" xml:space="preserve"><value>Jatka</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Puuttuvien kielten lisääminen on valmis. Vain pääsivulle kuuluvat kielet lisättiin.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>Paikallistuksen päivittäminen voi kestää muutaman minuutin riippuen moduulien määrästä. Odota, kunnes prosessi on valmis.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>- Valmis!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Vedä sivu sijaintiin</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Et voi vetää sivua itsensä lapsena.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Vahvista, että haluat poistaa tämän sivun.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Vedä sivu haluamaasi paikkaan.</value></data><data name="Search.Text" xml:space="preserve"><value>Etsi</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Sivun nimi</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Sivun otsikko</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Tapahtui virhe.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Haluatko varmasti poistaa moduulin "[MODULETITLE]" tältä sivulta?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Sivukartta Prioriteetti</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>Anna haluttu prioriteetti (0 ja 1.0 välillä). Tämä auttaa määrittämään, miten tämä sivu sijoittuu Googlessa suhteessa sivustosi muihin sivuun (oletus on 0,5).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Sivun otsikkotunnisteet</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Syötä kaikki tunnisteet (esim. Meta-tunnisteet (meta tags) jotka tulisi esittää tämän sivun HTML:n "HEAD"-tunnisteessa.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Lisää tunniste</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>Nimi</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Nimi on pakollinen</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Nimi on jo olemassa</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Nimen tulee olla enintään 30 merkkiä pitkä</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Sisältö</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Sisältö on pakollinen</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Oletko varma, että haluat poistaa tämän tagin?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>Poista</value></data><data name="AddUrl.Text" xml:space="preserve"><value>Lisää URL-osoite</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>Tämän sivun URL-osoitteet</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL-osoitteen tyyppi</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Luonut:</value></data><data name="None.Text" xml:space="preserve"><value>Ei mitään</value></data><data name="Include.Text" xml:space="preserve"><value>Sisällytä</value></data><data name="Exclude.Text" xml:space="preserve"><value>Sulje pois</value></data><data name="Security.Text" xml:space="preserve"><value>Turvallisuus</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Suojattu yhteys</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Määritä, halutaanko tämän sivun pakottaminen käyttämään suojattua yhteyttä (SSL) vai ei. Tämä asetus on käytössä vain, jos järjestelmänvalvoja on ottanut SSL:n käyttöön sivuston asetuksissa.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>Salli indeksointi</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Tämä asetus määrittää, indeksoivatko hakurobotit sivun. Se käyttää INDEX/NOINDEX-arvoja ROBOTS-sisältötunnisteelle.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Välimuistin asetukset</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Tulostusvälimuistin tarjoaja</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Valitse palveluntarjoaja, jota haluat käyttää tällä sivulla.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Välimuistin kesto (sekuntia)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Anna kesto (sekunneissa), jonka ajan sivu on välimuistissa. Tämän on oltava kokonaisluku.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Sisällytä / poissulje Params oletusarvoisesti</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Jos asetus on INCLUDE, kaikki kyselymerkkijonoparametrin arvon muutokset johtavat siihen, että tulostusvälimuistissa on uusi kohde. Jos asetus on EXCLUDE, kyselymerkkijonoparametreja ei käytetä välimuistiin tallennetun sivun muuttamiseen.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Sisällytä parametrit välimuistin validointiin</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Luettelo kyselymerkkijonoparametrien nimistä (eroteltu pilkuilla), jotka on SISÄLLYTETTÄVÄ välimuistiin tallennettujen sivujen muunnelmiin. Tämä asetus on voimassa vain, kun yllä oleva oletus on EXCLUDE-asetus kyselymerkkijonoparametreille välimuistissa olevista sivuvariaatioista.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Sulje pois parametrit välimuistin validoinnissa</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Luettelo kyselymerkkijonoparametrien nimistä (eroteltu pilkuilla), jotka on SULJETTAVA POIS välimuistiin tallennettujen sivujen muunnelmista. Tämä asetus on voimassa vain, kun yllä oleva oletus on asetettu arvoon INCLUDE-kyselymerkkijonoparametrit välimuistissa olevista sivuvariaatioista.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Vaihda rajoituksilla</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Anna sivun välimuistiin talletettavien muunnelmien enimmäismäärä. Tämän on oltava kokonaisluku. (Huomaa, että tämä ominaisuus estää mahdolliset palvelunestohyökkäykset.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Tällä sivulla olevat moduulit</value></data><data name="NoModules.Text" xml:space="preserve"><value>Tällä sivulla ei ole moduuleja.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Lisäasetukset</value></data><data name="Appearance.Text" xml:space="preserve"><value>Ulkonäkö</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Kopioi ulkoasu laskeville sivuille</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Kopiointioikeudet jälkeläissivuille</value></data><data name="Layout.Text" xml:space="preserve"><value>Asettelu</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Sivusäiliö</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Sivun tyylikuva</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Sivun teema</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Valittu teema otetaan käyttöön tällä sivulla.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Valittu asettelu otetaan käyttöön tällä sivulla.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Valittu säilö otetaan käyttöön kaikille tämän sivun moduuleille.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Teeman asettelu ja säiliö</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Tämä kenttä on pakollinen</value></data><data name="AddPage.Text" xml:space="preserve"><value>Lisää sivu</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Sivun asetukset</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Lisää useita sivuja</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Tarkennettuja suodattimia</value></data><data name="Clear.Text" xml:space="preserve"><value>Tyhjennä</value></data><data name="Apply.Text" xml:space="preserve"><value>Käytä</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Tämä on sivun nimi. Syöttämäsi teksti näkyy valikkojärjestelmässä.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Näyttö valikossa</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Voit valita, haluatko sisällyttää sivun päänavigointivalikkoon vai et. Jos sivu ei ole valikon osa, voit silti linkittää siihen sen URL-osoitteen perusteella.</value></data><data name="Name.Text" xml:space="preserve"><value>Nimi</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Ota aikataulutus käyttöön</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Ota ajoittaminen käyttöön tälle sivulle.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Aloituspäivämäärä</value></data><data name="EndDate.Text" xml:space="preserve"><value>Päättymispäivä</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Kirjoita sivun otsikko. Otsikko näkyy selainikkunan otsikossa. SEO:lle suositellaan 50 - 60 merkkiä</value></data><data name="Keywords.Text" xml:space="preserve"><value>Avainsanat</value></data><data name="Tags.Text" xml:space="preserve"><value>Tunnisteet</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Olemassa oleva sivu</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Ohjaa sivustosi olemassa olevalle sivulle.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Uudelleenohjaus absoluuttiseen tai suhteelliseen URL-osoitteeseen.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Pysyvä uudelleenohjaus</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Valitse tämä ruutu, jos haluat ilmoittaa asiakkaalle, että tätä sivua on pidettävä pysyvästi siirrettynä. Tämän ansiosta hakukoneet voivat muokata URL-osoitteitaan niin, että ne linkittävät suoraan resurssiin. Tämä ohitetaan, jos LinkType on None.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Avaa linkki uudessa ikkunassa</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Avaa linkki uudessa selainikkunassa</value></data><data name="Save.Text" xml:space="preserve"><value>Tallenna</value></data><data name="Details.Text" xml:space="preserve"><value>Yksityiskohdat</value></data><data name="Permissions.Text" xml:space="preserve"><value>Oikeudet</value></data><data name="Modules.Text" xml:space="preserve"><value>Moduulit</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Lisää</value></data><data name="Created.Text" xml:space="preserve"><value>Luotu</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] by [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Sivun pääsivu</value></data><data name="Status.Text" xml:space="preserve"><value>Tila</value></data><data name="PageType.Text" xml:space="preserve"><value>Sivun tyyppi</value></data><data name="PageId.Text" xml:space="preserve"><value>Sivun tunnus</value></data><data name="Standard.Text" xml:space="preserve"><value>Standardi</value></data><data name="Existing.Text" xml:space="preserve"><value>Olemassa oleva</value></data><data name="File.Text" xml:space="preserve"><value>Tiedosto</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>Tyylisivu, joka ladataan vain tätä sivua varten. Tiedoston on oltava nykyisen verkkosivuston kotihakemistossa tai alikansiossa.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>Aseta sivu säiliö</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>Aseta sivun asettelu</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>Aseta sivun teema</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Takaisin sivulle</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Muutoksia ei ole tallennettu</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Automaattinen</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>Ulkonäkö on kopioitu jälkeläissivuille onnistuneesti</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>Oikeudet on kopioitu onnistuneesti jälkeläissivuille</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Moduuli "[MODULETITLE]" on poistettu onnistuneesti</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Bulk-sivuasetukset</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Lisäämättömien sivujen määrä</value></data><data name="AddPages.Text" xml:space="preserve"><value>Lisää sivu(ja)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Validate Page(s)</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Tällä teemalla ei ole mitään säiliöitä</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Tällä teemalla ei ole mitään asetteluja</value></data><data name="NoThemes.Text" xml:space="preserve"><value>Sivustollasi ei ole vielä mitään sisältöä.</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Valitse teema, johon haluat ladata kontteja</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Valitse teema, jonka haluat ladata asetteluihin</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Sinun on valittava asettelu ja säiliö, jotta voit suorittaa tämän toiminnon.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Haluatko varmasti sulkea? Muutoksia on tehty, ja ne häviävät. Haluatko jatkaa? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Samaa nimeä käyttävä sivu on jo olemassa, {0} Samalla URL-polulla {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Sivulla on jo sivu, jolla on sama URL-polku {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Valitsemaasi sivun nimeä käytetään jo toisella sivulla, joka on samalla tasolla sivuhierarkiassa.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>Tämän niminen sivu on jo olemassa roskakoriin.  Voit palauttaa tämän sivun käyttämällä roskakoria.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>Yksi sivu per rivi, edessä "&gt;" luoda hierarkia</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] tai [PAGES_TOTAL] 1 sivua luotiin.</value></data><data name="System.Text" xml:space="preserve"><value>Järjestelmä</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Välilehden nimi on tyhjä</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} Sivun otsikko on virheellinen.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Syötetty sivun URL-osoite sisältää merkkejä, joita ei voi käyttää URL-osoitteessa tai jotka ovat URL-osoitteen laittomia merkkejä.   Nämä merkit on poistettu.  Hyväksy muokattu URL-osoite napsauttamalla Päivitä-painiketta uudelleen.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Valitse kelvollinen sivustoalias tälle mukautetulle URL-osoitteelle.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>URL-osoite on olemassa olevan URL-osoitteen kaksoiskappale.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>Pyyntö on virheellinen</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Lisää valinnainen kyselymerkkijono uudelleenohjauksen URL-osoitteeseen, jotta URL-osoite vastaa Polkua ja kaikkia vastaavia kyselymerkkijonoparametreja. Kyselymerkkijono on URL-osoitteen segmentti, joka on URL-osoitteen ensimmäisen ?-merkin oikealla puolella. Esimerkiksi example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Kyselyn merkkijono</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Jos valittu sivustoalias on eri kuin ensisijainen sivustoalias, valitse käyttöasetus.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Valittu sivuston aliaskäyttö</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Sivu ja alasivut</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>Sama kuin pääsivu</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Vain tällä sivulla</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Valitse sivun alias, jos haluat käyttää tiettyä aliasta.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Sivustoalias</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>Määritä URL-osoitteen polku. Älä kirjoita http://-osoitetta tai sivuston aliasta.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL- polku</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>Valitse 'Aktiivinen' tai 'Uudelleenohjaus'. Aktiivinen tarkoittaa, että URL-osoitetta käytetään sivun URL-osoitteena ja se palauttaa HTTP-tilakoodin 200. "Uudelleenohjaus" tarkoittaa, että syötetty URL-osoite ohjataan nykyisen sivun aktiiviseen URL-osoitteeseen.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL-osoitteen tyyppi</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Lähetetty URL-osoite ei ole käytettävissä.  Jos haluat hyväksyä ehdotetun vaihtoehdon, klikkaa Tallenna.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Haluatko varmasti poistaa tämän URL-osoitteen?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Ei määritelty &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta kopioida käyttöoikeuksia alasivuille</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>Tallenna mallina</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Takaisin sivun asetuksiin</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Kaksoiskappale</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Päähaara</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Moduuliasetukset</value></data><data name="TopPage.Text" xml:space="preserve"><value>Alkuun »</value></data><data name="Folder.Text" xml:space="preserve"><value>Kansio</value></data><data name="TemplateName.Text" xml:space="preserve"><value>Mallin nimi</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Sisällytä sisältö</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Valitse vientikansio, johon malli tallentuu.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Kirjoita sivumallin nimi.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Kirjoita mallin kuvaus.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat sisällyttää moduulin sisällön.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Hae kansioista</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Sivumalline on luotu {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>Sivun ei voi muuntaa neutraaliksi kulttuuriksi, koska siinä on lapsisivuja.</value></data><data name="Detached.Text" xml:space="preserve"><value>Irrotettava {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Tämä moduuli on poistettu, ja se on roskakoriin.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Moduuli: {0}&lt;br/&gt;ModuleTitle: {1}&lt;br/&gt;- Herra: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>Sinulla ei ole riittäviä oikeuksia muokata tämän moduulin otsikkoa.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Ei käännetty {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Viite {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Viite Oletuskieli {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Käännetty {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Jokin meni pieleen ilmoittaessasi kääntäjälle.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>Kääntäjät onnistuneesti ilmoitettu.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>Seuraavalla sivulla on uutta sisältöä valmiina käännöstä varten&lt;br/&gt;Sivu: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Uusi sisältö valmis käännökseen</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Tee sivusta käännettävissä</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Tee sivusta neutraali</value></data><data name="Site.Text" xml:space="preserve"><value>Sijainti</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Sivun malline ei ole kelvollinen xml-dokumentti.  Valitse toinen malli ja yritä uudelleen.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Lisää puuttuvat kielet</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Ilmoita kääntäjät</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Päivitä lokalisointi</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Tämä on "Kielineutraali" sivu, mikä tarkoittaa sitä, että sivu näkyy kaikilla sivuston kielillä. Kielineutraaleja sivuja ei voi kääntää.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>Jos haluat muuttaa tämän käännettäviksi sivuille, klikkaa tätä painiketta.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Jaettu: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Jaettu: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Lähetä ilmoitus kääntäjille</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Kirjoita viesti, joka lähetetään kääntäjille</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Kopioi moduuli</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Käännetty</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Julkaistu</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Tämä poistaa kaikki sivun käännetyt versiot. Vain sivun oletuskulttuuriversio säilyy. Haluatko varmasti tehdä tämän?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Sivu päivitetty onnistuneesti</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Sivu poistettu onnistuneesti</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Poista sivu käytöstä</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Jos sivu on poistettu käytöstä, sitä ei voi klikata missään navigointivalikossa. Tätä asetusta käytetään antamaan paikkamerkkejä lapsivalikon kohteille.</value></data><data name="Description.Text" xml:space="preserve"><value>Kuvaus</value></data><data name="Title.Text" xml:space="preserve"><value>Otsikko</value></data><data name="AddRole.Text" xml:space="preserve"><value>Lisää</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Aloita kirjoittaminen roolin lisäämiseksi</value></data><data name="AddUser.Text" xml:space="preserve"><value>Lisää</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>Lisää käyttäjä kirjoittamalla</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Muokkaa</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Roolin lisääminen käyttöoikeuksien määrittämiseksi roolin mukaan</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>Lisää käyttäjä, jotta voit määrittää käyttöoikeudet käyttäjän mukaan</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Suodata ryhmän mukaan:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>OIKEUDET ROOLILLE</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>Käyttäjän oikeudet</value></data><data name="Role.Text" xml:space="preserve"><value>Rooli</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Piilotettu</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Näkyvät</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>Poissa käytöstä</value></data><data name="User.Text" xml:space="preserve"><value>Käyttäjä</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Sivuston oletus</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Tyhjennä välimuisti - Tämä sivu</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Nykyinen välimuistin määrä: {0} Muunnelmia tästä sivusta</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>Välimuistin keston on oltava kokonaisluku.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Variaatio rajan mukaan -arvon on oltava kokonaisluku.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Lisää tunnisteita</value></data><data name="On.Text" xml:space="preserve"><value>- On.</value></data><data name="Off.Text" xml:space="preserve"><value>Pois</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Etusivu</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>Käyttäjä ei saa käyttää tätä menetelmää.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Sivua ei löydy - Page not found</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Sivua ei löytynyt.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Sinun on määritettävä kelvollinen numero Sivun tunnus -kenttään</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Kelvollista sivun tunnusta ei ole määritetty</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Joko Page Id tai Page Name lipun --name pitäisi määrittää.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Jos määrität --{0} Lipun arvoksi on asetettava joko Tosi tai Epätosi.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>Kun määritetään --{0}, sinun on annettava kelvollinen numeerinen sivun (välilehden) tunnus</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Sivua ei löytynyt.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>- Se...{0} Flag-arvon on oltava kelvollinen sivun (välilehden) tunnus;.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>Sivua ei ole olemassa.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>Sivu on luotu</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Uuden sivun luominen ei onnistu</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} Tämä kenttä on pakollinen.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Sinun täytyy antaa Tosi tai Epätosi --{0} Lippu.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>Etsimääsi sivua ei löytynyt.{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>- Se...{0} Lipun arvo ei voi olla sama kuin sivu, jota yrität päivittää</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Mitään päivitettävää! Kerro mitä päivittää lippuilla kuten --{0} --{1} --{2} --{3}, jne.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Poistaa sivun portaalista ja lähettää sen roskakoriin. Turvallisuuden lisäämiseksi tämä menetelmä ei salli lapsisivujen, isäntäsivujen tai //Admin-polun sivujen poistamista.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Määrittää nimenomaisesti poistettavaksi sivun tunnuksen. Lipun nimen käyttö ei ole pakollista. Voit yksinkertaisesti antaa tunnusarvon ensimmäisenä argumenttina. Pakollinen, jos &lt;span class="mono"&gt;--sulkeet&lt;/span&gt; Ei ole määritelty.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Poistettavan sivun nimi (ei otsikko).</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>Sivu/välilehti-tunnus, joka on sivun pääsivulla sivuhierarkiassa. Tarvitaan vain, jos --name on määritetty delete-parametriksi ja sivu ei ole juuripalvelimessa.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Poista sivu sivulta ID&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Poista sivu nimellä toisen pääsivun alla&lt;/h4&gt;
+    &lt;p&gt;HUOMAUTUS: Tällä hetkellä Prompt ei salli sinun poistaa sivuja, joilla on lapsisivuja.&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Tarjoaa tietoja määritetyltä sivulta.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Sivut vs. Välilehti&lt;/strong&gt;: Historiallisista syistä, DNN
+        Sisäisesti viittaa sivuille nimellä &amp;quot;tabletti&amp;quot;. Joten, aina kun näet viittauksen &lt;em&gt;välilehti&lt;/em&gt;
+        tai &lt;em&gt;sivu&lt;/em&gt;, muista, että ne ovat samanarvoisia. Kehotteen palauttamat arvot ovat yleensä
+        Käytä DNN:n sisäisiä nimeämiskäytäntöjä (tästä syystä &lt;em&gt;välilehti&lt;/em&gt;), vaikka Prompt'n oma syntaksi käyttää yleensä sanaa &lt;em&gt;sivu&lt;/em&gt; sen sijaan, että &lt;em&gt;välilehti&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Määrittää noudettavan sivun tunnuksen. Lipun käyttö ei ole pakollista. Voit yksinkertaisesti antaa tunnusarvon ensimmäisenä argumenttina.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Sivun nimi (ei otsikko).</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>Sivu/välilehti-tunnus, joka on sivun pääsivulla sivuhierarkiassa. Tarvitaan vain, jos --name on määritetty get-parametriksi ja sivu ei ole juuripalvelimessa.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Hae sivu sivulta (välilehti) ID&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Hae sivu sivun nimen mukaan&lt;/h4&gt;
+        &lt;p&gt;
+            HUOMAUTUS: Et voi noutaa isäntäsivuja tällä menetelmällä, koska se noutaa vain portaalin sivut. Isäntäsivut sijaitsevat teknisesti portaalin ulkopuolella. Voit kuitenkin hakea ne käyttämällä sivun tunnusta (TabID DNN-kielenkäytössä).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Koti&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Otsikko&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Oma sivusto -&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Säiliö&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Teema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Aperture/default.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Polku&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Kotisivu&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;tosi&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Avainsanat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, Kehote&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Kuvaus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Gnome, gnome alueella....&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Hae sivu sivun nimen ja pääsivun mukaan&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Sivu 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Otsikko&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Sivu 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Säiliö&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Teema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Polku&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Sivu1//Sivu1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;tosi&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Avainsanat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Kuvaus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Sivu 1 on vanhempi. Sivu 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>Siirrytään määritetylle sivulle DNN-portaalissa</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Määritä sen sivun sivu (välilehti) -tunnus, jolle haluat siirtyä. Palvelun käyttöehdot &lt;span class="mono"&gt;-- id&lt;/span&gt; Lippua ei tarvita. Yksinkertaisesti siirrä Page ID ensimmäisenä argumenttina komennon nimen jälkeen</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Sivun nimi (ei otsikko).</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>Sivu/välilehti-tunnus, joka on sivun pääsivulla sivuhierarkiassa. Tarvitaan vain, jos --name on määritetty goto-parametriksi ja sivu ei ole juuri.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Siirry sivuston sivulle&lt;/h4&gt;
+    &lt;p&gt;Tämä komento siirtää selaimen sivulle, jonka sivun tunnus on 74.&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Haetaan luettelo sivuja, jotka perustuvat määritettyihin kriteereihin&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Sivut vs. Välilehti&lt;/strong&gt;: Historiallisista syistä, DNN
+        Sisäisesti viittaa sivuille nimellä &amp;quot;tabletti&amp;quot;. Joten, aina kun näet viittauksen &lt;em&gt;välilehti&lt;/em&gt;
+        tai &lt;em&gt;sivu&lt;/em&gt;, muista, että ne ovat samanarvoisia. Kehotteen palauttamat arvot ovat yleensä
+        Käytä DNN:n sisäisiä nimeämiskäytäntöjä (tästä syystä &lt;em&gt;välilehti&lt;/em&gt;), vaikka Prompt'n oma syntaksi käyttää yleensä sanaa &lt;em&gt;sivu&lt;/em&gt; sen sijaan, että &lt;em&gt;välilehti&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Jos &lt;span class="mono"&gt;tosi&lt;/span&gt;, vain sivut, jotka on poistettu (eli DNN:n roskakorissa) palautetaan. Jos &lt;span class="mono"&gt;epätosi&lt;/span&gt; Jos valitset "Poista sivut", palautetaan vain ne sivut, joita ei ole poistettu. Jos lippu on määritetty, mutta sillä ei ole arvoa, &lt;span class="mono"&gt;tosi&lt;/span&gt; Tämä on oletettu. Jos lippua ei määritetä, palautetaan sekä poistetut että poistamattomat sivut.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Nouda vain sivuja, joiden nimi vastaa lauseketta. Voi käyttää tähti-jokeria (&lt;span class="mono"&gt;*&lt;/span&gt;) vastaamaan vähintään 0 merkkiä.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>Sen pääsivun sivun tunnus (välilehtitunnus), jonka alasivut haluat noutaa. Jos ensimmäinen argumentti on kelvollinen sivun tunnus, sinun ei tarvitse käyttää nimenomaisesti --parentid-lippua</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Nouda vain sivuja, joiden polku vastaa lauseketta. Voi käyttää tähti-jokeria (&lt;span class="mono"&gt;*&lt;/span&gt;) vastaamaan vähintään 0 merkkiä.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Nouda vain sivuja, joiden ulkoasu vastaa lauseketta. Voi käyttää tähti-jokeria (&lt;span class="mono"&gt;*&lt;/span&gt;) vastaamaan vähintään 0 merkkiä.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Nouda vain sivuja, joiden otsikko vastaa lauseketta. Voi käyttää tähti-jokeria (&lt;span class="mono"&gt;*&lt;/span&gt;) vastaamaan vähintään 0 merkkiä.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Listaa kaikki sivut nykyisestä portaalista&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nimi&lt;/th&gt;
+                    &lt;th&gt;Otsikko&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Teema&lt;/th&gt;
+                    &lt;th&gt;Polku&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;OnPoistettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Koti&lt;/td&gt;
+                    &lt;td&gt;Koti 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Aperture/default.ascx&lt;/td&gt;
+                    &lt;td&gt;//Kotisivu&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Sivu 1 / 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Sivu 1 / 1&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Tapahtumavirta&lt;/td&gt;
+                    &lt;td&gt;Tapahtumavirta&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Activity Feed&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33 sivua löytyi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Luettelo pääsivun lapsisivuista&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nimi&lt;/th&gt;
+                    &lt;th&gt;Otsikko&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Teema&lt;/th&gt;
+                    &lt;th&gt;Polku&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;OnPoistettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Sivuston asetukset&lt;/td&gt;
+                    &lt;td&gt;Sivuston asetukset&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Ylläpitäjä//SiteSettings&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Laajennukset&lt;/td&gt;
+                    &lt;td&gt;Laajennukset&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//Laajennukset&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Tietoturvaroolit&lt;/td&gt;
+                    &lt;td&gt;Tietoturvaroolit&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Ylläpitäjä//Suojausroolit&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 sivua löytyi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Kaikki sivut roskakoriin&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nimi&lt;/th&gt;
+                    &lt;th&gt;Otsikko&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Teema&lt;/th&gt;
+                    &lt;th&gt;Polku&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;OnPoistettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Sivu 1 / 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Sivu 1 / 1&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 sivu löytyi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Luettelo kaikista &amp;quot;Hallinto&amp;quot; Sivut Admin-valikossa&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Nimi&lt;/th&gt;
+                    &lt;th&gt;Otsikko&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Teema&lt;/th&gt;
+                    &lt;th&gt;Polku&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;OnPoistettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Tiedostojen hallinta&lt;/td&gt;
+                    &lt;td&gt;Tiedostojen hallinta&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;Tiedosto&lt;span class="bg-info"&gt;Hallinto&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Sivuston uudelleenohjauksen hallinta&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;SivustoRedirection&lt;span class="bg-info"&gt;Hallinto&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Laite esikatselun hallinta&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;DevicePreview&lt;span class="bg-info"&gt;Hallinto&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 sivua löytyi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Sivun koko. Max on 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Sivunumero näyttää tietueet.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Jos &lt;span class="mono"&gt;tosi&lt;/span&gt;, vain navigointivalikossa näkyvät sivut palautetaan. Jos &lt;span class="mono"&gt;epätosi&lt;/span&gt; Silloin vain piilotetut sivut palautetaan. Jos lippu on määritetty, mutta sillä ei ole arvoa, &lt;span class="mono"&gt;tosi&lt;/span&gt; Tämä on oletettu. Jos lippua ei määritetä, palautetaan sekä näkyvät että piilotetut sivut.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Luo uuden sivun portaaliin</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>Sivulle käytettävä kuvaus</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Sivulle käytettävät avainsanat</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Sivulle käytettävä nimi. - Mitä? &lt;code&gt;--name&lt;/code&gt; flag-argumenttia ei tarvitse nimetä eksplisiittisesti, jos ensimmäinen argumentti on merkkijono eikä flag.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Jos haluat, että tämä on sivun alasivu, määritä kyseisen sivun tunnus sivun tunnisteeksi. &lt;span class="mono"&gt;--sulkeet&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Sivun näytettävä otsikko</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>Sivulle käytettävä mukautettu URL-osoite. Jos sitä ei ole määritelty, &lt;span class="mono"&gt;--name&lt;/span&gt; DNN käyttää tätä URL-osoitteen luomiseen</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Jos asetus on tosi, sivu näkyy sivuston navigointivalikossa</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Luo uusi sivu (vähimmäissyntaksi)&lt;/h4&gt;
+    &lt;h5&gt;Implisiittinen käyttö &lt;span class="mono"&gt;--name&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Nimenomaan käyttö &lt;span class="mono"&gt;--name&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Uusi sivu&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Otsikko&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Säiliö&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Teema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Polku&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Uusi sivu&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Avainsanat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Kuvaus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Luo alisivu, jolla on lisäasetuksia&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Oma sub-sivu&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Otsikko&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Tämä on alasivun otsikko&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Säiliö&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Teema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Polku&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Uusi sivu//&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Avainsanat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Näyte, alisivu, prompt, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Kuvaus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Määrittää tai päivittää määritetyn sivun ominaisuudet.</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>Sivulle käytettävä kuvaus</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>Päivitettävän sivun tunnus.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Sivulle käytettävät avainsanat</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Sivulle käytettävä nimi</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Jos haluat, että tämä on sivun alasivu, määritä kyseisen sivun tunnus sivun tunnisteeksi. &lt;span class="mono"&gt;--sulkeet&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Sivun näytettävä otsikko</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>Sivulle käytettävä mukautettu URL-osoite. Jos sitä ei ole määritelty, &lt;span class="mono"&gt;--name&lt;/span&gt; DNN käyttää tätä URL-osoitteen luomiseen</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Jos asetus on tosi, sivu näkyy sivuston navigointivalikossa</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Sivun ominaisuuksien päivittäminen&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Nimi&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Sivu 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Otsikko&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Uuden sivun otsikko&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ParentId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Säiliö&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Teema&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Polku&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//Uusi sivu&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;tosi&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Avainsanat&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Kuvaus&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Sivun pääsivun muuttaminen&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Nimi&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Sivu 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Otsikko&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Sivu 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ParentId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Säiliö&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Teema&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Polku&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;//Sivu 3/5&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;tosi&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Avainsanat&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Näyte, alisivu, prompt, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Kuvaus&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Sivun komennot</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta lisätä sivua.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta muokata tätä sivua</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta kopioida tätä sivua.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>Sinulla ei ole oikeuksia hallita tätä sivua</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta katsella tätä sivua.</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta poistaa tätä sivua.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Et voi poistaa erikoissivua.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Uusi</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Kopio</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Viite</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Suodata muokatun päivämäärävälin perusteella</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Suodata sivutyypin mukaan</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Suodata julkaisutilan mukaan</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Luonnos</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>Yleiset suodattimet</value></data><data name="lblNone.Text" xml:space="preserve"><value>Ei mitään</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>Sivua ei löytynyt.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Julkaistu</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>Tag Filters -haku</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>Kaikki</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>Laajenna kaikki</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>Sivua ei ole valittu.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Sivu luotu onnistuneesti</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Päivämääräväli</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>Päivästä</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Sivu ei löytynyt</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Julkaisupäivä</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>Julkaisun tila</value></data><data name="lblAll.Text" xml:space="preserve"><value>Kaikki</value></data><data name="lblFile.Text" xml:space="preserve"><value>Tiedosto</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Standardi</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Muokattu päivämäärä</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Sivua ei löytynyt.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Hakutulokset sivulta</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Aloita kirjoittaminen suodattaaksesi tunnisteiden mukaan.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Muutettu päivämääräväli</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>Paina {save|[ENTER]} Tallenna tai poista {cancel|[ESC]} Klikkaa peruuttaaksesi</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Selaa tiedostojärjestelmää</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Kuva</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Vedä ja pudota tiedosto tai valitse vaihtoehto</value></data><data name="DragOver.Text" xml:space="preserve"><value>Vedä ja pudota tiedosto</value></data><data name="LinkButton.Text" xml:space="preserve"><value>Syötä URL-linkki</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>Paina {save|[ENTER]} Tallenna tai poista {cancel|[ESC]} Klikkaa peruuttaaksesi</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL-linkki</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Etsi tiedostoja...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Etsi kansioista...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Lataa tiedosto</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Lähetys valmis</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Lähetys epäonnistui</value></data><data name="Uploading.Text" xml:space="preserve"><value>Lataa lisää...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Väärä muoto</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>Suora tai suhteellinen URL-osoite on pakollinen.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>Sinulla ei ole oikeutta tarkastella tätä sivua.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Sivu, johon ohjataan, on pakollinen.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>Kelvollinen tiedosto vaaditaan.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] 1 sivua validoitiin.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Muokkaa sisältöä</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Olet menossa pysyvästi &lt;b&gt;poistaa&lt;/b&gt; the '&lt;b&gt;{0}&lt;/b&gt;' Tämän sivun käännös. Haluatko varmasti jatkaa?</value></data><data name="IconFile.Help" xml:space="preserve"><value>Sivun kuvake on kuva, jota teemasi tai valikkojärjestelmäsi voi käyttää jokaisella sivulla.</value></data><data name="IconFile.Text" xml:space="preserve"><value>Pieni kuvake</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>Sivun kuvake on kuva, jota teemasi tai valikkojärjestelmäsi voi käyttää jokaisella sivulla.</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Suuri kuvake</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Napsauta ottaaksesi käyttöön tämän moduulin lokalisoinnin</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Napsauta poistaaksesi tämän moduulin lokalisoinnin käytöstä</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Tarkista lippu moduuli käännettynä</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Poista valinta lippu moduuli odottava käännös</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Merkitse kaikki moduulit käännetyiksi</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Poista valinta merkitäksesi kaikki moduulit odottavaksi käännökseksi</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Klikkaa paikallistaaksesi kaikki moduulit</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Napsauta, jos haluat poistaa kaikkien moduulien lokalisoinnin käytöstä</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Merkitse tämä sivu käännetyksi tälle kielelle valitsemalla tämä valinta</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Poista valinta, jos haluat merkitä tämän sivun odottavaksi käännökseksi tälle kielelle</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Merkitse tämä sivu julkaistuksi tällä kielellä valitsemalla tämä valinta</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Poista valinta, jos haluat merkitä tämän sivun odottavaksi julkaisuksi tällä kielellä</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Tämä on lokalisoitu jaettu moduuli</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Pääsivua ei ole annettu</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Suodata julkaisupäivän mukaan</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>Suodata työnkulun mukaan</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>Työnkulku</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>Työnkulun asetukset</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Ota versiotietojen hallinta käyttöön</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>Kun tämä on käytössä, DNN luo julkaistun sivun uuden version muokkauksen aikana ja säilyttää useita vanhempia versioita historiassa.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Sisällön työnkulun ottaminen käyttöön</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>Kun tämä asetus on käytössä, DNN pakottaa valitun sisällön työnkulun sivun muokkausten julkaisuprosessin aikana.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Näytä</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun katselun.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Lisää</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Mahdollistaa lapsisivujen lisäämisen.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Sisältö</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun sisällön muokkaamisen.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Kopio</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Sallii sivun kopioimisen.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>Poista</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun poistamisen.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>Vienti</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun viemisen.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>Tuonti</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun tuomisen.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>Hallinta</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun asetusten hallinnan lukuun ottamatta käyttöoikeuksia.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>Navigoi</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Mahdollistaa sivun katselun navigointivalikoissa.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Muokkaa</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Mahdollistaa täyden hallinnan, mukaan lukien moduulien lisääminen ja käyttöoikeuksien muuttaminen.</value></data></root>

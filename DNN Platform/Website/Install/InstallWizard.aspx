@@ -3,14 +3,17 @@
 
 <%@ Register TagPrefix="dnn" Namespace="DotNetNuke.Web.UI.WebControls.Internal" Assembly="DotNetNuke.Web" %>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en-US">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="<%= System.Globalization.CultureInfo.CurrentUICulture.Name %>" dir="<%= System.Globalization.CultureInfo.CurrentUICulture.TextInfo.IsRightToLeft ? "rtl" : "ltr" %>">
 <head runat="server">
     <title></title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>/* MRK: dark by default, the header button stores the choice. */(function(){try{var t=localStorage.getItem('mrk-wizard-theme');if(t==='light'||t==='dark'){document.documentElement.setAttribute('data-theme',t);}}catch(e){}window.mrkToggleTheme=function(b){var d=document.documentElement,n=d.getAttribute('data-theme')==='light'?'dark':'light';d.setAttribute('data-theme',n);b.setAttribute('aria-pressed',n==='dark'?'true':'false');try{localStorage.setItem('mrk-wizard-theme',n);}catch(e){}};document.addEventListener('DOMContentLoaded',function(){var b=document.querySelector('.mrk-theme-toggle');if(b){b.setAttribute('aria-pressed',document.documentElement.getAttribute('data-theme')==='light'?'false':'true');}});})();</script>
+    <meta name="theme-color" content="#8121DD" />
+    <link rel="icon" type="image/x-icon" href="../favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32x32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="../apple-touch-icon.png" />
     <asp:PlaceHolder runat="server" ID="ClientDependencyHeadCss"></asp:PlaceHolder>
     <asp:PlaceHolder runat="server" ID="ClientDependencyHeadJs"></asp:PlaceHolder>
-    <link rel="stylesheet" type="text/css" href="../Resources/Shared/stylesheets/dnndefault/10.0.0/default.css?refresh" />
-    <link rel="stylesheet" type="text/css" href="Install.css?refresh" />
-    <link rel="stylesheet" type="text/css" href="../Resources/Shared/stylesheets/dnn.PasswordStrength.css?refresh" />
     <link rel="stylesheet" type="text/css" href="../Portals/_default/skins/_default/WebControlSkin/default/combobox.default.css?refresh" />
     <script type="text/javascript" src="../Resources/Shared/scripts/jquery/jquery.min.js"></script>
 	<script type="text/javascript" src="../Resources/Shared/scripts/jquery/jquery-migrate.min.js"></script>
@@ -30,19 +33,51 @@
         <asp:placeholder id="BodySCRIPTS" runat="server">
         </asp:placeholder>
 
-    <br/>
-
-    <div id="languageFlags" runat="server" clientidmode="Static">
-        <asp:LinkButton  id="lang_en_US" class="flag" runat="server" value="en-US" title="English (United States)" OnClientClick="installWizard.changePageLocale('lang_en_US','en-US');" CausesValidation="false"><img src="../images/flags/en-US.gif" alt="en-US" class="flagimage"/></asp:LinkButton>
-        <asp:LinkButton  id="lang_de_DE" class="flag" runat="server" value="de-DE" title="Deutsch (Deutschland)" OnClientClick="installWizard.changePageLocale('lang_de_DE','de-DE');" CausesValidation="false"><img src="../images/flags/de-DE.gif" alt="de-DE" class="flagimage"/></asp:LinkButton>
-        <asp:LinkButton  id="lang_es_ES" class="flag" runat="server" value="es-ES" title="Español (España)" OnClientClick="installWizard.changePageLocale('lang_es_ES','es-ES');" CausesValidation="false"><img src="../images/flags/es-ES.gif" alt="es-ES" class="flagimage"/></asp:LinkButton>
-        <asp:LinkButton  id="lang_fr_FR" class="flag" runat="server" value="fr-FR" title="Français (France)" OnClientClick="installWizard.changePageLocale('lang_fr_FR','fr-FR');" CausesValidation="false"><img src="../images/flags/fr-FR.gif" alt="fr-FR" class="flagimage"/></asp:LinkButton>
-        <asp:LinkButton  id="lang_it_IT" class="flag" runat="server" value="it-IT" title="Italiano (Italia)" OnClientClick="installWizard.changePageLocale('lang_it_IT','it-IT');" CausesValidation="false"><img src="../images/flags/it-IT.gif" alt="it-IT" class="flagimage"/></asp:LinkButton>
-        <asp:LinkButton  id="lang_nl_NL" class="flag" runat="server" value="nl-NL" title="Nederlands (Nederland)" OnClientClick="installWizard.changePageLocale('lang_nl_NL','nl-NL');" CausesValidation="false"><img src="../images/flags/nl-NL.gif" alt="nl-NL" class="flagimage"/></asp:LinkButton>
-        <asp:LinkButton  id="lang_tr_TR" class="flag" runat="server" value="tr-TR" title="Türkçe (Türkiye)" OnClientClick="installWizard.changePageLocale('lang_tr_TR','tr-TR');" CausesValidation="false"><img src="../images/flags/tr-TR.gif" alt="tr-TR" class="flagimage"/></asp:LinkButton>
-    </div>
 
     <div class="install">
+        <div class="mrk-brand">
+            <img src="../images/eliaweb-mark.png" alt="Eliaweb" />
+<div><strong>MRK Platform (DNN)</strong><span><%= LocalizeString("BrandTagline") %></span></div>
+            <% var mrkBuild = new Version(((System.Reflection.AssemblyFileVersionAttribute)Attribute.GetCustomAttribute(typeof(DotNetNuke.Common.Globals).Assembly, typeof(System.Reflection.AssemblyFileVersionAttribute))).Version); %>
+            <bdi class="mrk-release">v<%= mrkBuild.ToString(3) %> · R<%= mrkBuild.Revision %></bdi>
+            <% var mrkThemeLang = System.Globalization.CultureInfo.CurrentUICulture.TwoLetterISOLanguageName; var mrkThemeLabel = mrkThemeLang == "fa" ? "تم روشن یا تیره" : mrkThemeLang == "ar" ? "الوضع الفاتح أو الداكن" : "Light or dark theme"; %>
+            <button type="button" class="mrk-theme-toggle" onclick="mrkToggleTheme(this)" aria-pressed="true" title="<%= mrkThemeLabel %>" aria-label="<%= mrkThemeLabel %>"></button>
+    <div id="languageFlags" class="wizard-language" runat="server" clientidmode="Static">
+        <label for="wizardLanguagePicker"><%= LocalizeString("WizardLanguagePrompt") %></label>
+        <div class="wizard-language-control">
+            <select id="wizardLanguagePicker" onchange="installWizard.changePageLocale(this.value);">
+                <option value="en-US">EN-US — English (United States)</option>
+                <option value="en-GB">EN-GB — English (United Kingdom)</option>
+                <option value="en-AU">EN-AU — English (Australia)</option>
+                <option value="fa-IR">FA — فارسی</option>
+                <option value="ar-SA">AR — العربية</option>
+                <option value="he-IL">HE — עברית</option>
+                <option value="ur-PK">UR — اردو</option>
+                <option value="ps-AF">PS — پښتو</option>
+                <option value="pt-PT">PT — Português</option>
+                <option value="zh-CN">ZH — 中文</option>
+                <option value="ja-JP">JA — 日本語</option>
+                <option value="ko-KR">KO — 한국어</option>
+                <option value="cy-GB">CY — Cymraeg</option>
+                <option value="nb-NO">NB — Norsk bokmål</option>
+                <option value="sv-SE">SV — Svenska</option>
+                <option value="fi-FI">FI — Suomi</option>
+                <option value="ru-RU">RU — Русский</option>
+                <option value="uk-UA">UK — Українська</option>
+                <option value="da-DK">DA — Dansk</option>
+                <option value="hi-IN">HI — हिन्दी</option>
+                <option value="tr-TR">TR — Türkçe</option>
+                <option value="az-Latn-AZ">AZ — Azərbaycanca</option>
+                <option value="uz-Latn-UZ">UZ — O‘zbekcha</option>
+                <option value="de-DE">DE — Deutsch</option>
+                <option value="es-ES">ES — Español</option>
+                <option value="fr-FR">FR — Français</option>
+                <option value="it-IT">IT — Italiano</option>
+                <option value="nl-NL">NL — Nederlands</option>
+            </select>
+        </div>
+    </div>
+        </div>
         <h2 class="dnnForm dnnInstall dnnClear" >
             <asp:Label id="lblDotNetNukeInstalltion" runat="server" ResourceKey="InstallTitle" />
             <hr/>
@@ -221,9 +256,12 @@
                 <div id="installInstallationPanel" runat="Server" visible="True" class="dnnForm ui-tabs-panel">
                     <div class="dnnFormItem">
                         <div id="installation-progress">
-                            <span id="timer"> </span>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;<span id="percentage" style="height: auto; max-height: 200px; overflow: auto"> </span>
+                            <div class="mrk-progress-meta">
+                                <span id="timer"> </span>
+                                <span id="percentage" role="status" aria-live="polite"> </span>
+                            </div>
                             <div class="dnnProgressbar">
-                                <progress id="progressbar" value="0" max="100"></progress>
+                                <progress id="progressbar" value="0" max="100" aria-labelledby="percentage"></progress>
                             </div>
                             <div id="installation-buttons">
                                 <a id="retry" href="javascript:void(0)" class="dnnPrimaryAction"><%= LocalizeString("Retry") %></a>
@@ -269,10 +307,17 @@
             //****************************************************************************************
             // PAGE FUNCTIONS
             //****************************************************************************************
-            this.changePageLocale = function (flagId, locale) {
-                $('.flag').removeClass("selectedFlag");
-                $('#' + flagId).addClass("selectedFlag");
+            this.changePageLocale = function (locale) {
                 $("#PageLocale")[0].value = locale;
+                installWizard.applyLocale(locale);
+                document.getElementById('form1').submit();
+            };
+            this.applyLocale = function (locale) {
+                var rtl = /^(fa|ar|he|ur|ps)(-|$)/i.test(locale);
+                document.documentElement.lang = locale;
+                document.documentElement.dir = rtl ? 'rtl' : 'ltr';
+                document.body.classList.toggle('rtl', rtl);
+                $('#wizardLanguagePicker').val(locale);
             };
             this.confirmPasswords = function () {
                 if ($('#<%= txtPassword.ClientID %>')[0].value != $('#<%= txtConfirmPassword.ClientID %>')[0].value) {
@@ -340,8 +385,7 @@
             };
             this.InitializeInstallScreen = function () {
                 //Page Locale
-                $('.flag').removeClass("selectedFlag");
-                $('.flag[value=' + $("#PageLocale")[0].value + ']').addClass("selectedFlag");
+                installWizard.applyLocale($("#PageLocale")[0].value || 'en-US');
                 //Reset Validation
                 $('.dnnRequired').hide();
                 //Database Init
@@ -474,12 +518,35 @@
                 $('.dnnWizardStepArrow', $('#tabs ul li a[href="#installInstallation"]')).css('background-position', '0 -401px');
                 $('.dnnWizardStepArrow', $('#tabs ul li a[href="#installInstallation"]')).css('background-position', '0 -201px');
                 $('#tabs ul').css('background-position', '0 -100px');
+                installWizard.visitHome();
+            };
+            this.visitHome = async function () {
+                if (installWizard.openingHome) return;
+                installWizard.openingHome = true;
+                document.body.classList.add('mrk-opening-home');
+                const home = new URL('<%= ResolveUrl("~/") %>', window.location.origin);
+                try {
+                    for (let attempt = 0; attempt < 8; attempt++) {
+                        try {
+                            const response = await fetch(home, { credentials: 'same-origin', cache: 'reload' });
+                            if (response.ok && new URL(response.url).href === home.href) {
+                                window.location.replace(home.href);
+                                return;
+                            }
+                        } catch (error) { /* IIS may still be restarting. */ }
+                        await new Promise(resolve => setTimeout(resolve, 1500));
+                    }
+                    $('#seeLogs').trigger('click');
+                } finally {
+                    document.body.classList.remove('mrk-opening-home');
+                    installWizard.openingHome = false;
+                }
             };
             this.progressBarIntervalId = {};
             this.timerIntervalId = {};
             this.IsQueryingInstallProgress = false;
             this.startProgressBar = function () {
-                $("#timer").html('0:00 ' + '<%=LocalizeString("TimerMinutes") %>');
+                $("#timer").html('0:00 ' + '<%= System.Web.HttpUtility.JavaScriptStringEncode(LocalizeString("TimerMinutes")) %>');
                 var totalSeconds = 0;
                 var minutes = 0;
 
@@ -495,7 +562,7 @@
                     // Pad the minutes and seconds with leading zeros, if required
                     seconds = (seconds < 10 ? "0" : "") + seconds;
 
-                    $("#timer").html(minutes + ":" + seconds + ' <%=LocalizeString("TimerMinutes") %>');
+                    $("#timer").html(minutes + ":" + seconds + ' <%= System.Web.HttpUtility.JavaScriptStringEncode(LocalizeString("TimerMinutes")) %>');
                 }, 1000);
             };
             this.stopProgressBar = function () {
@@ -517,7 +584,7 @@
                 $('#seeLogs, #visitSite, #retry').addClass('dnnDisabledAction');
                 document.querySelector("#progressbar").value = 0;
                 $("#percentage").text('0% ');
-                $("#timer").html('0:00 ' + '<%=LocalizeString("TimerMinutes") %>');
+                $("#timer").html('0:00 ' + '<%= System.Web.HttpUtility.JavaScriptStringEncode(LocalizeString("TimerMinutes")) %>');
             };
 
             // Banner Rotator
@@ -531,8 +598,8 @@
                 } else {
                     this.bannerIndex = 1;
                 }
-                if (!/\/images\/branding\/DNN_logo.png$/.test(image.src))
-                    image.src = "../images/branding/DNN_logo.png";
+                if (!/\/images\/eliaweb-mark.png$/.test(image.src))
+                    image.src = "../images/eliaweb-mark.png";
                 $("#bannerLink").attr("href", "");
                 $("#bannerLink").attr("target", "");
                 $("#bannerLink").click(function(){ return false;});
@@ -746,7 +813,7 @@
                 $.applyCssStyle(result.check3, $('#WebsiteCreation'));
                 $.applyCssStyle(result.check4, $('#SuperUserCreation'));
                 //If operation is complete
-                if (result.progress >= 100 || result.details == '<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("InstallationDone"))%>') {
+                if (result.complete === true) {
                     installWizard.finishInstall();
                     $('#<%= lblInstallationIntroInfo.ClientID %>').text('<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("InstallationComplete"))%>');
                 }
@@ -817,7 +884,7 @@
                     $('#installation-log-container').hide();
                     $.startProgressbar();
                     //Call PageMethod which triggers long running operation
-                    PageMethods.RunInstall(function () {
+                    PageMethods.RunInstall($("#PageLocale")[0].value, function () {
                     }, function (err) {
                         $.stopProgressbarOnError();
                     });
@@ -855,13 +922,17 @@
             });
 
             $('#visitSite').click(function (e) {
+                e.preventDefault();
                 if ($(this).hasClass('dnnDisabledAction')) {
-                    e.preventDefault();
+                    return;
                 } else {
-                    $(this).addClass('dnnDisabledAction');
                     if(installWizard.bannerTimer) {
                         clearInterval(installWizard.bannerTimer);
                     }
+
+                    // Installer files may already be removed at this point, so never post back
+                    // to InstallWizard.aspx. Navigate directly to the application root instead.
+                    installWizard.visitHome();
                 }
             });
         });

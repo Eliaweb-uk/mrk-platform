@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Папки</value></data><data name="plFolder.Help" xml:space="preserve"><value>Выберите папку для импорта</value></data><data name="plFile.Text" xml:space="preserve"><value>Файл</value></data><data name="plFile.Help" xml:space="preserve"><value>Выберите файл импорта</value></data><data name="cmdImport.Text" xml:space="preserve"><value>Импорт</value></data><data name="ControlTitle_importmodule.Text" xml:space="preserve"><value>Модуль импорта</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Модуль импорта&lt;/h1&gt;&lt;p&gt;Импорт ранее экспортированного содержимого в указанный модуль.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Во время импорта произошла ошибка.</value></data><data name="ImportNotSupported.Text" xml:space="preserve"><value>Выбранный модуль не поддерживает импорт содержимого.</value></data><data name="NotCorrectType.Text" xml:space="preserve"><value>Содержимое модуля не является правильным типом для этого модуля.</value></data><data name="NotValidXml.Text" xml:space="preserve"><value>Содержимое модуля не имеет действительную структуру XML.</value></data><data name="Root.Text" xml:space="preserve"><value>Корень</value></data><data name="ImportFile.Text" xml:space="preserve"><value>Импорт файла</value></data><data name="ModuleContent.Text" xml:space="preserve"><value>Содержание модуля</value></data></root>

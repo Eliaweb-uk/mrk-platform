@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>ストレージアカウント名:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>ストレージアカウントキー:</value></data><data name="Container.Text" xml:space="preserve"><value>コンテナ名:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>認証エラーが発生しました。</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>アクセス拒否</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>指定されたアカウントが見つかりませんでした。</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>導入されたコンテナ名は有効ではありません。</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>-コンテナを選択-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>ストレージアクセスキーとストレージアカウント名が必要です。</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>接続名は既に存在します。</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>入力は有効なストレージアカウントキーではありません。</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>入力は有効なストレージアカウント名ではありません。</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>ストレージアカウント名は空でなければなりません。</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>ストレージアカウントキーは空でなければなりません。</value></data></root>

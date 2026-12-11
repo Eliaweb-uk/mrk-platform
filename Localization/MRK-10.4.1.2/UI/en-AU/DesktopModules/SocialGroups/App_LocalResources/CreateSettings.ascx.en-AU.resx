@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Specify the role group where you would like new groups to be created.  This should be the same role group you have select for your main groups list.</value></data><data name="GroupListPage.Help" xml:space="preserve"><value>Select the page where users will view the list of groups.</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Check this box if groups require Administrator approval before they are visible.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Groups Require Approval</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Select the page where users will go to view a particular group.  </value></data></root>

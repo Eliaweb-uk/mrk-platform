@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>تنظیمات ماژول گروه</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>گروه‌نقشی را که شامل نقش‌های مورد نظر شما برای نمایش می‌باشد را انتخاب نمایید.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>گروه‌نقش پیش‌فرض</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>صفحه‌ای را که در آن گروه‌های جدید توسط کابران ایجاد خواهد شد را انتخاب نمایید.</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>میتوانید قالب پیشفرض را برای سفارشی سازی نمایش فهرست گروه ها را تعیین نمایید.  توکن های معمول عبارتند از: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>قالب فهرست گروه</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>این گزینه را برای الزام تائید گروه پس از ایجاد آن, انتخاب کنید. </value></data><data name="GroupModeration.Text" xml:space="preserve"><value>الزام تائید گروه پس از ایجاد آن</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>صفحه ای را که در آن کابران گروه خاصی را مشاهده خواهند کرد را انتخاب نمایید.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>میتوانید قالب پیشفرض را برای سفارشی سازی نمایش فهرست گروه ها را تعیین نمایید.  توکن های معمول عبارتند از: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="ViewMode.Help" xml:space="preserve"><value>حالت نمایش ماژول را انتخاب نمائید.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>حالت نمایش ماژول</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>برای فیلتر کردن نمایش گروه‌ها توسط کاربر انتخاب کنید.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>فعال‌کردن جستجوی گروه</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>تعداد گروه‌هایی که در هر صفحه نمایش داده خواهد شد را مشخص نمایید.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>اندازه صفحه فهرست گروه</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>انتخاب جهت فهرست شدن گروه ها</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>نحوه جهت گیری</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>انتخاب فیلدی که از آن برای مرتب سازی گروه ها استفاده می کنیم.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>مرتب سازی فهرست توسط</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>برای اینکه فقط گروهی که کاربر متعلق به آن است نمایش داده شود انتخاب کنید.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>فقط نمایش گروه های کاربر</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>سایز صفحه نامعتبر مشخص شده است. (1-9999)</value></data></root>

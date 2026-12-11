@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -225,10 +225,10 @@ Bij gebruik van Windows Explorer, browse naar de folders van uw website ( {0} ).
     <value>Doorgaan met de installatie</value>
   </data>
   <data name="InstallationComplete.Text" xml:space="preserve">
-    <value>De installatie is compleet!</value>
+    <value>MRK Platform (DNN) is geïnstalleerd.</value>
   </data>
   <data name="InstallationDone.Text" xml:space="preserve">
-    <value>Klaar</value>
+    <value>MRK Platform (DNN) is geïnstalleerd.</value>
   </data>
   <data name="InstallationIntroInfo.Text" xml:space="preserve">
     <value>De applicatie wordt geïnstalleerd. Een ogenblik geduld alsjeblieft....</value>
@@ -249,13 +249,13 @@ Bij gebruik van Windows Explorer, browse naar de folders van uw website ( {0} ).
     <value>Installeren van Membership Database Script </value>
   </data>
   <data name="InstallTitle.Text" xml:space="preserve">
-    <value>Installatie</value>
+    <value>MRK Platform (DNN) installeren</value>
   </data>
   <data name="InstallVersion.Text" xml:space="preserve">
     <value>Installatieversie toevoegen</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;a class="videoLink" href="https://dnncommunity.org/How-To/-Download-and-Install" target="new"&gt;Bekijk de  DNN Comunity website&lt;/a&gt;</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Eliaweb bezoeken&lt;/a&gt;</value>
   </data>
   <data name="InvalidQualifier.Text" xml:space="preserve">
     <value>De objectqualifier moet met een letter beginnen en mag niet langer zijn dan 20 tekens</value>
@@ -318,7 +318,7 @@ Bij gebruik van Windows Explorer, browse naar de folders van uw website ( {0} ).
     <value>Installatielogboeken laden, even geduld...</value>
   </data>
   <data name="PageTitle.Text" xml:space="preserve">
-    <value>Installatie</value>
+    <value>MRK Platform (DNN) installeren</value>
   </data>
   <data name="Password.Help" xml:space="preserve">
     <value>Het wachtwoord voor het applicatiebeheerdersaccount.</value>
@@ -406,7 +406,7 @@ Standaard database-installatie opties niet beschikbaar</value>
     <value>Bekijk de website</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Ga naar de website</value>
+    <value>Website bezoeken</value>
   </data>
   <data name="WebsiteCreation.Text" xml:space="preserve">
     <value>Website aanmaken</value>
@@ -428,5 +428,11 @@ Standaard database-installatie opties niet beschikbaar</value>
   </data>
   <data name="WebsiteTemplate.Text" xml:space="preserve">
     <value>Sjabloon</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Met welke taal wilt u beginnen?</value>
   </data>
 </root>

@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Ətraflı</value></data><data name="Date.Text" xml:space="preserve"><value>Tarix</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Göstərilən vaxt ərzində dəyişdirilmiş axtarış nəticələrini məhdudlaşdır.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Son Dəyişdirmə:</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Göstərilən mənbə ilə axtarış nəticələrini məhdudlaşdır.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>_Sə_firlər:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Axtarılan nəticələri göstərilən təqvimlə məhdudlaşdır.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Etiketlər</value></data><data name="NoResults.Text" xml:space="preserve"><value>Heç bir nəticə tapıla bilmədi.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Hamısı</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 gün</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 gün</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 gün</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 gün</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 il</value></data><data name="Relevance.Text" xml:space="preserve"><value>Əlaqə</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Səhifələr</value></data><data name="Source.Text" xml:space="preserve"><value>Mənbə:</value></data><data name="Tags.Text" xml:space="preserve"><value>Etiketlər:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Ətraflı</value></data><data name="btnSearch.Text" xml:space="preserve"><value>_Axtar</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Axtarma nəticələri açar sözlərə tam uyğun olmalıdır.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>_Axtar:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Ətraflı İpucu</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Növ&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Məsələ&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Qeydlər&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;_Səs&lt;/td&gt;
+                    &lt;td&gt;çay qaşığı&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Sözə yaxın olan sözlər daxil et &lt;i&gt;çay qaşığı&lt;/i&gt;, such as &lt;i&gt;inək&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Wildcard symbol&lt;/td&gt;
+                    &lt;td&gt;cat*&lt;/td&gt;
+                    &lt;td&gt;Bu ilə başlayan sözlər daxildir &lt;i&gt;cat&lt;/i&gt;, such as &lt;i&gt;kateqoriya&lt;/i&gt; And olsun vaxta ( günəşə , aya ) ki , &lt;i&gt;cat&lt;/i&gt; özü&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Tək&lt;/td&gt;
+                    &lt;td&gt;yaşıl&lt;/td&gt;
+                    &lt;td&gt;Tez &lt;i&gt;yaşıl&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Tam Fərqli&lt;/td&gt;
+                    &lt;td&gt;"dnn möhtəşəmdir"&lt;/td&gt;
+                    &lt;td&gt;Təxminən fazası &lt;i&gt;dnn möhtəşəmdir&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;nar çiçəkli velosiped&lt;/td&gt;
+                    &lt;td&gt;Tez &lt;i&gt;yaşıl&lt;/i&gt; ya da &lt;i&gt;velosiped&lt;/i&gt;, ya da hər ikisi. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, istifadə edildiyi halda böyük hərflərlə olmalıdır&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;yaşıl &lt;b&gt;OR&lt;/b&gt; velosiped&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;yaşıl &lt;b&gt;AND&lt;/b&gt; velosiped&lt;/td&gt;
+                    &lt;td&gt;İkisini də ehtiva edir &lt;i&gt;yaşıl&lt;/i&gt; və &lt;i&gt;velosiped&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; böyük hərflərlə olmalıdır&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Kombo&lt;/td&gt;
+                    &lt;td&gt;(agile &lt;b&gt;OR&lt;/b&gt; ekstremal) &lt;b&gt;AND&lt;/b&gt; metod&lt;/td&gt;
+                    &lt;td&gt;İçində &lt;i&gt;metod&lt;/i&gt; və daxil olmalıdır &lt;i&gt;agile&lt;/i&gt; və/və ya &lt;i&gt;ekstrem&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Yenilə</value></data><data name="AddTag.Text" xml:space="preserve"><value>Etiket əlavə et</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Hamısı</value></data><data name="Author.Text" xml:space="preserve"><value>_Müəllif:</value></data><data name="Comments.Text" xml:space="preserve"><value>Şərhlər</value></data><data name="Likes.Text" xml:space="preserve"><value>Seçənəklər</value></data><data name="Views.Text" xml:space="preserve"><value>Görüntülər</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Səhifə:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Bağlan {0} Nəticə</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Axtarılan söz daxil et</value></data></root>

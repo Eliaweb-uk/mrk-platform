@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>מצב התוכנית</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>ראה היסטוריה של לוח זמנים</value></data><data name="plType.Text" xml:space="preserve"><value>שם המחלקה המלא והרכבה</value></data><data name="plEnabled.Text" xml:space="preserve"><value>הפעל לוח זמנים</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>תדירות</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>הגדרת תקופת זמן כדי לקבוע כמה פעמים המשימה הזו תירוץ.</value></data><data name="Minutes.Text" xml:space="preserve"><value>דקות</value></data><data name="Days.Text" xml:space="preserve"><value>ימים</value></data><data name="Hours.Text" xml:space="preserve"><value>שעות</value></data><data name="Weeks.Text" xml:space="preserve"><value>שבועות</value></data><data name="Months.Text" xml:space="preserve"><value>חודשים</value></data><data name="Years.Text" xml:space="preserve"><value>שנים.</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>נסי שוב את הזמן</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>הגדרת תקופת זמן להריצה מחדש של המשימה לאחר כשל.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>שמור את ההיסטוריה של לוח הזמנים</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>בחר את מספר הפעולות שצריך לשמור בהיסטוריית התוכניות.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>הפעל באירוע</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>בחר "התחלת יישום" כדי להריץ את האירוע הזה כאשר יישום הרשת מתחיל. שימו לב שאירועים המרוצים על APPLICATION_END עשויים לא לרוץ בצורה אמינה על כמה מארח.</value></data><data name="None.Text" xml:space="preserve"><value>אף אחד</value></data><data name="All.Text" xml:space="preserve"><value>כל</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>תפקידים</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי להריץ את האירוע הזה פעם אחת עבור כל תדירות שהופחתה במהלך כל זמן הפסקת פעילות של השרת.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>תלות של אובייקט</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>הזן את הטבלאות או עצמים אחרים שאירוע זה תלוי בהם.  לדוגמה, "משתמשים,משתמשים ברשת"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>השינויים שלך נשמרו.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>הרכיב בלוח הזמנים נמחק.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>לא ניתן למחוק את הרכיב של לוח הזמנים. בבקשה נסה מאוחר יותר.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>עריכת משימה</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;בנושא לוח זמנים&lt;/h1&gt;&lt;p&gt;מאפשר לך לתוכנן משימות שירוצו בפרקי זמן מוגדרים.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>זהו השם המלא של המחלקה, לאחריו מגיע שם הארכיטקטורה.  לדוגמה: "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>שם השרת:</value></data><data name="plServers.Help" xml:space="preserve"><value>מסנן משימות מתוכננות לפי שרת יחיד או בחר "כל" כדי לראות את כל המשימות.</value></data><data name="Seconds.Text" xml:space="preserve"><value>שניות</value></data><data name="plEnabled.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי להפעיל את לוח הזמנים עבור העבודה הזו.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>הזן שם עבור העבודה המתוכננת.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>שם ידידותי</value></data><data name="cmdRun.Text" xml:space="preserve"><value>הפעל עכשיו</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>מחק</value></data><data name="RunNow.Text" xml:space="preserve"><value>הרכיב הוסף לתוכנית להוצאה לפועל מידית.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>סוג הרכיב של לוח הזמנים הוא חובה.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>טווח התדירות הוא מ-1 עד 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>עליך להגדיר ערך תדירות בין 1 ל- 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>טווח התדירות של ניסיון נוסף הוא מ-1 עד 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>תאריך/שעה של התחלה מתוכננת</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>הזן את תאריך/ זמן ההתחלה של העבודה המתוכננת.  הערה: אם השרת אינו פעיל בזמן המתוכנן או עבודות אחרות כבר עובדות, אז העבודה תפעל ברגע שהשרת חוזר לרשת.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>הערכים לתדירות ולניסיון נוסף אינם תקינים כיוון שהפרש הניסיונות החדש עובר את הפרש התדירות.</value></data><data name="AddContent.Action" xml:space="preserve"><value>הוסף רכיב לתוכנית</value></data><data name="Type.Header" xml:space="preserve"><value>סוג</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>מופעל</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>ניסיון חוזר זמן עבר</value></data><data name="NextStart.Header" xml:space="preserve"><value>התחלה הבאה</value></data><data name="NextStart.Label" xml:space="preserve"><value>התחלה הבאה</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>היסטוריה</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>כל</value></data><data name="Minute.Text" xml:space="preserve"><value>דקה</value></data><data name="Hour.Text" xml:space="preserve"><value>שעה</value></data><data name="Day.Text" xml:space="preserve"><value>יום</value></data><data name="n/a.Text" xml:space="preserve"><value>לא קיים</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>לוח זמנים</value></data><data name="Name.Header" xml:space="preserve"><value>שם המשימה</value></data><data name="History.Text" xml:space="preserve"><value>ראה היסטוריה</value></data><data name="Status.Text" xml:space="preserve"><value>מצב</value></data><data name="ViewLog.Header" xml:space="preserve"><value>יומן</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>מצב מתוכנן:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>שיטת השעון שומרת על תת-נושא נפרד כדי לבצע משימות מתוכננות בזמן שהתהליך העובד חי. כתחליף, שיטת הבקשות מבצעת משימות כאשר מבקשות HTTP נעשו.  אתה יכול גם להסיר את התזמון על ידי בחירת כבוי.</value></data><data name="Disabled.Text" xml:space="preserve"><value>נכבה</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>שיטת השעון</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>שיטת בקשה</value></data><data name="Settings.Text" xml:space="preserve"><value>הגדרות</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>תאריך סוף:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>מספר הדקות שעל המערכת לחכות לפני שהיא תרייץ כל עבודה מתוכננת לאחר התחלה מחדש. ברירת המחדל היא דקה אחת.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>הערך צריך להיות בדקות.</value></data><data name="Started.Header" xml:space="preserve"><value>התחיל</value></data><data name="Ended.Header" xml:space="preserve"><value>סיים</value></data><data name="Duration.Header" xml:space="preserve"><value>משך זמן (שניות)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>הצליח</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>התחלה/סיום/התחלה הבאה</value></data><data name="Notes.Header" xml:space="preserve"><value>הערות</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>היסטוריה של משימות</value></data><data name="Description.Header" xml:space="preserve"><value>תיאור</value></data><data name="Start.Header" xml:space="preserve"><value>התחלה/סיום/המשך</value></data><data name="Server.Header" xml:space="preserve"><value>הפעל על השרת</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>מצב:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>מספר מקסימלי של נושאים:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>נושאים פעילים:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>נושאים חופשיים:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>פקודה:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>עיבוד פריטים</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>תלות של אובייקט: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>גורם: </value></data><data name="Thread.Header" xml:space="preserve"><value>נושא: </value></data><data name="Servers.Header" xml:space="preserve"><value>שרת: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>פריטים בתור</value></data><data name="Overdue.Header" xml:space="preserve"><value>עבר זמן (שניות): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>זמן שנשאר: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>אין משימות בתור</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>בכל פעם שיש לך משימות בתור או עיבוד, הן יופיעו כאן.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>המזוזת אסורה כרגע.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>נעצר ידנית מדף המצב של המזוזת</value></data><data name="cmdStart.Text" xml:space="preserve"><value>התחל</value></data><data name="cmdStop.Text" xml:space="preserve"><value>עצור!</value></data><data name="cmdSave.Text" xml:space="preserve"><value>שמור</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>מצב התוכנית</value></data><data name="Stop.Header" xml:space="preserve"><value>עצור!</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>תור משימות</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>היסטוריית תאריך</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>היסטוריה של משימות: </value></data><data name="Cancel.Text" xml:space="preserve"><value>בטל</value></data><data name="Update.Text" xml:space="preserve"><value>עדכון</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>לא הוגדר</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>מחכה לנושא פתוח</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>לוח הזמנים של האירועים</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>לוח זמנים של תדלוק</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>לוח זמנים של בקשה לרוץ</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>מחכה לבקשת</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>סוגרים.</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>הגדרות התזמון עדכנו בהצלחה.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>לא ניתן לעדכן את הגדרות הלוח הזמנים. בבקשה נסה מאוחר יותר.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>התוכנית הושקה בהצלחה.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>לא ניתן להתחיל את המתוכנן. בבקשה נסה מאוחר יותר.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>התוכנית נעצרה בהצלחה.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>לא ניתן לעצור את המתוכנן. בבקשה נסה מאוחר יותר.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>לוח זמנים התחלה</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>עצור את התוכנית</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>כדי למנוע כשלים, מומלץ מאוד להגדיר את המזוזת הזו לרוץ על שרת/ שרתי הרשת הבאים:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;להמשיך בכל זאת?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>עיכוב התחלה של זמני תחילת (דקות):</value></data><data name="processing.Text" xml:space="preserve"><value>מעבד...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>לא ניתן להוסיף את הרכיב הזה לתוכנית. בבקשה נסה מאוחר יותר.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>רץ על השרת</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>משך זמן (שניות)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>מארגן</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>הרכיב של לוח הזמנים שונה בהצלחה.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>לא ניתן לעדכן את הכרטיסייה "% 1". בבקשה נסה מאוחר יותר.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>הרכיב של לוח הזמנים נוצר בהצלחה.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>לא ניתן ליצור את הכרטיסייה "% 1". בבקשה נסה מאוחר יותר.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה למחוק את הכרטיסייה הזו?</value></data><data name="Yes.Text" xml:space="preserve"><value>כן.</value></data><data name="No.Text" xml:space="preserve"><value>לא.</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה לבטל את השינויים שלך?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>זמן השרת:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>הוסף משימה</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} תוצאות לדף</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>מציג {0}-{1} של {2} תוצאות</value></data><data name="Servers.Text" xml:space="preserve"><value>שרת</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>פחות מדקה.</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>דקות</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>דקות</value></data><data name="HourSingular.Text" xml:space="preserve"><value>שעה</value></data><data name="HourPlural.Text" xml:space="preserve"><value>שעות</value></data><data name="DaySingular.Text" xml:space="preserve"><value>יום</value></data><data name="DayPlural.Text" xml:space="preserve"><value>ימים</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>לא ניתן להחזיר את פרטים של המשימה. בבקשה ראה יומן האירועים עבור פרטים נוספים.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>כשמוגדרת, ה...{0} הדגל לא יכול להיות ריק.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>כשמוגדרת, ה...{0} הדגל חייב להיות מספר.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>כשמוגדרת, ה...{0} הדגל חייב להיות נכון או שגוי.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>ה...{0} דגל נדרש.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>אתה חייב להגדיר את המזהה של האירוע המתוכנן באמצעות --{0} או על ידי העברת המספר כאריגום הראשון.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>המשימה כבר מנועה.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>המשימה כבר מופעלת.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>לא נמצאה משימה עם המזהה {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>משימות {0} נמצא.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} לא נמצאו משימות.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>המשימה תווספה בהצלחה.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>לא ניתן לעדכן את המשימה.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>מקבל פרטים עבור המשימה המוגדרת של התזמון. DNN מתכוון לכך כאל לוחות זמנים או פריטים של מתכנן. Prompt מתכוון אליהם כאל משימות.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>המזהה של לוח הזמנים עבור הרכיב שאתה רוצה להשיג. אם אתה מעביר את המזהה כערך הראשון אחרי שם הפקודה, אתה לא צריך להשתמש באופן מפורש ב- &lt;span class="mono"&gt;-- id&lt;/span&gt; שם הדגל.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;קח משימה&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;תוצאות&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;תאריך&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;חברותיName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;הודעות&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;סוג&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;אתר האינטרנט הרשמי של אורנה בן-צבי אורנה בן-צבי, באתר יד ושם&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;הבאהStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;מופעל&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;תפוס אותי.&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;נוצר&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00: 00: 00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;תאריך התחלה&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00: 00: 00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>מקבל רשימה של משימות מתוכננות בהתבסס על הקריטריונים המפורטים. DNN מתכוון לכך כאל לוחות זמנים או פריטים של מתכנן. Prompt מתכוון אליהם כאל משימות.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>כאשר מופיעה, ההודעה תחזיר משימות שהן מופעלות (אם הדגל הזה מוגדר ל- true) או מנועות (אם זה מוגדר ל- false). אם הדגל הזה לא נקבע, ההודעה תחזיר משימות ללא קשר למצב ההפעלה שלהן.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>כאשר מוגדרת, ההודעה תחזיר את המשימות ששמותיהן הידידותיים מתאימים לביטוי. זה תומך בהתאם של אות שווא באמצעות הכוכב ( &lt;span class="mono"&gt;*&lt;/span&gt; ) כדי לייצג אפס (0) או יותר תווים.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;רשימת כל המשימות&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;תוצאות&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;תאריך&lt;/th&gt;
+      &lt;th&gt;חברותיName&lt;/th&gt;
+      &lt;th&gt;הבאהStart&lt;/th&gt;
+      &lt;th&gt;מופעל&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;הודעות&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 49.53&lt;/td&gt;
+      &lt;td&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;ניקוי המטמון&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 08: 07.4342281-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;ניקוי קובצי תלות של הלקוח&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 08: 07.4342281-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;ניקוי מסנן הרשומות&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 08: 07.4342281-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;ניקוי המטמון של המודול&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 50.533&lt;/td&gt;
+      &lt;td&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;נמצאו 10 משימות&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;רשימת כל המשימות המופעלות&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;תוצאות&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;תאריך&lt;/th&gt;
+      &lt;th&gt;חברותיName&lt;/th&gt;
+      &lt;th&gt;הבאהStart&lt;/th&gt;
+      &lt;th&gt;מופעל&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;הודעות&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;ניקוי המטמון של המודול&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;ניקוי ההיסטוריה של לוח הזמנים&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08: 08: 10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;חיפוש:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 09: 09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;נמצאו 4 משימות&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;רשימה של כל המשימות ששמותיהן מתחילים ב &amp;quot;ניקוי&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;תוצאות&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;תאריך&lt;/th&gt;
+      &lt;th&gt;חברותיName&lt;/th&gt;
+      &lt;th&gt;הבאהStart&lt;/th&gt;
+      &lt;th&gt;מופעל&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי המטמון&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי קובצי תלות של הלקוח&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי מסנן הרשומות&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי המטמון של המודול&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 17: 20.48&lt;/td&gt;
+      &lt;td&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי משאבי הפלט&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי ההיסטוריה של לוח הזמנים&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08: 08: 10.45&lt;/td&gt;
+      &lt;td&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי משתמשים מקוונים&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;נמצאו 7 משימות&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;הרשימה את כל המשימות המופעלות שהשמות שלהן מתחילים ב &amp;quot;ניקוי&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;תוצאות&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;תאריך&lt;/th&gt;
+      &lt;th&gt;חברותיName&lt;/th&gt;
+      &lt;th&gt;הבאהStart&lt;/th&gt;
+      &lt;th&gt;מופעל&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי המטמון של המודול&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 17: 20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;ניקוי ההיסטוריה של לוח הזמנים&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08: 08: 10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;נכון&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;נמצאו 2 משימות&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>הגדרת או עדכון התכונות של המשימה המוגדרת בתוכנית.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>אם נכון, המשימה המוצגת תהיה מופעלת. אם שקר, המשימה המוגדרת תהיה מותרת.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>המזהה של לוח הזמנים של המשימה שאתה רוצה לשנות. אתה יכול להימנע מלהקליד באופן ברור את &lt;span class="mono"&gt;-- id&lt;/span&gt; דגל על ידי העברת ה- Schedule ID כאריגום הראשון.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;נכבה את &amp;quot;ניקוי ההיסטוריה של לוח הזמנים&amp;quot; משימות&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;תוצאות&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;תאריך&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;חברותיName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ניקוי ההיסטוריה של לוח הזמנים&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;סוג&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;אתר האינטרנט הרשמי של תיאטרון תל אביב תיאטרון תל אביב, אתר האינטרנט&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;הבאהStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;מופעל&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;תפוס אותי.&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;שקר&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;נוצר&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00: 00: 00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;תאריך התחלה&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 47: 31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 משימה עדכנה
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>פקודות מארגן</value></data></root>

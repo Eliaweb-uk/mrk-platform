@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Configurações do módulo de grupo</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Selecione o Grupo de Funções que contém as funções que pretende apresentar.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Grupo de função padrão</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Selecione a página onde os usuários irão para criar novos grupos.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Marque esta caixa para permitir que os usuários filtrem grupos.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Ativar a pesquisa de grupo</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Insira o número de grupos exibidos por página.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Tamanho da página da lista de grupos</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Escolha a direção de classificação para a lista de grupos.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Direção de ordenação</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Escolha o campo que será usado para classificar a lista de grupos.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Ordenar lista por</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Você pode modificar o modelo padrão para personalizar a exibição da lista de grupos.  Tokens comuns são: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Modelo de lista de grupos</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Marque esta caixa para exibir apenas os grupos aos quais o usuário atual pertence.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Mostrar apenas os grupos de usuários</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Marque esta caixa se quiser que novos grupos requeiram a aprovação de um Moderador do Grupo.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Criação de grupo requer aprovação</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Selecione a página onde os usuários irão para ver um grupo específico.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Você pode modificar o modelo padrão para personalizar a exibição da lista de grupos.  Tokens comuns são: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Tamanho de página inválido especificado. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Selecione o modo em que o módulo deve ser exibido.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Modo de visualização do módulo</value></data></root>

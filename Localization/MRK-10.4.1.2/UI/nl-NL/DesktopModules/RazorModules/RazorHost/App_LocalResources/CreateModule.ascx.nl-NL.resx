@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleControlText.Text" xml:space="preserve"><value>&lt;%@ Control AutoEventWireup="false" Inherits="DotNetNuke.Web.Razor.RazorModuleBase" %&gt;</value></data><data name="ControlTitle_createmodule.Text" xml:space="preserve"><value>Module aanmaken</value></data><data name="SourceFile.Text" xml:space="preserve"><value>Bronscript - 100% gratis {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>Bron van het script:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>Selecteer het script dat u wilt gebruiken in de lijst.</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>Selecteer een script:</value></data><data name="plAddPage.Help" xml:space="preserve"><value>Vink dit vakje aan om een testpagina voor uw nieuwe module te maken.</value></data><data name="plAddPage.Text" xml:space="preserve"><value>Testpagina toevoegen?</value></data><data name="plDescription.Help" xml:space="preserve"><value>Voer een beschrijving voor de module in.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Beschrijving: 100% polyester</value></data><data name="plFolder.Help" xml:space="preserve"><value>Voer de naam van de map voor de nieuwe module in.  Deze map zal een kind zijn van "DesktopModules/RazorModules"</value></data><data name="plFolder.Text" xml:space="preserve"><value>Map:</value></data><data name="plName.Help" xml:space="preserve"><value>Voer een gebruikersvriendelijke naam voor de module in.</value></data><data name="plName.Text" xml:space="preserve"><value>Naam van module:</value></data><data name="cmdCreate.Text" xml:space="preserve"><value>Module aanmaken</value></data><data name="SourceControl.Text" xml:space="preserve"><value>Module Control - 100% {0}</value></data><data name="valFolder.Text" xml:space="preserve"><value>De map is vereist.&lt;br/&gt;</value></data><data name="valName.Text" xml:space="preserve"><value>De naam is verplicht.&lt;br/&gt;</value></data><data name="FolderExists.Text" xml:space="preserve"><value>De map die u hebt geselecteerd bestaat al.  Selecteer een andere naam.</value></data><data name="ManifestCreationError.Text" xml:space="preserve"><value>Er is een onverwachte fout opgetreden bij het maken van het manifest.  Controleer de Event Viewer voor meer informatie.</value></data><data name="ManifestText.Text" xml:space="preserve"><value>&lt;dotnetnuke type="Package" version="5.0"&gt;
+  &lt;packages&gt;
+    &lt;package name="{0}" type="Module" version="01.00.00"&gt;
+      &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+      &lt;description&gt;{1}&lt;/description&gt;
+      &lt;owner&gt;
+        &lt;name/&gt;
+        &lt;organization/&gt;
+        &lt;url/&gt;
+        &lt;email/&gt;
+      &lt;/owner&gt;
+      &lt;license src="license.txt"/&gt;
+      &lt;releaseNotes src="releaseNotes.txt" /&gt;
+      &lt;dependencies&gt;
+        &lt;dependency type="coreversion"&gt;07.00.00&lt;/dependency&gt;
+        &lt;dependency type="type"&gt;System.Tuple&lt;/dependency&gt;
+      &lt;/dependencies&gt;
+      &lt;components&gt;
+        &lt;component type="Module"&gt;
+          &lt;desktopModule&gt;
+            &lt;moduleName&gt;{0}&lt;/moduleName&gt;
+            &lt;foldername&gt;RazorModules/{2}&lt;/foldername&gt;
+            &lt;businessControllerClass /&gt;
+            &lt;supportedFeatures /&gt;
+            &lt;moduleDefinitions&gt;
+              &lt;moduleDefinition&gt;
+                &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+                &lt;defaultCacheTime&gt;0&lt;/defaultCacheTime&gt;
+                &lt;moduleControls&gt;
+                  &lt;moduleControl&gt;
+                    &lt;controlKey /&gt;
+                    &lt;controlSrc&gt;DesktopModules/RazorModules/{2}/{3}&lt;/controlSrc&gt;
+                    &lt;supportsPartialRendering&gt;Onwaar&lt;/supportsPartialRendering&gt;
+                    &lt;controlTitle /&gt;
+                    &lt;controlType&gt;Bekijken&lt;/controlType&gt;
+                    &lt;iconFile /&gt;
+                    &lt;helpUrl /&gt;
+                    &lt;viewOrder&gt;0&lt;/viewOrder&gt;
+                  &lt;/moduleControl&gt;
+                &lt;/moduleControls&gt;
+              &lt;/moduleDefinition&gt;
+            &lt;/moduleDefinitions&gt;
+          &lt;/desktopModule&gt;
+        &lt;/component&gt;
+        &lt;component type="File"&gt;
+          &lt;files&gt;
+            &lt;basePath&gt;Desktopmodules\RazorModules\{2}&lt;/basePath&gt;
+            &lt;file&gt;
+              &lt;name&gt;{3}&lt;/name&gt;
+            &lt;/file&gt;
+            &lt;file&gt;
+              &lt;name&gt;{4}&lt;/name&gt;
+            &lt;/file&gt;
+          &lt;/files&gt;
+        &lt;/component&gt;
+      &lt;/components&gt;
+    &lt;/package&gt;
+  &lt;/packages&gt;
+&lt;/dotnetnuke&gt;</value></data><data name="ModuleControlCreationError.Text" xml:space="preserve"><value>Er is een onverwachte fout opgetreden bij het maken van de modulebesturingselement.  Controleer de Event Viewer voor meer informatie.</value></data><data name="ScriptCopyError.Text" xml:space="preserve"><value>Er is een onverwachte fout opgetreden bij het kopiëren van het script naar de doelmap.  Controleer de Event Viewer voor meer informatie.</value></data><data name="ImportControl.ErrorMessage" xml:space="preserve"><value>Er is een fout opgetreden bij het importeren van de modulecontrole, zie het gebeurtenislogboek voor meer details</value></data><data name="TabExists.Text" xml:space="preserve"><value>De paginanaam bestaat voor deze modulenaam.  De module is gemaakt, maar de testpagina is niet gegenereerd.</value></data></root>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;P&gt;Text/HTML 모듈은 일반 텍스트, 리치 텍스트 또는 HTML을 렌더링합니다. 다섯 가지 편집 보기를 사용할 수 있습니다. &lt;/P&gt;
+&lt;OL&gt;
+&lt;LI&gt;&lt;STRONG&gt;기본 텍스트 상자 / 텍스트&lt;/STRONG&gt;: 기본적인 텍스트와 HTML 태그를 렌더링합니다.  새 줄에 입력한 텍스트는 줄바꿈으로 렌더링됩니다. 텍스트 스타일은 스타일 시트에 설정된 일반 스타일입니다. 
+&lt;LI&gt;&lt;STRONG&gt;기본 텍스트 상자 / HTML&lt;/STRONG&gt;: HTML 형식으로 기본 텍스트를 표시합니다.
+&lt;LI&gt;&lt;STRONG&gt;기본 텍스트 상자 / Raw&lt;/STRONG&gt;: HTML 형식으로 기본 텍스트를 표시합니다. 새 줄에 입력한 텍스트는 줄바꿈으로 렌더링되지 않습니다.
+&lt;LI&gt;&lt;STRONG&gt;리치 텍스트 편집기 / HTML&lt;/STRONG&gt;: 다른 소스에서 HTML을 붙여넣을 수 있습니다.
+&lt;LI&gt;&lt;STRONG&gt;리치 텍스트 편집기 / 디자인&lt;/STRONG&gt;: 하이퍼링크, 이메일 링크, 파일 관리자 이미지 갤러리, 글자점, 철자 검사 등의 기능을 가진 전체 워드 프로세서 또는 WYSIWYG (What You See Is What You Get) 편집기.</value></data><data name="ControlTitle_mywork.Text" xml:space="preserve"><value>내 작품</value></data><data name="lblMessage.Text" xml:space="preserve"><value>다음 콘텐츠는 게시되기 전에 검토가 필요합니다.</value></data><data name="lblNoRecords.Text" xml:space="preserve"><value>HTML 콘텐츠가 계정과 연결되어 있지 않습니다. </value></data><data name="Page.Header" xml:space="preserve"><value>페이지</value></data></root>

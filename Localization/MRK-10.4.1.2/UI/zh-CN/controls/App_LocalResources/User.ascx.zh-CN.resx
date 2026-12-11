@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFirstName.Text" xml:space="preserve"><value>您的姓名:</value></data><data name="plLastName.Text" xml:space="preserve"><value>姓名: 电子邮件:</value></data><data name="plUserName.Text" xml:space="preserve"><value>用户名: 密码:</value></data><data name="plUserName.Help" xml:space="preserve"><value>选择用户名。  如果用户名已经存在,您将有机会选择备用名称。</value></data><data name="plPassword.Text" xml:space="preserve"><value>密码:</value></data><data name="plPassword.Help" xml:space="preserve"><value>选择密码。</value></data><data name="plConfirm.Text" xml:space="preserve"><value>确认：</value></data><data name="plConfirm.Help" xml:space="preserve"><value>重新输入密码以确认。</value></data><data name="plEmail.Text" xml:space="preserve"><value>电子邮件地址:</value></data><data name="valFirstName.Text" xml:space="preserve"><value>&lt;br&gt;姓名是必填项。</value></data><data name="valLastName.Text" xml:space="preserve"><value>&lt;br&gt;姓氏是必填项。</value></data><data name="valUsername.Text" xml:space="preserve"><value>&lt;br&gt;用户名是必填的。</value></data><data name="valPassword.Text" xml:space="preserve"><value>&lt;br&gt;密码是必需的。</value></data><data name="valConfirm1.Text" xml:space="preserve"><value>&lt;br&gt;密码确认是必需的。</value></data><data name="valConfirm2.Text" xml:space="preserve"><value>&lt;br&gt;输入的密码值不匹配。</value></data><data name="valEmail1.Text" xml:space="preserve"><value>&lt;br&gt;电子邮件是必需的。</value></data><data name="valEmail2.Text" xml:space="preserve"><value>&lt;br&gt;电子邮件必须有效。</value></data><data name="plFirstName.Help" xml:space="preserve"><value>请输入您的姓名。</value></data><data name="plLastName.Help" xml:space="preserve"><value>输入您的姓氏。</value></data><data name="plEmail.Help" xml:space="preserve"><value>输入您的电子邮件地址。</value></data><data name="plWebsite.Text" xml:space="preserve"><value>网站：</value></data><data name="plWebsite.Help" xml:space="preserve"><value>输入您的网站地址。</value></data><data name="plIM.Text" xml:space="preserve"><value>即时通讯员 ID:</value></data><data name="plIM.Help" xml:space="preserve"><value>输入您的即时通讯软件(Skype,Yahoo,Google等)ID。</value></data></root>

@@ -12,7 +12,7 @@ namespace DotNetNuke.Services.Install
     using System.Linq;
     using System.Text;
     using System.Text.RegularExpressions;
-    using System.Threading;
+
     using System.Web;
     using System.Web.Security;
     using System.Web.Services;
@@ -637,6 +637,7 @@ namespace DotNetNuke.Services.Install
             }
 
             this.SetBrowserLanguage();
+            WizardPresentation.Apply(this.ClientDependencyHeadCss);
             this.LocalizePage();
 
             base.OnLoad(e);
@@ -679,7 +680,10 @@ namespace DotNetNuke.Services.Install
                     this.BindLanguageList();
                     this.BindTemplates();
 
-                    if (CheckDatabaseConnection())
+                    // The form can already hold a verified server while web.config is still unconfigured.
+                    // Initialise reads the runtime database, so it must use a configured data source.
+                    if (!string.IsNullOrWhiteSpace(new System.Data.SqlClient.SqlConnectionStringBuilder(Config.GetConnectionString()).DataSource)
+                        && CheckDatabaseConnection())
                     {
                         this.Initialise();
                     }
@@ -758,7 +762,7 @@ namespace DotNetNuke.Services.Install
             var effectiveCulture = !string.IsNullOrEmpty(cultureCode) ? cultureCode : culture;
             if (effectiveCulture != null)
             {
-                Thread.CurrentThread.CurrentUICulture = new CultureInfo(effectiveCulture);
+                WizardPresentation.SetCulture(effectiveCulture);
             }
 
             Install(appStatus);
@@ -834,6 +838,8 @@ namespace DotNetNuke.Services.Install
 
             currentStep = null;
 
+            // Load the newly installed modules before the first visit, including queued HTML imports.
+            Config.Touch(appStatus);
             installerProgress = 100;
             CurrentStepActivity(Localization.GetString("InstallationDone", "~/Install/App_LocalResources/InstallWizard.aspx.resx"));
 
@@ -847,6 +853,7 @@ namespace DotNetNuke.Services.Install
             var obj = new
             {
                 progress = percentage,
+                complete = currentStep == null && installerProgress == 100,
                 details = status,
                 check0 = FilePermissionCheck.Status.ToString() + (FilePermissionCheck.Errors.Count == 0 ? string.Empty : " Errors " + FilePermissionCheck.Errors.Count),
                 check1 = InstallDatabaseStep.Status.ToString() + (InstallDatabaseStep.Errors.Count == 0 ? string.Empty : " Errors " + InstallDatabaseStep.Errors.Count),
@@ -914,6 +921,11 @@ namespace DotNetNuke.Services.Install
 
         private static bool CheckDatabaseConnection()
         {
+            if (string.IsNullOrWhiteSpace(connectionConfig?.Server))
+            {
+                return false;
+            }
+
             var success = false;
             connectionResult = CheckDatabaseConnection(connectionConfig);
             if (!connectionResult.StartsWith("ERROR:"))
@@ -981,7 +993,7 @@ namespace DotNetNuke.Services.Install
                 {
                     UserName = installInfo["username"],
                     Password = installInfo["password"],
-                    Locale = culture,
+                    Locale = installInfo["language"],
                     Email = installInfo["email"],
                     FirstName = "SuperUser",
                     LastName = "Account",
@@ -1062,29 +1074,21 @@ namespace DotNetNuke.Services.Install
             }
 
             Config.Touch(this.appStatus);
-            HttpContext.Current.Response.Redirect("../Default.aspx");
+            HttpContext.Current.Response.Redirect("~/", true);
         }
 
         private void SetBrowserLanguage()
         {
-            string cultureCode;
-            if (string.IsNullOrEmpty(this.PageLocale.Value) && string.IsNullOrEmpty(culture))
+            var cultureCode = WizardPresentation.ResolveCulture(new[]
             {
-                cultureCode = !string.IsNullOrEmpty(HttpContext.Current.Request.Params.Get("culture")) ? HttpContext.Current.Request.Params.Get("culture") : TestableLocalization.Instance.BestCultureCodeBasedOnBrowserLanguages(supportedLanguages);
-            }
-            else if (string.IsNullOrEmpty(this.PageLocale.Value) && !string.IsNullOrEmpty(culture))
-            {
-                cultureCode = culture;
-            }
-            else
-            {
-                cultureCode = this.PageLocale.Value;
-            }
+                this.PageLocale.Value,
+                HttpContext.Current.Request.Params.Get("culture"),
+            });
 
             this.PageLocale.Value = cultureCode;
             culture = cultureCode;
 
-            Thread.CurrentThread.CurrentUICulture = new CultureInfo(cultureCode);
+            WizardPresentation.SetCulture(cultureCode);
         }
 
         private string GetNextScriptVersion(string strProviderPath, Version currentVersion)
@@ -1330,27 +1334,38 @@ namespace DotNetNuke.Services.Install
             }
             finally
             {
-                // ensure there is always an en-us
-                if (this.languageList.FindItemByValue("en-US") == null)
+                // Bundled cultures are always available. A missing full translation falls back to en-US.
+                foreach (var cultureCode in WizardPresentation.SupportedCultures)
                 {
-                    var myCIintl = new CultureInfo("en-US", true);
-                    var li = new ListItem { Value = @"en-US", Text = myCIintl.NativeName };
-                    this.languageList.AddItem(li.Text, li.Value);
-                    var lastItem = this.languageList.Items[this.languageList.Items.Count - 1];
-                    lastItem.Attributes.Add("onclick", "javascript:ClearLegacyLangaugePack();");
+                    if (this.languageList.FindItemByValue(cultureCode) == null)
+                    {
+                        var cultureInfo = new CultureInfo(cultureCode, true);
+                        this.languageList.AddItem(cultureInfo.NativeName, cultureCode);
+                        var lastItem = this.languageList.Items[this.languageList.Items.Count - 1];
+                        lastItem.Attributes.Add("onclick", "javascript:ClearLegacyLangaugePack();");
+                    }
                 }
 
                 var item = this.languageList.FindItemByValue(culture);
-                this.languageList.SelectedIndex = item != null ? this.languageList.Items.IndexOf(item) : this.languageList.Items.IndexOf(this.languageList.FindItemByValue("en-US"));
+                this.languageList.SelectedIndex = item != null ? this.languageList.Items.IndexOf(item) : this.languageList.Items.IndexOf(this.languageList.FindItemByValue(WizardPresentation.DefaultCulture));
             }
         }
 
         private void BindTemplates()
         {
             var templates = this.portalTemplateController.GetPortalTemplates();
+
+            // MRK Platform ships a resource file per language for each template, and DNN returns one
+            // entry per resource file. The wizard lists each template once; the site language is chosen
+            // separately and picks the matching resources.
+            var added = new HashSet<string>(StringComparer.OrdinalIgnoreCase);
             foreach (var template in templates)
             {
-                this.templateList.AddItem(template.Name, Path.GetFileName(template.TemplateFilePath));
+                var fileName = Path.GetFileName(template.TemplateFilePath);
+                if (added.Add(fileName))
+                {
+                    this.templateList.AddItem(template.Name, fileName);
+                }
             }
 
             this.templateList.SelectedIndex = this.templateList.Items.IndexOf(this.templateList.FindItemByValue("Default Website.template"));

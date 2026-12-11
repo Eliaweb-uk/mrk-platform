@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountInfo.Text" xml:space="preserve"><value>계정 정보</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>계정 설정</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>등록 해제</value></data><data name="cmdProfile.Text" xml:space="preserve"><value>프로필 관리</value></data><data name="cmdServices.Text" xml:space="preserve"><value>서비스 관리</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>업데이트</value></data><data name="cmdUser.Text" xml:space="preserve"><value>계정 관리</value></data><data name="PasswordSettings.Text" xml:space="preserve"><value>비밀번호 관리</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>계정 업데이트가 성공했습니다.</value></data><data name="UserUpdatedError.Text" xml:space="preserve"><value>계정을 업데이트하는 중 예기치 않은 오류가 발생했습니다.</value></data><data name="VanityUrlHeader.Text" xml:space="preserve"><value>참고: 공개 프로필 URL은 한 번만 업데이트할 수 있습니다.</value></data><data name="VanityUrlLabel.Help" xml:space="preserve"><value>프로필을 식별하기 위해 사용자 지정 URL을 입력할 수 있으며, 이를 다른 커뮤니티 구성원과 공유할 수 있습니다.</value></data><data name="VanityUrlLabel.Text" xml:space="preserve"><value>프로필 URL:</value></data><data name="ErrorDialogTitle.Text" xml:space="preserve"><value>예상치 못한 오류가 발생했습니다.</value></data><data name="SuccessMessage.Text" xml:space="preserve"><value>프로필 URL이 성공적으로 업데이트되었습니다.</value></data><data name="UserSubscribed.Text" xml:space="preserve"><value>성공적으로 로그인하셨습니다. {0} 롤</value></data><data name="UserUnSubscribed.Text" xml:space="preserve"><value>귀하의 메일 주소가 표시되지 않습니다. {0} 롤</value></data><data name="cmdCommunications.Text" xml:space="preserve"><value>통신</value></data><data name="ControlTitle_profile.Text" xml:space="preserve"><value>프로필</value></data><data name="DisplayNameNotUnique.Text" xml:space="preserve"><value>입력하신 표시 이름이 이미 사용 중입니다. 다른 이름을 선택하십시오.</value></data></root>

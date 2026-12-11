@@ -5,5 +5,15 @@ containing a copy of the below, called "EditBarTheme.css" and placing it in the
 instead of this one.
 ---------------------------------------------------------------------------------*/
 :root{
-    --dnn-color-editbar-background: #0b1c24;
+    /* Loaded only in the Edit Bar iframe for authenticated editors. */
+    --dnn-color-primary: #4b36db;
+    --dnn-color-primary-dark: #2d218f;
+    --dnn-color-primary-light: #684de8;
+    --dnn-color-primary-contrast: #fff;
+    --dnn-color-secondary: #a612b7;
+    --dnn-color-secondary-contrast: #fff;
+    --dnn-color-tertiary: #11142f;
+    --dnn-color-tertiary-dark: #090b1f;
+    --dnn-color-tertiary-contrast: #fff;
+    --dnn-color-editbar-background: #11142f;
 }

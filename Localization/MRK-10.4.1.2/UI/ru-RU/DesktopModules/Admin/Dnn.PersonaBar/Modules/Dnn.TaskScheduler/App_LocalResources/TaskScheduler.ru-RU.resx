@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Просмотр статуса расписания</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Просмотр Истории Расписания</value></data><data name="plType.Text" xml:space="preserve"><value>Полное имя класса и сборка</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Включить расписание</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Частота</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Задайте период времени, чтобы определить частоту запуска этой задачи.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Протоколы</value></data><data name="Days.Text" xml:space="preserve"><value>Дни</value></data><data name="Hours.Text" xml:space="preserve"><value>Часов</value></data><data name="Weeks.Text" xml:space="preserve"><value>Недели</value></data><data name="Months.Text" xml:space="preserve"><value>месяцев</value></data><data name="Years.Text" xml:space="preserve"><value>Годы</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Повторная попытка</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Установить период времени для повторного запуска этой задачи после сбоя.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Сохранить историю расписания</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Выберите количество элементов, которые будут сохранены в журнале расписания.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Запуск на событии</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Выберите «Запуск приложения», чтобы запустить это событие при запуске веб-приложения. Обратите внимание, что события, запущенные на APPLICATION_END, могут не работать надежно на некоторых узлах.</value></data><data name="None.Text" xml:space="preserve"><value>Нет</value></data><data name="All.Text" xml:space="preserve"><value>Все</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Задачи по наверстыванию</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Установите этот флажок, чтобы запустить это событие один раз для каждой частоты, которая была пропусчена во время простоя сервера.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Зависимости объектов</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Введите таблицы или другие объекты, от которых зависит это событие.  Например, "Пользователи, ПользователиОнлайн"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Ваши изменения сохранены.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Этот пункт был исключен из расписания.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Не удалось удалить элемент расписания. Пожалуйста, попробуйте позже.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Изменить задачу</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;О расписании&lt;/h1&gt;&lt;p&gt;Позволяет планировать запуск задач с указанными интервалами.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Это полное имя класса, за которым следует имя сборки.  Например, "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Имя сервера:</value></data><data name="plServers.Help" xml:space="preserve"><value>Фильтровать запланированные задания по одному серверу или выбрать Все, чтобы просмотреть все задачи.</value></data><data name="Seconds.Text" xml:space="preserve"><value>секунды</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Установите этот флажок, чтобы включить расписание для этого задания.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Введите имя запланированного задания.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Дружественное имя</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Запустить сейчас</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Исключить</value></data><data name="RunNow.Text" xml:space="preserve"><value>Пункт добавлен в график для немедленного выполнения.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Тип элемента графика является обязательным.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Диапазон частот составляет от 1 до 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Вы должны установить значение Частоты от 1 до 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Диапазон частоты повторных попыток составляет от 1 до 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Дата/время начала расписания</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Введите дату и время начала запланированного задания.  Примечание: Если сервер не работает в запланированное время или другие задания уже выполняются, то задание будет выполнено, как только сервер снова выйдет в онлайн.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Значения частоты и повтора неверны, поскольку интервал повтора превышает интервал частоты.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Добавить элемент в расписание</value></data><data name="Type.Header" xml:space="preserve"><value>Тип</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Включено</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>ИЗМЕРЕНИЯ ВРЕМЕНИ ПЕРЕДАЧИ</value></data><data name="NextStart.Header" xml:space="preserve"><value>Следующий старт</value></data><data name="NextStart.Label" xml:space="preserve"><value>Следующий старт</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>История</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Каждый</value></data><data name="Minute.Text" xml:space="preserve"><value>Минуты</value></data><data name="Hour.Text" xml:space="preserve"><value>Час</value></data><data name="Day.Text" xml:space="preserve"><value>День</value></data><data name="n/a.Text" xml:space="preserve"><value>не относится</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>График</value></data><data name="Name.Header" xml:space="preserve"><value>Имя задачи</value></data><data name="History.Text" xml:space="preserve"><value>Просмотр истории</value></data><data name="Status.Text" xml:space="preserve"><value>Просмотр статуса</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Лог</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Режим планировщика:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Метод Таймера поддерживает отдельный поток для выполнения запланированных задач, пока рабочий процесс жив. В качестве альтернативы, Метод Запроса выполняет задачи при отправке HTTP Запросов.  Также можно отключить планировщик, выбрав Отключено.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Инвалиды</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Метод таймера</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Метод запроса</value></data><data name="Settings.Text" xml:space="preserve"><value>Настройки</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Расписание Задержка:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Количество минут, в течение которых система должна ждать выполнения запланированных заданий после перезапуска. По умолчанию 1 мин.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Значение должно быть в минутах.</value></data><data name="Started.Header" xml:space="preserve"><value>Начато</value></data><data name="Ended.Header" xml:space="preserve"><value>Завершено</value></data><data name="Duration.Header" xml:space="preserve"><value>Продолжительность (сек.)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Успешно</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Начало/Конец/Следующий старт</value></data><data name="Notes.Header" xml:space="preserve"><value>Примечания 10</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>История задач</value></data><data name="Description.Header" xml:space="preserve"><value>Описание</value></data><data name="Start.Header" xml:space="preserve"><value>Начало/Конец/Следующий</value></data><data name="Server.Header" xml:space="preserve"><value>Работал на сервере</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Статус:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Макс. потоков:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Активные потоки:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Бесплатные темы:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Команда:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Обработка предметов</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Зависимости объекта: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Приведено в действие: </value></data><data name="Thread.Header" xml:space="preserve"><value>Нить: </value></data><data name="Servers.Header" xml:space="preserve"><value>Серверы: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Элементы в очереди</value></data><data name="Overdue.Header" xml:space="preserve"><value>Просрочен (сек): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Оставшееся время: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>В очереди нет заданий</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Всякий раз, когда у вас есть задачи в очереди или обработке, они будут отображаться здесь.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Планировщик в настоящее время отключен.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Остановлено вручную со страницы состояния планировщика</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Начало</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Стоп</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Сохранить</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Статус расписания</value></data><data name="Stop.Header" xml:space="preserve"><value>Стоп</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>ОЧЕРЕДЬ ЗАДАЧ</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Расписание История</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>История задач: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Отменить</value></data><data name="Update.Text" xml:space="preserve"><value>Обновление</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>НЕ УСТАНОВЛЕНО</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>ЖДАНИЕ ОТКРЫТОЙ НИТКИ</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>Расписание бега</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>ГРАФИК РАБОТЫ</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>ТЕКУЩИЙ ГРАФИК ЗАПРОСОВ</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>ОЖИДАНИЕ ЗАПРОСОВ</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>ЗАКРЫТИЕ</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Настройки планировщика обновлены успешно.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Не удалось обновить параметры расписания. Пожалуйста, попробуйте позже.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Планировщик успешно запущен.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Не удалось запустить планировщик. Пожалуйста, попробуйте позже.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Планировщик успешно остановлен.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Не удалось остановить планировщик. Пожалуйста, попробуйте позже.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Расписание старта</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>График остановок</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Для того, чтобы избежать сбоев, настоятельно рекомендуется настроить этот планировщик для запуска на следующих веб-серверах:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Продолжить в любом случае?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Задержка начала расписания (мин):</value></data><data name="processing.Text" xml:space="preserve"><value>Обработка...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Не удалось добавить этот элемент в расписание. Пожалуйста, попробуйте позже.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>RUN НА СЕРВЕРЕ</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>СРОК (сек.)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Планировщик</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Элемент расписания обновлен успешно.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Не удалось обновить элемент расписания. Пожалуйста, попробуйте позже.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Элемент расписания успешно создан.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Не удалось создать элемент расписания. Пожалуйста, попробуйте позже.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Вы действительно хотите удалить этот элемент расписания?</value></data><data name="Yes.Text" xml:space="preserve"><value>Да</value></data><data name="No.Text" xml:space="preserve"><value>Нет</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Вы уверены, что хотите отменить изменения?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Время сервера:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Добавить задачу</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} результаты на страницу</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Показ {0}-{1} от {2} результаты</value></data><data name="Servers.Text" xml:space="preserve"><value>Серверы</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>менее одной минуты</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>минут</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>минут</value></data><data name="HourSingular.Text" xml:space="preserve"><value>час</value></data><data name="HourPlural.Text" xml:space="preserve"><value>часов</value></data><data name="DaySingular.Text" xml:space="preserve"><value>день</value></data><data name="DayPlural.Text" xml:space="preserve"><value>дней</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Не удалось получить сведения о задаче. Подробнее см. в журнале событий.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Когда указано, --{0} флажок не может быть пустым.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Когда указано, --{0} flag должно быть числом.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Когда указано, --{0} флажок должен иметь значение True или False.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>Это...{0} флаг требуется.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Вы должны указать ID запланированного элемента, используя --{0} или передавая число в качестве первого аргумента.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Задача уже отключена.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Задача уже включена.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Задача с идентификатором не найдена {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Задача {0} был найден.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} задачи найдены.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Задача обновлена успешно.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Не удалось обновить задачу.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Получает сведения для указанного Задания Планировщика. DNN относится к ним как к расписаниям или элементам планировщика. В командной строке они называются задачами.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Идентификатор расписания для элемента, который требуется извлечь. Если вы передаете ID в качестве первого значения после имени команды, вам не нужно явно использовать &lt;span class="mono"&gt;--id&lt;/span&gt; имя флага.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Получить Задание&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результаты&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Идентификатор расписания&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дружелюбный&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Рассылка сообщений&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Тип&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,ДотнетНук&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;СледующийНачало&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Включено&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Поиск&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Создан&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дата начала&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Получает список запланированных задач на основе указанных критериев. DNN относится к ним как к расписаниям или элементам планировщика. В командной строке они называются задачами.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>При указании этого параметра команда Prompt возвращает включенные (если этот флаг установлен в значение true) или отключенные (если этот флаг установлен в значение false) задачи. Если этот флаг не указан, то команда Подсказка возвращает задачи независимо от их включенного состояния.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Если указано, Пром будет возвращать задачи, дружественное имя которых соответствует выражению. Это поддерживает подстановку шаблонов с помощью звездочки ( &lt;span class="mono"&gt;*&lt;/span&gt; ) для обозначения нуля (0) или более символов.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Список всех задач&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результаты&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Идентификатор расписания&lt;/th&gt;
+      &lt;th&gt;Дружелюбный&lt;/th&gt;
+      &lt;th&gt;СледующийНачало&lt;/th&gt;
+      &lt;th&gt;Включено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagingDispatch (сообщение)&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Очистка кэша&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Очистка файлов зависимостей клиента&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Буфер журнала очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Кэш модуля очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 задач найдено&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Список всех включенных заданий&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результаты&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Идентификатор расписания&lt;/th&gt;
+      &lt;th&gt;Дружелюбный&lt;/th&gt;
+      &lt;th&gt;СледующийНачало&lt;/th&gt;
+      &lt;th&gt;Включено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagingDispatch (сообщение)&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Кэш модуля очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;История расписания очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Поиск: Сайт Краузер&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 задачи найдены&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Список всех заданий, имя которых начинается с &amp;quot;чистка&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результаты&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Идентификатор расписания&lt;/th&gt;
+      &lt;th&gt;Дружелюбный&lt;/th&gt;
+      &lt;th&gt;СледующийНачало&lt;/th&gt;
+      &lt;th&gt;Включено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистка кэша&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистка файлов зависимостей клиента&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Буфер журнала очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Кэш модуля очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Очистка кэша вывода&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;История расписания очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Чистка пользователей онлайн&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 задач найдено&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Список всех включенных заданий, имя которых начинается с &amp;quot;чистка&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результаты&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Идентификатор расписания&lt;/th&gt;
+      &lt;th&gt;Дружелюбный&lt;/th&gt;
+      &lt;th&gt;СледующийНачало&lt;/th&gt;
+      &lt;th&gt;Включено&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Кэш модуля очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;История расписания очистки&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 задачи найдены&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Задание или обновление свойств указанного запланированного задания.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Если установлен параметр true, указанная задача будет включена. Если значение false, то задание будет отключено.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Идентификатор расписания задачи, которую требуется обновить. Вы можете избежать явного ввода &lt;span class="mono"&gt;--id&lt;/span&gt; флажок, просто передавая ID Расписания в качестве первого аргумента.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Отключить &amp;quot;История расписания очистки&amp;quot; Задача&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Результаты&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Идентификатор расписания&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дружелюбный&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;История расписания очистки&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Тип&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Дотнетнуке.Службы.Шериф.ПургаШериф, Дотнетнуке&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;СледующийНачало&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Включено&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Поиск&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;ложно&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Создан&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Дата начала&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 задача обновлена
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Команды планировщика</value></data></root>

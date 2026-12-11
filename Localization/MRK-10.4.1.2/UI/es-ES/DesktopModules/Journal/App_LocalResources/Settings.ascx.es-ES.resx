@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Configuración del diario</value></data><data name="AllowFiles.Text" xml:space="preserve"><value>Habilitar archivos adjuntos</value></data><data name="DefaultPageSize.Text" xml:space="preserve"><value>Tamaño de página predeterminado</value></data><data name="AllowPhotos.Text" xml:space="preserve"><value>Habilitar archivos adjuntos de fotos</value></data><data name="AllowFiles.Help" xml:space="preserve"><value>Marque esta casilla para permitir que los usuarios adjunten archivos a las entradas de diario.</value></data><data name="AllowPhotos.Help" xml:space="preserve"><value>Marque esta casilla para permitir que los usuarios adjunten fotos a las entradas de diario.</value></data><data name="DefaultPageSize.Help" xml:space="preserve"><value>Seleccione el número de entradas de diario que se mostrarán por página.</value></data><data name="MaxMessageLength.Help" xml:space="preserve"><value>Seleccione el número máximo de caracteres por entrada de diario.</value></data><data name="MaxMessageLength.Text" xml:space="preserve"><value>Caracteres máximos por mensaje</value></data><data name="JournalFilters.Help" xml:space="preserve"><value>Seleccione el tipo de elementos que se mostrarán en el diario.</value></data><data name="JournalFilters.Text" xml:space="preserve"><value>Tipos de revistas</value></data><data name="EnableEditor.Help" xml:space="preserve"><value>Utilice esta opción para habilitar o deshabilitar la entrada directa de diarios mediante el editor de diarios.</value></data><data name="EnableEditor.Text" xml:space="preserve"><value>Habilitar el editor de diarios</value></data><data name="MessageLength_Unlimited.Text" xml:space="preserve"><value>Ilimitado</value></data><data name="AllowResize.Help" xml:space="preserve"><value>Marque esta casilla para cambiar el tamaño de las fotos que tengan al menos una dimensión de tamaño mayor que 400px.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>Cambiar el tamaño de fotos</value></data></root>

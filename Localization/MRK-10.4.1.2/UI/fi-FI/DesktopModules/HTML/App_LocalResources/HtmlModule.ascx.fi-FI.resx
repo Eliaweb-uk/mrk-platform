@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Muokkaa sisältöä</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Teksti/HTML-moduuli muodostaa tavallista tekstiä, Rich Text -tekstiä tai HTML:ää. Käytettävissä on viisi erilaista muokkausnäkymää: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Perustekstiruutu / teksti&lt;/strong&gt;: Muodostaa perustekstin ja HTML-tunnisteet.  Uudelle riville kirjoitettu teksti muotoillaan rivinvaihdoksi. Tekstityyli on Normaali-tyyli, joka on määritetty tyylisivulla.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Perustekstiruutu / HTML&lt;/strong&gt;: Näyttää HTML-muotoisen perustekstin.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Perustekstiruutu / Raaka&lt;/strong&gt;: Näyttää HTML-muotoisen perustekstin. Uudelle riville kirjoitettua tekstiä ei muotoilla rivinvaihdoksi.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / HTML&lt;/strong&gt;: Voit liittää HTML-koodia muista lähteistä.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / suunnittelu&lt;/strong&gt;: Täysi tekstinkäsittelyohjelma tai WYSIWYG (What You See is What You Get) -editori, jossa on toimintoja, kuten hyperlinkkejä, sähköpostilinkkejä, File Manager -kuvagalleria, luettelomerkit, oikeinkirjoituksen tarkistus ja paljon muuta.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Lisäksi moduuli tukee myös versionhallintaa ja työnkulkua.  Community Editionissa on kaksi työnkulun tilaa - Direct Publish ja Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Klikkaa tästä kirjoittaaksesi sisältöäsi</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Valitse Muokkaa sisältöä -vaihtoehto Muokkaa (kynäkuvake) -toimintovalikosta.</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Sinun on oltava muokkaustilassa, jotta voit syöttää sisältöä, ja sitten voit käyttää moduulin toimintovalikkoa tai moduulin toimintopainikkeita sisällön hallintaan</value></data><data name="Workflow.Action" xml:space="preserve"><value>Työnkulku</value></data><data name="MyWork.Action" xml:space="preserve"><value>Minun työni</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Lihavoitu</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Sisennys</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Kursivoitu</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Sisennys</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Alleviivaus</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Peruuta</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Luo linkki</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Muokkaa</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Perustele keskus</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Tasaa vasemmalle</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Perustele oikealle</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Järjestetty lista</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Tallenna</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Järjestämätön luettelo</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Rediger indhold</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Tekst/HTML-modulet gengiver almindelig tekst, rich text eller HTML. Der er fem forskellige redigeringsvisninger tilgængelige: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Grundlæggende tekstboks / tekst&lt;/strong&gt;: Gengiver grundlæggende tekst og HTML-mærker.  Tekst, der indtastes på en ny linje, gengives som et linjeskift. Teksttypografien er typografien Normal, som den er angivet i dit formatark.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Grundlæggende tekstboks / HTML&lt;/strong&gt;: Viser grundlæggende tekst i HTML-format.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Grundlæggende tekstboks / Raw&lt;/strong&gt;: Viser grundlæggende tekst i HTML-format. Tekst, der er indtastet på en ny linje, gengives ikke som et linjeskift.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / HTML&lt;/strong&gt;: Giver dig mulighed for at indsætte HTML fra andre kilder.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / Design&lt;/strong&gt;: En fuld tekstbehandler eller WYSIWYG (Hvad du ser er hvad du får) editor med funktionalitet såsom hyperlinks, e-mail links, File Manager billedgalleri, punkttegn, stavekontrol og meget mere.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Derudover understøtter modulet også versionsstyring og workflow.  I Community Edition er der to tilstande af arbejdsgang tilgængelige - Direkte Publicering og Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Klik her for at indtaste dit indhold</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Vælg "Rediger indhold" fra Rediger (blyant ikon) handling menuen.</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Du skal være i redigeringstilstand for at indtaste indhold, og derefter kan du bruge Modulhandlingsmenuen eller Modulhandlingsknapper til at administrere indhold</value></data><data name="Workflow.Action" xml:space="preserve"><value>Arbejdsgang</value></data><data name="MyWork.Action" xml:space="preserve"><value>Mit arbejde</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Fed</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Indryk</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Kursiv</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Indryk</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Understreget</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Annuller</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Opret link</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Rediger</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Juster midt</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Juster venstre</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Juster til højre</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Ordret liste</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Gem</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Uordnet liste</value></data></root>

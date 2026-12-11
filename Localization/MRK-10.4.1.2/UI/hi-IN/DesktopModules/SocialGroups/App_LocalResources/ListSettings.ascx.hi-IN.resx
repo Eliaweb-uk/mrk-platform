@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>समूह मॉड्यूल विन्यास</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>भूमिका समूह चुनें जिसमें वे भूमिकाएँ हैं जिन्हें आप प्रदर्शित करना चाहते हैं.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>डिफ़ॉल्ट भूमिका समूह</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>पृष्ठ चुनें जहाँ उपयोक्ता नए समूह बनाने के लिए जाएँगे.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>उपयोक्ताओं को समूहों को फ़िल्टर करने के लिए अनुमति देने के लिए इस बक्से को चेक करें.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>समूह खोज सक्षम करें</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>प्रति पृष्ठ प्रदर्शित समूहों की संख्या भरें.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>समूह सूची पृष्ठ आकार</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>समूह सूची के लिए छाँटने की दिशा चुनें.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>छाँटें दिशा</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>समूह सूची को छाँटने के लिए प्रयोग में आने वाले क्षेत्र को चुनें.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>सूची इस अनुसार छांटें</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>समूह सूची प्रदर्शक को मनपसंद बनाने के लिए आप डिफ़ॉल्ट टैम्प्लेट को परिवर्धित कर सकते हैं.  सामान्य टोकन हैं: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>समूह सूची टैम्प्लेट</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>सिर्फ वे समूह दिखाने के लिए इस बक्से को चेक करें जिनमें वर्तमान उपयोक्ता शामिल है.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>उपयोक्ता समूह दिखाएँ</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>इस बक्से को चेक करें यदि नए समूहों को समूह प्रबंधक द्वारा स्वीकृति की आवश्यकता हो.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>समूह बनाने के लिए स्वीकृति आवश्यक है</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>पृष्ठ चुनें जहाँ उपयोक्ता एक विशेष समूह को देखने के लिए जाएँगे.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>समूह सूची प्रदर्शक को मनपसंद बनाने के लिए आप डिफ़ॉल्ट टैम्प्लेट को परिवर्धित कर सकते हैं.  सामान्य टोकन हैं: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>अवैध पृष्ठ आकार उल्लेखित. (1- 9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>मोड चुनें जिसमें मॉड्यूल को दिखाया जाना चाहिए.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>मॉड्यूल दृश्य मोड</value></data></root>

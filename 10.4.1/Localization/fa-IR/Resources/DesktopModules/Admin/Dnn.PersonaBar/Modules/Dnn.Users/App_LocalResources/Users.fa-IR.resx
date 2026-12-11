@@ -1,0 +1,1178 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve">
+    <value>همه</value>
+  </data>
+  <data name="Deleted.Text" xml:space="preserve">
+    <value>حذف شده</value>
+  </data>
+  <data name="nav_Users.Text" xml:space="preserve">
+    <value>کاربران</value>
+  </data>
+  <data name="RegisteredUsers.Text" xml:space="preserve">
+    <value>کاربران ثبت نام شده</value>
+  </data>
+  <data name="SuperUsers.Text" xml:space="preserve">
+    <value>مدیر ارشد</value>
+  </data>
+  <data name="UnAuthorized.Text" xml:space="preserve">
+    <value>غیر مجاز</value>
+  </data>
+  <data name="SearchPlaceHolder.Text" xml:space="preserve">
+    <value>جستجو ...</value>
+  </data>
+  <data name="AccountSettings.Text" xml:space="preserve">
+    <value>تنظیمات حساب کاربری</value>
+  </data>
+  <data name="Add.Text" xml:space="preserve">
+    <value>افزودن</value>
+  </data>
+  <data name="AddRolePlaceHolder.Text" xml:space="preserve">
+    <value>برای افزودن نقش مدیریتی به کاربر ، نقش مورد نظر را وارد کنید.</value>
+  </data>
+  <data name="Approved.Help" xml:space="preserve">
+    <value>آیا کاربر برای این سایت تأیید شده است.</value>
+  </data>
+  <data name="Approved.Text" xml:space="preserve">
+    <value>تأیید شده است:</value>
+  </data>
+  <data name="Authorized.Header" xml:space="preserve">
+    <value>تأیید شده</value>
+  </data>
+  <data name="Authorized.Text" xml:space="preserve">
+    <value>مجاز</value>
+  </data>
+  <data name="btnApply.Text" xml:space="preserve">
+    <value>اعمال کردن</value>
+  </data>
+  <data name="btnCancel.Text" xml:space="preserve">
+    <value>لغو کردن</value>
+  </data>
+  <data name="btnCreate.Text" xml:space="preserve">
+    <value>ایجاد</value>
+  </data>
+  <data name="btnSave.Text" xml:space="preserve">
+    <value>ذخیره</value>
+  </data>
+  <data name="Cancel.Text" xml:space="preserve">
+    <value>لغو کردن</value>
+  </data>
+  <data name="CannotAddUser.Text" xml:space="preserve">
+    <value>تنظیمات شما کاربر را ملزم به تعیین یک سوال و جواب برای بازیابی کلمه عبور می‌نماید. با توجه به اینکه این ویژگی با افزودن کاربر توسط مدیر سایت در تضاد است، در این سایت غیرفعال می‌باشد.</value>
+  </data>
+  <data name="CannotChangePassword.Text" xml:space="preserve">
+    <value>تنظیمات شما کاربر را ملزم به وارد کردن سوال و جواب برای یادآوری کلمه عبور می‌نماید. پس از اعمال این تنظیم، مدیران سایت دیگر قادر به تغییر کلمه عبور کاربر نخواهند بود. به همین دلیل این امکان در حال حاضر در این وب‌سایت غیرفعال می‌باشد.</value>
+  </data>
+  <data name="ChangePassword.Text" xml:space="preserve">
+    <value>تغییر کلمه عبور</value>
+  </data>
+  <data name="ChangeSuccessful.Text" xml:space="preserve">
+    <value>کلمه عبور با موفقیت تغییر کرد.</value>
+  </data>
+  <data name="cmdAuthorize.Text" xml:space="preserve">
+    <value>تأیید کاربر</value>
+  </data>
+  <data name="cmdPassword.Text" xml:space="preserve">
+    <value>اجبار به تغییر کلمه عبور</value>
+  </data>
+  <data name="cmdUnAuthorize.Text" xml:space="preserve">
+    <value>غیرفعال نمودن</value>
+  </data>
+  <data name="cmdUnLock.Text" xml:space="preserve">
+    <value>بازکردن حساب</value>
+  </data>
+  <data name="Created.Header" xml:space="preserve">
+    <value>تاریخ ایجاد</value>
+  </data>
+  <data name="CreatedDate.Help" xml:space="preserve">
+    <value>تاریخ ایجاد حساب کاربری</value>
+  </data>
+  <data name="CreatedDate.Text" xml:space="preserve">
+    <value>تاریخ عضویت:</value>
+  </data>
+  <data name="Delete.Text" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="DeleteRole.Confirm" xml:space="preserve">
+    <value>آیا نقش '{0}' از  '{1}' حذف شود؟</value>
+  </data>
+  <data name="DeleteUser.Confirm" xml:space="preserve">
+    <value>آیا از حذف این کاربر مطمئن هستید؟ </value>
+  </data>
+  <data name="DeleteUser.Text" xml:space="preserve">
+    <value>حذف کاربر</value>
+  </data>
+  <data name="DemoteFromSuperUser.Text" xml:space="preserve">
+    <value>تبدیل به کاربر عادی</value>
+  </data>
+  <data name="DisplayName.Help" xml:space="preserve">
+    <value>نامی که می خواهید در سایت نمایش داده شود را وارد نمایید.</value>
+  </data>
+  <data name="DisplayName.Text" xml:space="preserve">
+    <value>نام نمایشی:</value>
+  </data>
+  <data name="Email.Header" xml:space="preserve">
+    <value>ایمیل:</value>
+  </data>
+  <data name="Email.Help" xml:space="preserve">
+    <value>آدرس ایمیل معتبری را وارد نمایید</value>
+  </data>
+  <data name="Email.Text" xml:space="preserve">
+    <value>آدرس ایمیل:</value>
+  </data>
+  <data name="Expires.Header" xml:space="preserve">
+    <value>تاریخ انقضا</value>
+  </data>
+  <data name="FirstName.Help" xml:space="preserve">
+    <value>نام را وارد نمایید</value>
+  </data>
+  <data name="FirstName.Text" xml:space="preserve">
+    <value>نام:</value>
+  </data>
+  <data name="ForceChangePassword.Text" xml:space="preserve">
+    <value>اجبار به تغییر کلمه عبور</value>
+  </data>
+  <data name="IsDeleted.Help" xml:space="preserve">
+    <value>آیا این کاربر حذف شده</value>
+  </data>
+  <data name="IsDeleted.Text" xml:space="preserve">
+    <value>حذف شده است:</value>
+  </data>
+  <data name="IsOnLine.Help" xml:space="preserve">
+    <value>آیا کاربر درحال حاضر آنلاین است</value>
+  </data>
+  <data name="IsOnLine.Text" xml:space="preserve">
+    <value>کاربر آنلاین است:</value>
+  </data>
+  <data name="IsOwner.Text" xml:space="preserve">
+    <value>مالک است</value>
+  </data>
+  <data name="LastActivityDate.Help" xml:space="preserve">
+    <value>تاریخ آخرین فعالیت این کاربر</value>
+  </data>
+  <data name="LastActivityDate.Text" xml:space="preserve">
+    <value>تاریخ آخرین فعالیت:</value>
+  </data>
+  <data name="LastLockoutDate.Help" xml:space="preserve">
+    <value>تاریخ آخرین باری که کاربر به دلیل چندین ورود به سایت ناموفق قفل شده است</value>
+  </data>
+  <data name="LastLockoutDate.Text" xml:space="preserve">
+    <value>تاریخ آخرین زمان قفل:</value>
+  </data>
+  <data name="LastLoginDate.Help" xml:space="preserve">
+    <value>تاریخ آخرین باری که کاربر وارد شده است</value>
+  </data>
+  <data name="LastLoginDate.Text" xml:space="preserve">
+    <value>تاریخ آخرین ورود:</value>
+  </data>
+  <data name="LastPasswordChangeDate.Help" xml:space="preserve">
+    <value>تاریخ آخرین باری که کاربر کلمه عبور خود را تغییر داد</value>
+  </data>
+  <data name="LastPasswordChangeDate.Text" xml:space="preserve">
+    <value>تاریخ آخرین تغییر کلمه عبور:</value>
+  </data>
+  <data name="LockedOut.Help" xml:space="preserve">
+    <value>آیا کاربر به دلیل تعداد زیاد ورود ناموفق قفل شده است</value>
+  </data>
+  <data name="LockedOut.Text" xml:space="preserve">
+    <value>قفل شده است:</value>
+  </data>
+  <data name="ManageProfile.title" xml:space="preserve">
+    <value>تنظیمات پروفایل</value>
+  </data>
+  <data name="ManageRoles.title" xml:space="preserve">
+    <value>نقش کاربر</value>
+  </data>
+  <data name="ManageSettings.title" xml:space="preserve">
+    <value>تنظیمات حساب کاربری</value>
+  </data>
+  <data name="Name.Header" xml:space="preserve">
+    <value>نام</value>
+  </data>
+  <data name="Never.Text" xml:space="preserve">
+    <value>هیچوقت قفل نشده</value>
+  </data>
+  <data name="NoRoles.Text" xml:space="preserve">
+    <value>نقش مدیریتی یافت نشد!</value>
+  </data>
+  <data name="OptionUnavailable.Text" xml:space="preserve">
+    <value>بازیابی کلمه عبور در حال حاضر ممکن نمی‌باشد.</value>
+  </data>
+  <data name="PasswordInvalid.Text" xml:space="preserve">
+    <value>شما باید یک کلمه عبور معتبر وارد کنید. در صورت نیاز با مدیر سایت تماس بگیرید.</value>
+  </data>
+  <data name="PasswordManagement.Text" xml:space="preserve">
+    <value>مدیریت کلمه عبور</value>
+  </data>
+  <data name="PasswordResetFailed.Text" xml:space="preserve">
+    <value>کلمه عبور جدید به دلایل امنیتی پذیرفته نشد. لطفا رمز جدیدی که طولانی و به اندازه کافی پیچیده باشد را انتخاب نمایید.</value>
+  </data>
+  <data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve">
+    <value>کلمه عبور جدید به دلایل امنیتی پذیرفته نشد. لطفا رمز جدیدی را انتخاب نمایید.</value>
+  </data>
+  <data name="PasswordSent.Text" xml:space="preserve">
+    <value>درصورتیکه نام‌کاربری وارد شده صحیح باشید، بزودی ایمیلی حاوی پیوند بازنشانی کلمه عبور برای شما ارسال خواهد شد.</value>
+  </data>
+  <data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve">
+    <value>کلمه عبور جدید و تایید کلمه عبور باید یکسان باشند.</value>
+  </data>
+  <data name="NewConfirm.Help" xml:space="preserve">
+    <value>کلمه عبور جدید خود را دوباره وارد کنید.</value>
+  </data>
+  <data name="NewConfirm.Text" xml:space="preserve">
+    <value>تکرار کلمه عبور:</value>
+  </data>
+  <data name="NewPassword.Help" xml:space="preserve">
+    <value>کلمه عبور جدید را وارد نمایید.</value>
+  </data>
+  <data name="NewPassword.Text" xml:space="preserve">
+    <value>شما باید کلمه عبور جدیدی را وارد نمایید.</value>
+  </data>
+  <data name="PromoteToSuperUser.Text" xml:space="preserve">
+    <value>مدیر ارشد کردن</value>
+  </data>
+  <data name="RemoveUser.Confirm" xml:space="preserve">
+    <value>مطمئن هستید که میخواهید این کاربر به طور دائم حذف شود؟</value>
+  </data>
+  <data name="RemoveUser.Text" xml:space="preserve">
+    <value>حذف کاربر به صورت دائم</value>
+  </data>
+  <data name="ResetPassword.Text" xml:space="preserve">
+    <value>ارسال پیوند بازنشانی کلمه عبور</value>
+  </data>
+  <data name="RestoreUser.Text" xml:space="preserve">
+    <value>بازگرداندن کاربر</value>
+  </data>
+  <data name="Role.Header" xml:space="preserve">
+    <value>نقش مدیریتی</value>
+  </data>
+  <data name="Roles.Title" xml:space="preserve">
+    <value>نقش مدیریتی</value>
+  </data>
+  <data name="rolesPageInfoText.Text" xml:space="preserve">
+    <value>صفحه {0} از {1}</value>
+  </data>
+  <data name="rolesSummaryText.Text" xml:space="preserve">
+    <value>نمایش {0}-{1} از {2}</value>
+  </data>
+  <data name="SendEmail.Text" xml:space="preserve">
+    <value>ارسال ایمیل</value>
+  </data>
+  <data name="Start.Header" xml:space="preserve">
+    <value>شروع</value>
+  </data>
+  <data name="UpdatePassword.Help" xml:space="preserve">
+    <value>ملزم ساختن کاربر به تغییر کلمه عبور</value>
+  </data>
+  <data name="UpdatePassword.Text" xml:space="preserve">
+    <value>اجبار به تغییر کلمه عبور است:</value>
+  </data>
+  <data name="UserAuthorized.Text" xml:space="preserve">
+    <value>کاربر با موفقیت تأیید شد</value>
+  </data>
+  <data name="UserDeleted.Text" xml:space="preserve">
+    <value>کاربر با موفقیت حذف شد</value>
+  </data>
+  <data name="UserFolder.Help" xml:space="preserve">
+    <value>پوشه ای که فایل های این کاربر ذخیره می شود.</value>
+  </data>
+  <data name="UserFolder.Text" xml:space="preserve">
+    <value>پوشه کاربر:</value>
+  </data>
+  <data name="Username.Help" xml:space="preserve">
+    <value>نام‌کاربری را وارد نمایید. نام کاربری باید حداقل 5 کاراکتر و شامل حروف یا اعداد باشد.</value>
+  </data>
+  <data name="Username.Text" xml:space="preserve">
+    <value>نام‌کاربری:</value>
+  </data>
+  <data name="UserPasswordUpdateChanged.Text" xml:space="preserve">
+    <value>کاربر می بایست در ورود بعدی کلمه عبور خود را تغییر دهد.</value>
+  </data>
+  <data name="UserRestored.Text" xml:space="preserve">
+    <value>کاربر با موفقیت بازنشانی شد.</value>
+  </data>
+  <data name="usersPageSizeOptionText.Text" xml:space="preserve">
+    <value>{0} کاربران در هر صفحه</value>
+  </data>
+  <data name="usersSummaryText.Text" xml:space="preserve">
+    <value>نمایش {0}-{1} از {2}</value>
+  </data>
+  <data name="UserUnAuthorized.Text" xml:space="preserve">
+    <value>کاربر با موفقیت به حالت تأیید نشده درآمد.</value>
+  </data>
+  <data name="UserUpdated.Text" xml:space="preserve">
+    <value>بروز رسانی حساب با موفقیت انجام شد.</value>
+  </data>
+  <data name="ViewProfile.Text" xml:space="preserve">
+    <value>مشاهده پروفایل</value>
+  </data>
+  <data name="btnCreateUser.Text" xml:space="preserve">
+    <value>افزودن کاربر جدید</value>
+  </data>
+  <data name="Confirm.Help" xml:space="preserve">
+    <value>برای تایید کردن ، کلمه عبور را دوباره وارد کنید.</value>
+  </data>
+  <data name="Confirm.Text" xml:space="preserve">
+    <value>تکرار کلمه عبور:</value>
+  </data>
+  <data name="ConfirmMismatch.ErrorMessage" xml:space="preserve">
+    <value>کلمه عبور و تکرار کلمه عبور باید یکسان باشند.</value>
+  </data>
+  <data name="LastName.Help" xml:space="preserve">
+    <value>نام خانوادگی را وارد کنید.</value>
+  </data>
+  <data name="LastName.Text" xml:space="preserve">
+    <value>نام خانوادگی:</value>
+  </data>
+  <data name="Notify.Text" xml:space="preserve">
+    <value>ارسال ایمیل به کاربر جدید.</value>
+  </data>
+  <data name="Password.Help" xml:space="preserve">
+    <value>کلمه عبور را وارد نمایید</value>
+  </data>
+  <data name="Password.Text" xml:space="preserve">
+    <value>کلمه عبور</value>
+  </data>
+  <data name="Random.Help" xml:space="preserve">
+    <value>برای تولید کلمه عبور تصادفی کلیک کنید.</value>
+  </data>
+  <data name="Random.Text" xml:space="preserve">
+    <value>کلمه عبور تصادفی</value>
+  </data>
+  <data name="UserCreated.Text" xml:space="preserve">
+    <value>کاربر جدید با موفقیت ایجاد شد.</value>
+  </data>
+  <data name="Confirm.Required" xml:space="preserve">
+    <value>تکرار کلمه عبور ضروری می باشد!</value>
+  </data>
+  <data name="DisplayName.RegExError" xml:space="preserve">
+    <value>نام نمایشی معتبر نمی باشد</value>
+  </data>
+  <data name="DisplayName.Required" xml:space="preserve">
+    <value>وارد کردن نام نمایشی الزامی است</value>
+  </data>
+  <data name="Email.RegExError" xml:space="preserve">
+    <value>شما باید ایمیل معتبری را وارد نمایید</value>
+  </data>
+  <data name="Email.Required" xml:space="preserve">
+    <value>وارد کردن ایمیل الزامی است</value>
+  </data>
+  <data name="FirstName.RegExError" xml:space="preserve">
+    <value>نام وارد شده معتبر نمی‌باشد</value>
+  </data>
+  <data name="FirstName.Required" xml:space="preserve">
+    <value>وارد کردن نام الزامی است</value>
+  </data>
+  <data name="LastName.RegExError" xml:space="preserve">
+    <value>نام خانوادگی نامعتبر است.</value>
+  </data>
+  <data name="LastName.Required" xml:space="preserve">
+    <value>نام خانوادگی الزامی است</value>
+  </data>
+  <data name="NewConfirm.Required" xml:space="preserve">
+    <value>کلمه عبور جدید خود را دوباره وارد کنید.</value>
+  </data>
+  <data name="NewPassword.Required" xml:space="preserve">
+    <value>کلمه عبور را وارد نمایید.</value>
+  </data>
+  <data name="Password.Required" xml:space="preserve">
+    <value>شما باید کلمه عبوری را وارد نمایید</value>
+  </data>
+  <data name="Username.RegExError" xml:space="preserve">
+    <value>نام‌کاربری وارد شده نامعتبر است.</value>
+  </data>
+  <data name="Username.Required" xml:space="preserve">
+    <value>وارد کردن نام‌کاربری الزامی است</value>
+  </data>
+  <data name="noUsers.Text" xml:space="preserve">
+    <value>کاربری یافت نشد.</value>
+  </data>
+  <data name="ShowLabel.Text" xml:space="preserve">
+    <value>نمایش :</value>
+  </data>
+  <data name="DemoteToRegularUser.Text" xml:space="preserve">
+    <value>تغییر به کاربر عادی</value>
+  </data>
+  <data name="InSufficientPermissions.Text" xml:space="preserve">
+    <value>شما سطح دسترسی لازم برای این عمل را ندارید!</value>
+  </data>
+  <data name="InvalidPasswordAnswer.Text" xml:space="preserve">
+    <value>پاسخ کلمه عبور نامعتبر است.</value>
+  </data>
+  <data name="RegisterationFailed.Text" xml:space="preserve">
+    <value>ثبت نام انجام نشد. لطفا دوباره امتحان کنید.</value>
+  </data>
+  <data name="UserDeleteError.Text" xml:space="preserve">
+    <value>کاربر حذف نشد.</value>
+  </data>
+  <data name="UsernameNotUnique.Text" xml:space="preserve">
+    <value>نام کاربری باید منحصر به فرد باشد.</value>
+  </data>
+  <data name="UserNotFound.Text" xml:space="preserve">
+    <value>کاربر یافت نشد.</value>
+  </data>
+  <data name="UserRemoveError.Text" xml:space="preserve">
+    <value>نمیتوان این کاربر را حذف کرد!</value>
+  </data>
+  <data name="UserRestoreError.Text" xml:space="preserve">
+    <value>امکان بازنشانی وجود ندارد.</value>
+  </data>
+  <data name="RoleIsNotApproved.Text" xml:space="preserve">
+    <value>نقش مدیریتی انتخاب شده مورد تایید نمی باشد!</value>
+  </data>
+  <data name="AccountData.Text" xml:space="preserve">
+    <value>اطلاعات حساب کاربری</value>
+  </data>
+  <data name="False.Text" xml:space="preserve">
+    <value>خیر</value>
+  </data>
+  <data name="SwitchOff.Text" xml:space="preserve">
+    <value>غیرفعال</value>
+  </data>
+  <data name="SwitchOn.Text" xml:space="preserve">
+    <value>فعال</value>
+  </data>
+  <data name="True.Text" xml:space="preserve">
+    <value>بله</value>
+  </data>
+  <data name="UserUnLocked.Text" xml:space="preserve">
+    <value>حساب کاربر با موفقیت قفل شده است</value>
+  </data>
+  <data name="UserUnlockError.Text" xml:space="preserve">
+    <value>حساب کاربر قفل نشد.</value>
+  </data>
+  <data name="Prompt_CannotPurgeUser.Text" xml:space="preserve">
+    <value>نمی توان کاربری را که ابتدا حذف نشده است پاک کرد. حذف کاربر را امتحان کنید.</value>
+  </data>
+  <data name="Prompt_DateParseError.Text" xml:space="preserve">
+    <value>نمی‌توان تاریخ {0} "{1}" را تجزیه کرد. از قالب YYYY-MM-DD استفاده کنید.</value>
+  </data>
+  <data name="Prompt_EmailSent.Text" xml:space="preserve">
+    <value>یک ایمیل برای کاربر ارسال شده است.</value>
+  </data>
+  <data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve">
+    <value>اگر پرچم --{0} را مشخص کنید، باید روی True یا False تنظیم شود.</value>
+  </data>
+  <data name="Prompt_InvalidFlag.Text" xml:space="preserve">
+    <value>پرچم "--{0}" نامعتبر است. منظور شما --{1} بود؟</value>
+  </data>
+  <data name="Prompt_NothingToSetUser.Text" xml:space="preserve">
+    <value>چیزی برای به روز رسانی نیست. لطفاً یک یا چند پرچم را با مقادیر برای به‌روزرسانی در کاربر ارسال کنید یا برای راهنمایی بیشتر «help set-user» را تایپ کنید.</value>
+  </data>
+  <data name="Prompt_NoUserId.Text" xml:space="preserve">
+    <value>شناسه کاربری ارسال نشد. کاری برای انجام دادن نیست.</value>
+  </data>
+  <data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve">
+    <value>شما باید یک و تنها یک پرچم را مشخص کنید: --{0}، --{1}، یا --{2}.</value>
+  </data>
+  <data name="Prompt_PasswordReset.Text" xml:space="preserve">
+    <value>کلمه عبور کاربر بازنشانی شد.</value>
+  </data>
+  <data name="Prompt_RestoreNotRequired.Text" xml:space="preserve">
+    <value>این کاربر حذف نشده است. چیزی برای بازیابی نیست</value>
+  </data>
+  <data name="Prompt_RolesEmpty.Text" xml:space="preserve">
+    <value>-نقش ها نمی توانند خالی باشند.</value>
+  </data>
+  <data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve">
+    <value>برای جستجوی یک کاربر، باید --id (UserId)، --email (ایمیل کاربر) یا --name (نام کاربری) را مشخص کنید.</value>
+  </data>
+  <data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve">
+    <value>تاریخ شروع نمی تواند کمتر از تاریخ پایان باشد.</value>
+  </data>
+  <data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve">
+    <value>کاربر قبلاً حذف شده است. می خواهید برای همیشه حذف کنید؟ استفاده از \"purge-user\"</value>
+  </data>
+  <data name="Prompt_UserDeletionFailed.Text" xml:space="preserve">
+    <value>کاربر پیدا شد اما سیستم قادر به حذف آن نیست.</value>
+  </data>
+  <data name="Prompt_UserIdIsRequired.Text" xml:space="preserve">
+    <value>شما باید یک شناسه کاربری معتبر را به عنوان اولین آرگومان یا با استفاده از پرچم --id مشخص کنید.</value>
+  </data>
+  <data name="Prompt_UserPurged.Text" xml:space="preserve">
+    <value>کاربر برای همیشه از سایت حذف شده است.</value>
+  </data>
+  <data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;افزودن یک نقش به کاربر&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; یا
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; یا
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;افزودن یک نقش چندکلمه‌ای به کاربر&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;افزودن چند نقش به کاربر&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;
+</value>
+  </data>
+  <data name="Prompt_AddRoles_Description.Text" xml:space="preserve">
+    <value>یک یا چند نقش امنیتی DNN را به یک کاربر اضافه کنید.</value>
+  </data>
+  <data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve">
+    <value>تاریخ پایان نقش</value>
+  </data>
+  <data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve">
+    <value>شناسه کاربری کاربری که نقش ها به آن اضافه خواهند شد. اگر یک عدد به عنوان آرگومان اول ارسال شود، نیازی به آن ندارید              برای استفاده صریح از پرچم &lt;span class="mono"&gt;--id&lt;/span&gt;</value>
+  </data>
+  <data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve">
+    <value>رشته ای از نام نقش های DNN با کاما برای اعمال به کاربر.</value>
+  </data>
+  <data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve">
+    <value>تاریخ اجرای نقش.</value>
+  </data>
+  <data name="Prompt_DeleteUser_Description.Text" xml:space="preserve">
+    <value>کاربر مشخص شده را از پورتال حذف می کند. پس از حذف، کاربر همچنان می تواند بازیابی شود. برای حذف دائمی کاربر، این دستور را با دستور &lt;code&gt;purge-user&lt;/code&gt; دنبال کنید.</value>
+  </data>
+  <data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve">
+    <value>شناسه کاربری کاربر. اگر از پرچم استفاده نمی شود، شناسه کاربر باید اولین آرگومان باشد.</value>
+  </data>
+  <data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve">
+    <value>اگر درست باشد، &amp;quot;لغو ثبت نام کاربر&amp;raquo; ایمیل اعلان ارسال خواهد شد (معمولا به مدیر سایت)</value>
+  </data>
+  <data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;حذف کاربر&lt;/h4&gt;
+    &lt;p&gt;این حذف، کاربری با شناسه کاربری 345 است. کاربر در این مرحله به طور دائم حذف نشده است. در نوعی سطل بازیافت قرار دارد. می توانید از &lt;code&gt;get-user 345&lt;/code&gt; برای مشاهده جزئیات کاربر استفاده کنید و خواهید دید که ویژگی &lt;code&gt;IsDeleted&lt;/code&gt; اکنون درست است. بنابراین، می توانید از دستور &lt;code&gt;restore-user&lt;/code&gt; برای بازیابی رکورد کاربر استفاده کنید یا می توانید کاربر را با استفاده از رابط کاربری DNN بازیابی کنید. اگر می‌خواهید کاربر را برای همیشه حذف کنید، باید دستور دوم را اجرا کنید: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;این شکل واضح‌تر کد بالا است.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;حذف کاربر و ارسال اعلان&lt;/h4&gt;
+    &lt;p&gt;این حذف کاربر با شناسه کاربری 345 است و اعلان ایمیلی ارسال می کند. مانند بالا، کاربر در این مرحله برای همیشه حذف نمی شود. اگر می‌خواهید کاربر را برای همیشه حذف کنید، باید دستور دوم را اجرا کنید: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;این شکل واضح‌تر کد بالا است.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value>
+  </data>
+  <data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve">
+    <value>آدرس ایمیل کاربر در حال بازیابی می توانید از ستاره (&lt;span class="mono"&gt; * &lt;/span&gt;) به عنوان علامت عام استفاده کنید
+           برای نشان دادن 0 یا بیشتر کاراکتر.</value>
+  </data>
+  <data name="Prompt_GetUser_FlagId.Text" xml:space="preserve">
+    <value>به صراحت UserId را برای کاربر در حال بازیابی مشخص می کند.</value>
+  </data>
+  <data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve">
+    <value>The username for the user being retrieved. You can use the asterisk (&lt;span class="mono"&gt; * &lt;/span&gt;) as a wildcard
+          to signify 0 or more characters.</value>
+  </data>
+  <data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;div&gt;
+    &lt;h4&gt;دریافت کاربر فعلی&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;دریافت کاربر با شناسه کاربری (User ID)&lt;/h4&gt;
+
+    &lt;h5&gt;استفاده ضمنی از پارامتر &lt;span class="mono"&gt;--id&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;زمانی که بعد از نام دستور یک مقدار وارد می‌شود و آن مقدار یک عدد صحیح باشد، سیستم فرض می‌کند که آن مقدار شناسه کاربری است.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;استفاده صریح از پارامتر &lt;span class="mono"&gt;--id&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;می‌توانید برای جلوگیری از هرگونه ابهام به‌طور صریح از پارامتر &lt;span class="mono"&gt;--id&lt;/span&gt; استفاده کنید.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;شناسه کاربری&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام کاربری&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ایمیل&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام نمایشی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نام خانوادگی&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;آخرین ورود&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;مجوز دارد؟&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;true&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;دریافت کاربر از طریق ایمیل&lt;/h4&gt;
+
+    &lt;h5&gt;استفاده ضمنی از پارامتر &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;اگر مقدار واردشده شامل علامت @ باشد، سیستم آن را به عنوان ایمیل در نظر می‌گیرد.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;استفاده صریح از پارامتر &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;می‌توانید به‌طور صریح از پارامتر &lt;span class="mono"&gt;--email&lt;/span&gt; استفاده کنید تا هرگونه سوءتفاهم برطرف شود.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;!-- جدول نتایج مشابه قبلی است --&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;شناسه کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;ایمیل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام نمایشی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام خانوادگی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;آخرین ورود&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;مجوز دارد؟&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;true&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;جستجوی کاربر با استفاده از ایمیل و کاراکترهای عام (Wildcard)&lt;/h4&gt;
+    &lt;h5&gt;استفاده ضمنی از &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;
+      اگر مقدار واردشده شامل @ باشد، سیستم آن را ایمیل فرض می‌کند. فقط اولین نتیجه منطبق بازگردانده می‌شود. برای دریافت همه کاربران منطبق، از &lt;span class="mono"&gt;list-users&lt;/span&gt; استفاده کنید.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;استفاده صریح از &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;!-- جدول نتایج مشابه --&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;شناسه کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;ایمیل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام نمایشی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام خانوادگی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;آخرین ورود&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;مجوز دارد؟&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;true&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;دریافت کاربر با نام کاربری&lt;/h4&gt;
+    &lt;h5&gt;استفاده ضمنی از پارامتر &lt;span class="mono"&gt;--username&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;اگر مقدار واردشده عدد نباشد و شامل @ هم نباشد، سیستم آن را به عنوان نام کاربری در نظر می‌گیرد.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;استفاده صریح از پارامتر &lt;span class="mono"&gt;--username&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;می‌توانید از پارامتر &lt;span class="mono"&gt;--username&lt;/span&gt; به‌صورت صریح استفاده کنید.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;!-- جدول نتایج مشابه --&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;شناسه کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;ایمیل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام نمایشی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام خانوادگی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;آخرین ورود&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;مجوز دارد؟&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;true&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;جستجوی کاربر با نام کاربری و استفاده از کاراکتر عام&lt;/h4&gt;
+    &lt;h5&gt;استفاده ضمنی از پارامتر &lt;span class="mono"&gt;--username&lt;/span&gt;&lt;/h5&gt;
+    &lt;p&gt;اگر مقدار واردشده عدد نباشد و شامل @ نباشد، سیستم آن را نام کاربری در نظر می‌گیرد.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;استفاده صریح از پارامتر &lt;span class="mono"&gt;--username&lt;/span&gt;&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (برای کار کردن این دستور، مقدار نباید شامل @ باشد یا عدد تلقی شود)
+
+    &lt;!-- جدول نتایج مشابه --&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;&lt;td&gt;شناسه کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;ایمیل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام نمایشی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;نام خانوادگی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;آخرین ورود&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+      &lt;tr&gt;&lt;td&gt;مجوز دارد؟&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;true&lt;/td&gt;&lt;/tr&gt;
+    &lt;/table&gt;
+&lt;/div&gt;
+</value>
+  </data>
+  <data name="Prompt_ListUsers_Description.Text" xml:space="preserve">
+    <value>کاربران را بر اساس ایمیل یا نام کاربری پیدا کنید. از تطبیق جزئی در ایمیل یا نام کاربری پشتیبانی می کند. هر بار فقط می توانید بر اساس پرچم جستجو کنید. پرچم ها ممکن است با هم ترکیب نشوند.</value>
+  </data>
+  <data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve">
+    <value>یک الگوی جستجو برای جستجو در آدرس ایمیل کاربر. می‌توانید از ستاره (&lt;span class="mono"&gt; * &lt;/span&gt;) به‌عنوان علامت عام برای نشان دادن 0 یا بیشتر کاراکتر استفاده کنید.</value>
+  </data>
+  <data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve">
+    <value>اندازه صفحه برای صفحه حداکثر 500 است.</value>
+  </data>
+  <data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve">
+    <value>شماره صفحه برای نمایش سوابق</value>
+  </data>
+  <data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve">
+    <value>نام نقش امنیتی DNN که می‌خواهید اعضای آن را فهرست کنید. مهم: جستجوی حروف عام برای این پرچم در حال حاضر فعال نیست. نام نقش‌ها به حروف بزرگ و کوچک حساس نیستند، اما فاصله باید مطابقت داشته باشد.</value>
+  </data>
+  <data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve">
+    <value>یک الگوی جستجو برای جستجو در نام کاربری. می‌توانید از ستاره (&lt;span class="mono"&gt; * &lt;/span&gt;) به‌عنوان علامت عام برای نشان دادن 0 یا بیشتر کاراکتر استفاده کنید.</value>
+  </data>
+  <data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;div&gt;
+        &lt;h4&gt;فهرست همه کاربران در پورتال فعلی&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            فهرست کاربران
+        &lt;/code&gt;
+
+        &lt;h4&gt;جستجوی کاربران از طریق ایمیل&lt;/h4&gt;
+        &lt;h5&gt;استفاده ضمنی از پرچم &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+        &lt;p&gt;هنگامی که یک مقدار را بعد از نام فرمان مشخص می‌کنید، اگر حاوی علامت at باشد (&lt;span class="mono"&gt; @ &lt;/span&gt;)، Prompt فرض می‌کند که یک ایمیل است&lt;/p&gt;
+        &lt;code class="block"&gt;فهرست کاربران jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;استفاده صریح از پرچم &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+        &lt;code class="block"&gt;فهرست کاربران --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;UserId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ایمیل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان اسمیت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;FirstName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام خانوادگی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;اسمیت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخرین ورود&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;جستجوی کاربران از طریق ایمیل با استفاده از حروف عام&lt;/h4&gt;
+        &lt;h5&gt;استفاده ضمنی از پرچم &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+        &lt;p&gt;هنگامی که یک مقدار را بعد از نام فرمان مشخص می‌کنید، اگر حاوی علامت at باشد (&lt;span class="mono"&gt; @ &lt;/span&gt;)، Prompt فرض می‌کند که یک ایمیل است&lt;/p&gt;
+        &lt;code class="block"&gt;فهرست کاربران jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;استفاده صریح از پرچم &lt;span class="mono"&gt;--email&lt;/span&gt;&lt;/h5&gt;
+        &lt;code class="block"&gt;فهرست کاربران --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;UserId&lt;/th&gt;
+                    &lt;th&gt;نام کاربری&lt;/th&gt;
+                    &lt;th&gt;ایمیل&lt;/th&gt;
+                    &lt;th&gt;DisplayName&lt;/th&gt;
+                    &lt;th&gt;FirstName&lt;/th&gt;
+                    &lt;th&gt;نام خانوادگی&lt;/th&gt;
+                    &lt;th&gt;LastLogin&lt;/th&gt;
+                    &lt;th&gt;مجاز است&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;جان اسمیت&lt;/td&gt;
+                    &lt;td&gt;جان&lt;/td&gt;
+                    &lt;td&gt;اسمیت&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;جری اسمیتسون&lt;/td&gt;
+                    &lt;td&gt;جری&lt;/td&gt;
+                    &lt;td&gt;اسمیتسون&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;کاربران را بر اساس نام کاربری جستجو کنید&lt;/h4&gt;
+        &lt;h5&gt;استفاده ضمنی از پرچم &lt;span class="mono"&gt;--username&lt;/span&gt;&lt;/h5&gt;
+        &lt;p&gt;هنگام تعیین یک مقدار واحد پس از نام فرمان، اگر عددی نباشد و دارای علامت at نباشد (&lt;span class="mono"&gt; @ &lt;/span&gt;)، Prompt فرض می‌کند که یک نام کاربری است&lt; /p&gt;
+        &lt;code class="block"&gt;فهرست کاربران jsmith&lt;/code&gt;
+        &lt;h5&gt;استفاده صریح از &lt;span class="mono"&gt;--username&lt;/span&gt; پرچم&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;UserId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام کاربری&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ایمیل&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان اسمیت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;FirstName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نام خانوادگی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;اسمیت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;آخرین ورود&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;مجاز است&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;درست&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ایجاد&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;حذف شده است&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;نادرست&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;کاربر بر اساس نام کاربری را با استفاده از حروف عام جستجو کنید&lt;/h4&gt;
+        &lt;h5&gt;استفاده ضمنی از پرچم &lt;span class="mono"&gt;--username&lt;/span&gt;&lt;/h5&gt;
+        &lt;p&gt;هنگام تعیین یک مقدار واحد پس از نام فرمان، اگر عددی نباشد و دارای علامت at نباشد (&lt;span class="mono"&gt; @ &lt;/span&gt;)، Prompt فرض می‌کند که یک نام کاربری است&lt; /p&gt;
+        &lt;code class="block"&gt;فهرست کاربران jsmith*&lt;/code&gt;
+        &lt;h5&gt;استفاده صریح از &lt;span class="mono"&gt;--username&lt;/span&gt; پرچم&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;UserId&lt;/th&gt;
+                    &lt;th&gt;نام کاربری&lt;/th&gt;
+                    &lt;th&gt;ایمیل&lt;/th&gt;
+                    &lt;th&gt;LastLogin&lt;/th&gt;
+                    &lt;th&gt;حذف شده است&lt;/th&gt;
+                    &lt;th&gt;مجاز است&lt;/th&gt;&lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;نادرست&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;نادرست&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;کاربران را در نقش امنیتی DNN فهرست کنید&lt;/h4&gt;
+        &lt;code class="block"&gt;فهرست کاربران --role "کاربران ثبت شده"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;UserId&lt;/th&gt;
+                    &lt;th&gt;نام کاربری&lt;/th&gt;
+                    &lt;th&gt;ایمیل&lt;/th&gt;
+                    &lt;th&gt;LastLogin&lt;/th&gt;
+                    &lt;th&gt;حذف شده است&lt;/th&gt;
+                    &lt;th&gt;مجاز است&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;مدیر&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;نادرست&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;user1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;نادرست&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;نادرست&lt;/td&gt;
+                    &lt;td&gt;درست&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value>
+  </data>
+  <data name="Prompt_NewUser_Description.Text" xml:space="preserve">
+    <value>یک رکورد کاربر جدید در پورتال ایجاد می کند</value>
+  </data>
+  <data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve">
+    <value>آیا حساب کاربری مجاز است یا خیر. اگر مشخص نشده باشد، پیش‌فرض true می‌شود.</value>
+  </data>
+  <data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve">
+    <value>آدرس ایمیل کاربر</value>
+  </data>
+  <data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve">
+    <value>نام کاربر</value>
+  </data>
+  <data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve">
+    <value>نام خانوادگی کاربر</value>
+  </data>
+  <data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve">
+    <value>در صورت صحت، ایمیل سیستم به آدرس ایمیل کاربر برای کاربر ارسال می شود. نوع ایمیل مشخص می شود
+             بر اساس نوع ثبت نام در صورت عدم تصویب، تنظیمات پیش فرض پورتال مشاهده می شود. اگر سایت است
+             حالت ثبت نام روی None تنظیم شده است، بدون توجه به مقدار &lt;code&gt;--notify&lt;/code&gt; هیچ ایمیلی ارسال نخواهد شد.</value>
+  </data>
+  <data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve">
+    <value>کلمه عبور برای حساب کاربری اگر مشخص نشده باشد، یک کلمه عبور تصادفی ایجاد می شود. توجه داشته باشید که مگر اینکه شما
+             اگر کاربر را مجبور به تنظیم مجدد کلمه عبور خود می کنند، باید مطمئن شوید که &lt;em&gt;شخصی&lt;/em&gt; از کلمه عبور مطلع شده است.</value>
+  </data>
+  <data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve">
+    <value>نام کاربری کاربر</value>
+  </data>
+  <data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;h4&gt;یک کاربر جدید فقط با مقادیر مورد نیاز ایجاد کنید&lt;/h4&gt;
+     &lt;p&gt;این یک کلمه عبور تصادفی ایجاد می کند و آن را به کاربر تازه ایجاد شده اختصاص می دهد. نام نمایشی با الحاق ایجاد می شود
+       نام و نام خانوادگی توجه داشته باشید که از آنجایی که "van Doorne" حاوی یک فاصله است، باید آن را در دو گیومه قرار دهیم. در
+       در نتیجه نام نمایشی "Erik van Doorne" خواهد بود.&lt;/p&gt;
+     &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value>
+  </data>
+  <data name="Prompt_ResetPassword_Description.Text" xml:space="preserve">
+    <value>رمز بازنشانی کلمه عبور را برای کاربر تنظیم می کند. &lt;em&gt;به طور خودکار کلمه عبور کاربر را بازنشانی نمی کند&lt;/em&gt;. به صورت پیش فرض،
+     این دستور ایمیل کلمه عبور بازنشانی را برای کاربر ارسال می کند. شما می توانید این رفتار را با تعیین پرچم &lt;code&gt;--notify&lt;/code&gt; با مقدار &lt;code&gt;false&lt;/code&gt; لغو کنید.</value>
+  </data>
+  <data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve">
+    <value>شناسه کاربری کاربر برای ارسال پیوند بازنشانی کلمه عبور.</value>
+  </data>
+  <data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve">
+    <value>در صورت صحت، ایمیل سیستم به آدرس ایمیل کاربر برای کاربر ارسال می شود.</value>
+  </data>
+  <data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;code class="block"&gt;
+     reset-password &lt;em&gt;userId&lt;/em&gt;
+   &lt;/code&gt;</value>
+  </data>
+  <data name="Prompt_SetUser_Description.Text" xml:space="preserve">
+    <value>شما را قادر می سازد مقادیر مختلف مربوط به کاربر مشخص شده را تنظیم کنید.</value>
+  </data>
+  <data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve">
+    <value>وضعیت تایید کاربر</value>
+  </data>
+  <data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve">
+    <value>نامی که برای کاربر نمایش داده می شود.</value>
+  </data>
+  <data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve">
+    <value>آدرس ایمیلی که برای کاربر تنظیم می شود.</value>
+  </data>
+  <data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve">
+    <value>نام کاربر.</value>
+  </data>
+  <data name="Prompt_SetUser_FlagId.Text" xml:space="preserve">
+    <value>شناسه کاربری برای کاربر در حال به روز رسانی. این مقدار مورد نیاز است، اما اگر مقدار را به عنوان اولین آرگومان بعد از آن ارسال کنید
+                     نام فرمان، نیازی به استفاده صریح از پرچم &lt;span class="mono"&gt;--id&lt;/span&gt; ندارید. (نمونه های زیر را ببینید)</value>
+  </data>
+  <data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve">
+    <value>نام خانوادگی کاربر.</value>
+  </data>
+  <data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve">
+    <value>کلمه عبور جدید برای اختصاص دادن به کاربر. کلمه عبور باید طبق قوانین کلمه عبور سایت معتبر باشد.</value>
+  </data>
+  <data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve">
+    <value>نام کاربری که برای کاربر تنظیم می شود.</value>
+  </data>
+  <data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;div&gt;
+        &lt;h4&gt;تأیید/لغو تایید یک کاربر&lt;/h4&gt;
+        &lt;p&gt;
+            کاربر با شناسه کاربری 345 را تأیید می‌کند/ لغو تأیید می‌کند. در این مثال، true برای پرچم &lt;span class="mono"&gt;--approve&lt;/span&gt; ارسال می‌شود.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 -- تایید درست است
+        &lt;/code&gt;
+
+        &lt;h4&gt;نام کاربری یک کاربر را تغییر دهید&lt;/h4&gt;
+        &lt;p&gt;نام کاربری کاربر با شناسه کاربری 345 را به &lt;em&gt;john.smith&lt;/em&gt; تغییر می‌دهد.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 -- نام کاربری "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;ویژگی های نام کاربری را تغییر دهید&lt;/h4&gt;
+        &lt;p&gt;
+            اولین، آخرین و نام نمایشی کاربر را با شناسه 345 تنظیم می کند. توجه داشته باشید که &lt;em&gt;جان&lt;/em&gt; و &lt;em&gt;اسمیت&lt;/em&gt; لازم نیست با نقل قول احاطه شوند، بلکه &lt;em&gt;Johnny اسمیت&lt;/em&gt;این کار را می کند زیرا بیش از یک کلمه است.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            مجموعه کاربر 345 -- نام جان -- نام خانوادگی اسمیت -- نام نمایشی "جانی اسمیت"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value>
+  </data>
+  <data name="Prompt_GetUser_Description.Text" xml:space="preserve">
+    <value>به شما امکان می دهد اطلاعات کاربر فعلی را نمایش دهید یا یک کاربر را با شناسه کاربری، نام کاربری یا آدرس ایمیل او بازیابی کنید.
+     پشتیبانی از جستجوی جزئی اولین کاربر پیدا شده را برمی گرداند.</value>
+  </data>
+  <data name="Prompt_UsersCategory.Text" xml:space="preserve">
+    <value>دستورات کاربر</value>
+  </data>
+  <data name="Answer.Help" xml:space="preserve">
+    <value>پاسخ سوال امنیتی را وارد کنید.</value>
+  </data>
+  <data name="Answer.Required" xml:space="preserve">
+    <value>ارائه پاسخ به یک سوال امنیتی الزامی می باشد.</value>
+  </data>
+  <data name="Answer.Text" xml:space="preserve">
+    <value>پاسخ سوال امنیتی:</value>
+  </data>
+  <data name="Question.Help" xml:space="preserve">
+    <value>یک سوال امنیتی وارد کنید که در هنگام بازیابی کلمه عبوراز آن استفاده شود.</value>
+  </data>
+  <data name="Question.Required" xml:space="preserve">
+    <value>ارائه یک سوال امنیتی الزامی می باشد.</value>
+  </data>
+  <data name="Question.Text" xml:space="preserve">
+    <value>سوال امنیتی:</value>
+  </data>
+  <data name="cmUnlockUser.Text" xml:space="preserve">
+    <value>بازکردن قبل کاربر</value>
+  </data>
+  <data name="HasAgreedToTerms.Text" xml:space="preserve">
+    <value>موافقت با شرایط</value>
+  </data>
+  <data name="HasNotAgreedToTerms.Text" xml:space="preserve">
+    <value>عدم موافقت با شرایط</value>
+  </data>
+  <data name="RequestedRemoval.Text" xml:space="preserve">
+    <value>درخواست حذف شده ها</value>
+  </data>
+  <data name="HasAgreedToTerms.title" xml:space="preserve">
+    <value>کاربر با شرایط استفاده موافقت نکرده است</value>
+  </data>
+  <data name="HasNotAgreedToTerms.title" xml:space="preserve">
+    <value>کاربر با شرایط استفاده موافقت نکرده است</value>
+  </data>
+  <data name="RequestsRemoval.title" xml:space="preserve">
+    <value>درخواست حذف کاربر از سایت را دارد</value>
+  </data>
+  <data name="HasAgreedToTerms.Help" xml:space="preserve">
+    <value>کاربر با شرایط استفاده و بیانیه حریم خصوصی این سایت از طریق مکانیسم رضایت داده موافقت کرده است</value>
+  </data>
+  <data name="LastConsented.Help" xml:space="preserve">
+    <value>آخرین باری که کاربر با شرایط این سایت موافقت کرده است. اگر شرایط از زمان تغییر کرده باشد ، ممکن است کاربر به دلیل عدم رضایت نشان داده شود</value>
+  </data>
+  <data name="LastConsented.Text" xml:space="preserve">
+    <value>آخرین رضایت در</value>
+  </data>
+  <data name="RemoveDeleted.Btn" xml:space="preserve">
+    <value>حذف کاربران حذف شده</value>
+  </data>
+  <data name="RemoveDeleted.Confirm" xml:space="preserve">
+    <value>آیا مایل به حذف دائمی کاربران حذف شده هستید؟ این عملیات غیرقابل برگشت است.</value>
+  </data>
+  <data name="RemoveDeleted.Done" xml:space="preserve">
+    <value>همه کاربران حذف شده حذف دائمی شده اند</value>
+  </data>
+  <data name="CouldNotRemoveAll.Text" xml:space="preserve">
+    <value>حذف همه کاربران ممکن نیست</value>
+  </data>
+  <data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve">
+    <value>نقش{0} "{1}" پیدا نشد. پارامتر --roles فقط نقش های موجود را می پذیرد.</value>
+  </data>
+  <data name="UserId.Text" xml:space="preserve">
+    <value>شناسه کاربر:</value>
+  </data>
+  <data name="UserId.Help" xml:space="preserve">
+    <value>شناسه‌ی منحصر به فرد کاربر.</value>
+  </data>
+</root>

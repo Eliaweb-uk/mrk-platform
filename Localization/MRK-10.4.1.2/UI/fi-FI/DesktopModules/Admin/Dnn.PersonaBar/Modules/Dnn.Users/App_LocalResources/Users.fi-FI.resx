@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Kaikki</value></data><data name="Deleted.Text" xml:space="preserve"><value>Poistetut</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Käyttäjät</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Rekisteröityneet käyttäjät</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Superkäyttäjät</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Luvattomasti</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Etsi käyttäjiä</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Tilin asetukset - phpBB3</value></data><data name="Add.Text" xml:space="preserve"><value>Lisää</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Aloita kirjoittaminen, jos haluat lisätä roolin tälle käyttäjälle.</value></data><data name="Approved.Help" xml:space="preserve"><value>Osoittavat, onko käyttäjällä sivuston käyttöoikeudet.</value></data><data name="Approved.Text" xml:space="preserve"><value>Lupa:</value></data><data name="Authorized.Header" xml:space="preserve"><value>Tila</value></data><data name="Authorized.Text" xml:space="preserve"><value>Hyväksytty</value></data><data name="btnApply.Text" xml:space="preserve"><value>Käytä</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Peruuta</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Luo</value></data><data name="btnSave.Text" xml:space="preserve"><value>Tallenna</value></data><data name="Cancel.Text" xml:space="preserve"><value>Peruuta</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Tämä sivusto on määritetty vaatimaan käyttäjiltä kysymyksen ja vastauksen antamista, jotta he saavat salasanamuistutuksia.  Tämä asetus ei ole yhteensopiva ylläpitäjän käyttäjien lisäämisen kanssa, joten se on poistettu käytöstä tällä sivustolla.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>Määrityksesi edellyttää, että käyttäjä syöttää salasanamuistutuksen yhteydessä kysymyksen ja vastauksen.  Kun tämä asetus on käytössä, järjestelmänvalvojat eivät voi muuttaa käyttäjän salasanaa, joten toiminto on poistettu käytöstä tässä sivustossa.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Vaihda salasana -</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Salasana vaihdettu onnistuneesti</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Valtuuta käyttäjä</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Pakottaa salasanan vaihto</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Poista käyttäjän valtuutus</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Avaa tili</value></data><data name="Created.Header" xml:space="preserve"><value>Liittynyt</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>Päivämäärä, jolloin käyttäjätili luotiin.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Luotu:</value></data><data name="Delete.Text" xml:space="preserve"><value>Poista</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Haluatko varmasti poistaa '{0}'rooli lähettäjältä'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Haluatko varmasti poistaa tämän käyttäjän?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Poista käyttäjä</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Tee tavallinen käyttäjä</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Anna näyttönimi.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Nimi: *</value></data><data name="Email.Header" xml:space="preserve"><value>Sähköpostiosoite</value></data><data name="Email.Help" xml:space="preserve"><value>Anna kelvollinen sähköpostiosoite.</value></data><data name="Email.Text" xml:space="preserve"><value>Sähköpostiosoite: *</value></data><data name="Expires.Header" xml:space="preserve"><value>Vanhenee</value></data><data name="FirstName.Help" xml:space="preserve"><value>Anna etunimi.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Etunimi: *</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Pakottaa salasanan vaihto</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Osoittavat, onko käyttäjä poistettu.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Poistetut:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Näyttää, onko käyttäjä tällä hetkellä online-tilassa.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>Käyttäjä on Online:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>Onko omistaja</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>Päivämäärä, jolloin tämä käyttäjä oli viimeksi aktiivinen sivustolla.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Viimeisin toimintapäivä:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>Päivämäärä, jolloin tämä käyttäjä on viimeksi lukittu pois sivustolta toistuvien epäonnistuneiden kirjautumispyrkimysten vuoksi.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Viimeisin lukituspäivämäärä:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>Päivämäärä, jolloin käyttäjä kirjautui viimeksi sivustolle.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Viimeinen kirjautumispäivä:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>Päivämäärä, jolloin käyttäjä on viimeksi vaihtanut salasanansa.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Viimeisin salasanan muutos:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Tämä eväste osoittaa, onko käyttäjä tällä hetkellä lukittu pois sivustolta toistuvien epäonnistuneiden kirjautumispyrkimysten vuoksi.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Locked Out:</value></data><data name="UserId.Text" xml:space="preserve"><value>Käyttäjätunnus: *</value></data><data name="UserId.Help" xml:space="preserve"><value>Käyttäjän yksilöllinen tunniste.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Profiilin asetukset</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Käyttäjän roolit</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Tilin asetukset - phpBB3</value></data><data name="Name.Header" xml:space="preserve"><value>Nimi</value></data><data name="Never.Text" xml:space="preserve"><value>Ei koskaan</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Rooleja ei löytynyt.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Palauta salasana -vaihtoehto ei ole tällä hetkellä käytettävissä.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Sinun on annettava kelvollinen salasana.  Jos et tiedä salasanaa, ota yhteyttä sivuston ylläpitoon.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Salasanan hallinta -ohjelma</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>Uusi salasanasi ei ole hyväksytty turvallisuussyistä.  Anna salasana, jota et ole käyttänyt aiemmin ja joka on riittävän pitkä ja monimutkainen täyttämään sivuston salasanojen monimutkaisuusvaatimukset.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>Uusi salasanasi ei ole hyväksytty turvallisuussyistä. Valitse salasana, jota ei ole käytetty aiemmin.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Jos käyttäjätunnus on oikein, sinun pitäisi saada uusi sähköpostiviesti pian, jossa on linkki salasanan palauttamiseen.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Uuden salasanan ja vahvistussalasanan on oltava samat.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Vahvista uusi salasana kirjoittamalla se uudelleen.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Vahvista salasana: *</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Anna uusi salasana.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Uusi salasana: *</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Tee Super User</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Oletko varma, että haluat poistaa tämän käyttäjän pysyvästi?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Poista käyttäjä pysyvästi</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Lähetä salasanan palautuslinkki</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Palauta käyttäjä</value></data><data name="Role.Header" xml:space="preserve"><value>Rooli</value></data><data name="Roles.Title" xml:space="preserve"><value>Roolit</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Sivu {0} tai {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Näytetään {0}-{1} tai {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>Lähetä sähköpostia</value></data><data name="Start.Header" xml:space="preserve"><value>Aloitus</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Määrittää, onko tämän käyttäjän pakko päivittää salasanansa.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Päivitä salasana uudelleen:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Käyttäjä on onnistuneesti valtuutettu.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Käyttäjä poistettiin onnistuneesti.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>Kansio, johon tämän käyttäjän tiedostot tallennetaan.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Käyttäjän kansio:</value></data><data name="Username.Help" xml:space="preserve"><value>Syötä käyttäjätunnus. Sen on oltava vähintään määritetyn vähimmäispituuden pituinen ja sen on oltava aakkosnumeerinen arvo.</value></data><data name="Username.Text" xml:space="preserve"><value>Käyttäjänimi: *</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>Käyttäjän on päivitettävä salasana seuraavalla kirjautumisella.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Käyttäjä palautettiin onnistuneesti</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} Käyttäjiä sivulla</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Näytetään {0}-{1} tai {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Käyttäjä onnistuneesti epävirallinen.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Käyttäjä päivitetty onnistuneesti.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Katso profiilia »</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Lisää käyttäjä</value></data><data name="Confirm.Help" xml:space="preserve"><value>Anna salasana uudelleen vahvistaaksesi.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Vahvista salasana: *</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>Salasanan ja vahvistussalasanan on oltava samat.</value></data><data name="LastName.Help" xml:space="preserve"><value>Anna sukunimesi.</value></data><data name="LastName.Text" xml:space="preserve"><value>Etu- ja sukunimi:</value></data><data name="Notify.Text" xml:space="preserve"><value>Lähetä sähköpostia uudelle käyttäjälle</value></data><data name="Password.Help" xml:space="preserve"><value>Anna salasana tälle käyttäjälle.</value></data><data name="Password.Text" xml:space="preserve"><value>Salasana:</value></data><data name="Random.Help" xml:space="preserve"><value>Valitse tämä ruutu luodaksesi satunnaisen salasanan.</value></data><data name="Random.Text" xml:space="preserve"><value>Satunnainen salasana</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Käyttäjä luotiin onnistuneesti.</value></data><data name="Confirm.Required" xml:space="preserve"><value>Sinun on annettava salasana vahvistus.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Näyttönimi on virheellinen.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Näyttönimi on pakollinen.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Sinun on annettava voimassa oleva sähköpostiosoite.</value></data><data name="Email.Required" xml:space="preserve"><value>Sähköposti on pakollinen.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Etunimi on virheellinen.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Etunimi on pakollinen.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Sukunimi on virheellinen.</value></data><data name="LastName.Required" xml:space="preserve"><value>Sukunimi on pakollinen.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>Sinun on annettava salasana vahvistus.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>Sinun on annettava salasana.</value></data><data name="Password.Required" xml:space="preserve"><value>Sinun on annettava salasana.</value></data><data name="Username.RegExError" xml:space="preserve"><value>Syötetty käyttäjätunnus on virheellinen.</value></data><data name="Username.Required" xml:space="preserve"><value>Käyttäjätunnus on pakollinen.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Käyttäjiä ei löytynyt.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Näytä: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Tee tavallinen käyttäjä</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>Sinulla ei ole riittäviä oikeuksia tämän toiminnon suorittamiseen.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>Salasana vastaus on virheellinen.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>Rekisteröinti epäonnistui. Yritä myöhemmin uudelleen.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Käyttäjän poistaminen epäonnistui.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Käyttäjätunnuksen on oltava yksilöllinen.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Sivua ei löydy.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Käyttäjää ei voi poistaa.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Käyttäjää ei voi palauttaa.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Ei voi määrittää roolia, jota ei ole hyväksytty.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Käyttäjän lukituksen poistaminen epäonnistui.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Avaa käyttäjän lukitus</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Käyttäjä avattu onnistuneesti.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Tilitiedot</value></data><data name="False.Text" xml:space="preserve"><value>Epätosi</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>Pois</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>- On.</value></data><data name="True.Text" xml:space="preserve"><value>Tosi</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Käyttäjää, jota ei ole poistettu ensin, ei voida poistaa. Yritä. delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Etsimääsi sivua ei löytynyt. {0} Päivämäärä{1}'. Kokeile käyttää muotoa VVVV-KK-PP.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Sähköposti on lähetetty käyttäjälle.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Jos määrität --{0} Lipun arvoksi on asetettava joko Tosi tai Epätosi.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Virheellinen lippu '--{0}'. Tarkoititko...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Ei mitään päivitettävää. Anna yksi tai useampi lippu, jonka arvot päivitetään käyttäjälle tai kirjoita 'help' set-user' saadaksesi lisää apua</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Käyttäjätunnusta ei ole annettu. Ei ole mitään tekemistä.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Sinun täytyy määrittää yksi ja vain yksi lippu: --{0}, --{1}, tai --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>Käyttäjän salasana on palautettu.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Tätä käyttäjää ei ole poistettu. Ei mitään palautettavaa.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles ei voi olla tyhjä.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>Käyttäjän etsimiseksi on määritettävä joko --id (Käyttäjätunnus), --email (Käyttäjän sähköpostiosoite) tai --name (Käyttäjänimi).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Aloituspäivämäärä ei voi olla pienempi kuin Päättymispäivämäärä.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>Käyttäjä on jo poistettu. Haluatko poistaa pysyvästi? Käytä komentoa \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>Käyttäjä löytyi, mutta järjestelmä ei pysty poistamaan sitä.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>Sinun on määritettävä kelvollinen käyttäjätunnus joko ensimmäisenä argumenttina tai käyttämällä --id-lippua.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>Käyttäjä on poistettu pysyvästi sivustolta.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Roolin lisääminen käyttäjälle&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Monisanaisen roolin lisääminen käyttäjälle&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Useiden roolien lisääminen käyttäjälle&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Lisää käyttäjälle yksi tai useampi DNN-suojausrooli.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Roolin päättymispäivä.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>Sen käyttäjän käyttäjätunnus, jolle roolit lisätään. Jos ensimmäisenä argumenttina on luku, ei tarvitse käyttää uutta argumenttia.
+            Käytä tätä &lt;span class="mono"&gt;-- id&lt;/span&gt; Lippu nimenomaisesti</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Pilkuilla erotettu merkkijono käyttäjää koskevista DNN-roolin nimistä.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Roolin voimaantulopäivä.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Roolia ei löydy{0} '{1}'. --roles-parametri hyväksyy vain olemassa olevat roolit.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Poistaa määritetyn käyttäjän portaalista. Käyttäjä voidaan palauttaa poiston jälkeen. Poistaaksesi käyttäjän pysyvästi, seuraa tätä komentoa ja &lt;code&gt;purge-user&lt;/code&gt; - Komento.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>Käyttäjän käyttäjätunnus. Jos lippua ei käytetä, käyttäjän tunnuksen on oltava ensimmäinen argumentti.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Jos tosi, &amp;quot;Poista käyttäjän rekisteröinti&amp;quot; Ilmoitus sähköpostilla lähetetään (tyypillisesti sivuston ylläpitäjälle)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Käyttäjän poistaminen&lt;/h4&gt;
+    &lt;p&gt;Tämä poistaa käyttäjän, jonka käyttäjätunnus on 345. Käyttäjää ei poisteta pysyvästi tässä vaiheessa. Se on eräänlaisessa roskakorissa. Voit käyttää &lt;code&gt;get-user 345&lt;/code&gt; Nähdäksesi käyttäjän tiedot ja näet, että &lt;code&gt;IsDeleted&lt;/code&gt; Ominaisuus on nyt True.  Joten voit käyttää &lt;code&gt;restore-user&lt;/code&gt; Voit palauttaa käyttäjätietueen joko käyttämällä komentoa tai voit palauttaa käyttäjän DNN:n käyttöliittymän avulla. Jos haluat poistaa käyttäjän pysyvästi, sinun on suoritettava toinen komento: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Tämä on yllä olevan koodin selkeämpi muoto.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Käyttäjän poistaminen ja ilmoituksen lähettäminen&lt;/h4&gt;
+    &lt;p&gt;Tämä poistaa käyttäjän, jonka käyttäjätunnus on 345, ja lähettää sähköposti-ilmoituksen. Kuten edellä, käyttäjää ei poisteta pysyvästi tässä vaiheessa. Jos haluat poistaa käyttäjän pysyvästi, sinun on suoritettava toinen komento: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Tämä on yllä olevan koodin selkeämpi muoto.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>Noudettava käyttäjän sähköpostiosoite. Voit käyttää tähtimerkkiä (&lt;span class="mono"&gt; * &lt;/span&gt;) yleismerkkinä
+          0 tai useampi merkki.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Määrittää nimenomaisesti noudettavaksi käyttäjän UserId-tunnuksen.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Haettavan käyttäjän käyttäjätunnus. Voit käyttää tähtimerkkiä (&lt;span class="mono"&gt; * &lt;/span&gt;) yleismerkkinä
+          0 tai useampi merkki.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Hae nykyinen käyttäjä&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Hanki käyttäjä käyttäjätunnuksen mukaan&lt;/h4&gt;
+
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- id&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Kun komentonimen jälkeen määritetään yksi arvo, jos se on kokonaisluku, Prompt olettaa sen olevan käyttäjätunnus.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- id&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Voit käyttää nimenomaisesti &lt;span class="mono"&gt;-- id&lt;/span&gt; Lippu sekaannuksen välttämiseksi&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sähköpostiosoite&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smithin kirjat&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Etunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sukunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;On valtuutettu&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Käyttäjätunnus sähköpostitse&lt;/h4&gt;
+
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se sisältää at-merkin (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Kehote olettaa, että se on sähköpostiviesti&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Voit käyttää nimenomaisesti &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; Lippu sekaannuksen välttämiseksi&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sähköpostiosoite&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smithin kirjat&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Etunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sukunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;On valtuutettu&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Etsi käyttäjää sähköpostitse käyttäen yleismerkkejä&lt;/h4&gt;
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;
+      Kun määritetään yksi arvo komennon nimen jälkeen, jos se sisältää at-merkin (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Kehote olettaa, että se on sähköpostiviesti. Vain ensimmäinen vastaava käyttäjätietue palautetaan. Kokeile käyttää &lt;span class="mono"&gt;list-users&lt;/span&gt;      Käytä hakua, jos haluat löytää kaikki vastaavat käyttäjät.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sähköpostiosoite&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smithin kirjat&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Etunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sukunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;On valtuutettu&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Hae käyttäjä käyttäjänimen mukaan&lt;/h4&gt;
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se ei ole numero eikä sisällä at-symbolia (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Kehote olettaa, että se on käyttäjätunnus&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Voit käyttää nimenomaisesti &lt;span class="mono"&gt;-- username&lt;/span&gt; Lippu sekaannuksen välttämiseksi&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sähköpostiosoite&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smithin kirjat&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Etunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sukunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;On valtuutettu&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Etsi käyttäjää käyttäjätunnuksen perusteella käyttäen jokerimerkkejä&lt;/h4&gt;
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se ei ole numero eikä sisällä at-symbolia (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Kehote olettaa, että se on käyttäjätunnus&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (arvo ei voi sisältää @-symbolia tai sitä ei voi tulkita kokonaisluvuksi, jotta tämä toimisi)
+    (työ)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Käyttäjätunnus&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sähköpostiosoite&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smithin kirjat&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Etunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sukunimi&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;On valtuutettu&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;tosi&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Etsi käyttäjiä sähköpostin tai käyttäjätunnuksen perusteella. Tukee osittaista vastaavuutta sähköpostiosoitteessa tai käyttäjänimessä. Voit hakea vain yhden lipun perusteella kerrallaan. Lippuja ei voi yhdistää.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Hakumalli, jota etsitään käyttäjän sähköpostiosoitteesta. Voit käyttää tähtimerkkiä (&lt;span class="mono"&gt; * &lt;/span&gt;) yleismerkkinä, joka tarkoittaa 0 tai useampaa merkkiä</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Sivun koko. Max on 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Sivunumero näyttää tietueet.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Sen DNN-suojausroolin nimi, jonka jäsenet haluat lisätä luetteloon. TÄRKEÄÄ: jokerimerkkihaku EI ole käytössä tällä hetkellä tämän lipun kohdalla. Roolinimet eivät erota isoja ja pieniä kirjaimia, mutta välilyönnit on sovitettava yhteen.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Hakumalli käyttäjänimestä etsittäväksi. Voit käyttää tähtimerkkiä (&lt;span class="mono"&gt; * &lt;/span&gt;) yleismerkkinä, joka tarkoittaa 0 tai useampaa merkkiä</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Luettelo kaikista käyttäjistä nykyisessä portaalissa&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Etsi käyttäjiä sähköpostin perusteella&lt;/h4&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se sisältää at-merkin (&lt;span class="mono"&gt; @ &lt;/span&gt;), Kehote olettaa, että se on sähköpostiviesti&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Käyttäjätunnus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Käyttäjätunnus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sähköpostiosoite&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smithin kirjat&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Etunimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sukunimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Etsi käyttäjiä sähköpostin perusteella käyttämällä jokerimerkkejä&lt;/h4&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se sisältää at-merkin (&lt;span class="mono"&gt; @ &lt;/span&gt;), Kehote olettaa, että se on sähköpostiviesti&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- sähköposti&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Käyttäjätunnus&lt;/th&gt;
+                    &lt;th&gt;Käyttäjätunnus&lt;/th&gt;
+                    &lt;th&gt;Sähköpostiosoite&lt;/th&gt;
+                    &lt;th&gt;DisplayName&lt;/th&gt;
+                    &lt;th&gt;Etunimi&lt;/th&gt;
+                    &lt;th&gt;Sukunimi&lt;/th&gt;
+                    &lt;th&gt;Viimeinen kirjautuminen&lt;/th&gt;
+                    &lt;th&gt;On valtuutettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;John Smithin kirjat&lt;/td&gt;
+                    &lt;td&gt;John.&lt;/td&gt;
+                    &lt;td&gt;Smith.&lt;/td&gt;
+                    &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;Jerry Smithson (englanniksi)&lt;/td&gt;
+                    &lt;td&gt;Jerry.&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Etsi käyttäjiä käyttäjätunnuksen perusteella&lt;/h4&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se ei ole numero eikä sisällä at-symbolia (&lt;span class="mono"&gt; @ &lt;/span&gt;), Kehote olettaa, että se on käyttäjätunnus&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;Käyttäjätunnus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Käyttäjätunnus&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sähköpostiosoite&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smithin kirjat&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Etunimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sukunimi&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Viimeinen kirjautuminen&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;On valtuutettu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;tosi&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Luotu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;OnPoistettu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;epätosi&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Etsi käyttäjää käyttäjätunnuksen perusteella käyttäen jokerimerkkejä&lt;/h4&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;p&gt;Kun määritetään yksi arvo komennon nimen jälkeen, jos se ei ole numero eikä sisällä at-symbolia (&lt;span class="mono"&gt; @ &lt;/span&gt;), Kehote olettaa, että se on käyttäjätunnus&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Palvelun käyttö &lt;span class="mono"&gt;-- username&lt;/span&gt; lippu&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Käyttäjätunnus&lt;/th&gt;
+                    &lt;th&gt;Käyttäjätunnus&lt;/th&gt;
+                    &lt;th&gt;Sähköpostiosoite&lt;/th&gt;
+                    &lt;th&gt;Viimeinen kirjautuminen&lt;/th&gt;
+                    &lt;th&gt;OnPoistettu&lt;/th&gt;
+                    &lt;th&gt;On valtuutettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-09-28T15:34:07.412-07:00&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;DNN-suojausroolin käyttäjien luettelointi&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;Käyttäjätunnus&lt;/th&gt;
+                    &lt;th&gt;Käyttäjätunnus&lt;/th&gt;
+                    &lt;th&gt;Sähköpostiosoite&lt;/th&gt;
+                    &lt;th&gt;Viimeinen kirjautuminen&lt;/th&gt;
+                    &lt;th&gt;OnPoistettu&lt;/th&gt;
+                    &lt;th&gt;On valtuutettu&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;admin&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;tuser1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;epätosi&lt;/td&gt;
+                    &lt;td&gt;tosi&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Luo uuden käyttäjätietueen portaaliin</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>Onko käyttäjätili valtuutettu. Oletus on true, jos sitä ei ole määritetty.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Käyttäjän sähköpostiosoite</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>Käyttäjän etunimi</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>Käyttäjän sukunimi</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Jos asetus on tosi, järjestelmän sähköposti lähetetään käyttäjälle käyttäjän sähköpostiosoitteeseen. Sähköpostityyppi määritetään
+            Rekisteröintityypin mukaan. Jos tätä ei ole annettu, portaalin oletusasetuksia noudatetaan. Jos sivusto on
+            Jos rekisteröintitila on asetettu Ei mitään, sähköpostia ei lähetetä riippumatta siitä, mikä arvo on &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>Käyttäjätilin salasana. Jos sitä ei ole määritetty, luodaan satunnainen salasana. Huomaa, että ellet
+            Jos pakotat käyttäjän palauttamaan salasanansa, sinun on varmistettava, että &lt;em&gt;joku&lt;/em&gt; Salasana on lähetetty.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>Käyttäjän käyttäjätunnus</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Luo uusi käyttäjä, jolla on vain tarvittavat arvot&lt;/h4&gt;
+    &lt;p&gt;Tämä luo satunnaisen salasanan ja määrittää sen juuri luodulle käyttäjälle. Näyttönimi luodaan ketjuttamalla
+      Etu- ja sukunimi. Huomaa, että koska "van Doorne" sisältää välilyönnin, meidän täytyy ympäröidä se lainausmerkeillä. - Mitä?
+      Tuloksena oleva näyttönimi on "Erik van Doorne".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Määrittää käyttäjän salasanan palautustunnuksen. &lt;em&gt;Se ei nollaa käyttäjän salasanaa automaattisesti&lt;/em&gt;. Oletusarvoisesti,
+    Tämä komento lähettää käyttäjälle sähköpostin, jossa pyydetään palauttamaan salasana. Voit ohittaa tämän toiminnan määrittämällä &lt;code&gt;--notify&lt;/code&gt;    Lippu, jonka arvo on &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>Käyttäjätunnus, jolle salasanan palautuslinkki lähetetään.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Jos asetus on tosi, järjestelmän sähköposti lähetetään käyttäjälle käyttäjän sähköpostiosoitteeseen.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Voit määrittää eri arvoja, jotka liittyvät määritettyyn käyttäjään.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Käyttäjän hyväksymistila.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>Käyttäjän näyttönimi.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>Sähköpostiosoite, joka määritetään käyttäjälle.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>Käyttäjän etunimi.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>Päivitettävän käyttäjän UserId. Tämä arvo on pakollinen, mutta jos annat arvon ensimmäisenä argumenttina ominaisuuden jälkeen,
+                    Komentonimi, sinun ei tarvitse nimenomaisesti käyttää komentoa &lt;span class="mono"&gt;-- id&lt;/span&gt; Lippu. (katso alla olevat esimerkit)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>Käyttäjän sukunimi.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>Käyttäjälle määritettävä uusi salasana. Salasanan tulee olla voimassa sivuston salasanasääntöjen mukaisesti.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>Käyttäjänimi, joka määritetään käyttäjälle.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Hyväksy/Poista käyttäjän hyväksyntä&lt;/h4&gt;
+        &lt;p&gt;
+            Hyväksyy/poistaa hyväksynnän käyttäjälle, jonka käyttäjätunnus on 345. Tässä esimerkissä true on annettu seuraavalle: &lt;span class="mono"&gt;--approve&lt;/span&gt;            Lippu.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;Käyttäjän käyttäjätunnuksen vaihtaminen&lt;/h4&gt;
+        &lt;p&gt;Muuttaa käyttäjän, jonka käyttäjätunnus on 345, käyttäjänimen seuraavaan muotoon: &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;Käyttäjänimen muuttaminen Ominaisuudet&lt;/h4&gt;
+        &lt;p&gt;
+            Määrittää ensimmäisen, viimeisen ja näyttönimen käyttäjälle, jonka tunnus on 345. Huomaa, että &lt;em&gt;John.&lt;/em&gt; ja &lt;em&gt;Smith.&lt;/em&gt;            Ei tarvitse olla lainausmerkkien ympäröimä, mutta &lt;em&gt;Johnny Smithin muut julkaisut&lt;/em&gt; Se ei ole, koska se on enemmän kuin yksi sana.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Voit näyttää nykyisen käyttäjän tiedot tai hakea käyttäjän käyttäjätunnuksen, käyttäjänimen tai sähköpostiosoitteen perusteella.
+    Tukee osittaista hakua. Palauttaa ensimmäisen löydetyn käyttäjän.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Käyttäjän komennot</value></data><data name="Answer.Help" xml:space="preserve"><value>Anna vastaus salasanakysymykseen.</value></data><data name="Answer.Required" xml:space="preserve"><value>Sinun on annettava salasana vastaus.</value></data><data name="Answer.Text" xml:space="preserve"><value>Salasana Vastaus: *</value></data><data name="Question.Help" xml:space="preserve"><value>Anna salasanakysymys, jota käytetään salasanan noutamiseen.</value></data><data name="Question.Required" xml:space="preserve"><value>Sinun on annettava salasanakysymys.</value></data><data name="Question.Text" xml:space="preserve"><value>Salasana kysymys:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Suostunut ehtoihin</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Ei ole hyväksynyt ehtoja</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Pyydetty poisto -sivu</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Käyttäjä on hyväksynyt käyttöehdot</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Käyttäjä ei ole hyväksynyt käyttöehtoja</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Käyttäjä on pyytänyt poistamista sivustolta</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Käyttäjä on hyväksynyt tämän sivuston käyttöehdot ja tietosuojalausunnon tietojen suostumusmekanismin kautta</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Viimeksi, kun käyttäjä hyväksyi tämän sivuston ehdot. Jos ehdot ovat muuttuneet sen jälkeen, käyttäjä voidaan merkitä siihen, ettei hän ole antanut suostumustaan.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Viimeksi hyväksytty päivämäärä</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Poista poistetut käyttäjät</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Haluatko poistaa pysyvästi poistettuja käyttäjiä? Et voi peruuttaa tätä toimintoa.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Kaikki poistetut käyttäjät on poistettu</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kaikkien käyttäjien poisto ei onnistunut</value></data></root>

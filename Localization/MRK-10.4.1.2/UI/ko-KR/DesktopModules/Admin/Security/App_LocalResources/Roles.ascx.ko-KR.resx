@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>메시지</value></data><data name="Description.Header" xml:space="preserve"><value>설명</value></data><data name="Fee.Header" xml:space="preserve"><value>요금</value></data><data name="Every.Header" xml:space="preserve"><value>매</value></data><data name="Period.Header" xml:space="preserve"><value>기간</value></data><data name="Trial.Header" xml:space="preserve"><value>테스트</value></data><data name="Public.Header" xml:space="preserve"><value>공개</value></data><data name="Auto.Header" xml:space="preserve"><value>자동</value></data><data name="AddContent.Action" xml:space="preserve"><value>새 역할 추가</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>보안 역할</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;역할 정보&lt;/h1&gt;&lt;p&gt;관리자는 웹 사이트에 정의된 보안 역할을 관리할 수 있습니다. 이 모듈을 사용하면 새 보안 역할을 추가하고, 기존 보안 역할을 수정하고, 보안 역할을 삭제하고, 보안 역할에 할당된 사용자를 관리할 수 있습니다.&lt;/p&gt;</value></data><data name="plRoleGroups.Text" xml:space="preserve"><value>역할 그룹별 필터:</value></data><data name="plRoleGroups.Help" xml:space="preserve"><value>해당 그룹 내의 역할을 보려면 역할 그룹을 선택합니다.</value></data><data name="AddGroup.Action" xml:space="preserve"><value>새 역할 그룹 추가</value></data><data name="UserRoles.Text" xml:space="preserve"><value>사용자 관리</value></data><data name="UserSettings.Action" xml:space="preserve"><value>사용자 설정</value></data><data name="UserCount.Header" xml:space="preserve"><value>사용자</value></data></root>

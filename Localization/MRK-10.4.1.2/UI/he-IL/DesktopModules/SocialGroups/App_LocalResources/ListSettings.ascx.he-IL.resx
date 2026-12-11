@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>הגדרות מודול הקבוצה</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>בחר את קבוצת התפקידים המכילה את התפקידים שאתה רוצה להציג.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>קבוצת תפקידים ברירת מחדל</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>בחר את הדף אליו ילך המשתמש כדי ליצור קבוצות חדשות.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי לאפשר למשתמשים לסרוק קבוצות.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>הפעל חיפוש בקבוצה</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>הזן את מספר הקבוצות המופיעות על כל עמוד.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>גודל עמוד</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>בחר את כיוון המיון של רשימת הקבוצות.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>כיוון המיון</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>בחר את השדה שיהיה בשימוש כדי למיין את רשימת הקבוצות.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>מיון רשימה לפי</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>אתה יכול לשנות את התבנית ברירת המחדל כדי להתאים אישית את ההצגה של רשימת הקבוצות.  תוויות נפוצות הן: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>תבנית רשימת קבוצות</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>סמן את התיבה הזו כדי להציג רק קבוצות שמשתמש זה שייך אליהן.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>הראה רק את קבוצות המשתמשים</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>סמן את התיבה הזו אם קבוצות חדשות צריכות לקבל אישור ממנהלי הקבוצה.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>יצירת קבוצה דורשת אישור</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>בחר את הדף אליו ילך המשתמש כדי לראות קבוצה מסוימת.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>אתה יכול לשנות את התבנית ברירת המחדל כדי להתאים אישית את ההצגה של רשימת הקבוצות.  תוויות נפוצות הן: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>הגדרת גודל עמוד לא תקין. (1- 9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>בחר את המצב בו מודול זה צריך להראות.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>מצב תצוגת מודול</value></data></root>

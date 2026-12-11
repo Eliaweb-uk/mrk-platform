@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>Для экспорта необходимо выбрать хотя бы одну страницу.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Стр.</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Стр.</value></data><data name="Description.Label" xml:space="preserve"><value>Описание</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Домашний каталог</value></data><data name="Title.Label" xml:space="preserve"><value>Название</value></data><data name="Delete.Text" xml:space="preserve"><value>Исключить</value></data><data name="Edit.Text" xml:space="preserve"><value>Изменить</value></data><data name="Settings.Text" xml:space="preserve"><value>Настройки</value></data><data name="View.Text" xml:space="preserve"><value>Вид</value></data><data name="Hidden.Text" xml:space="preserve"><value>Страница скрыта в меню</value></data><data name="Cancel.Text" xml:space="preserve"><value>Отменить</value></data><data name="Continue.Text" xml:space="preserve"><value>Продолжение</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Сделано добавление недостающих языков. Были добавлены только языки, принадлежащие родительской странице.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>Обновление локализации может занять несколько минут в зависимости от количества модулей. Пожалуйста, подождите, пока процесс не закончится полностью.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>Готово!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Перетащите страницу в место</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Вы не можете перетаскивать страницу как дочернюю к себе.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Пожалуйста, подтвердите, что вы хотите удалить эту страницу.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Пожалуйста, перетащите страницу в нужное место.</value></data><data name="Search.Text" xml:space="preserve"><value>Поиск</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Название страницы</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Название страницы</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Произошла ошибка.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Вы уверены, что хотите удалить модуль "[MODULETITLE]" с этой страницы?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Карта сайта</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>Введите желаемый приоритет (от 0 до 1.0). Это помогает определить, как эта страница ранжируется в Google по отношению к другим страницам вашего сайта (по умолчанию 0,5).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Метки заголовка страницы</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Введите любые теги (т.е. META-теги), которые должны быть отображены в тег "HEAD" HTML для этой страницы.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Добавить метку</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>Имя</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Имя является обязательным</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Имя уже существует</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Имя должно содержать не более 30 символов</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Содержание</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Содержание является обязательным</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Вы действительно хотите удалить этот тег?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>Исключить</value></data><data name="AddUrl.Text" xml:space="preserve"><value>Добавить URL</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>URL-адреса для этой страницы</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>Тип URL</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Создано</value></data><data name="None.Text" xml:space="preserve"><value>Нет</value></data><data name="Include.Text" xml:space="preserve"><value>Включить</value></data><data name="Exclude.Text" xml:space="preserve"><value>Исключить</value></data><data name="Security.Text" xml:space="preserve"><value>Безопасность</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Безопасное подключение</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Укажите, следует ли принудительно использовать безопасное подключение (SSL) для этой страницы. Эта опция будет включена только если администратор включил SSL в настройках сайта.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>Разрешить индексирование</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Этот параметр определяет, должна ли страница индексироваться поисковыми роботами. Он использует значения INDEX/NOINDEX для мета-теги ROBOTS.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Настройки кэша</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Поставщик кэша вывода</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Выберите поставщика, который будет использоваться для этой страницы.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Продолжительность кэширования (секунды)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Введите время (в секундах), на которое будет кэшироваться страница. Это должно быть целое число.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Включить / Исключить параметры по умолчанию</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Если установлено значение INCLUDE, то все изменения значений параметров строки запроса приведут к появлению нового элемента в кэше вывода. Если установлено EXCLUDE, параметры строки запроса не будут использоваться для изменения кэшируемой страницы.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Включить параметры в проверку кэша</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Список имен параметров строки запроса (разделённых запятыми), которые должны быть ВКЛЮЧЕНЫ в варианты кэшируемых страниц. Эта настройка действует только в том случае, если по умолчанию установлено EXCLUDE параметры строки запроса из кэшируемых вариантов страниц.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Исключить параметры в проверке кэша</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Список имен параметров строки запроса (разделённых запятыми), которые будут ИСКЛЮЧЕНЫ из вариаций кэшированных страниц. Эта настройка действует только в том случае, если по умолчанию установлено INCLUDE параметры строки запроса из кэшированных вариантов страниц.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Вариации по лимиту</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Введите максимальное количество вариантов, которые будут кэшироваться для этой страницы. Это должно быть целое число. (Обратите внимание, что эта функция предотвращает потенциальные атаки отказа в обслуживании.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Модули на этой странице</value></data><data name="NoModules.Text" xml:space="preserve"><value>На этой странице нет модулей.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Продвинутый уровень</value></data><data name="Appearance.Text" xml:space="preserve"><value>Внешний вид</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Копировать внешний вид на последующие страницы</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Копирование разрешений на дочерние страницы</value></data><data name="Layout.Text" xml:space="preserve"><value>Компоновка</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Контейнер страницы</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Таблица стилей страницы</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Тема страницы</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Выбранная тема будет применена к этой странице.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Выбранная схема будет применена к этой странице.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Выбранный контейнер будет применен ко всем модулям на этой странице.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Предварительный просмотр макета темы и контейнера</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Это поле обязательно</value></data><data name="AddPage.Text" xml:space="preserve"><value>Добавить страницу</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Настройки страницы</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Добавить несколько страниц</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Дополнительные фильтры</value></data><data name="Clear.Text" xml:space="preserve"><value>Чисто</value></data><data name="Apply.Text" xml:space="preserve"><value>Применить</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Это название страницы. Текст, который вы введете, будет отображаться в системе меню.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Показ в меню</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Вы можете выбрать, включать ли страницу в главное меню навигации или нет. Если страница не включена в меню, вы все равно можете связать её с помощью URL-адреса.</value></data><data name="Name.Text" xml:space="preserve"><value>Имя</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Включить планирование</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Включить планирование для этой страницы.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Дата начала</value></data><data name="EndDate.Text" xml:space="preserve"><value>Дата окончания</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Введите название страницы. Заголовок будет отображаться в заголовке окна браузера. Для SEO рекомендуется использовать 50 - 60 символов</value></data><data name="Keywords.Text" xml:space="preserve"><value>Ключевые слова</value></data><data name="Tags.Text" xml:space="preserve"><value>Метки</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Существующая страница</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Перенаправляет на существующую страницу на вашем сайте.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Перенаправляет на абсолютный или относительный URL.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Постоянное перенаправление</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Установите этот флажок, если вы хотите уведомить клиента о том, что эта страница должна считаться навсегда перемещенной. Это позволило бы поисковым системам изменить свои URL, чтобы напрямую связать их с ресурсом. Этот параметр игнорируется, если LinkType равен None.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Открыть ссылку в новом окне</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Открыть ссылку в новом окне браузера</value></data><data name="Save.Text" xml:space="preserve"><value>Сохранить</value></data><data name="Details.Text" xml:space="preserve"><value>Детали</value></data><data name="Permissions.Text" xml:space="preserve"><value>Разрешения</value></data><data name="Modules.Text" xml:space="preserve"><value>Модули</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Больше</value></data><data name="Created.Text" xml:space="preserve"><value>Создан</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] по [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Страница родитель</value></data><data name="Status.Text" xml:space="preserve"><value>Статус</value></data><data name="PageType.Text" xml:space="preserve"><value>Тип страницы</value></data><data name="PageId.Text" xml:space="preserve"><value>Идентификатор страницы</value></data><data name="Standard.Text" xml:space="preserve"><value>Стандартный</value></data><data name="Existing.Text" xml:space="preserve"><value>Существующие</value></data><data name="File.Text" xml:space="preserve"><value>Файл</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>Таблица стилей, которая будет загружена только для этой страницы. Файл должен находиться в домашней папке или подпапке текущего сайта.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>контейнер для набора страниц</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>установить макет страницы</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>установить тему страницы</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Вернуться к странице</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Изменения не сохранены</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Автоматическая</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>Внешний вид успешно скопирован на последующие страницы</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>Разрешения успешно скопированы на страницы-предшественницы</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Модуль "[MODULETITLE]" удален успешно</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Настройки массовой страницы</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Групповые страницы для добавления</value></data><data name="AddPages.Text" xml:space="preserve"><value>Добавить страницу(ы)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Страница(ы) проверки</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Эта тема не имеет контейнеров</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Эта тема не имеет никаких макетов</value></data><data name="NoThemes.Text" xml:space="preserve"><value>Ваш сайт не имеет Темы</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Пожалуйста, выберите тему для загрузки контейнеров</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Пожалуйста, выберите тему для загрузки макетов</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Пожалуйста, выберите макет и контейнер для выполнения этой операции.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Вы действительно хотите закрыть? Изменения были внесены и будут утрачены. Хотите продолжить? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Уже существует страница с таким же названием, {0} на том же URL-пути {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Уже существует страница с тем же URL-путем {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Имя страницы, которое вы выбрали, уже используется для другой страницы на том же уровне иерархии страниц.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>Страница с этим именем существует в корзине.  Для восстановления этой страницы используйте корзину.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>Одна страница в строке, с предлогом "&gt;" для создания иерархии</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] от [PAGES_TOTAL] страницы были созданы.</value></data><data name="System.Text" xml:space="preserve"><value>Система</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Имя вкладки пусто</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} неверное Заголовок страницы.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Введенный URL страницы содержит символы, которые не могут быть использованы в URL или являются запрещенными символами для URL.   Эти символы были удалены.  Нажмите кнопку Обновить еще раз, чтобы принять измененный URL.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Пожалуйста, выберите правильный псевдоним сайта для этого пользовательского URL.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>URL-адрес является дубликатом существующего URL-адреса.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>Запрос недействителен</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Добавляет необязательную Струну Запроса к URL Перенаправления, чтобы найти соответствие на URL с Путем и любыми соответствующими параметрами Струны Запроса. Запросная строка - это сегмент URL, расположенный справа от первого ? в URL. Например, example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Струна запроса</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Если выбранный псевдоним сайта отличается от основного псевдонима сайта, выберите параметр использования.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Использование выбранного псевдонима сайта</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Страница и дочерние страницы</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>То же, что и родительская страница</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Только эта страница</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Выберите псевдоним страницы, чтобы использовать определенный псевдоним.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Псевдоним сайта</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>Укажите путь для URL-адреса. Не вводите http:// или псевдоним сайта.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>Путь URL</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>Выберите «Активный» или «Перенаправление». Активный означает, что URL будет использоваться в качестве URL страницы и возвратит HTTP статус код 200. 'Перенаправление' означает, что введенный URL будет перенаправлен на Активный URL текущей страницы.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>Тип URL</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Представленный URL недоступен.  Если вы хотите принять предложенную альтернативу, нажмите кнопку Сохранить.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Вы действительно хотите удалить этот URL?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Не указано &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>У вас нет прав на копирование разрешений на потомственные страницы</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>Сохранить как шаблон</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Вернуться к настройкам страницы</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Дублирование страницы</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Отделение родитель</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Настройки модуля</value></data><data name="TopPage.Text" xml:space="preserve"><value>Начальная страница</value></data><data name="Folder.Text" xml:space="preserve"><value>Папки</value></data><data name="TemplateName.Text" xml:space="preserve"><value>Имя шаблона</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Включить содержимое</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Выберите папку экспорта, в которой будет сохранен шаблон.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Введите имя шаблона страницы.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Введите описание этого шаблона.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Установите этот флажок, чтобы включить содержимое модуля.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Папки поиска</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Шаблон страницы был создан для {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>Страница не может быть преобразована в нейтральную культуру, поскольку есть дочерние страницы.</value></data><data name="Detached.Text" xml:space="preserve"><value>Отдельные {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Этот модуль удален и находится в корзине.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Модуль: {0}&lt;br/&gt;Заголовок модуля: {1}&lt;br/&gt;Господин: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>У вас нет достаточных прав для редактирования названия этого модуля.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Не переведено {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Справочная информация {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Справочная информация Язык по умолчанию {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Переведено {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Что-то пошло не так с уведомлением Переводчиков.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>Переводчики успешно уведомлены.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>На следующей странице есть новое содержание, готовое для перевода&lt;br/&gt;Стр.: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Новый контент готов для перевода</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Сделать страницу переводимой</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Сделать страницу нейтральной</value></data><data name="Site.Text" xml:space="preserve"><value>Сайт</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Шаблон страницы не является действительным xml-документом.  Пожалуйста, выберите другой шаблон и попробуйте еще раз.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Добавить отсутствующие языки</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Уведомить переводчиков</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Обновить локализацию</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Это страница "Язык нейтральный", что означает, что страница будет видна на каждом языке сайта. Язык нейтральных страниц не может быть переведен.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>Чтобы изменить это на переводимую страницу, нажмите кнопку здесь.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Общий: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Общий: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Отправить уведомление переводчикам</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Введите сообщение для отправки переводчикам</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Модуль копирования</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Переведено</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Опубликован</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Это удалит все переведенные версии страницы. Остается только версия страницы культуры по умолчанию. Ты уверен, что хочешь это сделать?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Страница обновлена успешно</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Страница удалена успешно</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Отключить страницу</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Если страница отключена, ее нельзя нажать в любом меню навигации. Эта опция используется для создания замены для элементов дочернего меню.</value></data><data name="Description.Text" xml:space="preserve"><value>Описание</value></data><data name="Title.Text" xml:space="preserve"><value>Название</value></data><data name="AddRole.Text" xml:space="preserve"><value>Добавить</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Начните ввод, чтобы добавить роль</value></data><data name="AddUser.Text" xml:space="preserve"><value>Добавить</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>Начните ввод, чтобы добавить пользователя</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Изменить</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Добавление роли для установки разрешений по ролям</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>Добавление пользователя для установки разрешений по пользователям</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Фильтр по группе:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>РАЗРЕШЕНИЯ ПО РОЛИ</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>РАЗРЕШЕНИЯ ПО ПОТРЕБИТЕЛЬЯМ</value></data><data name="Role.Text" xml:space="preserve"><value>Роль</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Скрытые</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Видимое</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>Инвалиды</value></data><data name="User.Text" xml:space="preserve"><value>Пользователь</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Сайт по умолчанию</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Очистить кэш - Эта страница</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Текущее количество кэша: {0} варианты для этой страницы</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>Продолжительность Кэширования должна быть целым числом.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Вариация по пределу должна быть целым числом.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Добавить метки</value></data><data name="On.Text" xml:space="preserve"><value>Он</value></data><data name="Off.Text" xml:space="preserve"><value>Отключено</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Родительная страница</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>Пользователь не имеет права доступа к этому методу.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Страница не найдена.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Страница найдена.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Вы должны указать действительное число для ID страницы</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Не указано действительного идентификатора страницы</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Следует указать либо Идентификационный номер страницы, либо Имя страницы с флагом --name.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Если вы указываете --{0} флажок, он должен быть установлен в True или False.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>При указании --{0}, вы должны предоставить действительные цифровые идентификаторы страницы (вкладки)</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Не найдено страниц.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>Это...{0} значение flag должно быть действительным идентификатором страницы (Tab);.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>Страница не существует.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>Страница создана</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Не удалось создать новую страницу</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} требуется.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Вы должны пройти истину или ложь для --{0} флаг.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>Не удалось найти страницу, указанную для --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>Это...{0} значение флага не может быть таким же, как и страница, которую вы пытаетесь обновить</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Ничего не обновить! Сказать, что обновлять с флагами типа --{0} --{1} --{2} --{3}и т.д.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Удаляет страницу в портале и отправляет ее в корзину. Для дополнительной безопасности, этот метод не позволит удалять страницы с детьми, страницы Хост или страницы в пути //Администратор.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Явно указывает идентификатор страницы для удаления. Использование названия флага не требуется. Можно просто указать значение ID в качестве первого аргумента. Требуется, если &lt;span class="mono"&gt;Скобки&lt;/span&gt; не указано.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Имя (не название) страницы, которую нужно удалить.</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>Идентификатор страницы/вкладки родительской страницы в иерархии страниц. Обязательно только если --name указано как параметр delete и страница не находится в корне.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Удалить страницу по идентификатору страницы&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Удалить страницу по имени под другим родителем&lt;/h4&gt;
+    &lt;p&gt;ПРИМЕЧАНИЕ: В настоящее время, Пром не позволит вам удалить любые страницы, которые имеют дочерей&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Предоставляет сведения об указанной странице.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Количество страниц Таблицы&lt;/strong&gt;: По историческим причинам, ДНН
+        внутренней ссылки на страницы как &amp;quot;таблеток&amp;quot;. Так что, когда вы видите ссылку на &lt;em&gt;вкладка&lt;/em&gt;
+        или &lt;em&gt;стр.&lt;/em&gt;, помните, что они эквивалентны. Значения, возвращаемые командой Prompt, обычно
+        использовать внутренние правила именования DNN (отсюда &lt;em&gt;вкладка&lt;/em&gt;), хотя в собственном синтаксисе команды Prompt обычно используется слово &lt;em&gt;стр.&lt;/em&gt; вместо &lt;em&gt;вкладка&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Явно указывает ID страницы для получения. Использование флага не требуется. Можно просто указать значение ID в качестве первого аргумента.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Название (не заголовок) страницы.</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>Идентификатор страницы/вкладки родительской страницы в иерархии страниц. Обязательно только если --name указано в качестве параметра get и страница не находится в корне.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Получить страницу по странице (вкладка) ID&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Получить страницу по имени страницы&lt;/h4&gt;
+        &lt;p&gt;
+            ПРИМЕЧАНИЕ: Вы не можете извлечь страницы Узел с помощью этого метода, так как он извлекает только страницы внутри портала. Технически хост-страницы находятся вне портала. Вы можете, однако, получить их, используя идентификатор страницы (TabID в терминологии DNN).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Имя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Дом&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Название&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Мой сайт&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Родитель&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Скин/Апертура/по умолчанию.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Путь&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Домашняя страница&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Включить в меню&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;истинно&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL-адрес&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ключевые слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, Подсказка&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Описание&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Гном, гном на диапазоне....&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Получить страницу по имени страницы и родителю&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Имя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Стр. 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Название&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Стр. 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Родитель&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Путь&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Страница1//Страница1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Включить в меню&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;истинно&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL-адрес&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ключевые слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Описание&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;На странице 1 - мой родитель. Страница 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>Переход к указанной странице в портале DNN</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Укажите идентификатор страницы (вкладки) страницы, на которую вы хотите перейти. Недвусмысленное использование &lt;span class="mono"&gt;--id&lt;/span&gt; флаг не требуется. Просто передайте ID страницы в качестве первого аргумента после имени команды</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Название (не заголовок) страницы.</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>Идентификатор страницы/вкладки родительской страницы в иерархии страниц. Обязательно только если --name указано в качестве параметра goto и страница не находится в корне.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Переход на страницу сайта&lt;/h4&gt;
+    &lt;p&gt;Эта команда перенаправляет браузер на страницу с ID страницы 74&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Получает список страниц, основанный на указанных критериях&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Количество страниц Таблицы&lt;/strong&gt;: По историческим причинам, ДНН
+        внутренней ссылки на страницы как &amp;quot;таблеток&amp;quot;. Так что, когда вы видите ссылку на &lt;em&gt;вкладка&lt;/em&gt;
+        или &lt;em&gt;стр.&lt;/em&gt;, помните, что они эквивалентны. Значения, возвращаемые командой Prompt, обычно
+        использовать внутренние правила именования DNN (отсюда &lt;em&gt;вкладка&lt;/em&gt;), хотя в собственном синтаксисе команды Prompt обычно используется слово &lt;em&gt;стр.&lt;/em&gt; вместо &lt;em&gt;вкладка&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Если &lt;span class="mono"&gt;истинно&lt;/span&gt;, будут возвращены только страницы, которые были удалены (т.е. в корзине DNN). Если &lt;span class="mono"&gt;ложно&lt;/span&gt; тогда будут возвращены только те страницы, которые не были удалены. Если флаг указан, но не имеет значения, то &lt;span class="mono"&gt;истинно&lt;/span&gt; предполагается. Если флаг не указан, то будут возвращены как удаленные, так и неудалённые страницы.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Получить только страницы, имя которых соответствует выражению. Может использовать подстановочный символ звездочка (&lt;span class="mono"&gt;*&lt;/span&gt;) для соответствия 0 или более символов.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>Идентификатор страницы (ID вкладки) родительской страницы, дочерние страницы которой вы хотите получить. Если первый аргумент является действительным идентификатором страницы, то вам не нужно явно использовать флажок --parentid</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Получить только страницы, путь которых соответствует выражению. Может использовать подстановочный символ звездочка (&lt;span class="mono"&gt;*&lt;/span&gt;) для соответствия 0 или более символов.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Получить только страницы, обложка которых соответствует выражению. Может использовать подстановочный символ звездочка (&lt;span class="mono"&gt;*&lt;/span&gt;) для соответствия 0 или более символов.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Получить только страницы, название которых соответствует выражению. Может использовать подстановочный символ звездочка (&lt;span class="mono"&gt;*&lt;/span&gt;) для соответствия 0 или более символов.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Список всех страниц текущего портала&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Имя&lt;/th&gt;
+                    &lt;th&gt;Название&lt;/th&gt;
+                    &lt;th&gt;Родитель&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Путь&lt;/th&gt;
+                    &lt;th&gt;Включить в меню&lt;/th&gt;
+                    &lt;th&gt;Исключён&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Дом&lt;/td&gt;
+                    &lt;td&gt;Дом 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Скин/Апертура/по умолчанию.ascx&lt;/td&gt;
+                    &lt;td&gt;//Домашняя страница&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Стр. 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Страница1&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Канал деятельности&lt;/td&gt;
+                    &lt;td&gt;Канал деятельности&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Активность&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Найдено 33 страницы&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список дочерних страниц родительской страницы&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Имя&lt;/th&gt;
+                    &lt;th&gt;Название&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;Родитель&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Путь&lt;/th&gt;
+                    &lt;th&gt;Включить в меню&lt;/th&gt;
+                    &lt;th&gt;Исключён&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Параметры сайта&lt;/td&gt;
+                    &lt;td&gt;Параметры сайта&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Администратор//Настройки сайта&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Расширения&lt;/td&gt;
+                    &lt;td&gt;Расширения&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Администратор//Расширения&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Роли безопасности&lt;/td&gt;
+                    &lt;td&gt;Роли безопасности&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Администратор//РолиБезопасности&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Найдено 18 страниц&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список всех страниц в корзине&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Имя&lt;/th&gt;
+                    &lt;th&gt;Название&lt;/th&gt;
+                    &lt;th&gt;Родитель&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Путь&lt;/th&gt;
+                    &lt;th&gt;Включить в меню&lt;/th&gt;
+                    &lt;th&gt;Исключён&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Стр. 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Страница1&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;истинно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 страница найдена&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Список всех &amp;quot;Управление&amp;quot; Страницы в меню Администратора&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabId&lt;/th&gt;
+                    &lt;th&gt;Имя&lt;/th&gt;
+                    &lt;th&gt;Название&lt;/th&gt;
+                    &lt;th&gt;Родитель&lt;/th&gt;
+                    &lt;th&gt;Тема&lt;/th&gt;
+                    &lt;th&gt;Путь&lt;/th&gt;
+                    &lt;th&gt;Включить в меню&lt;/th&gt;
+                    &lt;th&gt;Исключён&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Управление файлами&lt;/td&gt;
+                    &lt;td&gt;Управление файлами&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Администратор//&lt;/span&gt;Файл&lt;span class="bg-info"&gt;Управление&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Управление перенаправлением сайта&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Администратор//&lt;/span&gt;Перенаправление сайта&lt;span class="bg-info"&gt;Управление&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Управление предварительным просмотром устройства&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Администратор//&lt;/span&gt;Предварительный просмотр устройства&lt;span class="bg-info"&gt;Управление&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;истинно&lt;/td&gt;
+                    &lt;td&gt;ложно&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Найдено 3 страницы&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Размер страницы. Максимум 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Номер страницы для отображения записей.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Если &lt;span class="mono"&gt;истинно&lt;/span&gt;, будут возвращены только страницы, которые видны в меню навигации. Если &lt;span class="mono"&gt;ложно&lt;/span&gt; тогда только страницы, которые скрыты будут возвращены. Если флаг указан, но не имеет значения, то &lt;span class="mono"&gt;истинно&lt;/span&gt; предполагается. Если флаг не указан, то будут возвращены как видимые, так и скрытые страницы.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Создание новой страницы в портале</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>Описание, которое будет использоваться для страницы</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Ключевые слова для страницы</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Имя, которое будет использоваться для страницы. Этот &lt;code&gt;--name&lt;/code&gt; flag не нужно явно декларировать, если первый аргумент является строкой, а не флагом.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Если вы хотите, чтобы это было дочерним файлом страницы, укажите ID этой страницы в качестве &lt;span class="mono"&gt;Скобки&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Отображаемое название, которое будет использоваться для страницы</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>Настраиваемый URL-адрес, используемый для страницы. Если не указано, то &lt;span class="mono"&gt;--имя&lt;/span&gt; используется DNN при создании URL</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Если true, страница будет видна в меню навигации сайта</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Создание новой страницы (минимальный синтаксис)&lt;/h4&gt;
+    &lt;h5&gt;Неявное использование &lt;span class="mono"&gt;--имя&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Явное использование &lt;span class="mono"&gt;--имя&lt;/span&gt; флаг&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Новая страница&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Название&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Родитель&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Путь&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//МояНоваяСтраница&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Включить в меню&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL-адрес&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ключевые слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Описание&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Создание дочерней страницы с дополнительными параметрами&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Имя&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Моя субстраница&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Название&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Это название подстраницы&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Родитель&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Тема&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Путь&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//МояНоваяСтраница//МояПодСтраница&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Включить в меню&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;истинно&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL-адрес&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ключевые слова&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;образец, подстраница, просьба, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Описание&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Задает или обновляет свойства указанной страницы</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>Описание, которое будет использоваться для страницы</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>Идентификатор страницы, которую нужно обновить.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Ключевые слова для страницы</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Имя, которое будет использоваться для страницы</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Если вы хотите, чтобы это было дочерним файлом страницы, укажите ID этой страницы в качестве &lt;span class="mono"&gt;Скобки&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Отображаемое название, которое будет использоваться для страницы</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>Настраиваемый URL-адрес, используемый для страницы. Если не указано, то &lt;span class="mono"&gt;--имя&lt;/span&gt; используется DNN при создании URL</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Если true, страница будет видна в меню навигации сайта</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Обновление свойств страницы&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Имя&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Стр. 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Название&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Мое новое название страницы&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Родитель&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Контейнер&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;нуль&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Тема&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Путь&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//МояНоваяСтраница&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Включить в меню&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;истинно&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL-адрес&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ключевые слова&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Описание&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Изменение родителя страницы&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Имя&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Стр. 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Название&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Стр. 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Родитель&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Контейнер&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;нуль&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Тема&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Путь&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;//Страница3//Страница2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Включить в меню&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;истинно&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL-адрес&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ключевые слова&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;образец, подстраница, просьба, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Описание&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Команды страницы</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>У вас нет разрешения добавить страницу.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>У вас нет прав на редактирование этой страницы</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>У вас нет прав на копирование этой страницы.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>У вас нет разрешений для управления страницой</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>У вас нет разрешения на просмотр страницы</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>У вас нет прав на удаление страницы.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Вы не можете удалить специальную страницу.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Новые</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Копия</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Справочная информация</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Фильтрация по измененному диапазону дат</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Фильтр по типу страницы</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Фильтр по статусу публикации</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Проект</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>ОБЩИЕ ФИЛЬТРЫ</value></data><data name="lblNone.Text" xml:space="preserve"><value>Нет</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>СТРАНИЦЫ НАХОЖДЕНЫ.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Опубликован</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>Тег фильтры</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>СВЯЗАТЬ ВСЕ</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>РАЗВЕРНУТЬ ВСЕ</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>В настоящее время не выбрана ни одна страница.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Страница создана успешно</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Диапазон дат</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>С даты</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Страница найдена</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Дата публикации</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>Статус публикации</value></data><data name="lblAll.Text" xml:space="preserve"><value>Все</value></data><data name="lblFile.Text" xml:space="preserve"><value>Файл</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Стандартный</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Дата изменения</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Страница не найдена.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Страница Результаты Поиска</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Начните ввод для фильтрации по тегам.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Измененный диапазон дат</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>Пресса {save|[ENTER]} сохранить, или {cancel|[ESC]} отменить</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Просмотр файловой системы</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Изображение</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Перетащите файл или выберите параметр</value></data><data name="DragOver.Text" xml:space="preserve"><value>Перетаскивание файла</value></data><data name="LinkButton.Text" xml:space="preserve"><value>Введите URL ссылку</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>Пресса {save|[ENTER]} сохранить, или {cancel|[ESC]} отменить</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL-ссылка</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Поиск файлов...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Поиск папок...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Загрузить файл</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Загрузка завершена</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Загрузка не удалась</value></data><data name="Uploading.Text" xml:space="preserve"><value>Загрузка...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Неправильный формат</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>Необходимо указать абсолютный или относительный URL-адрес.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>У вас нет разрешения на просмотр страницы перенаправления.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Страница для перенаправления обязательна.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>Обязательно наличие действительного файла.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] страниц были проверены.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Изменить содержимое</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Вы собираетесь навсегда &lt;b&gt;удалить&lt;/b&gt; the '&lt;b&gt;{0}&lt;/b&gt;' перевод этой страницы. Вы уверены, что хотите продолжить?</value></data><data name="IconFile.Help" xml:space="preserve"><value>Значок страницы - это изображение, которое может использоваться вашей темой или системой меню для каждой страницы</value></data><data name="IconFile.Text" xml:space="preserve"><value>Малый значок</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>Значок страницы - это изображение, которое может использоваться вашей темой или системой меню для каждой страницы</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Большая Икона</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Нажмите, чтобы включить локализацию для этого модуля</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Нажмите, чтобы отключить локализацию для этого модуля</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Проверка модуля как переведенного</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Снимите флажок, чтобы пометить модуль как ожидающий перевода</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Установите флажок, чтобы пометить все модули как переведенные</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Снимите флажок, чтобы пометить все модули как ожидающие перевода</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Нажмите, чтобы локализовать все модули</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Нажмите, чтобы отключить локализацию для всех модулей</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Поставьте галочку, чтобы отметить эту страницу как переведенную на этот язык</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Снимите флажок, чтобы пометить эту страницу как ожидающую перевода на этот язык</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Установите флажок, чтобы отметить эту страницу как опубликованную для этого языка</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Снимите флажок, чтобы пометить эту страницу как ожидающую публикации для этого языка</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Это локализованный общий модуль</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Родительная страница не указана</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Фильтровать по Дата публикации</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>Фильтр по рабочему процессу</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>Рабочий процесс</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>Параметры рабочего процесса</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Включить управление версиями</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>При включении DNN создаст новую версию опубликованной страницы во время редактирования и сохранит несколько старых версий в истории.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Включение рабочего потока содержимого</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>При включении DNN будет применять выбранный поток содержимого во время процесса публикации изменений страницы.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Вид</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Разрешает просмотр страницы.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Добавить</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Позволяет добавлять дочерние страницы.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Содержание</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Позволяет редактировать содержимое страницы.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Копия</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Разрешает копирование страницы.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>Исключить</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Разрешает удаление страницы.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>Экспорт</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Разрешает экспорт страницы.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>Импорт</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Разрешает импорт страницы.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>Управление</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Позволяет управлять настройками страницы, за исключением разрешений.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>Навигация</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Позволяет просматривать страницу в меню навигации.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Изменить</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Позволяет полный контроль, включая добавление модулей и изменение разрешений.</value></data></root>

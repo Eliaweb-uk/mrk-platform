@@ -48,6 +48,29 @@ namespace DotNetNuke.Data
         public override Dictionary<string, string> Settings => ComponentFactory.GetComponentSettings<SqlDataProvider>() as Dictionary<string, string>;
 
         /// <inheritdoc />
+        public override IDataReader GetDatabaseVersion()
+            => Microsoft.ApplicationBlocks.Data.SqlHelper.ExecuteReader(this.ConnectionString, CommandType.StoredProcedure, this.DatabaseOwner + this.ObjectQualifier + "GetDatabaseVersion");
+
+        /// <inheritdoc />
+        public override IDataReader GetHostSettings()
+        {
+            var path = System.Web.HttpContext.Current?.Request.AppRelativeCurrentExecutionFilePath;
+            if (string.Equals(path, "~/Install/InstallWizard.aspx", StringComparison.OrdinalIgnoreCase))
+            {
+                if (string.IsNullOrWhiteSpace(new SqlConnectionStringBuilder(this.ConnectionString).DataSource))
+                {
+                    using var empty = new DataTable();
+                    return empty.CreateDataReader();
+                }
+
+                var name = new SqlParameter("@proc", SqlDbType.NVarChar, 256) { Value = this.DatabaseOwner + this.ObjectQualifier + "GetHostSettings" };
+                return Microsoft.ApplicationBlocks.Data.SqlHelper.ExecuteReader(this.ConnectionString, CommandType.Text, "IF OBJECT_ID(@proc, 'P') IS NOT NULL EXEC @proc", name);
+            }
+
+            return base.GetHostSettings();
+        }
+
+        /// <inheritdoc />
         public override void ExecuteNonQuery(string procedureName, params object[] commandParameters)
         {
             dbConnectionProvider.ExecuteNonQuery(this.ConnectionString, CommandType.StoredProcedure, 0, this.DatabaseOwner + this.ObjectQualifier + procedureName, commandParameters);
@@ -281,7 +304,14 @@ namespace DotNetNuke.Data
 
             try
             {
-                this.ExecuteNonQuery("GetDatabaseVersion");
+                var target = new SqlConnectionStringBuilder(this.ConnectionString);
+                if (string.IsNullOrWhiteSpace(target.DataSource))
+                {
+                    return false;
+                }
+
+                using var connection = new SqlConnection(target.ConnectionString);
+                connection.Open();
             }
             catch (SqlException ex)
             {

@@ -4,6 +4,7 @@
 namespace DotNetNuke.Services.Upgrade.InternalController.Steps
 {
     using System;
+    using System.IO;
     using System.Web;
 
     using DotNetNuke.Common.Utilities;
@@ -42,7 +43,17 @@ namespace DotNetNuke.Services.Upgrade.InternalController.Steps
                         module.Init(HttpContext.Current.ApplicationInstance);
                     }
 
-                    InstallController.Instance.IsAvailableLanguagePack(culture);
+                    string installFolder = HttpContext.Current.Server.MapPath("~/Install/language");
+                    string bundledPack = Path.Combine(installFolder, $"Platform.Core.{culture}.resources");
+                    string activePack = Path.Combine(installFolder, "installlanguage.resources");
+                    if (File.Exists(bundledPack))
+                    {
+                        File.Copy(bundledPack, activePack, true);
+                    }
+                    else
+                    {
+                        InstallController.Instance.IsAvailableLanguagePack(culture);
+                    }
                 }
                 catch (Exception ex)
                 {

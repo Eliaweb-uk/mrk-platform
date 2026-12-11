@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>编辑内容</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Text/HTML 模块可渲染纯文本、富文本或 HTML。 五种不同的编辑视图可用: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;基本文本框/文本&lt;/strong&gt;: 渲染基本文本和 HTML 标签。  在新行中输入的文本将显示为分行符。 文本样式是样式表中设置的正常样式。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;基本文本框/HTML&lt;/strong&gt;: 显示 HTML 格式的基本文本。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;基本文本框/原始&lt;/strong&gt;: 显示 HTML 格式的基本文本。 在新行中输入的文本不会显示为分行。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;丰富的文本编辑器 / HTML&lt;/strong&gt;: 允许您粘贴来自其他源的 HTML。&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;富文本编辑器/设计&lt;/strong&gt;: 一个完整的文字处理器或WYSIWYG(你看到的是你得到)编辑器,具有超链接、电子邮件链接、文件管理器图片库、项目符号、拼写检查等功能。&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;此外,该模块还支持版本管理和工作流程。  在社区版本中,有两种工作流模式可用 - 直接发布和内容准备。&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>点击这里进入网站</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>从编辑(铅笔图标)操作菜单中选择"编辑内容 " 。</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>您必须处于编辑模式才能输入内容,然后您可以使用模块操作菜单或模块操作按钮来管理内容</value></data><data name="Workflow.Action" xml:space="preserve"><value>工作流程</value></data><data name="MyWork.Action" xml:space="preserve"><value>我的工作</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>粗体</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>缩进</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>斜体</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>外凹</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>下划线</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>取消</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>创建链接</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>编辑</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>正义中心</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>左右对齐</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>合理化权利</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>排序列表</value></data><data name="Save.ToolTip" xml:space="preserve"><value>萨维</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>无序列表</value></data></root>

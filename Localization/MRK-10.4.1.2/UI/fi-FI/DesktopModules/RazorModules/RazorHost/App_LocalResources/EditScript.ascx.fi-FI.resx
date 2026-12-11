@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_edit.Text" xml:space="preserve"><value>Muokkaa komentosarjaa</value></data><data name="scriptListLabel.Help" xml:space="preserve"><value>Valitse komentosarja, jota haluat käyttää tässä Razor Host -moduulin esiintymisessä.</value></data><data name="scriptListLabel.Text" xml:space="preserve"><value>Komentosarjan nimi:</value></data><data name="SourceFile.Text" xml:space="preserve"><value>Lähdetiedosto - {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>Komentosarjan lähde:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>Valitse luettelosta muokattava komentosarja.</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>Valitse komentosarja:</value></data><data name="AddNew.Text" xml:space="preserve"><value>Lisää uusi komentosarjatiedosto</value></data><data name="currentScriptLabel.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat tehdä nykyisestä komentosarjasta aktiivisen komentosarjan, joka hahmonnetaan näkymätilassa.</value></data><data name="currentScriptLabel.Text" xml:space="preserve"><value>On aktiivinen:</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Tallenna komentosarja</value></data><data name="cmdSaveClose.Text" xml:space="preserve"><value>Tallenna komentosarja ja palaa</value></data></root>

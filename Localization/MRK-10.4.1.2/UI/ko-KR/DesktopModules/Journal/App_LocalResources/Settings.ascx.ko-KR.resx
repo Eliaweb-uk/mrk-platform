@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>일지 설정</value></data><data name="AllowFiles.Text" xml:space="preserve"><value>첨부 파일 사용</value></data><data name="DefaultPageSize.Text" xml:space="preserve"><value>기본 페이지 크기</value></data><data name="AllowPhotos.Text" xml:space="preserve"><value>메시지 목록을 편집하기</value></data><data name="AllowFiles.Help" xml:space="preserve"><value>사용자가 저널 게시물에 파일을 첨부할 수 있도록 이 상자를 선택하십시오.</value></data><data name="AllowPhotos.Help" xml:space="preserve"><value>사용자가 저널 게시물에 사진을 첨부할 수 있도록 이 상자를 선택하십시오.</value></data><data name="DefaultPageSize.Help" xml:space="preserve"><value>페이지당 표시되는 저널 항목 수를 선택합니다.</value></data><data name="MaxMessageLength.Help" xml:space="preserve"><value>저널 항목당 최대 문자 수를 선택합니다.</value></data><data name="MaxMessageLength.Text" xml:space="preserve"><value>메시지당 최대 문자수</value></data><data name="JournalFilters.Help" xml:space="preserve"><value>저널에 표시할 항목 유형을 선택합니다.</value></data><data name="JournalFilters.Text" xml:space="preserve"><value>저널 종류</value></data><data name="EnableEditor.Help" xml:space="preserve"><value>이 옵션을 사용하여 저널 편집기를 사용하여 직접 저널 입력을 활성화하거나 비활성화합니다.</value></data><data name="EnableEditor.Text" xml:space="preserve"><value>저널 편집기 사용</value></data><data name="MessageLength_Unlimited.Text" xml:space="preserve"><value>무제한</value></data><data name="AllowResize.Help" xml:space="preserve"><value>400px보다 적어도 한 개 더 큰 사진의 크기를 조정하려면 이 상자를 선택합니다.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>사진 크기 조정</value></data></root>

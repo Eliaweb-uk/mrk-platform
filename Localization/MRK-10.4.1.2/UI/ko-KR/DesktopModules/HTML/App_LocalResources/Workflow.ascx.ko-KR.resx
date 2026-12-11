@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plWorkflow1.Text" xml:space="preserve"><value>워크플로우</value></data><data name="plWorkflow1.Help" xml:space="preserve"><value>관리할 워크플로우 선택</value></data><data name="plWorkflow2.Text" xml:space="preserve"><value>워크플로우</value></data><data name="plWorkflow2.Help" xml:space="preserve"><value>워크플로우의 이름 입력</value></data><data name="plDescription.Text" xml:space="preserve"><value>설명</value></data><data name="plDescription.Help" xml:space="preserve"><value>워크플로우에 대한 설명 입력</value></data><data name="plHistory.Text" xml:space="preserve"><value>과거 기록</value></data><data name="plHistory.Help" xml:space="preserve"><value>보존할 버전의 최대 수를 지정합니다</value></data><data name="plDeleted.Text" xml:space="preserve"><value>삭제됨</value></data><data name="plDeleted.Help" xml:space="preserve"><value>이 워크플로가 활성화될지 여부 지정</value></data><data name="cmdAddWorkflow.Text" xml:space="preserve"><value>새 워크플로 추가</value></data><data name="WorkflowExists.Text" xml:space="preserve"><value>지정된 이름의 워크플로가 이 사이트에 이미 존재합니다.</value></data><data name="dshStates.Text" xml:space="preserve"><value>상태</value></data><data name="State.Header" xml:space="preserve"><value>상태</value></data><data name="Active.Header" xml:space="preserve"><value>활성화됨</value></data><data name="cmdAddState.Text" xml:space="preserve"><value>새 상태 추가</value></data><data name="dshPermissions.Text" xml:space="preserve"><value>상태 설정</value></data><data name="plState.Text" xml:space="preserve"><value>상태</value></data><data name="plState.Help" xml:space="preserve"><value>상태에 대한 이름을 입력하십시오</value></data><data name="plPermissions.Text" xml:space="preserve"><value>검토자</value></data><data name="plPermissions.Help" xml:space="preserve"><value>상태에 대한 콘텐츠를 검토할 수 있는 사람 지정</value></data><data name="plNotify.Text" xml:space="preserve"><value>알림</value></data><data name="plNotify.Help" xml:space="preserve"><value>작성자와 검토자가 상태와 관련된 이메일 알림을 받아야 하는지 지정</value></data><data name="plActive.Text" xml:space="preserve"><value>활성화됨</value></data><data name="plActive.Help" xml:space="preserve"><value>상태가 활성화되어 있는지 지정</value></data><data name="dshVersions.Text" xml:space="preserve"><value>버전 기록</value></data><data name="plMaximumVersionHistory.Text" xml:space="preserve"><value>과거 기록</value></data><data name="plMaximumVersionHistory.Help" xml:space="preserve"><value>모듈의 역사에 보존할 콘텐츠 버전의 최대 수를 지정합니다 ( 모든 버전을 보존하려면 0을 입력하십시오)</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;P&gt;Text/HTML 모듈은 일반 텍스트, 리치 텍스트 또는 HTML을 렌더링합니다. 다섯 가지 편집 보기를 사용할 수 있습니다. &lt;/P&gt;
+&lt;OL&gt;
+&lt;LI&gt;&lt;STRONG&gt;기본 텍스트 상자 / 텍스트&lt;/STRONG&gt;: 기본적인 텍스트와 HTML 태그를 렌더링합니다.  새 줄에 입력한 텍스트는 줄바꿈으로 렌더링됩니다. 텍스트 스타일은 스타일 시트에 설정된 일반 스타일입니다. 
+&lt;LI&gt;&lt;STRONG&gt;기본 텍스트 상자 / HTML&lt;/STRONG&gt;: HTML 형식으로 기본 텍스트를 표시합니다.
+&lt;LI&gt;&lt;STRONG&gt;기본 텍스트 상자 / Raw&lt;/STRONG&gt;: HTML 형식으로 기본 텍스트를 표시합니다. 새 줄에 입력한 텍스트는 줄바꿈으로 렌더링되지 않습니다.
+&lt;LI&gt;&lt;STRONG&gt;리치 텍스트 편집기 / HTML&lt;/STRONG&gt;: 다른 소스에서 HTML을 붙여넣을 수 있습니다.
+&lt;LI&gt;&lt;STRONG&gt;리치 텍스트 편집기 / 디자인&lt;/STRONG&gt;: 하이퍼링크, 이메일 링크, 파일 관리자 이미지 갤러리, 글자점, 철자 검사 등의 기능을 가진 전체 워드 프로세서 또는 WYSIWYG (What You See Is What You Get) 편집기.</value></data><data name="ControlTitle_workflow.Text" xml:space="preserve"><value>워크플로 관리</value></data><data name="WorkFlowStateHelp.Text" xml:space="preserve"><value>이 섹션에서는 워크플로 상태를 관리할 수 있습니다.  워크플로가 사용되면 워크플로와 연결된 워크플로 상태를 삭제할 수 없습니다.  또한 워크플로의 첫 번째와 마지막 워크플로 상태는 삭제할 수 없습니다.</value></data></root>

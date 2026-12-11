@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleControlText.Text" xml:space="preserve"><value>&lt;%@ Control AutoEventWireup="false" Inherits="DotNetNuke.Web.Razor.RazorModuleBase" %&gt;</value></data><data name="ControlTitle_createmodule.Text" xml:space="preserve"><value>Modül Yarat</value></data><data name="SourceFile.Text" xml:space="preserve"><value>Kaynak Scripti - {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>Skript Kaynağı:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>Listeden kullanmak istediğiniz scripti seçin.</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>Seçilmiş bir script:</value></data><data name="plAddPage.Help" xml:space="preserve"><value>Yeni modülünüz için bir test sayfası yaratmak için bu kutuyu işaretleyin.</value></data><data name="plAddPage.Text" xml:space="preserve"><value>Test Sayfası Ekle?</value></data><data name="plDescription.Help" xml:space="preserve"><value>Modül için bir tanım giriniz.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Açıklama:</value></data><data name="plFolder.Help" xml:space="preserve"><value>Yeni modül için Dizin adını girin.  Bu dizin "DesktopModules/RazorModules"'in bir çocuğu olacak</value></data><data name="plFolder.Text" xml:space="preserve"><value>Dizin:</value></data><data name="plName.Help" xml:space="preserve"><value>Modül için kullanışlı bir isim giriniz.</value></data><data name="plName.Text" xml:space="preserve"><value>Modül Adı:</value></data><data name="cmdCreate.Text" xml:space="preserve"><value>Modül Yarat</value></data><data name="SourceControl.Text" xml:space="preserve"><value>Modülün Kontrolü - {0}</value></data><data name="valFolder.Text" xml:space="preserve"><value>Dizin gereklidir.&lt;br/&gt;</value></data><data name="valName.Text" xml:space="preserve"><value>Adı gereklidir.&lt;br/&gt;</value></data><data name="FolderExists.Text" xml:space="preserve"><value>Seçtiğiniz dizin zaten mevcuttur.  Lütfen başka bir isim seçin.</value></data><data name="ManifestCreationError.Text" xml:space="preserve"><value>Manifesto oluştururken beklenmedik bir hata meydana geldi.  Lütfen daha fazla bilgi için Olay Göstericisini kontrol edin.</value></data><data name="ManifestText.Text" xml:space="preserve"><value>&lt;dotnetnuke type="Package" version="5.0"&gt;
+  &lt;packages&gt;
+    &lt;package name="{0}" type="Module" version="01.00.00"&gt;
+      &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+      &lt;description&gt;{1}&lt;/description&gt;
+      &lt;owner&gt;
+        &lt;name/&gt;
+        &lt;organization/&gt;
+        &lt;url/&gt;
+        &lt;email/&gt;
+      &lt;/owner&gt;
+      &lt;license src="license.txt"/&gt;
+      &lt;releaseNotes src="releaseNotes.txt" /&gt;
+      &lt;dependencies&gt;
+        &lt;dependency type="coreversion"&gt;07.00.00&lt;/dependency&gt;
+        &lt;dependency type="type"&gt;Sistem.Tuple&lt;/dependency&gt;
+      &lt;/dependencies&gt;
+      &lt;components&gt;
+        &lt;component type="Module"&gt;
+          &lt;desktopModule&gt;
+            &lt;moduleName&gt;{0}&lt;/moduleName&gt;
+            &lt;foldername&gt;RazorModules/{2}&lt;/foldername&gt;
+            &lt;businessControllerClass /&gt;
+            &lt;supportedFeatures /&gt;
+            &lt;moduleDefinitions&gt;
+              &lt;moduleDefinition&gt;
+                &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+                &lt;defaultCacheTime&gt;0&lt;/defaultCacheTime&gt;
+                &lt;moduleControls&gt;
+                  &lt;moduleControl&gt;
+                    &lt;controlKey /&gt;
+                    &lt;controlSrc&gt;MasaüstüModülleri/RazorModülleri/{2}/{3}&lt;/controlSrc&gt;
+                    &lt;supportsPartialRendering&gt;Yanlış&lt;/supportsPartialRendering&gt;
+                    &lt;controlTitle /&gt;
+                    &lt;controlType&gt;Görüntü&lt;/controlType&gt;
+                    &lt;iconFile /&gt;
+                    &lt;helpUrl /&gt;
+                    &lt;viewOrder&gt;0&lt;/viewOrder&gt;
+                  &lt;/moduleControl&gt;
+                &lt;/moduleControls&gt;
+              &lt;/moduleDefinition&gt;
+            &lt;/moduleDefinitions&gt;
+          &lt;/desktopModule&gt;
+        &lt;/component&gt;
+        &lt;component type="File"&gt;
+          &lt;files&gt;
+            &lt;basePath&gt;Masaüstü Modülleri\RazorModules\{2}&lt;/basePath&gt;
+            &lt;file&gt;
+              &lt;name&gt;{3}&lt;/name&gt;
+            &lt;/file&gt;
+            &lt;file&gt;
+              &lt;name&gt;{4}&lt;/name&gt;
+            &lt;/file&gt;
+          &lt;/files&gt;
+        &lt;/component&gt;
+      &lt;/components&gt;
+    &lt;/package&gt;
+  &lt;/packages&gt;
+&lt;/dotnetnuke&gt;</value></data><data name="ModuleControlCreationError.Text" xml:space="preserve"><value>Modül kontrolü oluştururken beklenmedik bir hata meydana geldi.  Lütfen daha fazla bilgi için Olay Göstericisini kontrol edin.</value></data><data name="ScriptCopyError.Text" xml:space="preserve"><value>Skript hedef dizine kopyalanırken beklenmedik bir hata meydana geldi.  Lütfen daha fazla bilgi için Olay Göstericisini kontrol edin.</value></data><data name="ImportControl.ErrorMessage" xml:space="preserve"><value>Modül kontrolü ithal ederken bir hata meydana geldi, lütfen daha fazla ayrıntı için olay log'una bakınız</value></data><data name="TabExists.Text" xml:space="preserve"><value>Bu modül adı için sayfa adı mevcuttur.  Modül oluşturuldu ama test sayfası oluşturulmadı.</value></data></root>

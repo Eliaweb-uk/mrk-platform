@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <resheader name="resmimetype">
     <value>text/microsoft-resx</value>
@@ -47,7 +47,7 @@ Voordat je verder gaat met het geautomatiseerde upgrade-proces moet je ervoor zo
     <value>Extensies bijwerken</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;p&gt;Welkom op de DNNPlatform upgradepagina.&lt;/p&gt;De eerste stap is het kiezen van de taal die je wilt gebruiken voor de upgrade.&lt;/p&gt;</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Eliaweb bezoeken&lt;/a&gt;</value>
   </data>
   <data name="InvalidCredentials.Text" xml:space="preserve">
     <value>Gebruikersnaam en wachtwoord niet herkend</value>
@@ -80,13 +80,13 @@ Voordat je verder gaat met het geautomatiseerde upgrade-proces moet je ervoor zo
     <value>Minuten</value>
   </data>
   <data name="Title.Text" xml:space="preserve">
-    <value>Upgrade</value>
+    <value>MRK Platform (DNN) upgraden</value>
   </data>
   <data name="Upgrade.Text" xml:space="preserve">
-    <value>upgrade</value>
+    <value>MRK Platform (DNN) upgraden</value>
   </data>
   <data name="UpgradeDone.Text" xml:space="preserve">
-    <value>Upgrade voltooid</value>
+    <value>MRK Platform (DNN) is geïnstalleerd.</value>
   </data>
   <data name="UpgradeStarted.Text" xml:space="preserve">
     <value>Upgrade gestart om</value>
@@ -114,5 +114,11 @@ Voordat je verder gaat met het geautomatiseerde upgrade-proces moet je ervoor zo
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
     <value>Website bezoeken</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Met welke taal wilt u beginnen?</value>
   </data>
 </root>

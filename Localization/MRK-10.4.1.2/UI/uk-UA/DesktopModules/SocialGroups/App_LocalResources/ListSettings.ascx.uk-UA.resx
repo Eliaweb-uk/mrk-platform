@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Параметри модуля групи</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Виберіть групу ролей, у якій містяться ролі, які ви бажаєте показати.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Типова група ролей</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Виберіть сторінку, на яку користувачі перейдуть для створення нових груп.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Позначте цей пункт, щоб дозволити користувачам фільтрувати групи.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Увімкнути пошук груп</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Введіть кількість груп, які буде показано на сторінці.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Розмір сторінки списку груп</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Виберіть напрямок впорядкування для списку груп.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Напрямок впорядкування</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Виберіть поле, яке буде використано для впорядкування списку груп.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Впорядкувати список за</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Ви можете змінити типовий шаблон, щоб налаштувати показ списку груп.  Найпоширенішими символами є: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Шаблон списку груп</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Позначте цей пункт, щоб показувати лише групи, до яких належить поточний користувач.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Показувати тільки групи користувачів</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Позначте цей пункт, якщо для створення нових груп потрібно отримати дозвіл модератора групи.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Створення групи вимагає затвердження</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Виберіть сторінку, на яку користувачі перейдуть для перегляду певної групи.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Ви можете змінити типовий шаблон, щоб налаштувати показ списку груп.  Найпоширенішими символами є: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Вказано некоректний розмір сторінки. (1- 9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Виберіть режим, у якому слід показувати модуль.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Режим перегляду модулів</value></data></root>

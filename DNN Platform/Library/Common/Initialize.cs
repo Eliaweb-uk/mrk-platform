@@ -36,7 +36,9 @@ namespace DotNetNuke.Common
     {
         private static readonly ILogger Logger = DnnLoggingController.GetLogger<Initialize>();
         private static readonly object InitializeLock = new object();
+        private static readonly object FirstPageLock = new object();
         private static bool alreadyInitialized;
+        private static volatile bool firstPagePending;
 
         /// <summary>Inits the app.</summary>
         /// <param name="app">The app.</param>
@@ -281,6 +283,24 @@ namespace DotNetNuke.Common
             SchedulingProvider.Instance().Halt("Stopped by Application_End");
         }
 
+        internal static void ProcessFirstPageMessages()
+        {
+            if (!firstPagePending)
+            {
+                return;
+            }
+
+            lock (FirstPageLock)
+            {
+                if (firstPagePending)
+                {
+                    using var scope = Globals.DependencyProvider.CreateScope();
+                    EventQueueController.ProcessMessages(scope.ServiceProvider, "Application_Start_FirstRequest");
+                    firstPagePending = false;
+                }
+            }
+        }
+
         private static string CheckVersion(HttpApplication app)
         {
             HttpServerUtility server = app.Server;
@@ -480,7 +500,15 @@ namespace DotNetNuke.Common
             ServicesRoutingManager.RegisterServiceRoutes();
 
             // Set Flag so we can determine the first Page Request after Application Start
-            app.Context.Items.Add("FirstRequest", true);
+            if (Config.GetFriendlyUrlProvider() == "advanced")
+            {
+                // Installer status polling may start the application without rendering a portal page.
+                firstPagePending = true;
+            }
+            else
+            {
+                app.Context.Items.Add("FirstRequest", true);
+            }
 
             LoggerMessages.InitializeApplicationInitialized(Logger);
 

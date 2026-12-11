@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>İxrac ediləcək ən azı bir səhifəni seçməlisiniz.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Səhifələr</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Səhifələr</value></data><data name="Description.Label" xml:space="preserve"><value>İzahat</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Ev Cərgəsi</value></data><data name="Title.Label" xml:space="preserve"><value>Başlıq</value></data><data name="Delete.Text" xml:space="preserve"><value>_Sil</value></data><data name="Edit.Text" xml:space="preserve"><value>Düzəlt</value></data><data name="Settings.Text" xml:space="preserve"><value>Qurğular</value></data><data name="View.Text" xml:space="preserve"><value>Görünüş</value></data><data name="Hidden.Text" xml:space="preserve"><value>Səhifə menyuda gizlənir</value></data><data name="Cancel.Text" xml:space="preserve"><value>_Qeyd Et</value></data><data name="Continue.Text" xml:space="preserve"><value>_Davam Et</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Kağızın üzərinə yazın. Yalnız ana səhifəyə aid dillər əlavə edildi.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>Lokalizasiyanı yeniləmək modulların sayına bağlı olaraq bir neçə dəqiqə çəkə bilər. Xahiş edirik, proses tamamilə bitənə qədər gözləyin.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>Bitdi</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Səhifəni Yerinə Çıxar</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Səhifəni öz övladı kimi sıxışdıra bilməzsiniz.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Xahiş edirik bu səhifəni silmək istədiyinizi təsdiqləyin.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Xahiş edirik səhifəni istənilən yerə sürüşdürün.</value></data><data name="Search.Text" xml:space="preserve"><value>_Axtar</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Səhifə adı</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Səhifə başlığı</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Xəta baş verdi.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Bu modulu silmək istəyirsiniz?[MODULETITLE]Bu səhifədən</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Sayt xəritəsi</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>İstənilən prioriteti daxil edin (0 və 1.0 arasında). Bu səhifənin Google-da saytınızdakı digər səhifələr ilə müqayisədə necə sıralandığını müəyyən etməyə kömək edir (0.5 ön qurğudur).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Səhifə başlığı etiketləri</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Hər hansı bir təqvim daxil edin (məsələn: Bu səhifənin HTML-nin "HEAD" etiketində göstərilməsi lazım olan META etiketləri (meta tags).</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Etiket Əlavə Et</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>_Ad</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Ad lazımlıdır</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Ad hələ mövcuddur</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Ad 30 və ya daha az xarakter olmalıdır</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Məzmun</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Məzmun lazımlıdır</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Bu təqvimi silmək istəyirsiniz?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>_Sil</value></data><data name="AddUrl.Text" xml:space="preserve"><value>Ünvan</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>Bu səhifə üçün URL-lər</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>Ünvan Növünü Göstər</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Yaratdığı</value></data><data name="None.Text" xml:space="preserve"><value>Heç biri</value></data><data name="Include.Text" xml:space="preserve"><value>Daxil Et</value></data><data name="Exclude.Text" xml:space="preserve"><value>_İçəri Sərhəd</value></data><data name="Security.Text" xml:space="preserve"><value>Təhlükəsizlik</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Bağlan</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Bu səhifənin təhlükəsiz bağlantı (SSL) istifadə etməyə məcbur ediləcəyini ya da edilməyəcəyini göstər. Bu seçim yalnız idarəçi sayt qurğularında SSL-i fəallaşdırmışsa işə salınır.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>İndeksləməni Təşkil Et</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Bu qurğu səhifənin axtarış robotları tərəfindən indekslənib indekslənmədiyini idarə edir. ROBOTS meta tag üçün INDEX/NOINDEX dəyərlərini istifadə edir.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Ön yaddaş Qurğuları</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Çıxış ön yaddaşı təminatçısı</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Bu səhifədə istifadə ediləcək provayderi seçin.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Ön yaddaş müddəti (saniyə)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Səhifənin ön yaddaşda saxlanacağı müddəti (saniyədə) daxil edin. Bu nömrə tam olmalı.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Ön qurğulu olaraq parametrləri daxil et / xaric et</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Əgər INCLUDE olaraq qurulmuşsa, bütün sorğu string parametr dəyər dəyişikliyi çıxış ön yaddaşında yeni bir elementlə nəticələnəcəkdir. Əgər EXCLUDE olaraq qurulmuşsa, sorğu string parametrləri ön yaddaş səhifəsinin dəyişdirilməsi üçün istifadə edilməz.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Ön yaddaş təsdiqində parametrləri daxil et</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Ön yaddaş səhifələrinin dəyişikliyinə daxil ediləcək sorğu string parametr adlarının siyahısı (komlarla ayrılmış). Bu qurğu yalnız yuxarıda ön qurğulu olaraq EXCLUDE sorğu string parametrləri ön yaddaş səhifə dəyişikliklərindən qurulmuşsa düzgündür.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Ön yaddaş təsdiqində parametrləri istisna et</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Ön yaddaş səhifələrinin dəyişikliklərindən EXCLUDE edilməli olan (komlarla ayrılmış) sorğu string parametr adlarının siyahısı. Bu qurğu yalnız ön qurğulu olaraq ön yaddaş səhifə dəyişikliklərindən INCLUDE sorğu string parametrləri qoyulmuşsa doğrudur.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Limitlə dəyişdir</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Bu səhifə üçün ön yaddaşda saxlanacaq maksimum dəyişiklik sayını daxil edin. Bu tam nömrə olmalıdır. (Xatırla ki, bu xüsusiyyət xidməti rədd hücumlarını qarşısını alır.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Bu səhifədə modullar</value></data><data name="NoModules.Text" xml:space="preserve"><value>Bu səhifədə heç bir modul yoxdur.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Ətraflı</value></data><data name="Appearance.Text" xml:space="preserve"><value>Görünüşü</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Göstərilənləri aşağı səhifəyə köçür</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>_Köçürmə icazələri</value></data><data name="Layout.Text" xml:space="preserve"><value>_Təsvir:</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Səhifə</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Səhifə tərz xəritəsi</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Səhifə mövzusu</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Seçili mövzu bu səhifəyə tətbiq ediləcəkdir.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Seçili tərz bu səhifəyə tətbiq ediləcəkdir.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Seçili konteyner bu səhifədəki bütün modullara tətbiq ediləcəkdir.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Mövzu Təsvir və Konteyner</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Bu sahədə lazımi</value></data><data name="AddPage.Text" xml:space="preserve"><value>Səhifə əlavə et</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Səhifə Qurğuları</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Birdən çox səhifə əlavə et</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Ətraflı</value></data><data name="Clear.Text" xml:space="preserve"><value>_Təmizlə</value></data><data name="Apply.Text" xml:space="preserve"><value>_Tə'min Et</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Bu səhifənin adı. Giriş etdiyiniz mətn menyu sistemində göstəriləcəkdir.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Mə'lumat</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Səhifənin əsas səyahət menyusuna daxil edilməsini və ya daxil edilməməsini seçmək hüququnuz var. Əgər səhifə menyuda yoxdursa, onunla səhifənin URL-inə əsaslanaraq əlaqə qura bilərsiniz.</value></data><data name="Name.Text" xml:space="preserve"><value>_Ad</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Planlaşdırma</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Bu səhifə üçün planlaşdırmanı fəallaşdır.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Başlanğıc Tarixi</value></data><data name="EndDate.Text" xml:space="preserve"><value>Son Tarix</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Səhifənin başlığını daxil edin. Başlıq bələdçi pəncərəsinin başlığında göstəriləcəkdir. SEO üçün 50 - 60 karakter istifadə etmək tövsiyə olunur</value></data><data name="Keywords.Text" xml:space="preserve"><value>Açar sözlər</value></data><data name="Tags.Text" xml:space="preserve"><value>Etiketlər</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Hazırkı Səhifə</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Saytınızda mövcud olan səhifəyə yönləndirin.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Mütləq ya da nisbi URL-ə yönləndir.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Daimi</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Əgər bu səhifənin daimi olaraq köçürülməsi barədə müştəriyə xəbər vermək istəyirsinizsə, bu qutuyu işarə edin. Bu SearchEngines öz URL-lərini dəyişdirmək üçün resursa doğrudan bağlantı verməyə imkan verir. Körpünün növü Heç olmasa bu nəzərə alınmaz.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Körpünü Yeni Pəncərədə Aç</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Körpünü Yeni Səyyah Pəncərəsində Aç</value></data><data name="Save.Text" xml:space="preserve"><value>Qeyd Et</value></data><data name="Details.Text" xml:space="preserve"><value>_Ətraflı</value></data><data name="Permissions.Text" xml:space="preserve"><value>_İstifadəçi icazələri</value></data><data name="Modules.Text" xml:space="preserve"><value>Modullar</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Daha çox</value></data><data name="Created.Text" xml:space="preserve"><value>Yaradılmış</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] tərəfindən [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Səhifə Ana</value></data><data name="Status.Text" xml:space="preserve"><value>_Vəziyyət:</value></data><data name="PageType.Text" xml:space="preserve"><value>Səhifənin növü</value></data><data name="PageId.Text" xml:space="preserve"><value>Səhifə ID</value></data><data name="Standard.Text" xml:space="preserve"><value>Əsas</value></data><data name="Existing.Text" xml:space="preserve"><value>Fayl</value></data><data name="File.Text" xml:space="preserve"><value>Fayl</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>Yalnız bu səhifə üçün yüklənəcək bir üslub cədvəli. Fayl ev qovluğunda ya da hazırkı veb saytın alt qovluğunda yerləşməlidir.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>səhifə</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>səhifə quruluşu</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>səhifə mövzusu</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Səhifə</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Dəyişmələr qeyd edilməyib</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Avtomatik</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>Görünüş uşağı səhifəyə müvəffəqiyyətlə köçürüldü</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>İmkanlar uşağın səhifəsinə müvəffəqiyyətlə köçürüldü</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Modul[MODULETITLE]"%s" müvəffəqiyyətlə silinmişdir</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Səhifə Qurğuları</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Əlavə ediləcək səhifələr</value></data><data name="AddPages.Text" xml:space="preserve"><value>Səhifə(lər) əlavə et</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Səhifə(lər)i təsdiqlə</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Bu mövzuda heç bir konteyner yoxdur</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Bu mövzuda heç bir quruluş yoxdur</value></data><data name="NoThemes.Text" xml:space="preserve"><value>Saytınızda heç bir mövzu yoxdur</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Xahiş edirik, konteynerləri yükləmək üçün bir mövzu seçin</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Xahiş edirik, quruluş yükləmək üçün bir mövzu seçin</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Xahiş edirik, bu əməliyyatı yerinə yetirmək üçün bir şəkil və bir konteyner seçməlisiniz.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Bağlamaq istəyirsiniz? Dəyişmələr aparılmışdır və itiriləcəkdir. Bağlan </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Bu adla səhifə hələ mövcuddur {0} eyni URL cığırı {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Aynı URL yolu olan bir səhifə artıq var {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Seçdiyiniz səhifə adı artıq səhifə tərkibindəki eyni səviyyədə olan digər səhifədə istifadə olunur.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>Zibil qutusunda bu adla səhifə mövcuddur.  Bu səhifəni bərpa etmək üçün Zibil qutusunu istifadə et.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>Sətir başına bir səhifə, hierarxiya yaratmaq üçün "&gt;" ilə başlanır</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] ya da [PAGES_TOTAL] səhifələr yaradıldı.</value></data><data name="System.Text" xml:space="preserve"><value>Sistem</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Səkmənin adı boşdur</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} səhv səhifə başlığıdır.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Səhifənin daxil edilmiş Ünvanı URL-də istifadə edilə bilməyən ya da URL-də qanunsuz olan hərflər ehtiva edir.   Bu şəkillər silinmişdir.  Dəyişdirilmiş Ünvanını qəbul etmək üçün Yenilə düyməsini yenidən basın.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Xahiş edirik bu üzərinə uyğun URL üçün düzgün bir sayt aliası seçin.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>Ünvan mövcud olan bir URL-nin təkrarıdır.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>İstifadəçi səhvdir</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Cığır və hər hansı uyğun Querystring parametrləri ilə URL-ə uyğun gəlmək üçün Redirect URL-ə seçimli bir Querystring əlavə et. Sorğu stringi URL-nin ilk ?-nin sağında olan segmentidir. Məsələn example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Sorğu</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Seçilmiş sayt təxəllüsü əsas sayt təxəllüsündən fərqli olarsa, istifadə seçimini seçin.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Seçili Sahə Fərqli Ad İstifadəsi</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Səhifə və Uşaq Səhifəsi</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>Ana Səhifə ilə eynidir</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Yalnız bu səhifə</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Xüsusi bir alias istifadə etmək üçün səhifənin aliasını seçin.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Sayt Əlaqə</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>URL-nin cığırını göstər. http:// və ya saytın alt adı daxil etməyin.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL Cığırı</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>'Fəal' ya da 'Dəyişdir' seç. Aktiv, səhifə üçün URL olaraq istifadə ediləcək və 200 HTTP vəziyyət kodunu geri qaytaracaq Ünvan anlamına gəlir. 'İkinci yönləndirmə' daxil edilmiş Ünvan, hazırkı səhifənin Aktiv URL-nə yenidən yönləndiriləcəyini bildirir.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>Ünvan Növünü Göstər</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Göndərilən URL mövcud deyil.  Əgər təklif olunan alternativi qəbul etmək istəyirsinizsə, xahiş edirik Qeyd et düyməsini basın.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Siz bu URL-i silmək istəyirsiniz?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Xüsusiləşdirilməmiş &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Sizin övlad səhifələri üçün icazələr köçürmək üçün icazəniz yoxdur</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>_Qovluq olaraq Qeyd Et</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Səhifə Qurğuları</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Səhifəni _Təkrarla</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Dağıdım</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Qurğular</value></data><data name="TopPage.Text" xml:space="preserve"><value>Səhifə</value></data><data name="Folder.Text" xml:space="preserve"><value>Qovluq</value></data><data name="TemplateName.Text" xml:space="preserve"><value>_Təsvir adı:</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Məzmun</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Növbəti mətn qutusu</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Səhifə şablonu üçün bir ad daxil edin.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Bu şablonun təsvirini daxil edin.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Modulun məzmunu daxil etmək üçün bu qutuyu işarə edin.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Qovluqları Axtar</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Səhifə şablonu yaradıldı {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>Səhifə neutral mədəniyyətə çevrilə bilməz, çünki uşaq səhifələri var.</value></data><data name="Detached.Text" xml:space="preserve"><value>_Ayır {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Bu modul silinir və zibil qutusunda mövcuddur.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Modul: {0}&lt;br/&gt;Modulun adı: {1}&lt;br/&gt;_Sənəd: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>Siz bu modulun başlığını dəyişmək üçün kifayət qədər icazəniz yoxdur.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Tərcümə edilməyib {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Əlavə Et {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Əsas dil {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Tərcümə {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Tərcüməçiləri xəbərdar etməkdə bir səhv baş verdi.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>Tərcüməçilər müvəffəqiyyətlə xəbərdar edildi.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>Aşağıdakı səhifədə tərcümə üçün hazır yeni məzmun var&lt;br/&gt;Səhifə: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Tərcümə</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Səhifənin tərcümə edilə bilən olması</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Səhifəni Tərcümə Et</value></data><data name="Site.Text" xml:space="preserve"><value>Sayt</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Səhifə şablonu düzgün xml sənədi deyil.  Xahiş edirik, başqa bir şablon seçin və yenidən sınayın.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Diller</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Tərcüməçiləri xəbərdar et</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Yerləşdirməni Yenilə</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Bu "Dil neutral" səhifəsidir, bu da o deməkdir ki, səhifə saytın hər dilində görünəcək. Dil neutral səhifələr tərcümə edilə bilməz.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>Bu səhifəni tərcümə edilə bilən səhifəyə çevirmək üçün buradakı düyməni basın.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Bölüşdürülmüş:</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Bölüşdürülmüş:</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Tərcüməçilərə xəbərdarlıq göndər</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Tərcüməçilərə göndəriləcək ismarış daxil edin</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Modulu Köçür</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Tərcümə</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Yayımla</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Bu səhifənin bütün tərcümə edilmiş versiyalarını siləcəkdir. Yalnız səhifənin ön qurğulu mədəniyyət versiyası qalacaq. Bunu etmək istədiyinizə əminsiniz?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Səhifə müvəffəqiyyətlə yeniləndi</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Səhifə müvəffəqiyyətlə silinmişdir</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Səhifəni _Qeyd Et</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Əgər səhifə fəallaşdırılmayıbsa, onu heç bir səyahət menyusunda klikləmək mümkün deyil. Bu seçim uşaq menyu elementləri üçün yer tutanlar təmin etmək üçün istifadə olunur.</value></data><data name="Description.Text" xml:space="preserve"><value>İzahat</value></data><data name="Title.Text" xml:space="preserve"><value>Başlıq</value></data><data name="AddRole.Text" xml:space="preserve"><value>Əlavə Et</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Rol əlavə etmək üçün yazmağa başlayın</value></data><data name="AddUser.Text" xml:space="preserve"><value>Əlavə Et</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>İstifadəçi əlavə etmək üçün yazmağa başlayın</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Düzəlt</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Rəsmlər üçün icazələr</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>İstifadəçi tərəfindən icazələr təyin etmək üçün istifadəçi əlavə et</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Qrupla Filtrlə</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>Rəsm</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>İstifadəçi icazələri</value></data><data name="Role.Text" xml:space="preserve"><value>Rolu</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Gizli</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Görünən</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>_Qeyd Et</value></data><data name="User.Text" xml:space="preserve"><value>İstifadəçi</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Əvvəlcədən Qurğulu</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Ön yaddaşı təmizlə</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Hazırkı ön yaddaş sayı: {0} Bu səhifə üçün variantlar</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>Ön yaddaş müddəti tam nömrə olmalıdır.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Limitə görə dəyişdir nömrəsi tam nömrə olmalıdır.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Etiketlər</value></data><data name="On.Text" xml:space="preserve"><value>On</value></data><data name="Off.Text" xml:space="preserve"><value>_Qap</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Ana Səhifə</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>İstifadəçi bu metodu əldə etməyə icazə verilmir.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Fayl tapıla bilmədi.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Səhifələr</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Səhifə ID-si üçün düzgün bir nömrə göstərməlisiniz</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Düzgün səhifə ID-si göstərilməyib</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Ya səhifə ID ya da səhifə adı --name bayrağı ilə göstərilməlidir.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Əgər siz --{0} bayraq, doğru ya da yalan olaraq qurmalı.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>Xüsusiləşdirmə{0}, siz düzgün rəqəmsal Səhifə (Tab) ID-si verməlisiniz</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Heç bir səhifə tapıla bilmədi.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>Bu...{0} bayraq dəyəri səhifə (Tab) ID-si olmalıdır.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>Səhifə mövcud deyil.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>Səhifə yaradıldı</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Yeni səhifə yaradıla bilmir</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} Bu parametr tələb olunur.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Siz doğru ya da yalan keçmək lazımdır -{0} bayraq</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>Xüsusi səhifə tapıla bilmədi --{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>Bu...{0} bayraq dəyəri yeniləməyə çalışdığınız səhifəyə bənzəyə bilməz</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Yeniləmək üçün heç nə yoxdur! Bu kimi bayraqlarla nəyi yeniləməli olduğunuzu bildirin --{0} --{1} --{2} --{3}, və s.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Portalda bir səhifəni sil və onu Zibil qutusuna göndər. Əlavə təhlükəsizlik üçün bu üsul uşaqları olan səhifələrin, qonaqlar səhifələrinin və ya //Admin cığırının səhifələrinin silinməsinə icazə verməyəcəkdir.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Səhifə ID-ni silinəcək şəkildə açıqca göstər. Bayraq adının istifadəsi lazım deyil. Siz sadəcə olaraq ilk arqument kimi ID dəyərini verə bilərsiniz. Əgər &lt;span class="mono"&gt;--parent&lt;/span&gt; mətn göstərilmir</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Sililəcək səhifənin adı (ad deyil)</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>Səhifə ierarxiyasında səhifənin ana səhifəsinin Səhifə/Səkmələr ID-si. Yalnız --name parametri sil parametri olaraq göstərildikdə və səhifə kökdə olmadıqda lazım olur.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Səhifənin ID-sini sil&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Başqa ana altında adla səhifəni sil&lt;/h4&gt;
+    &lt;p&gt;XƏBƏRDARLIQ: Hazırda Prompt uşaqları olan səhifələri silməyə icazə verməyəcək&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Verilən səhifə haqqında məlumat verir.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Səhifələr Səkmələr&lt;/strong&gt;: Tarixi səbəblərə görə, DNN
+        daxili olaraq səhifələri bu kimi göstərir &amp;quot;səkmələr&amp;quot;. Sən bir ibrət gördüyün zaman &lt;em&gt;səkmələr&lt;/em&gt;
+        ya da &lt;em&gt;səhifə&lt;/em&gt;Onlar eynidir. Prompt-dan geri qaytarılan dəyərlər adətən
+        DNN-nin daxili adlandırma qaydalarını istifadə et (bundan sonra &lt;em&gt;səkmələr&lt;/em&gt;), Prompt-in öz sintaksisi adətən söz istifadə etsə də &lt;em&gt;səhifə&lt;/em&gt; əvəzinə &lt;em&gt;səkmələr&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Geri alınacaq səhifə ID-sini açıqca göstər. Bayrağın istifadəsi lazım deyil. Siz sadəcə olaraq ilk arqument kimi ID dəyərini verə bilərsiniz.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Səhifənin adı (ad deyil)</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>Səhifə ierarxiyasında səhifənin ana səhifəsinin Səhifə/Səkmələr ID-si. Yalnız --name get parametri olaraq göstərildikdə və səhifə kökdə olmadıqda lazım olur.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Səhifə-Səhifə (Tab) ID-ni Al&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Səhifə adı ilə səhifəni al&lt;/h4&gt;
+        &lt;p&gt;
+            XƏBƏRDARLIQ: Bu üsul yalnız portalda olan səhifələri əldə etdiyi üçün siz qonaqlar səhifələrini bu üsulla əldə edə bilməzsiniz. Host səhifələri texniki olaraq portalın xaricində yaşayırlar. Siz, lakin, onları səhifənin ID (TabID DNN ifadəsində) istifadə edərək geri ala bilərsiniz.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;_Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Ev&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Başlıq&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Veb Saytı&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Konteyner&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Mövzu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Cığır&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Ev&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Mətn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;doğru&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ünvan&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Açar sözlər&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, Prompt&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;İzahat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Gnome, gnome on the range...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Səhifə adı və valideynlə səhifəni əldə et&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;_Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Səhifələr&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Başlıq&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Səhifələr&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Konteyner&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Mövzu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Cığır&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Səhifə&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Mətn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;doğru&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ünvan&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Açar sözlər&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;İzahat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;1-ci səhifə mənim valideynlərimdir. Səhifə 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>DNN portalında göstərilən səhifəyə gedir</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Naviqasiya etmək istədiyiniz səhifənin Səhifə (Tab) ID-sini göstərin. Xüsusi istifadə &lt;span class="mono"&gt;_İd&lt;/span&gt; bayraq lazım deyil. Əmr adından sonra Page ID-ni ilk arqument kimi keç</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Səhifənin adı (ad deyil)</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>Səhifə ierarxiyasında səhifənin ana səhifəsinin Səhifə/Səkmələr ID-si. Yalnız --name goto parametri olaraq göstərildikdə və səhifə kökdə olmadıqda lazım olur.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Saytda bir səhifəni gəz&lt;/h4&gt;
+    &lt;p&gt;Bu əmr səyyahı Page ID 74 olan səhifəyə yönləndirir&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Verilən şərtlərə əsaslanan səhifələr siyahısını alır&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Səhifələr Səkmələr&lt;/strong&gt;: Tarixi səbəblərə görə, DNN
+        daxili olaraq səhifələri bu kimi göstərir &amp;quot;səkmələr&amp;quot;. Sən bir ibrət gördüyün zaman &lt;em&gt;səkmələr&lt;/em&gt;
+        ya da &lt;em&gt;səhifə&lt;/em&gt;Onlar eynidir. Prompt-dan geri qaytarılan dəyərlər adətən
+        DNN-nin daxili adlandırma qaydalarını istifadə et (bundan sonra &lt;em&gt;səkmələr&lt;/em&gt;), Prompt-in öz sintaksisi adətən söz istifadə etsə də &lt;em&gt;səhifə&lt;/em&gt; əvəzinə &lt;em&gt;səkmələr&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Əgər &lt;span class="mono"&gt;doğru&lt;/span&gt;, yalnız silinmiş səhifələr (məsələn DNN-nin Zibil qutusuna daxil olan) geri qaytarılacaq. Əgər &lt;span class="mono"&gt;səhv&lt;/span&gt; sonra yalnız silinməmiş səhifələr geri qaytarılacaq. Əgər bayraq göstərilsə amma dəyəri yoxdursa, onda &lt;span class="mono"&gt;doğru&lt;/span&gt; təyin edilmişdir. Əgər bayraq göstərilməsə, həm silinmiş həm də silinməmiş səhifələr geri qaytarılacaq.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Yalnız adları ifadə ilə uyğun gələn səhifələri əldə et. Ulduz wildcard istifadə edə bilər (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 və ya daha çox xarakterlə uyğun gəlsin.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>Səhifənin ID-si (Tab ID) valideyn səhifəsinin, onun uşaq səhifələrini geri almaq istədiyiniz. Əgər ilk arqument səhifənin düzgün ID-sidirsə, --parentid bayrağını açıq şəkildə istifadə etməyə ehtiyac yoxdur</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Yalnız ifadəyə uyğun cığırlar olan səhifələri əldə et. Ulduz wildcard istifadə edə bilər (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 və ya daha çox xarakterlə uyğun gəlsin.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Yalnız ifadəyə uyğun dəri olan səhifələri əldə et. Ulduz wildcard istifadə edə bilər (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 və ya daha çox xarakterlə uyğun gəlsin.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Yalnız başlıq ifadəsinə uyğun olan səhifələri əldə et. Ulduz wildcard istifadə edə bilər (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 və ya daha çox xarakterlə uyğun gəlsin.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Hazırkı portalda bütün səhifələri göstər&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;_Ad&lt;/th&gt;
+                    &lt;th&gt;Başlıq&lt;/th&gt;
+                    &lt;th&gt;Ana&lt;/th&gt;
+                    &lt;th&gt;Mövzu&lt;/th&gt;
+                    &lt;th&gt;Cığır&lt;/th&gt;
+                    &lt;th&gt;Mətn&lt;/th&gt;
+                    &lt;th&gt;_Sil&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Ev&lt;/td&gt;
+                    &lt;td&gt;Ev 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;
+                    &lt;td&gt;//Ev&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Səhifələr&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Səhifə&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Fəaliyyət&lt;/td&gt;
+                    &lt;td&gt;Fəaliyyət&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//ActivityFeed&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33 səhifə tapıldı&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ana səhifəsinin uşaq səhifələrini göstər&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;_Ad&lt;/th&gt;
+                    &lt;th&gt;Başlıq&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;Ana&lt;/th&gt;
+                    &lt;th&gt;Mövzu&lt;/th&gt;
+                    &lt;th&gt;Cığır&lt;/th&gt;
+                    &lt;th&gt;Mətn&lt;/th&gt;
+                    &lt;th&gt;_Sil&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Sayt Qurğuları&lt;/td&gt;
+                    &lt;td&gt;Sayt Qurğuları&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//SiteSettings&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Uzantılar&lt;/td&gt;
+                    &lt;td&gt;Uzantılar&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//Extensions&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Təhlükəsizlik rolu&lt;/td&gt;
+                    &lt;td&gt;Təhlükəsizlik rolu&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//SecurityRoles&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 səhifə tapıldı&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Zibil qutusunun bütün səhifələrini göstər&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;_Ad&lt;/th&gt;
+                    &lt;th&gt;Başlıq&lt;/th&gt;
+                    &lt;th&gt;Ana&lt;/th&gt;
+                    &lt;th&gt;Mövzu&lt;/th&gt;
+                    &lt;th&gt;Cığır&lt;/th&gt;
+                    &lt;th&gt;Mətn&lt;/th&gt;
+                    &lt;th&gt;_Sil&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Səhifələr&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Səhifə&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;doğru&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 səhifə tapıldı&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Hamısını Siyahıda Göstər &amp;quot;İdarəetmə&amp;quot; İdarəçi Menyusunda Səhifə&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;_Ad&lt;/th&gt;
+                    &lt;th&gt;Başlıq&lt;/th&gt;
+                    &lt;th&gt;Ana&lt;/th&gt;
+                    &lt;th&gt;Mövzu&lt;/th&gt;
+                    &lt;th&gt;Cığır&lt;/th&gt;
+                    &lt;th&gt;Mətn&lt;/th&gt;
+                    &lt;th&gt;_Sil&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Fayl İdarəetmə&lt;/td&gt;
+                    &lt;td&gt;Fayl İdarəetmə&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;İdarəçi&lt;/span&gt;Fayl&lt;span class="bg-info"&gt;İdarəetmə&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Sayt Yenidən Yönləndirmə İdarəetməsi&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;İdarəçi&lt;/span&gt;Sayt&lt;span class="bg-info"&gt;İdarəetmə&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Vasitə önizləmə idarəsi&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;İdarəçi&lt;/span&gt;Vasitə önizləməsi&lt;span class="bg-info"&gt;İdarəetmə&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;doğru&lt;/td&gt;
+                    &lt;td&gt;səhv&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 səhifə tapıldı&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Səhifənin səhifə ölçüsü. Maksimum 500-dür.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Göstəriləcək səhifə nömrəsi.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Əgər &lt;span class="mono"&gt;doğru&lt;/span&gt;, yalnız səyahət menyusunda görünən səhifələr geri qaytarılacaq. Əgər &lt;span class="mono"&gt;səhv&lt;/span&gt; Sonra yalnız gizli səhifələr geri qaytarılacaqdır . Əgər bayraq göstərilsə amma dəyəri yoxdursa, onda &lt;span class="mono"&gt;doğru&lt;/span&gt; təyin edilmişdir. Əgər bayraq göstərilməsə, həm görünən həm də gizli səhifələr geri qaytarılacaq.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Yeni bir səhifə yarat</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək təsvir</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək açar sözlər</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək ad. Bu &lt;code&gt;--name&lt;/code&gt; Əgər ilk arqument bayraq deyil, stringdirsə flag açıqca elan edilməlidir.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Əgər bu səhifənin uşaq səhifəsi olmasını istəyirsinizsə, o səhifənin ID-sini göstərin &lt;span class="mono"&gt;--parent&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək göstərmə başlığı</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək xüsusi URL. Əgər göstərilməyibsə, bu &lt;span class="mono"&gt;_Ad&lt;/span&gt; URL yaradılarkən DNN tərəfindən istifadə olunur</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Əgər doğrudursa, səhifə saytın səyahət menyusunda görünəcəkdir</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Yeni səhifə yarat&lt;/h4&gt;
+    &lt;h5&gt;İmplisit İstifadə &lt;span class="mono"&gt;_Ad&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Açıq İstifadə &lt;span class="mono"&gt;_Ad&lt;/span&gt; bayraq&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Yeni səhifə&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Başlıq&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Konteyner&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mövzu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cığır&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Mənim Yeni Səhifəm&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mətn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ünvan&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Açar sözlər&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İzahat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Əlavə seçimlərlə uşaq səhifəsi yarat&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;_Ad&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Alt Səhifə&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Başlıq&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Bu alt səhifənin başlığıdır&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ana&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Konteyner&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mövzu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cığır&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//MənimYeni Səhifəm//MənimAlt Səhifəm&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Mətn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;doğru&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ünvan&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Açar sözlər&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;nümunə, alt səhifə, sorğu, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;İzahat&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Verilən səhifənin xüsusiyyətlərini təyin və ya yeniləyir</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək təsvir</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>Yeniləmək istədiyiniz səhifənin ID-si.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək açar sözlər</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək ad</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Əgər bu səhifənin uşaq səhifəsi olmasını istəyirsinizsə, o səhifənin ID-sini göstərin &lt;span class="mono"&gt;--parent&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək göstərmə başlığı</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>Səhifə üçün istifadə ediləcək xüsusi URL. Əgər göstərilməyibsə, bu &lt;span class="mono"&gt;_Ad&lt;/span&gt; URL yaradılarkən DNN tərəfindən istifadə olunur</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Əgər doğrudursa, səhifə saytın səyahət menyusunda görünəcəkdir</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Səhifə Xüsusiyyətləri&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;_Ad&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Səhifə 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Başlıq&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Yeni səhifə başlığı&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ana&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Konteyner&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Mövzu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Cığır&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//Mənim Yeni Səhifəm&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Mətn&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;doğru&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ünvan&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Açar sözlər&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;İzahat&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Səhifənin ana səhifəsi&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;_Ad&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Səhifə 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Başlıq&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Səhifə 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ana&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Konteyner&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Mövzu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Cığır&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;Səhifə 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Mətn&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;doğru&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ünvan&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Açar sözlər&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;nümunə, alt səhifə, sorğu, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;İzahat&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Səhifə Əmrləri</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>Səhifəyə əlavə etmək üçün icazəniz yoxdur.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>Siz bu səhifəni dəyişdirmək üçün icazəniz yoxdur</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>Bu səhifəni köçürmək üçün icazəniz yoxdur.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>Səhifəni idarə etmək üçün icazəniz yoxdur</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>Siz səhifəni görmək üçün icazəniz yoxdur</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>Səhifəni silmək üçün icazəniz yoxdur.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Xüsusi səhifəni silmək mümkün deyil.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Yeni</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Köçür</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Əlavə Et</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Dəyişdirilmiş tarix aralığı ilə filtrlə</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Səhifə növü</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Yayımlama vəziyyəti</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Draft</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>Əsas filtrlər</value></data><data name="lblNone.Text" xml:space="preserve"><value>Heç biri</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>Saytlar tapıldı.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Yayımla</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>Şəkil</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>HƏR ŞEYİ CYUT</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>Hamısını _Aç</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>Hazırda heç bir səhifə seçilməmişdir.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Səhifələr müvəffəqiyyətlə yaradıldı</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Tarix Aralığı</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>Tarix</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Səhifə tapıldı</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Yayımlama tarixi</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>_İşıqlandır</value></data><data name="lblAll.Text" xml:space="preserve"><value>Hamısı</value></data><data name="lblFile.Text" xml:space="preserve"><value>Fayl</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Əsas</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Dəyişdir</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Heç bir səhifə tapıla bilmədi.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Axtarılan səhifələr</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Etiketlər üzrə filtrləmək üçün yazmağa başlayın.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Dəyişdirilmiş tarix aralığı</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>Basın {save|[ENTER]} ya da {cancel|[ESC]} _Qeyd Et</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Fayl sistemini gəz</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Rəsm</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Fayl sürüklə və at ya da seçim seç</value></data><data name="DragOver.Text" xml:space="preserve"><value>Fayl sürüklə və at</value></data><data name="LinkButton.Text" xml:space="preserve"><value>Körpünü daxil et</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>Basın {save|[ENTER]} ya da {cancel|[ESC]} _Qeyd Et</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL Körpüsü</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Faylları Axtar</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Qovluqları Axtar</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Fayl yüklə</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Yükləmə tamamlandı</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Yükləmə Bacarılmadı</value></data><data name="Uploading.Text" xml:space="preserve"><value>Yüklənir...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Səhv format</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>Mütləq ya da nisbi URL tələb olunur.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>Siz bu səhifəni görmək üçün icazəniz yoxdur.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Geri yönləndiriləcək səhifə lazımdı.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>Düzgün fayl tələb olunur.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] səhifələr təsdiqləndi.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Məzmun</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Siz əbədi olaraq &lt;b&gt;_Sil&lt;/b&gt; '&lt;b&gt;{0}&lt;/b&gt;Bu səhifənin tərcüməsi. Siz davam etmək istəyirsiniz?</value></data><data name="IconFile.Help" xml:space="preserve"><value>Səhifə timsalı mövzu və ya menyu sistemi tərəfindən hər səhifədə istifadə edilə bilən bir rəsmdir</value></data><data name="IconFile.Text" xml:space="preserve"><value>Küçük simvol</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>Səhifə timsalı mövzu və ya menyu sistemi tərəfindən hər səhifədə istifadə edilə bilən bir rəsmdir</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Böyük Timsal</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Bu modul üçün yerliləşdirməni fəallaşdırmaq üçün basın</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Bu modul üçün yerliləşdirməni fəallaşdırmaq üçün basın</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Modulu tərcümə olaraq işarələmək üçün yoxla</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Modulu gözlənilən tərcümə kimi işarələmək üçün işarələməni çıxart</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Bütün modulları tərcümə olaraq işarələmək üçün işarə et</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Bütün modulları tərcümə gözləyən kimi işarələmək üçün işarələməni çıxart</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Bütün modulları yerləşdirmək üçün basın</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Bütün modullar üçün lokalizasiyanı fəallaşdırmaq üçün basın</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Bu səhifəni bu dil üçün tərcümə olaraq işarələmək üçün işarə et</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Bu səhifəni bu dil üçün tərcümə gözləyən kimi işarələmək üçün işarələməyi aradan qaldır</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Bu səhifəni bu dil üçün yayımlanmış kimi işarələmək üçün işarə vurun</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Bu səhifəni bu dil üçün yayımlanmaqda olan kimi işarələmək üçün işarələməyi aradan qaldır</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Bu, yerləşdirilmiş paylaşılan moduldur</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Ana səhifəsi verilməmişdir</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Yayımlama tarixi</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>İş axını</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>İş axını</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>İş axını Qurğuları</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Versiya İdarəetməsini Fəallaşdır</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>Bu fəallaşdırıldıqda, DNN redaktə zamanı dərc edilmiş səhifənin yeni versiyasını yaradacaq və keçmişdə bir neçə köhnə versiyanı saxlayacaq.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Məzmun iş axını</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>Fəallaşdırıldıqda, DNN səhifə redaktələrinin nəşr prosesi zamanı seçilmiş məzmun iş axını ilə razılaşacaq.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Görünüş</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Səhifənin göstərilməsinə icazə verir.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Əlavə Et</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Uşaq səhifələrin əlavə edilməsinə icazə verir.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Məzmun</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Səhifənin məzmununu redaktə etməyə icazə verir.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Köçür</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Səhifənin köçürülməsinə icazə ver.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>_Sil</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Səhifənin silinməsinə icazə verir.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>İxrac Et</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Səhifənin ixracına icazə ver.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>_İdxal Et</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Səhifənin idxalına icazə ver.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>İdarə Et</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Səhifə qurğularının idarə edilməsinə icazə verir.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>_Naviqasiya</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Səhifənin səyahət menyularında göstərilməsinə icazə verir.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Düzəlt</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Modul əlavə etmək və icazə dəyişdirmək daxil olmaqla tam idarəni təmin edir.</value></data></root>

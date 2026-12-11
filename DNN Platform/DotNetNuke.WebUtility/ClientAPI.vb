@@ -698,6 +698,8 @@ Namespace DotNetNuke.UI.Utilities
                     controller.CreateScript(ScriptPath & "dnn.dom.positioning.js").SetPriority(Abstractions.ClientResources.FileOrder.Js.DnnDomPositioning).Register()
 
                 Case ClientNamespaceReferences.dnn_xml
+                    If objPage.Items.Contains("DNN:ClientAPI:dnn_xml") Then Return
+                    objPage.Items("DNN:ClientAPI:dnn_xml") = True
                     RegisterClientReference(objPage, ClientNamespaceReferences.dnn)
                     controller.CreateScript(ScriptPath & "dnn.xml.js").SetPriority(Abstractions.ClientResources.FileOrder.Js.DnnXml).Register()
 
@@ -705,6 +707,8 @@ Namespace DotNetNuke.UI.Utilities
                         controller.CreateScript(ScriptPath & "dnn.xml.jsparser.js").SetPriority(Abstractions.ClientResources.FileOrder.Js.DnnXmlJsParser).Register()
                     End If
                 Case ClientNamespaceReferences.dnn_xmlhttp
+                    If objPage.Items.Contains("DNN:ClientAPI:dnn_xmlhttp") Then Return
+                    objPage.Items("DNN:ClientAPI:dnn_xmlhttp") = True
                     RegisterClientReference(objPage, ClientNamespaceReferences.dnn)
                     controller.CreateScript(ScriptPath & "dnn.xmlhttp.js").SetPriority(Abstractions.ClientResources.FileOrder.Js.DnnXmlHttp).Register()
 

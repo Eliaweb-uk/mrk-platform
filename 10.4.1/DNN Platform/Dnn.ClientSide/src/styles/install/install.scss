@@ -1,0 +1,444 @@
+body {
+    background: #f4f4f4 url(body_bg.jpg) repeat-x 0 0;
+    font-size: 12px;
+    #languageFlags{
+        display: flex;
+        justify-content: flex-end;
+        gap: 0.5rem;
+        margin-top: 1rem;
+        .selectedFlag{
+            padding-bottom: 4px;
+            margin-bottom: 4px;
+            border-bottom: 4px solid #3792ED;
+        }
+    }
+    form, .install {
+        max-width: 900px;
+        margin: 0 auto;
+    }
+    .install {
+        background-color: white;
+        padding: 20px;
+        box-shadow: 5px 5px 20px grey;
+        h2 {
+            color: gray;
+        }
+        #tabs{
+            >ul{
+                display: flex;
+                list-style-type: none;
+                width: 100%;
+                padding: 0;
+                >li{
+                    &:last-child{
+                        flex-grow: 1;
+                    }
+                    --tab-inactive-foreground-color: #999;
+                    --tab-active-foreground-color: #333;
+                    font-weight: bold;
+                    a{
+                        text-decoration: none;
+                        color: var(--tab-inactive-foreground-color);
+                    }
+                    .dnnWizardStep{
+                        display: flex;
+                        align-items: center;
+                        height: 46px;
+                        background: transparent url(../../../../../images/InstallWizardBG.png) repeat-x;
+                        padding-left: 2rem;
+                        .dnnWizardStepNumber{
+                            width: 1.5rem;
+                            height: 1.5rem;
+                            display: flex;
+                            justify-content: center;
+                            align-items: center;
+                            border: 1px solid var(--tab-inactive-foreground-color);
+                            background-color: var(--tab-inactive-foreground-color);
+                            border-radius: 50%;
+                            color: white;
+                            margin-right: 0.5rem;
+                        }
+                    }
+                    .dnnWizardStepArrow {
+                        width: 25px;
+                        height: 46px;
+                        background: transparent url(../../../../../images/InstallWizardBG.png) no-repeat;
+                        background-position: 0 -401px;
+                        margin-left: 2rem;
+                    }
+                    &.ui-tabs-active{
+                        a{
+                            color: var(--tab-active-foreground-color);
+                        }
+                        .dnnWizardStep{
+                            background-position: 0 -100px;
+                        }
+                        .dnnWizardStepNumber{
+                            border-color: var(--tab-active-foreground-color);
+                            background-color: var(--tab-active-foreground-color);
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+.dnnFormMessage{
+    &.dnnFormError {
+        display: none;
+    }
+}
+
+.installAccountInfo, .installInstallation, .upgradeAccountInfo {
+    padding-top: 3rem;
+}
+
+#lblIntroDetail{
+    a.videoLink{
+        background: url(../images/videoIcon.png) no-repeat;
+        display: inline-block;
+        padding-left: 24px;
+        height: 24px;
+        text-decoration: none;
+        color: #333;
+        font-weight: bold;
+        margin-left: 20px;
+        &:hover, &:active{
+            text-decoration: underline;
+        }
+    }
+}
+.tabSubTitle{
+    font-size: 1rem;
+    font-weight: bold;
+    color: #444;
+}
+.installInstallation {
+    .installIntro{
+        font-size: 1.5em;
+        color: grey;
+    }
+}
+#installInstallationPanel{
+    margin-top: 2rem;
+    .dnnFormItem{
+        display: flex;
+        gap: 1rem;
+        #installation-progress{
+            flex-grow: 1;
+        }
+    }
+    #installation-buttons{
+        margin-top: 1rem;
+        display: flex;
+        gap: 1rem;
+        #visitSite{
+            margin-left: auto;
+        }
+    }
+}
+a.dnnDisabledAction:link, a.dnnDisabledAction:visited, a.dnnDisabledAction:active, a.dnnDisabledAction:hover {
+    text-decoration: none;
+    cursor: not-allowed;
+    opacity: 0.5;
+}
+#installation-steps{
+    background-color: #eee;
+    white-space: nowrap;
+    display: flex;
+    flex-direction: column;
+    padding: 1rem;
+    p{
+        white-space: nowrap;
+        display: flex;
+        color: #666;
+        .states-icons {
+            width: 25px;
+            height: 16px;
+            background-image: url("../images/installer-feedback-states-sprite.png");
+            background-repeat: no-repeat;
+        }
+        &.step-notstarted {
+            color: #bbb;
+            .states-icons {
+                background-position: -1000px -1000px;
+            }
+        }
+        &.step-running {
+            .states-icons{
+                background-position: -48px 4px;
+            }
+        }
+        &.step-done {
+            .states-icons{
+                background-position: 0 3px;
+            }
+        }
+        &.step-error{
+            .states-icons{
+                background-position: -99px 3px;
+            }
+        }
+    }
+}
+#timer, #percentage {
+    font-style: italic;
+}
+.promptMessage {
+    display: inline-block;
+    padding-top: 1rem 2rem;
+    background-color: #FFFF81;
+    text-align: center;
+}
+.promptMessageError {
+    display: inline-block;
+    padding-top: 1rem 2rem;
+    background-color: rgba(255, 0, 0, 0.15);
+    text-align: center;
+}
+.dnnInstall{
+    margin-bottom:2rem;
+}
+#installation-log-container {
+    border: 1px solid #ccc;
+    padding: 0.5rem;
+    display: none;
+    min-height: 15rem;
+}
+
+/* HTML5 Progress Bar Styles for Install Wizard */
+.dnnProgressbar progress {
+    width: 100%;
+    height: 10px;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    border: none;
+    background-color: #ccc;
+    border-radius: 0;
+}
+
+/* Chrome/Safari/Edge */
+.dnnProgressbar progress::-webkit-progress-bar {
+    background-color: #ccc;
+    border-radius: 0;
+}
+
+.dnnProgressbar progress::-webkit-progress-value {
+    background-color: #00A5E0;
+    background: -webkit-linear-gradient(left, #00A5E0 0%, #1AAEE3 100%);
+    background: linear-gradient(to right, #00A5E0 0%, #1AAEE3 100%);
+}
+
+/* Firefox */
+.dnnProgressbar progress::-moz-progress-bar {
+    background-color: #00A5E0;
+    background: -moz-linear-gradient(left, #00A5E0 0%, #1AAEE3 100%);
+    background: linear-gradient(to right, #00A5E0 0%, #1AAEE3 100%);
+    border-radius: 0;
+}
+
+
+
+/* ===========   persian-dnnsoftware   =========== */
+body.rtl {
+    direction: rtl;
+}
+
+.rtl .install #tabs > ul > li .dnnWizardStep {
+    padding-right: 2rem;
+    padding-left: 0;
+    background-image: url(../../../../../images/InstallWizardBG.rtl.png);
+}
+
+.rtl .install #tabs > ul > li .dnnWizardStepNumber {
+    margin-left: 0.5rem;
+    margin-right: 0;
+}
+
+.rtl .install #tabs > ul > li .dnnWizardStepArrow {
+    margin-right: 2rem;
+    margin-left: 0;
+    background-image: url(../../../../../images/InstallWizardBG.rtl.png);
+}
+
+.rtl .install {
+    background-color: white;
+    padding: 20px 20px 20px 20px;
+    margin-top: 20px;
+    box-shadow: 5px 5px 20px grey;
+    /*IE8*/
+    -ms-filter: "progid:DXImageTransform.Microsoft.Shadow(Strength=4, Direction=135, Color='#808080')";
+    text-align: right;
+    /*persian-dnnsoftware*/
+}
+
+.rtl div#tabs .installIntro {
+    font-size: 1.5em;
+    font-weight: lighter;
+    color: grey;
+    margin-left: auto;
+    margin-right: 0px;
+}
+
+.rtl .dnnFormItem .installRadioButtons label {
+    width: 90%;
+    text-align: right;
+    font-weight: normal;
+    margin-left: auto;
+    margin-right: 5px;
+}
+
+.rtl .dnnFormItem .permissionsCheckBoxes label {
+    width: 200px;
+    text-align: right;
+    font-weight: normal;
+    margin-left: auto;
+    margin-right: 5px;
+    display: inline-block;
+}
+
+.rtl .dnnFormItem .fullWidth {
+    width: 100%;
+    text-align: right;
+}
+
+.rtl .dnnFormItem .information {
+    width: 55%;
+    margin-left: auto;
+    margin-right: 22%;
+    text-align: right;
+}
+
+.rtl .dnnFormItem.information-checkbox .dnnLabel {
+    margin-left: auto;
+    margin-right: -7%;
+}
+
+.rtl .dnnFormItem .databaseRadioButtons label {
+    width: auto;
+    text-align: right;
+    font-weight: normal;
+    margin: 0px 5px 0px 10px;
+    display: inline-block;
+}
+
+.rtl div#installation-progress {
+    width: 520px;
+    float: right;
+    margin-left: auto;
+    margin-right: 0px;
+}
+
+.rtl div#installation-progress hr {
+    margin-left: auto;
+    margin-right: 0px;
+}
+
+.rtl div#installation-steps {
+    width: 290px;
+    float: left;
+    padding: 15px;
+    background-color: #eee;
+}
+
+.rtl div#installation-steps > p {
+    padding: 0 0 0 0;
+    margin: 0 8px 8px 0;
+}
+
+.rtl span.states-icons {
+    width: 25px;
+    height: 16px;
+    background-image: url("../images/installer-feedback-states-sprite.rtl.png");
+    /*persian-dnnsoftware*/
+    background-repeat: no-repeat;
+}
+
+.rtl p.step-notstarted > span.states-icons {
+    background-position: -1000px -1000px;
+}
+
+.rtl p.step-running > span.states-icons {
+    background-position: -42px 4px;
+}
+
+.rtl p.step-done > span.states-icons {
+    background-position: 8px 4px;
+    /*persian-dnnsoftware*/
+}
+
+.rtl p.step-error > span.states-icons {
+    background-position: -99px 3px;
+}
+
+.rtl div#banners {
+    margin-left: auto;
+    margin-right: -20px;
+}
+
+.rtl .visitSiteLink {
+    float: left;
+    min-width: 150px;
+}
+
+.rtl .dnnFormItem hr {
+    margin-left: auto;
+    margin-right: -20px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+.rtl img#finishImage {
+    border: 0;
+    padding-top: 8px;
+    padding-right: 0;
+    padding-left: 5px;
+}
+
+.rtl .permissionCheck {
+    width: 100%;
+    margin-bottom: 4px;
+    text-align: right;
+    padding-left: 0;
+    padding-right: 4px;
+}
+
+.rtl a.videoLink {
+    padding-left: 0;
+    padding-right: 24px;
+    margin-left: auto;
+    margin-right: 20px;
+    background-position: 100% 0;
+    /*persian-dnnsoftware*/
+}
+
+.rtl .accept-terms input#chkAcceptTerms + span {
+    margin: 8px 20px 0 0;
+}
+
+.rtl .accept-terms input#chkAcceptTerms + span + span + span.dnnFormMessage.dnnFormError {
+    right: auto;
+    left: 12%;
+    text-align: right;
+}
+
+.rtl .accept-terms input#chkAcceptTerms + span + span + span.dnnFormMessage.dnnFormError:after {
+    left: auto;
+    right: 15px;
+}
+
+.rtl #txtWebsiteName {
+    text-align: right;
+}
+
+
+.rtl #installInstallationPanel #installation-buttons #visitSite {
+    margin-right: auto;
+    margin-left: 0;
+}
+
+.rtl #installation-steps p {
+    justify-content: flex-start;
+}

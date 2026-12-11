@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Rediger innhold</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Tekst / HTML-modulen gjengir ren tekst, rik tekst eller HTML. Fem forskjellige redigeringsvisninger er tilgjengelige: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Enkel tekstboks / Tekst&lt;/strong&gt;: Gjengir grunnleggende tekst og HTML-koder.  Tekst som skrives inn på en ny linje, gjengis som et linjeskift. Tekststilen er Normal-stilen, som angitt i stilmalen.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Enkel tekstboks / HTML&lt;/strong&gt;: Viser grunnleggende tekst i HTML-format.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Enkel tekstboks / Rå&lt;/strong&gt;: Viser grunnleggende tekst i HTML-format. Tekst som skrives inn på en ny linje, gjengis ikke som et linjeskift.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rik tekstredigering / HTML&lt;/strong&gt;: Lar deg lime inn HTML fra andre kilder.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rik tekstredigerer / Design&lt;/strong&gt;: En full tekstbehandler eller WYSIWYG (What You See er hva du får) editor med funksjonalitet som hyperkoblinger, e-postkoblinger, File Manager bildegalleri, punkttegn, stavekontroll og mer.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;I tillegg støtter modulen også versjonskontroll og arbeidsflyt.  I Community Edition er to arbeidsflytmoduser tilgjengelige - Direkte publisering og innholdsstaging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Klikk her for å legge inn ditt innhold</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Velg "Rediger innhold" fra Rediger (blyant-ikonet) handlingsmenyen.</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Du må være i redigeringsmodus for å legge inn innhold, og deretter kan du bruke Modulhandlingsmeny eller Modulhandlingsknapper til å administrere innhold</value></data><data name="Workflow.Action" xml:space="preserve"><value>Arbeidsflyt</value></data><data name="MyWork.Action" xml:space="preserve"><value>Mitt arbeid</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Fet</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Innrykk</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Kursiv</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Innrykk</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Understrek</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Avbryt</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Opprett lenke</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Rediger</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Juster midtstilt</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Juster venstre</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Juster til høyre</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Sortert liste</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Lagre</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Usortert liste</value></data></root>

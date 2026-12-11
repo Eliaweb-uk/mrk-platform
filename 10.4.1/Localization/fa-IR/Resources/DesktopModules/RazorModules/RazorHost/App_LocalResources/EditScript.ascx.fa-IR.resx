@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddNew.Text">
+    <value xml:space="preserve">افزودن فایل اسکریپت جدید</value>
+  </data>
+  <data name="cmdSave.Text">
+    <value xml:space="preserve">ذخیره اسکریپت</value>
+  </data>
+  <data name="cmdSaveClose.Text">
+    <value xml:space="preserve">ذخیره اسکریپت و بازگشت</value>
+  </data>
+  <data name="ControlTitle_edit.Text">
+    <value xml:space="preserve">ویرایش اسکریپت</value>
+  </data>
+  <data name="currentScriptLabel.Help">
+    <value xml:space="preserve">این کادر را علامت بزنید تا اسکریپت فعلی به اسکریپت فعالی تبدیل شود که در حالت نمایش رندر می شود.</value>
+  </data>
+  <data name="currentScriptLabel.Text">
+    <value xml:space="preserve">فعال است:</value>
+  </data>
+  <data name="plSource.Text">
+    <value xml:space="preserve">منبع اسکریپت:</value>
+  </data>
+  <data name="scriptListLabel.Help">
+    <value xml:space="preserve">اسکریپت مورد استفاده برای این نمونه از ماژول Razor Host را انتخاب کنید.</value>
+  </data>
+  <data name="scriptListLabel.Text">
+    <value xml:space="preserve">اسکریپت:</value>
+  </data>
+  <data name="scriptsLabel.Help">
+    <value xml:space="preserve">اسکریپت مورد نظر برای ویرایش را از فهرست انتخاب کنید.</value>
+  </data>
+  <data name="scriptsLabel.Text">
+    <value xml:space="preserve">انتخاب اسکریپت:</value>
+  </data>
+  <data name="SourceFile.Text">
+    <value xml:space="preserve">فایل منبع - {0}</value>
+  </data>
+</root>

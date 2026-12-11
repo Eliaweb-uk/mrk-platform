@@ -9,10 +9,10 @@ using System.Reflection;
 // associated with an assembly.
 
 // Review the values of the assembly attributes
-[assembly: AssemblyCompany(".NET Foundation")]
-[assembly: AssemblyProduct("https://dnncommunity.org")]
+[assembly: AssemblyCompany("Eliaweb")]
+[assembly: AssemblyProduct("MRK Platform (DNN)")]
 [assembly: AssemblyCopyright("DNN Platform is copyright 2002-2026 by .NET Foundation. All Rights Reserved.")]
 [assembly: AssemblyTrademark("DNN")]
-[assembly: AssemblyVersion("10.4.0")]
-[assembly: AssemblyFileVersion("10.4.0.0")]
-[assembly: AssemblyInformationalVersion("10.4.0 Custom build")]
+[assembly: AssemblyVersion("10.4.1")]
+[assembly: AssemblyFileVersion("10.4.1.4")]
+[assembly: AssemblyInformationalVersion("10.4.1.4 MRK Platform (DNN) by Eliaweb")]

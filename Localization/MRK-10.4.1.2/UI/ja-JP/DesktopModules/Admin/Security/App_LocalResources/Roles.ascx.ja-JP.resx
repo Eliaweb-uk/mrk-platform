@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>ネーム</value></data><data name="Description.Header" xml:space="preserve"><value>説明</value></data><data name="Fee.Header" xml:space="preserve"><value>費用</value></data><data name="Every.Header" xml:space="preserve"><value>毎回</value></data><data name="Period.Header" xml:space="preserve"><value>期間</value></data><data name="Trial.Header" xml:space="preserve"><value>裁判</value></data><data name="Public.Header" xml:space="preserve"><value>パブリック</value></data><data name="Auto.Header" xml:space="preserve"><value>自動</value></data><data name="AddContent.Action" xml:space="preserve"><value>新しい役割を追加</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>セキュリティ役割</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;役割について&lt;/h1&gt;&lt;p&gt;管理者はウェブサイトに対して定義されたセキュリティ役割を管理できる。 これは，新しいセキュリティロールを追加し，既存のセキュリティロールを修正し，セキュリティロールを削除し，セキュリティロールに割り当てられたユーザを管理する。&lt;/p&gt;</value></data><data name="plRoleGroups.Text" xml:space="preserve"><value>役割グループによるフィルタ:</value></data><data name="plRoleGroups.Help" xml:space="preserve"><value>そのグループの中の役割を表示するには、役割グループを選択してください。</value></data><data name="AddGroup.Action" xml:space="preserve"><value>新しい役割グループを追加</value></data><data name="UserRoles.Text" xml:space="preserve"><value>ユーザの管理</value></data><data name="UserSettings.Action" xml:space="preserve"><value>ユーザの設定</value></data><data name="UserCount.Header" xml:space="preserve"><value>ユーザ</value></data></root>

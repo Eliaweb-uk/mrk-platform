@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>폴더:</value></data><data name="plFolder.Help" xml:space="preserve"><value>템플릿을 저장할 내보내기 폴더를 선택합니다.</value></data><data name="plFile.Text" xml:space="preserve"><value>템플릿 이름:</value></data><data name="plFile.Help" xml:space="preserve"><value>페이지 템플릿의 이름을 입력합니다.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>내보내기</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>페이지 내보내기</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;페이지 내보내기&lt;/h1&gt;&lt;p&gt;관리자는 지정된 페이지의 콘텐츠를 내보낼 수 있습니다.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>내보내기 중 오류가 발생했습니다.</value></data><data name="Validation.Text" xml:space="preserve"><value>내보낼 폴더와 템플릿 이름을 지정해야 합니다.</value></data><data name="Root.Text" xml:space="preserve"><value>루트</value></data><data name="plDescription.Help" xml:space="preserve"><value>이 템플릿에 대한 설명을 입력하십시오.</value></data><data name="plDescription.Text" xml:space="preserve"><value>설명:</value></data><data name="plContent.Help" xml:space="preserve"><value>모듈 내용을 포함하려면 이 상자를 선택하십시오.</value></data><data name="plContent.Text" xml:space="preserve"><value>내용 포함:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>페이지 템플릿이 생성되었습니다. &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>템플릿에 대한 설명을 제공해야 합니다.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>템플릿에 대한 파일 이름을 제공해야 합니다.</value></data></root>

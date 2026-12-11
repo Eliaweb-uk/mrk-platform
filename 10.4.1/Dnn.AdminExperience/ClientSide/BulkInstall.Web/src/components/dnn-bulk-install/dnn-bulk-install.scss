@@ -1,0 +1,79 @@
+:host {
+  display: block;
+}
+
+.container {
+  display: flex;
+  margin: 0 auto;
+  padding: 2rem 0;
+  width: 100%;
+  max-width: 1280px;
+
+  dnn-tabs {
+    --color-background: var(--dnn-color-neutral, #ededee);
+    --color-visible: var(--dnn-color-tertiary-light, #1aaee3);
+    --color-visible-text: var(--dnn-color-tertiary-contrast, #ffffff);
+    --color-text: var(--dnn-color-neutral-contrast, #000000);
+
+    width: 100%;
+
+    .tab-content {
+      padding: 1rem;
+      background-color: var(--dnn-color-background, white);
+    }
+  }
+}
+
+
+// START Persian-DnnSoftware
+@mixin rtl-styles {
+  direction: rtl;
+  text-align: right;
+  // START persian-dnnsoftware
+  --bulk-install-font-family: Vazirmatn, Tahoma;
+  // END persian-dnnsoftware
+  font-family: Vazirmatn,Tahome;
+}
+
+:host-context([dir="rtl"]),
+:host-context(.rtl) {
+  @include rtl-styles;
+
+  .container {
+    // START persian-dnnsoftware
+    dnn-tabs {
+      --bulk-install-tabs-font-family: Vazirmatn, Tahoma;
+    }
+    // END persian-dnnsoftware
+
+    button{
+      font-family: Vazirmatn,Tahome;
+    }
+  }
+
+  button{
+    font-family: Vazirmatn,Tahome;
+  }
+}
+
+:host([dir="rtl"]),
+:host(.rtl),
+.rtl {
+  @include rtl-styles;
+  .container {
+    // START persian-dnnsoftware
+    dnn-tabs {
+      --bulk-install-tabs-font-family: Vazirmatn, Tahoma;
+    }
+    // END persian-dnnsoftware
+
+    button{
+      font-family: Vazirmatn,Tahome;
+    }
+  }
+
+  button{
+    font-family: Vazirmatn,Tahome;
+  }
+}
+// END Persian-DnnSoftware

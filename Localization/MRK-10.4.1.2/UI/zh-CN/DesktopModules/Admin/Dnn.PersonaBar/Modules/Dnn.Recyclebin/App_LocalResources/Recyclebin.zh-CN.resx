@@ -1,0 +1,64 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="nav_Recyclebin.Text" xml:space="preserve"><value>回收站</value></data><data name="recyclebin_Actions.Text" xml:space="preserve"><value>行动</value></data><data name="recyclebin_CancelConfirm.Text" xml:space="preserve"><value>没有</value></data><data name="recyclebin_Delete.Text" xml:space="preserve"><value>删除</value></data><data name="recyclebin_DeleteConfirm.Text" xml:space="preserve"><value>是</value></data><data name="recyclebin_DeletedDate.Text" xml:space="preserve"><value>删除日期</value></data><data name="recyclebin_EmptyRecycleBin.Text" xml:space="preserve"><value>清空回收站</value></data><data name="recyclebin_EmptyRecycleBinConfirm.Text" xml:space="preserve"><value>您想清空回收站中的所有文件吗?</value></data><data name="recyclebin_Modules.Text" xml:space="preserve"><value>模块</value></data><data name="recyclebin_Users.Text" xml:space="preserve"><value>用户</value></data><data name="recyclebin_ModuleTitle.Text" xml:space="preserve"><value>模块标题</value></data><data name="recyclebin_Username.Text" xml:space="preserve"><value>用户名</value></data><data name="recyclebin_UserDisplayName.Text" xml:space="preserve"><value>显示名称</value></data><data name="recyclebin_NoConfirm.Text" xml:space="preserve"><value>没有</value></data><data name="recyclebin_NoItems.Text" xml:space="preserve"><value>回收站目前是空的</value></data><data name="recyclebin_NoModules.Text" xml:space="preserve"><value>回收站中没有模块</value></data><data name="recyclebin_NoPages.Text" xml:space="preserve"><value>回收站中没有页面</value></data><data name="recyclebin_NoUsers.Text" xml:space="preserve"><value>回收站中没有用户</value></data><data name="recyclebin_Page.Text" xml:space="preserve"><value>页次</value></data><data name="recyclebin_Pages.Text" xml:space="preserve"><value>页数</value></data><data name="recyclebin_RemoveModuleConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除此模块。&lt;/p&gt;</value></data><data name="recyclebin_RemoveModulesConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除选定的模块。&lt;/p&gt;</value></data><data name="recyclebin_RemovePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除此页面。&lt;/p&gt;</value></data><data name="recyclebin_RemovePagesConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除选定的页面。&lt;/p&gt;</value></data><data name="recyclebin_Restore.Text" xml:space="preserve"><value>恢复</value></data><data name="recyclebin_RestoreModuleConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想要恢复此模块。&lt;/p&gt;</value></data><data name="recyclebin_RestoreModulesConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想要恢复选定的模块。&lt;/p&gt;</value></data><data name="recyclebin_RestorePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想要恢复此页面。&lt;/p&gt;</value></data><data name="recyclebin_RestorePageInvalid.Text" xml:space="preserve"><value>您需要先恢复此页面的父页面。</value></data><data name="recyclebin_RestorePagesConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想要恢复选定的页面。&lt;/p&gt;</value></data><data name="recyclebin_RestorePagesInvalid.Text" xml:space="preserve"><value>您尝试恢复的页面应该同时选择其父页面。</value></data><data name="recyclebin_RestoreUserConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想要恢复此用户。&lt;/p&gt;</value></data><data name="recyclebin_RestoreUsersConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想要恢复选定的用户。&lt;/p&gt;</value></data><data name="recyclebin_RemoveUserConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除此用户。&lt;/p&gt;</value></data><data name="recyclebin_RemoveUsersConfirm.Text" xml:space="preserve"><value>&lt;p&gt;请确认您想删除选定的用户。&lt;/p&gt;</value></data><data name="recyclebin_Title.Text" xml:space="preserve"><value>回收站</value></data><data name="recyclebin_UnableToSelectAllModules.Text" xml:space="preserve"><value>无法永久删除或恢复回收站中模块的 who's 页面。</value></data><data name="recyclebin_YesConfirm.Text" xml:space="preserve"><value>是</value></data><data name="Service_RemoveTabError.Text" xml:space="preserve"><value>页面出错了!{0}</value></data><data name="Service_RemoveTabModuleError.Text" xml:space="preserve"><value>发生了错误,请检查您输入的网址是否正确。{0}</value></data><data name="Service_RemoveUserError.Text" xml:space="preserve"><value>发生了错误,请检查您输入的网址是否正确。{0}</value></data><data name="Service_RestoreModuleError.Text" xml:space="preserve"><value>错误恢复模块 {0} 页次 {1}. 页面已删除。</value></data><data name="Service_RestoreTabError.Text" xml:space="preserve"><value>页次 {0} 除非首先恢复其父项,否则无法恢复。</value></data><data name="Service_RestoreTabModuleError.Text" xml:space="preserve"><value>页面出错了!{0}</value></data><data name="Service_EmptyRecycleBinError.Text" xml:space="preserve"><value>一些项目没有删除。</value></data><data name="Service_RestoreUserError.Text" xml:space="preserve"><value>恢复用户错误。</value></data><data name="CanNotDeleteModule.Text" xml:space="preserve"><value>您没有权限查看该栏目文档!{0}".</value></data><data name="ModuleNotSoftDeleted.Text" xml:space="preserve"><value>模块与 id "{0}是不是不好意思了?</value></data><data name="Prompt_FlagNotInt.Text" xml:space="preserve"><value>--{0} 必须是整数\n</value></data><data name="Prompt_FlagNotPositiveInt.Text" xml:space="preserve"><value>--{0} 必须大于0\n</value></data><data name="Prompt_MainParamRequired.Text" xml:space="preserve"><value>该 {0} 需要。 请使用 - -{1} 标记或传递它作为命令名后的第一个参数\n</value></data><data name="ModuleNotFound.Text" xml:space="preserve"><value>模块与 id "{0}页面未找到{1}".</value></data><data name="Prompt_ModulePurgedSuccessfully.Text" xml:space="preserve"><value>模块与 id "{0}成功地清除了。</value></data><data name="Service_RemoveTabWithChildError.Text" xml:space="preserve"><value>页次 {0} 除非其子集首先被删除,否则不能删除。</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} 是必需的\n</value></data><data name="Prompt_ModuleRestoredSuccessfully.Text" xml:space="preserve"><value>模块与 id "{0}成功恢复。</value></data><data name="CanNotDeleteTab.Text" xml:space="preserve"><value>您没有权限查看该栏目文档!{0}".</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>带有id的页面{0}未找到页面 您访问的页面不存在</value></data><data name="Prompt_PagePurgedSuccessfully.Text" xml:space="preserve"><value>带有id的页面{0}成功地清除了。</value></data><data name="Prompt_PageRestoredSuccessfully.Text" xml:space="preserve"><value>带有id的页面{0}姓名 "{1}成功恢复。</value></data><data name="TabNotSoftDeleted.Text" xml:space="preserve"><value>带有id的页面{0}是不是不好意思了?</value></data><data name="PageNotFoundWithName.Text" xml:space="preserve"><value>带有名称的页面 "{0}未找到页面 您访问的页面不存在</value></data><data name="Prompt_RestorePageNoParams.Text" xml:space="preserve"><value>您必须指定页面 ID 或页面名称。</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>用户与 id "{0}未找到页面</value></data><data name="Prompt_PurgeModule_Description.Text" xml:space="preserve"><value>永久删除模块。 模块应该先软删除。</value></data><data name="Prompt_PurgeModule_FlagId.Text" xml:space="preserve"><value>显式指定要永久删除的模块的模块 ID。 使用旗帜是不必要的。 您可以简单地将 ID 值作为第一个参数提供。</value></data><data name="Prompt_PurgeModule_FlagPageId.Text" xml:space="preserve"><value>显式指定模块最初添加的页面 ID。</value></data><data name="Prompt_PurgeModule_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;清除特定模块&lt;/h4&gt;
+        &lt;p&gt;下面的代码清除模块ID为359的模块&lt;/p&gt;
+        &lt;code class="block"&gt;purge-module 359 --pageid 20&lt;/code&gt;
+
+        &lt;h4&gt;结果&lt;/h4&gt;
+        模块 id "359" 已成功清除。</value></data><data name="Prompt_PurgePage_Description.Text" xml:space="preserve"><value>永久删除门户中先前已删除并发送到 DNN 回收站的页面。</value></data><data name="Prompt_PurgePage_FlagDeleteChildren.Text" xml:space="preserve"><value>指定如果页面有子页面,命令应删除所有子页面或显示错误。</value></data><data name="Prompt_PurgePage_FlagId.Text" xml:space="preserve"><value>显式指定要清除的页面 ID。 使用标志名称是不必要的。 您可以简单地将 ID 值作为第一个参数提供。</value></data><data name="Prompt_PurgePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;按页面ID清除已删除的页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            purge-page 999
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            purge-page --id 999
+        &lt;/code&gt;
+
+        &lt;h4&gt;清除已删除的页面及其所有子页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            purge-page --id 999 --deletechildren true
+        &lt;/code&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_PurgeUser_Description.Text" xml:space="preserve"><value>从门户永久删除指定的用户。 用户 &lt;strong&gt;必须&lt;/strong&gt; 应删除。 如果你发出一个 &lt;code&gt;get-user&lt;/code&gt; 指挥和管理 &lt;code&gt;IsDeleted&lt;/code&gt; 财产是不是 &lt;code&gt;true&lt;/code&gt;,那么尝试执行此命令时会出现错误。 您必须使用 &lt;code&gt;delete-user&lt;/code&gt; 首先在用户上执行命令。</value></data><data name="Prompt_PurgeUser_FlagId.Text" xml:space="preserve"><value>用户的用户 ID。 如果不使用标志,则用户ID必须是第一个参数。</value></data><data name="Prompt_PurgeUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;永久删除用户&lt;/h4&gt;
+    &lt;p&gt;永久删除用户 ID 为 345 的用户。 如果您发出命令: &lt;code&gt;get-user 345&lt;/code&gt; 您将收到一条"用户未找到"消息。 &lt;/p&gt;
+    &lt;code class="block"&gt;purge-user 345&lt;/code&gt;
+    &lt;p&gt;这是上面代码的更明确的形式。&lt;/p&gt;
+    &lt;code class="block"&gt;purge-user --id 345&lt;/code&gt;</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>用户已永久从网站删除。</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>无法清除未先删除的用户。 试试 delete-user.</value></data><data name="Prompt_RestoreModule_Description.Text" xml:space="preserve"><value>从 DNN 回收站恢复模块。</value></data><data name="Prompt_RestoreModule_FlagId.Text" xml:space="preserve"><value>显式指定要检索的模块的模块 ID。 使用旗帜是不必要的。 您可以简单地将 ID 值作为第一个参数提供。</value></data><data name="Prompt_RestoreModule_FlagPageId.Text" xml:space="preserve"><value>页面 ID 是删除前您要恢复的模块所在的页面。</value></data><data name="Prompt_RestoreModule_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;从回收站恢复模块&lt;/h4&gt;
+        &lt;code class="block"&gt;restore-module 359 --pageid 71&lt;/code&gt;
+
+        &lt;h4&gt;结果&lt;/h4&gt;
+        模块 id "359" 成功恢复。</value></data><data name="Prompt_RestorePage_Description.Text" xml:space="preserve"><value>从 DNN 回收站恢复页面。</value></data><data name="Prompt_RestorePage_FlagId.Text" xml:space="preserve"><value>显式指定要删除的页面 ID。 使用标志名称是不必要的。 您可以简单地将 ID 值作为第一个参数提供。 如需 &lt;span class="mono"&gt;括号&lt;/span&gt; 以及 &lt;span class="mono"&gt;姓名&lt;/span&gt; 未指明。</value></data><data name="Prompt_RestorePage_FlagName.Text" xml:space="preserve"><value>指定应该恢复的页面的名称(而不是标题 ) 。 这个可以结合 &lt;span class="mono"&gt;括号&lt;/span&gt; 用于针对具有特定父页的页面名称。 如需 &lt;span class="mono"&gt;括号&lt;/span&gt; 以及 &lt;span class="mono"&gt;姓名&lt;/span&gt; 未指明。</value></data><data name="Prompt_RestorePage_FlagParentId.Text" xml:space="preserve"><value>当你想删除一个页面的名称,并且该页面是另一个页面的子页面时,必须使用此项。 请输入父页面的 id。</value></data><data name="Prompt_RestorePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;按页面ID恢复已删除的页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            restore-page 999
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            restore-page --id 999
+        &lt;/code&gt;
+
+        &lt;h4&gt;恢复具有特定页面名称的页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            restore-page --name "Page1"
+        &lt;/code&gt;
+
+        &lt;h4&gt;恢复具有特定页面名称和父页面的页面&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            restore-page --name "Page1" --parentid 30
+        &lt;/code&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_RestoreUser_Description.Text" xml:space="preserve"><value>恢复已删除但未清除的用户。</value></data><data name="Prompt_RestoreUser_FlagId.Text" xml:space="preserve"><value>用户的用户 ID。 如果不使用标志,则用户ID必须是第一个参数。</value></data><data name="Prompt_RestoreUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;恢复已删除的用户&lt;/h4&gt;
+        &lt;p&gt;恢复具有 User ID 为 345 的用户。 如果用户未删除,您将收到一条消息,指出没有任何内容可恢复。 如果用户已经通过DNN的用户界面清除(或"移除 " ) ,您将收到"用户未找到"消息。 &lt;/p&gt;
+        &lt;code class="block"&gt;restore-user 345&lt;/code&gt;
+        &lt;p&gt;这是上面代码的更明确的形式。&lt;/p&gt;
+        &lt;code class="block"&gt;restore-user --id 345&lt;/code&gt;</value></data><data name="Prompt_RecylcleBinCategory.Text" xml:space="preserve"><value>回收站命令</value></data><data name="UserRestored.Text" xml:space="preserve"><value>用户成功恢复。</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>用户未删除。 不需要恢复。</value></data><data name="Service_RemoveTabParentTabError" xml:space="preserve"><value>页次 {0} 除非其子集首先被删除,否则不能删除。</value></data></root>

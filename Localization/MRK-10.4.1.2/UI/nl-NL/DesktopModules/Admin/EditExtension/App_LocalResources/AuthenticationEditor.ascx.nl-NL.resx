@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>Type: 100% katoen</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>Het type van het authenticatiesysteem (bijvoorbeeld LiveID, OpenID etc)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>Vink aan om dit verificatiesysteem in te schakelen.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>Ingeschakeld?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>De bron van de Login Control voor dit Authenticatie Systeem</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>Bron: 100% natuurlijke ingrediënten</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>De bron van het afmeldingsbeheer voor dit verificatiesysteem</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>Controlebron voor afmelden:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>De bron van de instellingen voor dit verificatiesysteem</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>Instellingen Controlebron:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>Instellingen voor verificatie</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>Verificatie-instellingen bijwerken</value></data><data name="HostHelp.Text" xml:space="preserve"><value>Met deze editor kunt u de verificatieprovider configureren.  U kunt de locatie van de bronbestanden configureren en u kunt de provider inschakelen.  Ingeschakelde providers zijn beschikbaar voor websitebeheerders, die de provider vervolgens kunnen configureren voor hun website.</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>Met deze editor kunt u de verificatieprovider configureren. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>Dit verificatiesysteem heeft geen instellingen om te configureren.</value></data></root>

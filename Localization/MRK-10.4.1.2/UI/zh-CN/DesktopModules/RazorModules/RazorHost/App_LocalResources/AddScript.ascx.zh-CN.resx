@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="VBHTML.Text" xml:space="preserve"><value>文件(VB)</value></data><data name="fileTypeLabel.Help" xml:space="preserve"><value>选择要创建的 Razor 脚本文件类型(CSHtml 用于 C# 或 VBHtml 用于 VB.Net)</value></data><data name="CSHTML.Text" xml:space="preserve"><value>文件(C#)</value></data><data name="fileTypeLabel.Text" xml:space="preserve"><value>文件类型:</value></data><data name="fileNameLabel.Help" xml:space="preserve"><value>输入脚本文件的文件名。  文件名将以下划线"_"作为前缀。</value></data><data name="fileNameLabel.Text" xml:space="preserve"><value>产品名称:</value></data><data name="createNewScript.Text" xml:space="preserve"><value>要创建新的 Razor 脚本文件,请选择文件类型并输入文件名。  文件将在Scripts 文件夹中创建。</value></data><data name="NewScript.Text" xml:space="preserve"><value>&lt;h2&gt;新剃刀脚本&lt;/h2&gt;</value></data><data name="cmdAdd.Text" xml:space="preserve"><value>添加新脚本</value></data></root>

@@ -19,13 +19,13 @@ namespace DotNetNuke.Application
         private static NewReleaseMode status = NewReleaseMode.None;
 
         /// <inheritdoc />
-        public string Company => "DNN Corporation";
+        public string Company => "Eliaweb";
 
         /// <inheritdoc />
         public virtual Version CurrentVersion => DataProvider.Instance().GetVersion();
 
         /// <inheritdoc />
-        public virtual string Description => "DNN Platform";
+        public virtual string Description => "MRK Platform (DNN)";
 
         /// <inheritdoc />
         public string HelpUrl => "https://docs.dnncommunity.org/";
@@ -72,7 +72,7 @@ namespace DotNetNuke.Application
         }
 
         /// <inheritdoc />
-        public string Title => "DotNetNuke";
+        public string Title => "MRK Platform";
 
         /// <inheritdoc />
         public string Trademark => "DotNetNuke,DNN";
@@ -96,7 +96,7 @@ namespace DotNetNuke.Application
         }
 
         /// <inheritdoc />
-        public string Url => "https://dnncommunity.org";
+        public string Url => "https://eliaweb.co.uk";
 
         /// <inheritdoc />
         public virtual Version Version

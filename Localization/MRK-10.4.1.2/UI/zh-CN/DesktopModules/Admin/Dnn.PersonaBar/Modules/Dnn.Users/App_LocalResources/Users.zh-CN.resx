@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>所有</value></data><data name="Deleted.Text" xml:space="preserve"><value>删除</value></data><data name="nav_Users.Text" xml:space="preserve"><value>用户</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>注册用户</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>超级用户</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>未经授权</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>搜索用户</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>账户设置</value></data><data name="Add.Text" xml:space="preserve"><value>加</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>开始键入以为此用户添加角色。</value></data><data name="Approved.Help" xml:space="preserve"><value>指示此用户是否已获得站点授权。</value></data><data name="Approved.Text" xml:space="preserve"><value>核准：</value></data><data name="Authorized.Header" xml:space="preserve"><value>现状</value></data><data name="Authorized.Text" xml:space="preserve"><value>核定数</value></data><data name="btnApply.Text" xml:space="preserve"><value>申请</value></data><data name="btnCancel.Text" xml:space="preserve"><value>取消</value></data><data name="btnCreate.Text" xml:space="preserve"><value>创建</value></data><data name="btnSave.Text" xml:space="preserve"><value>萨维</value></data><data name="Cancel.Text" xml:space="preserve"><value>取消</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>此站点配置为要求用户输入问题和答案以接收密码提醒。  此配置与管理员添加用户不兼容,因此已禁用此站点。</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>您的配置要求用户输入密码提醒的问题和答案。  应用此设置后,管理员将无法更改用户的密码,因此已禁用此功能。</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>更改密码 登录</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>密码更改成功</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>授权用户</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>强制密码更改</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>取消授权用户</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>解锁帐户</value></data><data name="Created.Header" xml:space="preserve"><value>加入</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>创建用户帐户的日期。</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>创建日期:</value></data><data name="Delete.Text" xml:space="preserve"><value>删除</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>您是否确定要删除"{0}从{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>您确定要删除此用户吗?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>删除用户</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>成为普通用户</value></data><data name="DisplayName.Help" xml:space="preserve"><value>输入显示名称。</value></data><data name="DisplayName.Text" xml:space="preserve"><value>用户名:</value></data><data name="Email.Header" xml:space="preserve"><value>电子邮件</value></data><data name="Email.Help" xml:space="preserve"><value>请输入有效的电子邮件地址。</value></data><data name="Email.Text" xml:space="preserve"><value>电子邮件地址:</value></data><data name="Expires.Header" xml:space="preserve"><value>过期</value></data><data name="FirstName.Help" xml:space="preserve"><value>输入一个名字。</value></data><data name="FirstName.Text" xml:space="preserve"><value>您的姓名:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>强制密码更改</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>指示此用户是否已删除。</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>删除：</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>指示用户是否当前在线。</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>在线: 在线</value></data><data name="IsOwner.Text" xml:space="preserve"><value>是所有人</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>该用户在网站上最后一次活动的日期。</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>上次活动日期:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>该用户最后一次因重复登录失败而被锁定出站点的日期。</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>上次锁定日期:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>该用户最后一次登录网站的日期。</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>登录日期:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>此用户最后更改密码的日期。</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>上次更改密码:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>指示用户是否因重复登录失败而被锁出站点。</value></data><data name="LockedOut.Text" xml:space="preserve"><value>锁定:</value></data><data name="UserId.Text" xml:space="preserve"><value>用户ID: 密码:</value></data><data name="UserId.Help" xml:space="preserve"><value>用户的唯一标识符。</value></data><data name="ManageProfile.title" xml:space="preserve"><value>配置文件设置</value></data><data name="ManageRoles.title" xml:space="preserve"><value>用户角色</value></data><data name="ManageSettings.title" xml:space="preserve"><value>账户设置</value></data><data name="Name.Header" xml:space="preserve"><value>姓名</value></data><data name="Never.Text" xml:space="preserve"><value>永远不会</value></data><data name="NoRoles.Text" xml:space="preserve"><value>没有找到角色。</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>重置密码 选项目前不可用。</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>您必须输入有效的密码。  如果您不想收到这些信息,请点击这里 .</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>密码管理</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>出于安全原因,您的新密码未被接受。  请输入一个您以前没有使用过的密码,并且密码长度和复杂性足以满足网站的密码复杂性要求。</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>出于安全原因,您的新密码未被接受。 请选择一个以前未使用过的密码。</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>如果您输入的用户名是正确的,您应该很快收到一封新邮件,其中包含重置密码的链接。</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>新密码和确认密码必须匹配。</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>重新输入您的新密码以确认。</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>确认密码:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>输入您的新密码。</value></data><data name="NewPassword.Text" xml:space="preserve"><value>请输入新密码</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>超级用户</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>您是否确定要永久删除此用户?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>永久删除用户</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>发送密码重置链接</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>恢复用户</value></data><data name="Role.Header" xml:space="preserve"><value>角色</value></data><data name="Roles.Title" xml:space="preserve"><value>角色</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>页次 {0} 的 {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>展示 {0}-{1} 的 {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>发送电子邮件</value></data><data name="Start.Header" xml:space="preserve"><value>起点</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>指示是否强制此用户更新其密码。</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>密码: 请输入密码</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>用户成功授权。</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>用户成功删除。</value></data><data name="UserFolder.Help" xml:space="preserve"><value>存储此用户文件的文件夹。</value></data><data name="UserFolder.Text" xml:space="preserve"><value>用户文件夹:</value></data><data name="Username.Help" xml:space="preserve"><value>输入用户名。 该密码必须至少为最小配置长度,并且必须是字母数字值。</value></data><data name="Username.Text" xml:space="preserve"><value>用户名: 密码:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>用户必须在下次登录时更新密码。</value></data><data name="UserRestored.Text" xml:space="preserve"><value>用户成功恢复</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} 每页用户</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>展示 {0}-{1} 的 {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>用户成功未授权。</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>用户更新成功。</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>查看个人资料</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>添加用户</value></data><data name="Confirm.Help" xml:space="preserve"><value>重新输入密码以确认。</value></data><data name="Confirm.Text" xml:space="preserve"><value>确认密码:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>密码和确认密码必须匹配。</value></data><data name="LastName.Help" xml:space="preserve"><value>输入姓氏。</value></data><data name="LastName.Text" xml:space="preserve"><value>姓名: 电子邮件:</value></data><data name="Notify.Text" xml:space="preserve"><value>发送电子邮件给新用户</value></data><data name="Password.Help" xml:space="preserve"><value>请输入密码</value></data><data name="Password.Text" xml:space="preserve"><value>密码:</value></data><data name="Random.Help" xml:space="preserve"><value>选中此框以生成随机密码。</value></data><data name="Random.Text" xml:space="preserve"><value>随机密码</value></data><data name="UserCreated.Text" xml:space="preserve"><value>用户成功注册</value></data><data name="Confirm.Required" xml:space="preserve"><value>您必须提供密码确认。</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>显示名称无效。</value></data><data name="DisplayName.Required" xml:space="preserve"><value>显示名称是必填项。</value></data><data name="Email.RegExError" xml:space="preserve"><value>您必须输入有效的电子邮件地址。</value></data><data name="Email.Required" xml:space="preserve"><value>电子邮件是必需的。</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>您的姓名是无效的。</value></data><data name="FirstName.Required" xml:space="preserve"><value>姓名是必填项。</value></data><data name="LastName.RegExError" xml:space="preserve"><value>姓氏无效。</value></data><data name="LastName.Required" xml:space="preserve"><value>姓氏是必填项。</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>您必须提供密码确认。</value></data><data name="NewPassword.Required" xml:space="preserve"><value>您必须提供密码。</value></data><data name="Password.Required" xml:space="preserve"><value>您必须提供密码。</value></data><data name="Username.RegExError" xml:space="preserve"><value>您输入的用户名无效。</value></data><data name="Username.Required" xml:space="preserve"><value>用户名是必填项。</value></data><data name="noUsers.Text" xml:space="preserve"><value>没有找到用户。</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>展示： </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>成为普通用户</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>您没有足够的权限执行此操作。</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>密码答案无效。</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>注册失败了 请稍后再试!</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>删除用户失败。</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>用户名必须是唯一的。</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>未找到该页面</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>无法删除用户。</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>无法恢复用户。</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>无法分配未经批准的角色。</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>未能解锁用户。</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>解锁用户</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>用户成功解锁。</value></data><data name="AccountData.Text" xml:space="preserve"><value>账户数据</value></data><data name="False.Text" xml:space="preserve"><value>假</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>关闭</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>上</value></data><data name="True.Text" xml:space="preserve"><value>真</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>无法清除未先删除的用户。 试试 delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>无法找到该页面 {0} 日期{1}'. 尝试使用YYYY-MM-DD格式。</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>已向用户发送电子邮件。</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>您可以指定以下条件:{0} 必须将其设置为真或假。</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>无效标志{0}'. 你是说...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>没有什么要更新的。 请输入一个或多个标志,并在用户上更新值,或者键入"help set-user更多帮助</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>没有用户ID传递。 没什么可做的</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>您必须指定一个且仅指定一个标志 : - -{0}, --{1}或者 --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>用户密码已重置。</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>此用户已被删除。 没有什么要恢复。</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>不能是空的。</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>要搜索用户,必须指定 - - id (UserId ) 、 - -email (用户电子邮件)或 - - name (用户名 ) 。</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>开始日期不能小于结束日期。</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>用户已删除。 想永久删除? 使用"purge-user"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>找到用户,但系统无法删除它。</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>您必须指定有效的 User ID,作为第一个参数或使用 - - id 标志。</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>用户已永久从网站删除。</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;向用户添加角色&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;将多字词角色添加到用户&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;向用户添加多个角色&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>为用户添加一个或多个 DNN 安全角色。</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>角色的结束日期。</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>将添加角色的用户的用户 ID。 若是第一个参数为数字,则不需要
+            如何使用 &lt;span class="mono"&gt;标识符&lt;/span&gt; 明确标记</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>用逗号分隔的 DNN 角色名称字符串,用于应用到用户。</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>角色的有效日期。</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>找不到页面{0} '{1}- - roles 参数只接受现有角色。</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>从门户删除指定的用户。 删除后,仍可恢复用户。 要永久删除用户,请使用以下命令: &lt;code&gt;purge-user&lt;/code&gt; 指挥官</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>用户的用户 ID。 如果不使用标志,则用户ID必须是第一个参数。</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>若为真,则 &amp;quot;取消注册用户&amp;quot; 通知电子邮件将被发送(通常是网站管理员)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;删除用户&lt;/h4&gt;
+    &lt;p&gt;此删除用户的用户ID为345。 此时用户不会永久删除。 是一种回收站。 您可以使用 &lt;code&gt;get-user 345&lt;/code&gt; 您可以看到这些信息,并且可以在下面的页面中查看。 &lt;code&gt;IsDeleted&lt;/code&gt; 现在属性是 True。  您可以使用以下方法: &lt;code&gt;restore-user&lt;/code&gt; 您可以使用命令恢复用户记录,也可以使用 DNN 的用户界面恢复用户。 如果要永久删除用户,则需要执行第二个命令: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;这是上面代码的更明确的形式。&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;删除用户并发送通知&lt;/h4&gt;
+    &lt;p&gt;此删除操作删除 User ID 为 345 的用户,并发送电子邮件通知。 与上面一样,此时用户不会永久删除。 如果要永久删除用户,则需要执行第二个命令: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;这是上面代码的更明确的形式。&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>用户的电子邮件地址。 您可以使用星号 (&lt;span class="mono"&gt; * &lt;/span&gt;) 作为通配符
+          0或更多字符。</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>显式指定正在检索的用户的 UserId。</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>用户名 被检索的用户的用户名。 您可以使用星号 (&lt;span class="mono"&gt; * &lt;/span&gt;) 作为通配符
+          0或更多字符。</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;当前用户&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;用户ID:&lt;/h4&gt;
+
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;标识符&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;当指定命令名后的单个值时,如果是整数,Prompt 将假设它是 User ID&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;明显使用 &lt;span class="mono"&gt;标识符&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;您可以使用以下方法: &lt;span class="mono"&gt;标识符&lt;/span&gt; 标志以避免任何混淆&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;电子邮件&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;显示&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓氏&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;最后登录&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;授权&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;通过电子邮件获取用户&lt;/h4&gt;
+
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;当指定命令名后的单个值时,如果它包含at符号(&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      提示符将假设它是一个电子邮件&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;您可以使用以下方法: &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 标志以避免任何混淆&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;电子邮件&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;显示&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓氏&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;最后登录&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;授权&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;通过电子邮件搜索用户 使用通配符&lt;/h4&gt;
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;
+      当指定命令名后的单个值时,如果它包含at符号(&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      提示符将假设它是一个电子邮件。 只有第一个匹配的用户记录将被返回。 试试使用 &lt;span class="mono"&gt;list-users&lt;/span&gt;      您想要查看所有匹配的用户。
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;电子邮件&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;显示&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓氏&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;最后登录&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;授权&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;用户名:&lt;/h4&gt;
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;当指定一个单一的值后,命令名称,如果它不是数字和不包含在符号(
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) , 提示符将假设它是一个用户名&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;您可以使用以下方法: &lt;span class="mono"&gt;用户名&lt;/span&gt; 标志以避免任何混淆&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;电子邮件&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;显示&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓氏&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;最后登录&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;授权&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;搜索用户 搜索用户&lt;/h4&gt;
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;p&gt;当指定一个单一的值后,命令名称,如果它不是数字和不包含在符号(
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) , 提示符将假设它是一个用户名&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; 值不能有@符号,也不能被解释为整数。
+    工作)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;用户名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;电子邮件&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;显示&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰·史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓名&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;约翰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;姓氏&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;史密斯&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;最后登录&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;授权&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;真&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>根据电子邮件或用户名查找用户。 支持电子邮件或用户名部分匹配。 您一次只能搜索标志。 旗帜不能组合在一起。</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>用于在用户的电子邮件地址中搜索的搜索模式。 您可以使用星号 (&lt;span class="mono"&gt; * &lt;/span&gt;) 作为通配符表示0或更多字符</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>页面大小 页面的大小。 最大值是500。</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>页面号显示记录。</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>您想要列出其成员的 DNN 安全角色的名称。 重要:通配符搜索目前未启用此标志。 角色名称不分大小写,但空格必须匹配。</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>用户名中要搜索的搜索模式。 您可以使用星号 (&lt;span class="mono"&gt; * &lt;/span&gt;) 作为通配符表示0或更多字符</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;列出当前门户中的所有用户&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;搜索用户 搜索&lt;/h4&gt;
+        &lt;h5&gt;使用条款 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;p&gt;当指定命令名后的单个值时,如果它包含at符号(&lt;span class="mono"&gt; @ &lt;/span&gt;) , 提示符将假设它是一个电子邮件&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;明显使用 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;用户ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;用户名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;杰斯·史密斯&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;电子邮件&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;显示&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;约翰·史密斯&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;姓名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;约翰&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;姓氏&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;史密斯&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;最后登录&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;通过电子邮件搜索用户 使用通配符&lt;/h4&gt;
+        &lt;h5&gt;使用条款 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;p&gt;当指定命令名后的单个值时,如果它包含at符号(&lt;span class="mono"&gt; @ &lt;/span&gt;) , 提示符将假设它是一个电子邮件&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;明显使用 &lt;span class="mono"&gt;电子邮件&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;用户ID&lt;/th&gt;
+                    &lt;th&gt;用户名&lt;/th&gt;
+                    &lt;th&gt;电子邮件&lt;/th&gt;
+                    &lt;th&gt;显示&lt;/th&gt;
+                    &lt;th&gt;姓名&lt;/th&gt;
+                    &lt;th&gt;姓氏&lt;/th&gt;
+                    &lt;th&gt;最后登录&lt;/th&gt;
+                    &lt;th&gt;授权&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;约翰·史密斯&lt;/td&gt;
+                    &lt;td&gt;约翰&lt;/td&gt;
+                    &lt;td&gt;史密斯&lt;/td&gt;
+                    &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;史密森&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;傑瑞·史密森&lt;/td&gt;
+                    &lt;td&gt;杰瑞&lt;/td&gt;
+                    &lt;td&gt;史密森&lt;/td&gt;
+                    &lt;td&gt;2016年12月6日&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;搜索用户名&lt;/h4&gt;
+        &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;p&gt;当指定一个单一的值后,命令名称,如果它不是数字和不包含在符号(&lt;span class="mono"&gt; @ &lt;/span&gt;) , 提示符将假设它是一个用户名&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;用户ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;用户名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;杰斯·史密斯&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;电子邮件&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;显示&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;约翰·史密斯&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;姓名&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;约翰&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;姓氏&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;史密斯&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;最后登录&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;授权&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;真&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;设立&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016年12月6日&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;已删除&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;假&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;搜索用户 搜索用户&lt;/h4&gt;
+        &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;p&gt;当指定一个单一的值后,命令名称,如果它不是数字和不包含在符号(&lt;span class="mono"&gt; @ &lt;/span&gt;) , 提示符将假设它是一个用户名&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;使用条款 &lt;span class="mono"&gt;用户名&lt;/span&gt; 旗帜&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;用户ID&lt;/th&gt;
+                    &lt;th&gt;用户名&lt;/th&gt;
+                    &lt;th&gt;电子邮件&lt;/th&gt;
+                    &lt;th&gt;最后登录&lt;/th&gt;
+                    &lt;th&gt;已删除&lt;/th&gt;
+                    &lt;th&gt;授权&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016年12月06日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;史密森&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016年12月6日&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;列出 DNN 安全角色中的用户&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;用户ID&lt;/th&gt;
+                    &lt;th&gt;用户名&lt;/th&gt;
+                    &lt;th&gt;电子邮件&lt;/th&gt;
+                    &lt;th&gt;最后登录&lt;/th&gt;
+                    &lt;th&gt;已删除&lt;/th&gt;
+                    &lt;th&gt;授权&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;管理员&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016年12月1日&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;土耳其&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016年12月01日09:31:38.413-07:00 美国国家公园管理局&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;杰斯·史密斯&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016年12月19日&lt;/td&gt;
+                    &lt;td&gt;假&lt;/td&gt;
+                    &lt;td&gt;真&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>在门户中创建新的用户记录</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>用户帐户是否已授权。 如果未指定,默认值为 true。</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>用户的电子邮件地址</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>用户的名字</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>用户的姓氏</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>如果设置为 true,系统电子邮件将发送到用户的电子邮件地址。 确定电子邮件的类型
+            按注册类型分类。 如果没有传递,则默认的门户设置将被遵守。 如果网站的
+            注册模式设置为无,不会发送电子邮件,无论是否有值 &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>用户帐户的密码。 如果没有指定,将生成随机密码。 请注意,除非您
+            您应该确保您的用户名和密码是正确的。 &lt;em&gt;某人&lt;/em&gt; 密码的变更</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>用户的用户名</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;仅使用所需值创建新用户&lt;/h4&gt;
+    &lt;p&gt;这会生成一个随机密码,并将其分配给新创建的用户。 显示名称是通过连接生成的
+      姓名和姓氏。 注意,因为"van Doorne"包含空格,我们需要将其置于双引号中。 该
+      结果显示名称将是"Erik van Doorne " 。&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>为用户设置重置密码令牌。 &lt;em&gt;它不会自动重置用户的密码&lt;/em&gt;. 默认情况下,
+    此命令将向用户发送重置密码电子邮件。 您可以通过指定 &lt;code&gt;--notify&lt;/code&gt;    具有值的标志 &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>用户ID 用户的用户ID发送重置密码链接.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>如果设置为 true,系统电子邮件将发送到用户的电子邮件地址。</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>允许您设置与指定用户相关的各种值。</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>用户的批准状态。</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>用户的名称。</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>要为用户设置的电子邮件地址。</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>用户的名字。</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>用户的名称和密码 这个值是必需的,但是如果您将它作为第一个参数传递到
+                    您需要使用的文件名是: &lt;span class="mono"&gt;标识符&lt;/span&gt; 标志。 (见下面的例子)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>用户的姓氏。</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>要分配给用户的新密码。 密码必须符合网站的密码规则。</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>用户名 要为用户设置的用户名。</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;批准/取消批准用户&lt;/h4&gt;
+        &lt;p&gt;
+            批准/取消批准用户 ID 为 345 的用户。 这个例子中,我们使用了一个简单的方法。 &lt;span class="mono"&gt;批准&lt;/span&gt;            旗帜。
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;更改用户的用户名&lt;/h4&gt;
+        &lt;p&gt;将用户ID为345的用户的用户名更改为 &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;更改用户名称 属性&lt;/h4&gt;
+        &lt;p&gt;
+            设置 ID 为 345 的用户的首名、最后名和显示名。 注意到 &lt;em&gt;约翰&lt;/em&gt; 以及 &lt;em&gt;史密斯&lt;/em&gt;            需要的就是一个好主意。 &lt;em&gt;约翰尼·史密斯&lt;/em&gt; 因为它不止一个词。
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>允许您显示当前用户的信息,或按照其用户 ID、用户名或电子邮件地址检索用户。
+    支持部分搜索。 返回第一个用户。</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>用户命令</value></data><data name="Answer.Help" xml:space="preserve"><value>输入密码问题的答案。</value></data><data name="Answer.Required" xml:space="preserve"><value>您必须提供密码答案。</value></data><data name="Answer.Text" xml:space="preserve"><value>密码答案:</value></data><data name="Question.Help" xml:space="preserve"><value>输入一个密码问题,用于检索密码。</value></data><data name="Question.Required" xml:space="preserve"><value>您必须提供密码问题。</value></data><data name="Question.Text" xml:space="preserve"><value>问题: 请输入密码</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>同意条款</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>未同意条款</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>请求移除</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>用户已同意使用条款</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>用户未同意使用条款</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>用户已请求从网站移除</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>用户通过数据同意机制同意本网站的使用条款和隐私声明</value></data><data name="LastConsented.Help" xml:space="preserve"><value>用户上次同意本网站条款的时间。 如果条款自此后发生了变化,用户可能会被标记为未同意。</value></data><data name="LastConsented.Text" xml:space="preserve"><value>上次同意日期</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>删除已删除的用户</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>您是否希望永久删除已删除的用户? 您无法撤销此操作。</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>所有已删除的用户都已移除</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>无法删除所有用户</value></data></root>

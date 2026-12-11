@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>ټول</value></data><data name="Deleted.Text" xml:space="preserve"><value>ړنګول شوی</value></data><data name="nav_Users.Text" xml:space="preserve"><value>کارن</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>راجستر شوي کارنانو</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>ستر کارن</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>نه منل شوی</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>کارن لټول</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>ګڼون امستنې</value></data><data name="Add.Text" xml:space="preserve"><value>زياتول</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>د دې کارن ته د رول زياتولو لپاره ليکنه پېل کړئ.</value></data><data name="Approved.Help" xml:space="preserve"><value>. ښيي چې که دا کارن د پاڼې لپاره باوري دی</value></data><data name="Approved.Text" xml:space="preserve"><value>: باوري شوی</value></data><data name="Authorized.Header" xml:space="preserve"><value>انکړ</value></data><data name="Authorized.Text" xml:space="preserve"><value>دنده</value></data><data name="btnApply.Text" xml:space="preserve"><value>:کارول_</value></data><data name="btnCancel.Text" xml:space="preserve"><value>بندول</value></data><data name="btnCreate.Text" xml:space="preserve"><value>جوړول</value></data><data name="btnSave.Text" xml:space="preserve"><value>ساتل</value></data><data name="Cancel.Text" xml:space="preserve"><value>بندول</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>دا سایټ د کاروونکو لپاره ساز شوی چې پوښتنه او ځواب وليکﺉ او د تېرنويې يادښتونه ترلاسه کړﺉ.  دا سازونه د پازوالانو سره چې کارنانو ته زياتول کيږي، نه يوځای کيږي، نو د دې سایټ لپاره ناتوانول شوې ده.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>.تاسو سازونه اړتيا لري چې کارن د تېرنويې يادښت لپاره يوه پوښتنه او ځواب وليکﺉ  .کله چې دا امستنې وکارول شي پازوال د کارن تېرنويې بدلولو کې نه شي کولای، نو د دې سایټ لپاره دا ځانګړتيا ناتوانول شوې ده</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>تېرنويې بدلول</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>تېرنويې په برياليتوب سره بدله شوه</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>کارن کرونه</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>تېرنويې بدلول اړول</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>کارن نه برېليکول</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>ګڼون کولپول</value></data><data name="Created.Header" xml:space="preserve"><value>سره نښلول شوی</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>.د دې کارن ګڼون د جوړولو نېټه</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>:د جوړولو نېټه</value></data><data name="Delete.Text" xml:space="preserve"><value>ړنګول</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>تاسو په ډاډمنه توګه دا ړنګول غواړﺉ ؟ '{0}'د ونډه له'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>تاسو په ډاډمنه توګه دا کارن ړنګول غواړﺉ؟</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>کارن ړنګول</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>تلواله کارن جوړول</value></data><data name="DisplayName.Help" xml:space="preserve"><value>. يو ښودون نوم وليکﺉ</value></data><data name="DisplayName.Text" xml:space="preserve"><value>:د ننوت نوم</value></data><data name="Email.Header" xml:space="preserve"><value>برېښليک</value></data><data name="Email.Help" xml:space="preserve"><value>.مهرباني وکړﺉ يو سمه برېښليک پته وليکﺉ</value></data><data name="Email.Text" xml:space="preserve"><value>برېښليک پته:</value></data><data name="Expires.Header" xml:space="preserve"><value>پای</value></data><data name="FirstName.Help" xml:space="preserve"><value>.مهرباني وکړﺉ يو لومړنی نوم وليکﺉ</value></data><data name="FirstName.Text" xml:space="preserve"><value>: لومړنی نوم</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>تېرنويې بدلول اړول</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>.ښودل کيږي چې که دا کارن ړنګول شوی وي</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>:ړنګول شوی</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>. ښيي چې که کارن اوس په نښتې کې وي</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>کارن په نښتې دی:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>خاوند دی</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>د دې کارن وروستۍ فعالې نېټه چې په سایټ کې وه.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>:د وروستي چار نېټه</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>.د دې کارن د وروستۍ کليدنې نېټه چې د ناکړ ننوتونو له امله يې د سایټ نه کولپ کړ</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>:د وروستي کولپ مهال نېټه</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>د دې کارن وروستۍ ننوت نېټه چې سایټ ته ننوتلی و.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>:د وروستۍ ننوتنې نېټه</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>د دې کارن د تېرنويې د وروستي بدلون نېټه.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>تېرنويې بدلول</value></data><data name="LockedOut.Help" xml:space="preserve"><value>ښيي چې که کارن اوس د ځېنو ناکامو ننوتونو له امله د سایټ نه بهر کولپ شوی وي.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>:کولپ شوی</value></data><data name="UserId.Text" xml:space="preserve"><value>کارن پېژند:</value></data><data name="UserId.Help" xml:space="preserve"><value>د کارن بې ساری پېژند</value></data><data name="ManageProfile.title" xml:space="preserve"><value>پېژنيال امستنې</value></data><data name="ManageRoles.title" xml:space="preserve"><value>کارن رولونه</value></data><data name="ManageSettings.title" xml:space="preserve"><value>ګڼون امستنې</value></data><data name="Name.Header" xml:space="preserve"><value>نوم</value></data><data name="Never.Text" xml:space="preserve"><value>هېڅکله</value></data><data name="NoRoles.Text" xml:space="preserve"><value>. هېڅ رولونه ونه موندل شول</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>.تېرنويې بياټاکل غوراوی اوس نه شته</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>.تاسو بايد يوه سمه تېرنويې وليکﺉ  . که چېرې تاسو د تېرنويې اړتياوې نه پوهېږئ، نو مهرباني وکړئ د سایټ سمبالګر سره وګورئ</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>تېرنويې سمبالګر</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>.د خونديتوب د لاملونو لپاره ستاسو نوې تېرنويې نه منل شوه  لورينه وکړﺉ داسې تېرنويې وليکﺉ چې تاسو مخکې نه وي کارولی او د دې لپاره چې د سایټ د تېرنويې د پېچلتيا اړتياوې پوره کړي، اوږده او پېچلې وي.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>.د خونديتوب د لاملونو لپاره ستاسو نوې تېرنويې نه منل شوه .لورينه وکړﺉ داسې تېرنويې وټاکﺉ چې مخکې نه وي کارول شوې</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>که چېرې وليکئ کارننوم سم و، تاسو ته بايد يوه نوې برېښليک د خپل تېرنويې بياټاکلو لپاره يو تړنه سره په لنډ وخت کې ترلاسه شي.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>نوې تېرنويې او د باوريتوب تېرنويې بايد يو شان وي.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>د باوري کولو لپاره خپله نوې تېرنويې بيا وليکﺉ.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>تېرنويې باوريول</value></data><data name="NewPassword.Help" xml:space="preserve"><value>.خپله نوې تېرنويې وليکﺉ</value></data><data name="NewPassword.Text" xml:space="preserve"><value>:نوي تېرنويې</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>کارن</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>تاسو په ډاډمنه توګه دا کارن د تل لپاره ړنګول غواړﺉ؟</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>کارن د تل لپاره ړنګول</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>د تېرنويې د بياټاکلو تړنه لېږل</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>کارن بيازېرمل</value></data><data name="Role.Header" xml:space="preserve"><value>رول</value></data><data name="Roles.Title" xml:space="preserve"><value>رولونه</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>مخ {0} د {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>ښودل کيږي {0}-{1} د {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>برېښليک لېږل</value></data><data name="Start.Header" xml:space="preserve"><value>پېل</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>.ښودل کيږي چې که دا کارن د تېرنويې اوسمهالولو لپاره اړول شوی وي</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>تېرنويې اوسمهالول</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>کارن په برياليتوب سره کرول شو.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>کارن په برياليتوب سره ړنګ شو.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>.هغه پوښۍ چې د دې کارن دوتنې پکې ساتل کيږي</value></data><data name="UserFolder.Text" xml:space="preserve"><value>کارن پوښۍ:</value></data><data name="Username.Help" xml:space="preserve"><value>.مهرباني وکړﺉ يو کارننوم وليکﺉ دا بايد لږ تر لږه د لږ تر لږه جوړ شوي اوږدوالي وي او دا بايد د الفبا عددي ارزښت وي.</value></data><data name="Username.Text" xml:space="preserve"><value>کارن نوم:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>کارن بايد تېرنويې په راتلونکي ننوت کې اوسمهال کړي.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>کارن په برياليتوب سره بيازېرمل شو</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} کارن په مخ کې</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>ښودل کيږي {0}-{1} د {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>کارن په برياليتوب سره ناکراره شو.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>کارن په برياليتوب سره اوسمهال شو.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>پېژنيال ښودل</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>کارن زياتول</value></data><data name="Confirm.Help" xml:space="preserve"><value>د باوري کولو لپاره تېرنويې بيا وليکﺉ.</value></data><data name="Confirm.Text" xml:space="preserve"><value>تېرنويې باوريول</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>تېرنويې او د باوريتوب تېرنويې بايد يو شان وي.</value></data><data name="LastName.Help" xml:space="preserve"><value>.مهرباني وکړﺉ يو وروستي نوم وليکﺉ</value></data><data name="LastName.Text" xml:space="preserve"><value>: وروستي نوم</value></data><data name="Notify.Text" xml:space="preserve"><value>نوی کارن ته برېښليک لېږل</value></data><data name="Password.Help" xml:space="preserve"><value>د دې کارن لپاره تېرنويې وليکﺉ.</value></data><data name="Password.Text" xml:space="preserve"><value>تېرنويې:</value></data><data name="Random.Help" xml:space="preserve"><value>د يوې ناڅاپې تېرنويې جوړولو لپاره دا بکس وټاکﺉ.</value></data><data name="Random.Text" xml:space="preserve"><value>ناڅاپي تېرنويې</value></data><data name="UserCreated.Text" xml:space="preserve"><value>. کارن په برياليتوب سره جوړ شو</value></data><data name="Confirm.Required" xml:space="preserve"><value>.تاسو بايد يوه تېرنويې تصديق ورکړﺉ</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>.د ننوت نوم ناسم دی</value></data><data name="DisplayName.Required" xml:space="preserve"><value>.د ننوت نوم اړين دی</value></data><data name="Email.RegExError" xml:space="preserve"><value>.تاسو بايد يو سم برېښليک پته وليکﺉ</value></data><data name="Email.Required" xml:space="preserve"><value>برېښليک اړين دی.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>.نوم ناسم دی</value></data><data name="FirstName.Required" xml:space="preserve"><value>.د لومړي نوم ليکنه اړينه ده</value></data><data name="LastName.RegExError" xml:space="preserve"><value>.د کورنۍ نوم ناسم دی</value></data><data name="LastName.Required" xml:space="preserve"><value>.د کورنۍ نوم اړين دی</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>.تاسو بايد يوه تېرنويې تصديق ورکړﺉ</value></data><data name="NewPassword.Required" xml:space="preserve"><value>.تاسو بايد يوه تېرنويې وټاکﺉ</value></data><data name="Password.Required" xml:space="preserve"><value>.تاسو بايد يوه تېرنويې وټاکﺉ</value></data><data name="Username.RegExError" xml:space="preserve"><value>. ورننوتلی کارننوم ناسم دی</value></data><data name="Username.Required" xml:space="preserve"><value>کارننوم اړين دی.</value></data><data name="noUsers.Text" xml:space="preserve"><value>کارن ونه موندل شو.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>:ښودل </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>تلواله کارن جوړول</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>تاسو د دې چار د ترسره کولو لپاره کافي پرېښلې نه لرې.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>د تېرنويې ځواب ناسم دی.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>.نوم ليکنه پاتې راغله لورينه وکړﺉ وروسته هڅه وکړﺉ.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>.د کارن په ړنګولو کې پاتې راغی</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>کارننوم بايد بېل وي.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>کارن ونه موندل شو.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>.کارن نه شي ړنګولی</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>.کارن نه شي بيازېرلی</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>.هغه رول نه شي ټاکلی چې نه وي منل شوی</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>.د کارن کولپ پرانيستل پاتې راغی</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>کارن کولپ نه کولپول</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>.کارن په برياليتوب سره کولپ نه شو</value></data><data name="AccountData.Text" xml:space="preserve"><value>ګڼون اومتوک</value></data><data name="False.Text" xml:space="preserve"><value>ناسم</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>بې کار</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>پر</value></data><data name="True.Text" xml:space="preserve"><value>سم</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>.هغه کارن نه شي پاکولی چې مخکې نه وي ړنګ شوی هڅه delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>دوتنه نه شي لېښلی {0} نېټه{1}'. د YYYY-MM-DD بڼه کارول هڅه وکړﺉ.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>.کارن ته برېښليک لېږل شوی</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>که چېرې تاسو د --{0} بيرغ، دا بايد د سم يا غلط ټاکلې شي.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>ناسم جنډه '--{0}'. موخه مو -- وه{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>.د اوسمهالولو لپاره څه نشته لورينه وکړﺉ د کارن د اوسمهالولو لپاره يو يا زيات جنډر په ارزښتونو کې تېرشﺉ يا 'مرسته' وليکﺉ set-userد زياتې مرستې لپاره</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>. هېڅ کارن پېژند تېر شوی نه دی د ترسره کولو لپاره څه نشته.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>تاسو بايد يو او يوازې يو جنډه وټاکئ: --{0}, --{1}. يا --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>.د کارن تېرنويې بياټاکل شوه</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>.دا کارن ړنګ شوی نه دی .څه نه شته چې بيازېرمل شي</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>.--رولې تشې نه شي کېدی</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>.د کارن لپاره لټول، تاسو بايد چې يا --id (کارن_ID)، --email (کارن برېښليک)، يا --نوم (کارن_نوم) وټاکﺉ</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>پېل نېټه نه شي د پای نېټه څخه کم.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>کارن د مخکې نه ړنګ شوی دی. ړنګول غواړﺉ؟ کارول\"کارن پاکول\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>کارن وموندل شو خو غونډال د هغه د ړنګولو نه شي کولې.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>.تاسو بايد يو سم کارن پېژند وټاکئ لکه لومړی استدلال يا د --id جلۍ په کارولو سره</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>کارن د ځای نه په تلپاتې توګه لرې شوی.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;کارن ته رول زياتول&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;کارن ته ګڼ-و_ړه دنده زياتول&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;کارن ته ګڼ رولونه زياتول&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>يو يا زيات DNN خونديتوب رولونه د کارن ته زياتول.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>د رول پای نېټه.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>.د هغه کارن پېژند چې رولونه به ورته زياتول کيږي که چېرې يو شمېر د لومړي استدلال په توګه تېر شو، تاسو نه اړتيا لري
+            د کارولو لپاره &lt;span class="mono"&gt;پېژند --&lt;/span&gt; بېلګه په څرګنده</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>د نقش نومونو د DNN د کمان-وېشل شوی تار چې کارن ته وکارول شي.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>د رول اغېزمن نېټه.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>رول نه شي موندلی{0} '{1}. '. --roles پېرامېن يوازې اوسني رولونه مني</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>.ټاکل شوی کارن له پورټل نه ړنګوي د ړنګولو وروسته، کارن لا هم کولای شي چې راګرځول شي. د کارن د تل لپاره ړنګولو لپاره، دا بولۍ سره تعقيب کړئ &lt;code&gt;purge-user&lt;/code&gt; بولۍ</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>د کارن پېژند که چېرې د بيرغ نه کارول کيږي، نو د کارن پېژند بايد لومړی استدلال وي.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>که سم وي، د &amp;quot;کارن نه ثبتول&amp;quot; د خبرتیا برېښناليک به لېږل شي (معمولا د سایټ Admin)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;کارن ړنګول&lt;/h4&gt;
+    &lt;p&gt;دا ړنګول د کارونکي سره د يو کاروونکي ID د 345. کارن په دې وخت کې د تل لپاره نه دی ړنګول شوی. دا په يو ډول د رالېښنې د بکس. تاسو کولای شئ چې وکاروئ &lt;code&gt;get-user 345&lt;/code&gt; د کارونکي جزئيات وګورئ او تاسو به وګورئ چې د &lt;code&gt;IsDeleted&lt;/code&gt; د ملکیت اوس رښتیا دی.  نو، تاسو کولای شي د کارولو &lt;code&gt;restore-user&lt;/code&gt; د کارن ریکارډ ترلاسه کولو لپاره فرمان يا تاسو کولای شي د کارونکي په کارولو سره د DNN د کاروونکي د منځپانګې ترلاسه کړي. که چېرې تاسو غواړﺉ چې کارن د تل لپاره ړنګ کړﺉ، نو بيا به تاسو ته اړتيا وي چې يوه دوېمه بولۍ ووهﺉ: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;دا د پورته کوډ ډیر واضح شکل دی.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;کارن ړنګول او خبرتيا لېږل&lt;/h4&gt;
+    &lt;p&gt;دا د 345 کارونکي ID سره د کاروونکي ړنګول او د برېښنالیک خبرتیا لیږل. لکه پورته، کارن نه دی د تل لپاره په دې ټکي کې ړنګول. که چېرې تاسو غواړﺉ چې کارن د تل لپاره ړنګ کړﺉ، نو بيا به تاسو ته اړتيا وي چې يوه دوېمه بولۍ ووهﺉ: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;دا د پورته کوډ ډیر واضح شکل دی.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>.د هغه کارن برېښليک پته چې اخستل کيږي تاسو کولای شئ د ستوری کارول (&lt;span class="mono"&gt; * &lt;/span&gt;) لکه يو ويډيکارډ
+          چې د 0 يا زياتو لوښو په مانا.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>.د کارن لپاره د کارن پېژند په څرګنده توګه ټاکي چې بيارغول کيږي</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>.د هغه کارننوم لپاره چې اخستل کيږي تاسو کولای شئ د ستوری کارول (&lt;span class="mono"&gt; * &lt;/span&gt;) لکه يو ويډيکارډ
+          چې د 0 يا زياتو لوښو په مانا.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;اوسنی کارن اخستل&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;کارن پېژند له خوا کارن ترلاسه کول&lt;/h4&gt;
+
+    &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;پېژند --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;کله چې د بولۍ نوم وروسته يو واحد ارزښت ټاکي، که دا يو تام عدد دی، پريم به فرض دا ده د کارن ID&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;د څرګنده کارول &lt;span class="mono"&gt;پېژند --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;تاسو کولای شي په څرګنده توګه د کارولو &lt;span class="mono"&gt;پېژند --&lt;/span&gt; د کومې ګډوډۍ د مخنيوي لپاره جنډه&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارن پېژند&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارننوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جې سمېټ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;برېښليک&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ښودلName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لومړی نوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;د&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;کارن په برېښليک ترلاسه کول&lt;/h4&gt;
+
+    &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;کله چې د يو واحد ارزښت د بولۍ نوم وروسته، که دا په نښه لري (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      به د ليکنې لپاره د برېښليک په توګه وکارول شي&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;د څرګند کارونه &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;تاسو کولای شي په څرګنده توګه د کارولو &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; د کومې ګډوډۍ د مخنيوي لپاره جنډه&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارن پېژند&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارننوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جې سمېټ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;برېښليک&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ښودلName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لومړی نوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;د&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;د کارن لپاره پلټون په برېښليک کې د ويېکارډونو په کارولو سره&lt;/h4&gt;
+    &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;
+      کله چې د يو واحد ارزښت د بولۍ نوم وروسته، که دا په نښه لري (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      .د اړتيا وړ ليکنه به دا برېښليک ګڼل کيږي .يوازې لومړی برابر کارن ریکارډ به بېرته وشي کارول هڅول &lt;span class="mono"&gt;list-users&lt;/span&gt;      که چېرې تاسو غواړﺉ چې ټول برابر کارنانو لټول
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;د څرګند کارونه &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارن پېژند&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارننوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جې سمېټ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;برېښليک&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ښودلName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لومړی نوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;د&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;کارن نوم په کاروونکی ترلاسه کول&lt;/h4&gt;
+    &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;کله چې د امر نوم وروسته يو واحد ارزښت مشخص، که دا یو شمېر نه دی او په نښه نه لري (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;)، د پرومټ به فرض دا د کارونکي نوم دی&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;د څرګند کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;تاسو کولای شي په څرګنده توګه د کارولو &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; د کومې ګډوډۍ د مخنيوي لپاره جنډه&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارن پېژند&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارننوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جې سمېټ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;برېښليک&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ښودلName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لومړی نوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;د&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;د کارننوم لپاره پلټون&lt;/h4&gt;
+    &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;p&gt;کله چې د امر نوم وروسته يو واحد ارزښت مشخص، که دا یو شمېر نه دی او په نښه نه لري (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;)، د پرومټ به فرض دا د کارونکي نوم دی&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;د څرګند کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; ( ارزښت نه شي کولای د @ نښه ولري يا د دې لپاره د يو Integer په توګه تفسير شي
+    کار)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارن پېژند&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کارننوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جې سمېټ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;برېښليک&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ښودلName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لومړی نوم&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;جان&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سمېت&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;د&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>کارنانو لټول پر برېښليک يا کارننوم د بنسټ. ملاتړ په برېښناليک يا د کارونکي نوم جزوي برابرول. تاسو يوازې په يوه وخت کې د جنډې پر بنسټ پلټل کولی شئ. .جلۍ نه شي يو ځای کېدی</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>.د کارن برېښليک پته کې د پلټلو لپاره يو پلټون بېلګه تاسو کولای شئ د ستوری کارول (&lt;span class="mono"&gt; * &lt;/span&gt;) لکه د يو wildcard ته 0 يا زياتو کرښو په مانا</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>د مخ لپاره د مخ کچ. ډېری دی 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>.د مخ شمېره چې ليکنې وښيي</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>د هغه خونديتوب رول نوم چې غړي يې تاسو لړ ته غواړﺉ. مهم: د ويډي کارډ لټون نه دی د دې بيرغ په دې وخت کې توانول. د رول نومونه د لويې/کوچنۍ ليکې نه حساس دي خو تشونه بايد سره برابره وي.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>.د کارننوم لپاره د پلټون بېلګه چې پلټل کيږي تاسو کولای شئ د ستوری کارول (&lt;span class="mono"&gt; * &lt;/span&gt;) لکه د يو wildcard ته 0 يا زياتو کرښو په مانا</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;په اوسني پورټل کې ټول کارنانو لړ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;کارنانو لپاره پلټون&lt;/h4&gt;
+        &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;p&gt;کله چې د يو واحد ارزښت د بولۍ نوم وروسته، که دا په نښه لري (&lt;span class="mono"&gt; @ &lt;/span&gt;)، د پرومټ به فرض دا یو برېښنالیک دی&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;د څرګنده کارول &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;کارن پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کارننوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جې سمېټ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;برېښليک&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ښودلName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان سمېت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;لومړی نوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;وروستۍ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سمېت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;د کارنانو لپاره پلټون په برېښليک کې د ويېکارډونو په کارولو سره&lt;/h4&gt;
+        &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;p&gt;کله چې د يو واحد ارزښت د بولۍ نوم وروسته، که دا په نښه لري (&lt;span class="mono"&gt; @ &lt;/span&gt;)، د پرومټ به فرض دا یو برېښنالیک دی&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;د څرګنده کارول &lt;span class="mono"&gt;برېښليک --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;کارن پېژند&lt;/th&gt;
+                    &lt;th&gt;کارننوم&lt;/th&gt;
+                    &lt;th&gt;برېښليک&lt;/th&gt;
+                    &lt;th&gt;ښودلName&lt;/th&gt;
+                    &lt;th&gt;لومړی نوم&lt;/th&gt;
+                    &lt;th&gt;وروستۍ&lt;/th&gt;
+                    &lt;th&gt;وروستۍ ننوتنه&lt;/th&gt;
+                    &lt;th&gt;د&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;جې سمېټ&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;جان سمېت&lt;/td&gt;
+                    &lt;td&gt;جان&lt;/td&gt;
+                    &lt;td&gt;سمېت&lt;/td&gt;
+                    &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;جېسمېټسن&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;جېري سمېتسن&lt;/td&gt;
+                    &lt;td&gt;جېري&lt;/td&gt;
+                    &lt;td&gt;سمېټسن&lt;/td&gt;
+                    &lt;td&gt;د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;کارن نوم په کارنان لپاره پلټل&lt;/h4&gt;
+        &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;p&gt;کله چې د امر نوم وروسته يو واحد ارزښت مشخص، که دا یو شمېر نه دی او په نښه نه لري (&lt;span class="mono"&gt; @ &lt;/span&gt;)، د پرومټ به فرض دا د کارونکي نوم دی&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;د څرګند کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;کارن پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کارننوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جې سمېټ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;برېښليک&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ښودلName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان سمېت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;لومړی نوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;جان&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;وروستۍ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سمېت&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;وروستۍ ننوتنه&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;د&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سم&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;جوړ شوی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;د بشري حقونو څار&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ړنګول شوی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ناسم&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;د کارننوم لپاره پلټون&lt;/h4&gt;
+        &lt;h5&gt;د نغښتې کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;p&gt;کله چې د امر نوم وروسته يو واحد ارزښت مشخص، که دا یو شمېر نه دی او په نښه نه لري (&lt;span class="mono"&gt; @ &lt;/span&gt;)، د پرومټ به فرض دا د کارونکي نوم دی&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;د څرګند کارونه &lt;span class="mono"&gt;کارننوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;کارن پېژند&lt;/th&gt;
+                    &lt;th&gt;کارننوم&lt;/th&gt;
+                    &lt;th&gt;برېښليک&lt;/th&gt;
+                    &lt;th&gt;وروستۍ ننوتنه&lt;/th&gt;
+                    &lt;th&gt;ړنګول شوی&lt;/th&gt;
+                    &lt;th&gt;د&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;جې سمېټ&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;د افغانستان د ولسي جرګې غړي&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;جېسمېټسن&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;کارنانو لړ په يو DNN خونديتوب رول&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;کارن پېژند&lt;/th&gt;
+                    &lt;th&gt;کارننوم&lt;/th&gt;
+                    &lt;th&gt;برېښليک&lt;/th&gt;
+                    &lt;th&gt;وروستۍ ننوتنه&lt;/th&gt;
+                    &lt;th&gt;ړنګول شوی&lt;/th&gt;
+                    &lt;th&gt;د&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;پالنګر&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;د یکشنبې ١&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;د بشري حقونو نړيوالې ورځې په مناسبت&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;جې سمېټ&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;د افغانستان د سولې لپاره د امريکا ځانګړی استازی&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>په پورټل کې د يو نوی کارن ریکارډ جوړوي</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>.که چېرې کارن ګڼون باوري وي .تلواله سم دی که چېرې نه وي ټاکل شوی</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>د کارن برېښليک پته</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>د کارن لومړنی نوم</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>د کارن وروستي نوم</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>.که سم وي، د کارن برېښليک پته ته به د غونډال برېښليک لېږل کيږي د برېښليک ډول ټاکل شوی
+            د ثبت ډول. که چېرې دا نه وي تېر شوی، د تلواله پورټل امستنې به کتل شي. که چېرې د سایټ
+            د ثبت حالت ته نه ټاکل شوی، نه برېښنالیک به پرته له دې چې د ارزښت لېږل &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>د کارن ګڼون تېرنويې. .که چېرې نه وي ټاکل شوی، نو يوه ناڅاپي تېرنويې به جوړه شي يادونه چې پرته له تاسو
+            دي د کارونکي مجبوروي چې د دوی د رمز بیا، تاسو باید ډاډه شي چې &lt;em&gt;څوک&lt;/em&gt; د تېرنويې خبرتياوې.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>د کارن کارننوم</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;نوی کارن جوړول&lt;/h4&gt;
+    &lt;p&gt;دا يوه ناڅاپي تېرنويې توليدوي او نوې جوړ شوي کارن ته يې ټاکي. د نندارتون نوم په نښلولو سره جوړيږي
+      لومړی او وروستنی نوم. یادونه وکړئ چې ځکه چې "وان دورن" یو ځای لري، موږ اړتیا لرو دا په دوه ګوني حوالو کې وتړو. د
+      د پایلې ښودنې نوم به "Erik van Doorne" وي.&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>د کارن لپاره د تېرنويې بياټاکلو توکي ټاکي. &lt;em&gt;د کارن تېرنويې په خپلکارې توګه بيا نه ټاکي&lt;/em&gt;. تلواله
+    .دا بولۍ به کارن ته د بياټاکلو تېرنويې برېښليک لېږلی تاسو دا چلند په ټاکل سره بدلولی شئ &lt;code&gt;--notify&lt;/code&gt;    د يو ارزښت سره جنډه &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>د کارن پېژند چې ته يې د تېرنويې بياټاکنې تړنه لېږل کيږي.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>.که سم وي، د کارن برېښليک پته ته به د غونډال برېښليک لېږل کيږي</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>تاسو ته د دې وړتیا ورکوي چې د ټاکل شوي کارن سره تړلي بېلابېل ارزښتونه وټاکئ.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>د کارن د منلو انکړ.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>.د کارن لپاره د ښودلو نوم</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>.د برېښليک پته چې د کارن لپاره وټاکل شي</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>.د کارن لومړنی نوم</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>.د اوسمهالېدو لپاره د کارن کارن پېژند دا ارزښت اړين دی، خو که تاسو د وروسته د لومړي استدلال په توګه د ارزښت تېر شي
+                    د امر نوم، تاسو نه غواړم چې په څرګنده توګه د کارولو &lt;span class="mono"&gt;پېژند --&lt;/span&gt; بیرغ. (د مثالونو لاندې وګورئ)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>.د کارن وروستي نوم</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>.د کارن لپاره د ټاکل کېدو نوې تېرنويې تېرنويې بايد د سایټ د تېرنويې د اصولو سره سم سم وي.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>.د کارن نوم چې د کارن لپاره وټاکل شي</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;کارن منل/نه منل&lt;/h4&gt;
+        &lt;p&gt;
+            د 345 سره د يو کارونکي ID د کاروونکي تصویب / UnApproves. په دې مثال، رښتيا ده د د تېر شو &lt;span class="mono"&gt;-- منل&lt;/span&gt;            جنډه
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;د کارن نوم بدلول&lt;/h4&gt;
+        &lt;p&gt;د 345 ته د يو کارونکي ID سره د کاروونکي د کارن نوم بدلوي &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;د کارننوم ځانتياوې بدلول&lt;/h4&gt;
+        &lt;p&gt;
+            د لومړي، وروستۍ، او د کارن د ښودلو نوم سره د يو ID د 345. يادونه &lt;em&gt;جان&lt;/em&gt; او &lt;em&gt;سمېت&lt;/em&gt;            نه د اړتیا چې د quotation سره محاصره شي خو &lt;em&gt;جاني سمېت&lt;/em&gt; نه ځکه چې دا له يوې کلمې څخه زيات دی.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>تاسو ته اجازه درکوي چې د اوسني کارن د معلوماتو وښيي، يا د خپل کارن ID، کارن نوم يا برېښناليک پته يو کارن ترلاسه.
+    ملاتړ جزوي لټون. . لومړنی موندلی کارن بيايي</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>کارن بولۍ</value></data><data name="Answer.Help" xml:space="preserve"><value>د تېرنويې پوښتنې ته ځواب وليکﺉ.</value></data><data name="Answer.Required" xml:space="preserve"><value>تاسو بايد د تېرنويې ځواب ورکړﺉ.</value></data><data name="Answer.Text" xml:space="preserve"><value>د تېرنويې ځواب:</value></data><data name="Question.Help" xml:space="preserve"><value>.د تېرنويې پوښتنه وليکﺉ چې د تېرنويې د اخيستلو پر مهال وکارول شي</value></data><data name="Question.Required" xml:space="preserve"><value>تاسو بايد د تېرنويې يوه پوښتنه وټاکئ.</value></data><data name="Question.Text" xml:space="preserve"><value>د تېرنويې پوښتنه:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>د ټاکلو شرطونو سره سم</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>د ټاکلو شرطونو سره نه دی منلی</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>ړنګول غوښتل شوي</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>کارن د کارونې شرطونه منلي دي</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>کارن د کارونې د قواعدو سره نه دی منلی</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>کارن د سایټ نه د ړنګولو غوښتنه کړې ده</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>کاروونکي د معلوماتو د رضایت میکانیزم له لارې د دې سایټ د کارولو او محرمیت بیان شرایطو سره موافقه کړې</value></data><data name="LastConsented.Help" xml:space="preserve"><value>د دې سایټ د شرایطو سره د کارونکي موافقت وروستۍ وخت. که چېرې د هغه وخت نه دا شرطونه بدل شوي وي، نو کاروونکی کېدای شي چې د موافقې په توګه نښه شي</value></data><data name="LastConsented.Text" xml:space="preserve"><value>وروستۍ منل شوې نېټه</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>ړنګول شوي کارنانو لرې کول</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>ړنګول شوي کارنانو د تل لپاره لرې کول غواړﺉ؟ .تاسو دا چار ناکړولی شئ</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>ټول ړنګول شوي کارنانو لرې کړل شول</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>ټول کارنانو نه شي ړنګولی</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Redigera innehåll</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Text/HTML-modulen återger vanlig text, rik text eller HTML. Fem olika redigeringsvyer finns tillgängliga: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Grundläggande textruta / Text&lt;/strong&gt;: Renderar grundläggande text och HTML-taggar.  Text som skrivs in på en ny rad återges som en radbrytning. Textformatet är formatet Normal, som anges i din formatmall.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Grundläggande textruta / HTML&lt;/strong&gt;: Visar grundläggande text i HTML-format.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Grundläggande textruta / Raw&lt;/strong&gt;: Visar grundläggande text i HTML-format. Text som skrivs in på en ny rad återges inte som en radbrytning.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / HTML&lt;/strong&gt;: Låter dig klistra in HTML från andra källor.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / Design&lt;/strong&gt;: En full ordbehandlare eller WYSIWYG (What You See is What You Get) redaktör med funktioner som hyperlänkar, e-länkar, File Manager bildgalleri, punkter, stavningskontroll och mer.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Dessutom stödjer modulen även versionshantering och arbetsflöde.  I Community Edition finns två arbetsflödeslägen - Direkt publicering och Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Klicka här för att ange ditt innehåll</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Välj "Redigera innehåll" från åtgärdsmenyn Redigera (pennaikonen).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Du måste vara i redigeringsläge för att ange innehåll, och sedan kan du använda Modul Action Menu eller Modul Action Buttons för att hantera innehåll</value></data><data name="Workflow.Action" xml:space="preserve"><value>Arbetsflöde</value></data><data name="MyWork.Action" xml:space="preserve"><value>Mitt arbete</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Fet</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Indrag</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Kursiv</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Indrag</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Understrykning</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Avbryt</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Skapa länk</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Redigera</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Justera centrum</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Justera vänster</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Justera höger</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Ordnad lista</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Spara</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Oordnad lista</value></data></root>

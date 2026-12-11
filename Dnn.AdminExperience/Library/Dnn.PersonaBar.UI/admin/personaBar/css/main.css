@@ -32,6 +32,92 @@ body {
     background: none transparent;
 }
 
+/*
+ * MRK Platform admin form controls.
+ *
+ * The Persona Bar reset intentionally removes padding from every element. Some
+ * extensions render plain form controls or load their component stylesheet
+ * before this reset, which leaves entered text touching the control border.
+ * Keep this fix inside the admin iframe and avoid adding any public-page asset.
+ */
+#personabar-panels input[type="text"]:not([class*="tag-input"]):not([class*="token-input"]),
+#personabar-panels input[type="email"],
+#personabar-panels input[type="password"],
+#personabar-panels input[type="search"],
+#personabar-panels input[type="tel"],
+#personabar-panels input[type="url"],
+#personabar-panels input[type="number"],
+#personabar-panels .dnn-ui-common-single-line-input {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding-block: 8px !important;
+    padding-inline: 12px !important;
+}
+
+#personabar-panels textarea,
+#personabar-panels .dnn-ui-common-multi-line-input {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding-block: 10px !important;
+    padding-inline: 12px !important;
+}
+
+#personabar-panels select {
+    box-sizing: border-box;
+    max-width: 100%;
+    padding-block: 7px;
+    padding-inline: 12px 34px;
+}
+
+#personabar-panels .dnn-grid-system,
+#personabar-panels .dnn-grid-cell,
+#personabar-panels .dnn-ui-common-input-group,
+#personabar-panels .input-tooltip-container {
+    min-width: 0;
+    max-width: 100%;
+}
+
+#personabar-panels textarea:focus-visible {
+    outline: 2px solid #8f80ff;
+    outline-offset: 2px;
+}
+
+/* MRK Platform: small compositor-friendly feedback, scoped to the admin iframe. */
+button,
+a.primarybtn,
+a.secondarybtn,
+a.plainbtn,
+.menu-item,
+.menu-link {
+    transition: background-color 130ms ease, border-color 130ms ease, color 130ms ease, transform 130ms ease;
+}
+
+button:not(:disabled):hover,
+a.primarybtn:not(.disabled):hover,
+a.secondarybtn:not(.disabled):hover,
+a.plainbtn:not(.disabled):hover {
+    transform: translateY(-1px);
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible {
+    outline: 2px solid #8f80ff;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    button,
+    a.primarybtn,
+    a.secondarybtn,
+    a.plainbtn,
+    .menu-item,
+    .menu-link {
+        transition: none;
+    }
+}
+
 .clear {
     clear: both;
 }

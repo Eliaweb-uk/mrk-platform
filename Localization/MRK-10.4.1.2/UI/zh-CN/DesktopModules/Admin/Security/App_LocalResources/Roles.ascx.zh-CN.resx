@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Name.Header" xml:space="preserve"><value>姓名</value></data><data name="Description.Header" xml:space="preserve"><value>说明</value></data><data name="Fee.Header" xml:space="preserve"><value>费用</value></data><data name="Every.Header" xml:space="preserve"><value>每</value></data><data name="Period.Header" xml:space="preserve"><value>期间</value></data><data name="Trial.Header" xml:space="preserve"><value>审判</value></data><data name="Public.Header" xml:space="preserve"><value>公共</value></data><data name="Auto.Header" xml:space="preserve"><value>汽车</value></data><data name="AddContent.Action" xml:space="preserve"><value>添加新角色</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>安全角色</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;关于角色&lt;/h1&gt;&lt;p&gt;管理员可以管理为其网站定义的安全角色。 该模块允许您添加新的安全角色、修改现有安全角色、删除安全角色并管理分配给安全角色的用户。&lt;/p&gt;</value></data><data name="plRoleGroups.Text" xml:space="preserve"><value>按角色组筛选:</value></data><data name="plRoleGroups.Help" xml:space="preserve"><value>选择角色组以查看该组中的角色。</value></data><data name="AddGroup.Action" xml:space="preserve"><value>添加新角色组</value></data><data name="UserRoles.Text" xml:space="preserve"><value>管理用户</value></data><data name="UserSettings.Action" xml:space="preserve"><value>用户设置</value></data><data name="UserCount.Header" xml:space="preserve"><value>用户</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>グループモジュールの設定</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>表示する役割を含む役割グループを選択します。</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>デフォルトの役割グループ</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>ユーザが新しいグループを作成するページを選択します。</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>ユーザがグループをフィルタリングできるようにするには、このボックスをチェックします。</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>グループ検索を有効にする</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>ページごとに表示するグループの数を入力します。</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>ページサイズ</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>グループリストのソート方向を選択します。</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>ソート方向</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>グループリストをソートするフィールドを選択します。</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>ソートするリストの条件</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>グループリストの表示をカスタマイズするには、デフォルトのテンプレートを変更できます。  一般的なトークンは以下の通りである。 &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>グループリストテンプレート</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>現在のユーザが属するグループのみを表示するには、このボックスをチェックします。</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>ユーザグループのみ表示</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>新しいグループを作成するときにグループモデラの承認が必要な場合、このボックスをチェックします。</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>グループの作成には承認が必要です</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>ユーザが特定のグループを見るために行くページを選択します。</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>グループリストの表示をカスタマイズするには、デフォルトのテンプレートを変更できます。  一般的なトークンは以下の通りである。 &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>無効なページサイズが指定されています。 (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>モジュールを表示するモードを選択します。</value></data><data name="ViewMode.Text" xml:space="preserve"><value>モジュールビューモード</value></data></root>

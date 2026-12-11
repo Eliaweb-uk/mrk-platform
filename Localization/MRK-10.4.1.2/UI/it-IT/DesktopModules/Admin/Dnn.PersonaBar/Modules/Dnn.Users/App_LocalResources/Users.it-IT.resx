@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>Tutti</value></data><data name="Deleted.Text" xml:space="preserve"><value>Cancellato</value></data><data name="nav_Users.Text" xml:space="preserve"><value>Utenti</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>Utenti registrati e non</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>Superutenti</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>Non autorizzato</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>Cerca gli utenti</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>Impostazioni dell'account</value></data><data name="Add.Text" xml:space="preserve"><value>Aggiungi</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Iniziare a digitare per aggiungere un ruolo a questo utente.</value></data><data name="Approved.Help" xml:space="preserve"><value>Indica se questo utente è autorizzato per il sito.</value></data><data name="Approved.Text" xml:space="preserve"><value>Autorizzato:</value></data><data name="Authorized.Header" xml:space="preserve"><value>Stato</value></data><data name="Authorized.Text" xml:space="preserve"><value>Autorizzato</value></data><data name="btnApply.Text" xml:space="preserve"><value>Applica</value></data><data name="btnCancel.Text" xml:space="preserve"><value>Annulla</value></data><data name="btnCreate.Text" xml:space="preserve"><value>Crea</value></data><data name="btnSave.Text" xml:space="preserve"><value>Salva</value></data><data name="Cancel.Text" xml:space="preserve"><value>Annulla</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>Questo sito è configurato per richiedere agli utenti di inserire una domanda e risposta per ricevere promemoria della password.  Questa configurazione è incompatibile con gli amministratori che aggiungono utenti, quindi è stata disabilitata per questo sito.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>La configurazione richiede all'utente di inserire una domanda e una risposta per il promemoria della password.  Quando viene applicata questa impostazione, gli amministratori non possono modificare la password di un utente, pertanto la funzionalità è stata disabilitata per questo sito.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>Cambia password</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>Password cambiata con successo</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>Autorizzare l'utente</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>Forzare la modifica della password</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>Non autorizzare l'utente</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>Sblocca il tuo account</value></data><data name="Created.Header" xml:space="preserve"><value>Unito</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>La data in cui è stato creato l'account utente.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>Data di creazione:</value></data><data name="Delete.Text" xml:space="preserve"><value>Cancella</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>Sei sicuro di voler rimuovere il tag '{0}'role from'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>Sei sicuro di voler eliminare questo utente?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>Elimina utente</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>Rendere utente regolare</value></data><data name="DisplayName.Help" xml:space="preserve"><value>Immettere un nome visualizzato.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>Nome: Nome del prodotto</value></data><data name="Email.Header" xml:space="preserve"><value>Email</value></data><data name="Email.Help" xml:space="preserve"><value>Inserisci un indirizzo email valido.</value></data><data name="Email.Text" xml:space="preserve"><value>Indirizzo e-mail:</value></data><data name="Expires.Header" xml:space="preserve"><value>Scade</value></data><data name="FirstName.Help" xml:space="preserve"><value>Inserisci un nome.</value></data><data name="FirstName.Text" xml:space="preserve"><value>Nome: Il tuo nome</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>Forzare la modifica della password</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>Indica se questo utente è eliminato.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>Cancellato:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>Indica se l'utente è attualmente online.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>L'utente è online:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>È proprietario</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>La data in cui questo utente è stato attivo sul sito.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>Data di ultima attività:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>La data in cui questo utente è stato bloccato per l'ultima volta dal sito a causa di ripetitivi accessi non riusciti.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>Data di ultimazione:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>La data dell'ultimo accesso al sito da parte di questo utente.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>Data di nascita:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>La data in cui l'utente ha modificato la password per l'ultima volta.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>Ultimo cambiamento di password:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>Indica se l'utente è attualmente bloccato dal sito a causa di ripetitivi accessi non riusciti.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>Bloccato fuori:</value></data><data name="UserId.Text" xml:space="preserve"><value>Nome utente:</value></data><data name="UserId.Help" xml:space="preserve"><value>L'identificatore univoco dell'utente.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>Impostazioni del profilo</value></data><data name="ManageRoles.title" xml:space="preserve"><value>Ruoli degli utenti</value></data><data name="ManageSettings.title" xml:space="preserve"><value>Impostazioni dell'account</value></data><data name="Name.Header" xml:space="preserve"><value>Nome</value></data><data name="Never.Text" xml:space="preserve"><value>Mai</value></data><data name="NoRoles.Text" xml:space="preserve"><value>Nessun ruolo trovato.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>Il sito e' attualmente in costruzione.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>Devi inserire una password valida.  Si prega di verificare con l'amministratore del sito se non si conoscono i requisiti della password.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>Gestione delle password</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>La tua nuova password non è stata accettata per motivi di sicurezza.  Inserisci una password che non hai mai usato prima ed è abbastanza lunga e complessa da soddisfare i requisiti di complessità della password del sito.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>La tua nuova password non è stata accettata per motivi di sicurezza. Scegli una password che non sia stata utilizzata prima.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>Se il nome utente inserito è corretto, dovresti ricevere una nuova email a breve con un link per reimpostare la password.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>La nuova password e la password di conferma devono corrispondere.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>Inserisci nuovamente la tua nuova password per confermare.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>Conferma la password:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>Inserisci la nuova password.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>Nuova password:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>Scrivi a Super User</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>Sei sicuro di voler rimuovere definitivamente questo utente?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>Rimuovi utente permanentemente</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>Invia Password Reset Link</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>Ripristina utente</value></data><data name="Role.Header" xml:space="preserve"><value>Ruolo</value></data><data name="Roles.Title" xml:space="preserve"><value>Ruoli</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>Pagina {0} di {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>Mostra {0}-{1} di {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>Invia e-mail</value></data><data name="Start.Header" xml:space="preserve"><value>Inizio</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>Indica se questo utente è costretto ad aggiornare la password.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>Aggiornare la password:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>Utente autorizzato con successo.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>Utente eliminato con successo.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>La cartella che memorizza i file di questo utente.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>Cartella utente:</value></data><data name="Username.Help" xml:space="preserve"><value>Inserisci un nome utente. Deve avere almeno la lunghezza minima configurata e deve essere un valore alfanumerico.</value></data><data name="Username.Text" xml:space="preserve"><value>Nome utente:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>L'utente deve aggiornare la password al prossimo login.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>Utente ripristinato con successo</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} 1 utente per pagina</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>Mostra {0}-{1} di {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>Utente non autorizzato con successo.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>Utente aggiornato con successo.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>Visualizza il profilo</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>Aggiungi utente</value></data><data name="Confirm.Help" xml:space="preserve"><value>Immettere nuovamente la password per confermare.</value></data><data name="Confirm.Text" xml:space="preserve"><value>Conferma la password:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>La password e la password di conferma devono corrispondere.</value></data><data name="LastName.Help" xml:space="preserve"><value>Inserisci un cognome.</value></data><data name="LastName.Text" xml:space="preserve"><value>Nome e Cognome:</value></data><data name="Notify.Text" xml:space="preserve"><value>Invia una e-mail al nuovo utente</value></data><data name="Password.Help" xml:space="preserve"><value>Inserisci una password per questo utente.</value></data><data name="Password.Text" xml:space="preserve"><value>Password:</value></data><data name="Random.Help" xml:space="preserve"><value>Seleziona questa casella per generare una password casuale.</value></data><data name="Random.Text" xml:space="preserve"><value>Password casuale</value></data><data name="UserCreated.Text" xml:space="preserve"><value>Utente creato con successo.</value></data><data name="Confirm.Required" xml:space="preserve"><value>È necessario fornire una conferma della password.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>Il nome visualizzato non è valido.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>Nome visualizzato è obbligatorio.</value></data><data name="Email.RegExError" xml:space="preserve"><value>Devi inserire un indirizzo email valido.</value></data><data name="Email.Required" xml:space="preserve"><value>Email è richiesta.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>Il nome non è valido.</value></data><data name="FirstName.Required" xml:space="preserve"><value>Nome è obbligatorio.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>Il cognome non è valido.</value></data><data name="LastName.Required" xml:space="preserve"><value>Il cognome è obbligatorio.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>È necessario fornire una conferma della password.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>È necessario fornire una password.</value></data><data name="Password.Required" xml:space="preserve"><value>È necessario fornire una password.</value></data><data name="Username.RegExError" xml:space="preserve"><value>Il nome utente inserito non è valido.</value></data><data name="Username.Required" xml:space="preserve"><value>Nome utente è richiesto.</value></data><data name="noUsers.Text" xml:space="preserve"><value>Nessun utente trovato.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>Mostra: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>Rendere utente regolare</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>Non hai i permessi necessari per eseguire questa azione.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>La risposta della password non è valida.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>La registrazione è fallita. Si prega di riprovare più tardi.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>Non è stato possibile eliminare l'utente.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>Il nome utente deve essere univoco.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>Pagina non trovata.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>Impossibile rimuovere l'utente.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>Impossibile ripristinare l'utente.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>Non è possibile assegnare un ruolo non approvato.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>Impossibile sbloccare l'utente.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>Sbloccare l'utente</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>Utente sbloccato con successo.</value></data><data name="AccountData.Text" xml:space="preserve"><value>Dati dell'account</value></data><data name="False.Text" xml:space="preserve"><value>Falso</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>Spegnito</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>Acceso</value></data><data name="True.Text" xml:space="preserve"><value>Vero</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>Impossibile eliminare l'utente che non è stato eliminato prima. Prova delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>Impossibile leggere il file {0} Data{1}'. Prova a utilizzare il formato AAAA-MM-GG.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>Una email è stata inviata all'utente.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Se si specifica il --{0} Per impostare il flag, esso deve essere impostato su True o False.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>Bandiera non valida '--{0}'. Intendevi --{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>Niente da aggiornare. Si prega di passare uno o più flag con valori da aggiornare sull'utente o digitare 'help set-user' per maggiori informazioni</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>Nessun ID utente passato. Niente da fare.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>Devi specificare una e solo una flag: --{0}, --{1}, o --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>La password utente è stata reimpostata.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>Questo utente non è stato eliminato. Niente da ripristinare.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles non può essere vuoto.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>Per cercare un utente, è necessario specificare --id (UserId), --email (User Email) o --name (Username).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>Data di inizio non può essere inferiore a Data di fine.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>L'utente è già stato eliminato. Vuoi eliminare definitivamente? Usare \"purge-user\"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>L'utente è stato trovato ma il sistema non è in grado di eliminarlo.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>È necessario specificare un ID utente valido come primo argomento o utilizzando il flag --id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>L'Utente è stato definitivamente rimosso dal sito.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Aggiungere un ruolo a un utente&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;Aggiungere un ruolo multi-word a un utente&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;Aggiungere più ruoli a un utente&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>Aggiungere uno o più ruoli di sicurezza DNN a un utente.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>Data di fine del ruolo.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>ID utente dell'utente a cui verranno aggiunti i ruoli. Se un numero viene passato come primo argomento, non è necessario
+            Come utilizzare il &lt;span class="mono"&gt;--id&lt;/span&gt; Flag esplicitamente</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>Stringa di nomi di ruolo DNN delimitati da virgole da applicare all'utente.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>Data di entrata in vigore del ruolo.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>Impossibile trovare il ruolo{0} '{1}Il parametro --roles accetta solo ruoli esistenti.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>Elimina l'utente specificato dal portale. Dopo la cancellazione, l'utente può ancora essere recuperato. Per eliminare definitivamente l'utente, seguire questo comando con il &lt;code&gt;purge-user&lt;/code&gt; - Comando.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>L'ID utente dell'utente. Se il flag non viene utilizzato, l'ID utente deve essere il primo argomento.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>Se è vero, il &amp;quot;Annullare la registrazione utente&amp;quot; Una email di notifica verrà inviata (tipicamente all'amministratore del sito)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Eliminare un utente&lt;/h4&gt;
+    &lt;p&gt;Questa eliminazione è l'utente con un ID utente di 345. L'utente non viene eliminato definitivamente a questo punto. È in una sorta di cestino del riciclaggio. Puoi usare &lt;code&gt;get-user 345&lt;/code&gt; Per vedere i dettagli dell'utente e vedrete che il &lt;code&gt;IsDeleted&lt;/code&gt; La proprietà è ora True.  Quindi, puoi usare il &lt;code&gt;restore-user&lt;/code&gt; Per recuperare il record utente, è possibile utilizzare il comando o recuperare l'utente utilizzando l'interfaccia utente di DNN. Se si vuole eliminare definitivamente l'utente, allora è necessario eseguire un secondo comando: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;Questa è la forma più esplicita del codice sopra.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;Eliminare un utente e inviare una notifica&lt;/h4&gt;
+    &lt;p&gt;Questa eliminazione elimina l'utente con ID utente 345 e invia una notifica via email. Come sopra, l'utente non viene eliminato definitivamente a questo punto. Se si vuole eliminare definitivamente l'utente, allora è necessario eseguire un secondo comando: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;Questa è la forma più esplicita del codice sopra.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>L'indirizzo email dell'utente che viene recuperato. Puoi usare l'asterisco (&lt;span class="mono"&gt; * &lt;/span&gt;) come carattere jolly
+          Per indicare 0 o più caratteri.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>Specifica esplicitamente l'UserId per l'utente che viene recuperato.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>Il nome utente per l'utente che viene recuperato. Puoi usare l'asterisco (&lt;span class="mono"&gt; * &lt;/span&gt;) come carattere jolly
+          Per indicare 0 o più caratteri.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Ottieni utente corrente&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;Ottieni utente per ID utente&lt;/h4&gt;
+
+    &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--id&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Quando si specifica un singolo valore dopo il nome del comando, se è un numero intero, Prompt presume che sia un ID utente&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--id&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Puoi usare esplicitamente il &lt;span class="mono"&gt;--id&lt;/span&gt; Bandiera per evitare confusione&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;UserId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome utente&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Email&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cognome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ultimo accesso&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Ricevi utente via e-mail&lt;/h4&gt;
+
+    &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Quando si specifica un singolo valore dopo il nome del comando, se contiene il simbolo at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt presumerà che si tratta di un'e-mail&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Puoi usare esplicitamente il &lt;span class="mono"&gt;--email&lt;/span&gt; Bandiera per evitare confusione&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;UserId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome utente&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Email&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cognome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ultimo accesso&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Ricerca per utente tramite e-mail utilizzando caratteri jolly&lt;/h4&gt;
+    &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;
+      Quando si specifica un singolo valore dopo il nome del comando, se contiene il simbolo at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      Prompt presumerà che si tratta di un'e-mail. Verrà restituito solo il primo record utente corrispondente. Prova ad usare &lt;span class="mono"&gt;list-users&lt;/span&gt;      Seleziona un'opzione se vuoi trovare tutti gli utenti corrispondenti.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;UserId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome utente&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Email&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cognome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ultimo accesso&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Ottieni utente per nome utente&lt;/h4&gt;
+    &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Quando si specifica un valore singolo dopo il nome del comando, se non è un numero e non contiene il simbolo at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt assumerà che si tratta di un nome utente&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Puoi usare esplicitamente il &lt;span class="mono"&gt;--username&lt;/span&gt; Bandiera per evitare confusione&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;UserId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome utente&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Email&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cognome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ultimo accesso&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Ricerca per utente per nome utente usando wildcard&lt;/h4&gt;
+    &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;p&gt;Quando si specifica un valore singolo dopo il nome del comando, se non è un numero e non contiene il simbolo at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt assumerà che si tratta di un nome utente&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (il valore non può avere un simbolo @ o essere interpretato come Integer per questo scopo)
+    (Il mio lavoro)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;UserId&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome utente&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Email&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;DisplayName&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John Smith&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;John.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Cognome&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;Smith.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ultimo accesso&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IsAuthorized&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;vero&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>Trova utenti in base a email o nome utente. Supporta la corrispondenza parziale su Email o Username. Puoi cercare solo per bandiera alla volta. Le bandiere non possono essere combinate.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>Un modello di ricerca da cercare nell'indirizzo e-mail dell'utente. Puoi usare l'asterisco (&lt;span class="mono"&gt; * &lt;/span&gt;) come wildcard per indicare 0 o più caratteri</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>Dimensione della pagina. Max è 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>Numero di pagina per mostrare i record.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>Il nome del ruolo di sicurezza DNN i cui membri si desidera elencare. IMPORTANTE: la ricerca con caratteri jolly NON è attivata per questo flag al momento. I nomi dei ruoli non fanno distinzione tra maiuscole e minuscole, ma la spaziatura deve corrispondere.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>Un modello di ricerca da cercare nel nome utente. Puoi usare l'asterisco (&lt;span class="mono"&gt; * &lt;/span&gt;) come wildcard per indicare 0 o più caratteri</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Elenco di tutti gli utenti nel portale corrente&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;Ricerca per utenti per email&lt;/h4&gt;
+        &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;p&gt;Quando si specifica un singolo valore dopo il nome del comando, se contiene il simbolo at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt assumerà che si tratta di un'e-mail&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;UserId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nome utente&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Email&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Cognome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ultimo accesso&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ricerca di utenti per email usando wildcard&lt;/h4&gt;
+        &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;p&gt;Quando si specifica un singolo valore dopo il nome del comando, se contiene il simbolo at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt assumerà che si tratta di un'e-mail&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--email&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;UserId&lt;/th&gt;
+                    &lt;th&gt;Nome utente&lt;/th&gt;
+                    &lt;th&gt;Email&lt;/th&gt;
+                    &lt;th&gt;DisplayName&lt;/th&gt;
+                    &lt;th&gt;Nome&lt;/th&gt;
+                    &lt;th&gt;Cognome&lt;/th&gt;
+                    &lt;th&gt;Ultimo accesso&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;John Smith&lt;/td&gt;
+                    &lt;td&gt;John.&lt;/td&gt;
+                    &lt;td&gt;Smith.&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;Testi di Jerry Smithson&lt;/td&gt;
+                    &lt;td&gt;Jerry.&lt;/td&gt;
+                    &lt;td&gt;Smithson&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ricerca per utenti per nome utente&lt;/h4&gt;
+        &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;p&gt;Quando si specifica un valore singolo dopo il nome del comando, se non è un numero e non contiene il simbolo at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt assumerà che si tratta di un nome utente&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;UserId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nome utente&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Email&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;DisplayName&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John Smith&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;John.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Cognome&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Smith.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ultimo accesso&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IsAuthorized&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;vero&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Creato&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;È cancellato&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;false&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ricerca per utente per nome utente usando wildcard&lt;/h4&gt;
+        &lt;h5&gt;Uso implicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;p&gt;Quando si specifica un valore singolo dopo il nome del comando, se non è un numero e non contiene il simbolo at (&lt;span class="mono"&gt; @ &lt;/span&gt;), Prompt assumerà che si tratta di un nome utente&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;Uso esplicito di &lt;span class="mono"&gt;--username&lt;/span&gt; bandiera&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;UserId&lt;/th&gt;
+                    &lt;th&gt;Nome utente&lt;/th&gt;
+                    &lt;th&gt;Email&lt;/th&gt;
+                    &lt;th&gt;Ultimo accesso&lt;/th&gt;
+                    &lt;th&gt;È cancellato&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;jsmithson&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Elenco degli utenti in un ruolo di sicurezza DNN&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;UserId&lt;/th&gt;
+                    &lt;th&gt;Nome utente&lt;/th&gt;
+                    &lt;th&gt;Email&lt;/th&gt;
+                    &lt;th&gt;Ultimo accesso&lt;/th&gt;
+                    &lt;th&gt;È cancellato&lt;/th&gt;
+                    &lt;th&gt;IsAuthorized&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;admin&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;tuser1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;jsmith&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00&lt;/td&gt;
+                    &lt;td&gt;false&lt;/td&gt;
+                    &lt;td&gt;vero&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>Crea un nuovo record Utente nel portale</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>Se l'account utente è autorizzato. Valore predefinito true se non specificato.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>Indirizzo email dell'utente</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>Il nome dell'utente</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>Il cognome dell'utente</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>Se è true, l'email di sistema verrà inviata all'utente all'indirizzo email dell'utente. Il tipo di email viene determinato
+            dal tipo di registrazione. Se questo non viene passato, le impostazioni predefinite del portale saranno osservate. Se il sito è
+            Se la modalità di registrazione è impostata su Nessuna, non verrà inviata alcuna e-mail indipendentemente dal valore di &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>La password per l'account utente. Se non viene specificato, verrà generata una password casuale. Si noti che a meno che non
+            Se state forzando l'utente a reimpostare la password, dovreste assicurarvi che &lt;em&gt;qualcuno&lt;/em&gt; Viene notificata la password.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>Il nome utente dell'utente</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Creare un nuovo utente con solo i valori richiesti&lt;/h4&gt;
+    &lt;p&gt;Questo genera una password casuale e la assegna all'utente appena creato. Il nome visualizzato viene generato concatenando
+      Il nome e il cognome. Notare che poiché "van Doorne" contiene uno spazio, dobbiamo racchiuderlo tra virgolette. Il
+      Il nome visualizzato risultante sarà "Erik van Doorne".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>Imposta il token di reimpostazione della password per l'utente. &lt;em&gt;Non reimposta automaticamente la password dell'utente&lt;/em&gt;. Per impostazione predefinita,
+    Questo comando invierà l'email di reimpostazione della password all'utente. È possibile ignorare questo comportamento specificando il &lt;code&gt;--notify&lt;/code&gt;    Flag con un valore di &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>ID utente dell'utente a cui inviare il link per reimpostare la password.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>Se è true, l'email di sistema verrà inviata all'utente all'indirizzo email dell'utente.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>Consente di impostare vari valori relativi all'utente specificato.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>Stato di approvazione dell'utente.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>Il nome da visualizzare per l'utente.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>L'indirizzo email da impostare per l'utente.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>Il nome dell'utente.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>UserId per l'utente che viene aggiornato. Questo valore è obbligatorio, ma se si passa il valore come primo argomento dopo il
+                    Il nome del comando, non è necessario utilizzare esplicitamente il &lt;span class="mono"&gt;--id&lt;/span&gt; flag. (vedi gli esempi sotto)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>Il cognome dell'utente.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>La nuova password da assegnare all'utente. La password deve essere valida secondo le regole del sito.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>Il nome utente da impostare per l'utente.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Approvare/Non approvare un utente&lt;/h4&gt;
+        &lt;p&gt;
+            Approva/Non approva l'utente con un ID utente di 345. In questo esempio, true viene passato per il &lt;span class="mono"&gt;--approve&lt;/span&gt;            bandiera.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;Cambiare il nome utente di un utente&lt;/h4&gt;
+        &lt;p&gt;Cambia il nome utente dell'utente con un ID utente di 345 a &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;Modificare il nome di un utente&lt;/h4&gt;
+        &lt;p&gt;
+            Imposta il nome, l'ultimo e il nome visualizzato per l'utente con ID 345. Si noti che &lt;em&gt;John.&lt;/em&gt; e &lt;em&gt;Smith.&lt;/em&gt;            Non hanno bisogno di essere circondati da citazioni ma &lt;em&gt;Testi di Johnny Smith&lt;/em&gt; Non lo fa, poiché è più di una parola.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Consente di visualizzare le informazioni dell'utente corrente o recuperare un utente per il suo ID utente, nome utente o indirizzo e-mail.
+    Supporta la ricerca parziale. Restituisce il primo utente trovato.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Comandi utente</value></data><data name="Answer.Help" xml:space="preserve"><value>Inserisci una risposta alla domanda relativa alla password.</value></data><data name="Answer.Required" xml:space="preserve"><value>Devi fornire una risposta con password.</value></data><data name="Answer.Text" xml:space="preserve"><value>Risposta: Password di accesso</value></data><data name="Question.Help" xml:space="preserve"><value>Inserisci una domanda di password da utilizzare per recuperare la password.</value></data><data name="Question.Required" xml:space="preserve"><value>Devi fornire una domanda di password.</value></data><data name="Question.Text" xml:space="preserve"><value>Domanda: Rispondi alla domanda</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Acconsentito ai termini</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Non ha acconsentito ai termini</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Rimozione richiesta</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>L'utente ha accettato le condizioni d'uso</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>L'utente non ha accettato le condizioni d'uso</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>L'utente ha richiesto la rimozione dal sito</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>L'utente ha accettato le condizioni d'uso e l'informativa sulla privacy di questo sito attraverso il meccanismo di consenso dei dati</value></data><data name="LastConsented.Help" xml:space="preserve"><value>L'ultima volta che l'utente ha acconsentito ai termini di questo sito. Se i termini sono stati modificati da allora, l'utente può essere contrassegnato come non avendo acconsentito</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Ultimo consenso il</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Rimuovi utenti eliminati</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Vuoi rimuovere definitivamente gli utenti eliminati? Non è possibile annullare questa operazione.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Tutti gli utenti eliminati sono stati rimossi</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Impossibile rimuovere tutti gli utenti</value></data></root>

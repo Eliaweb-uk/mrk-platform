@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleControlText.Text" xml:space="preserve"><value>&lt;%@ Control AutoEventWireup="false" Inherits="DotNetNuke.Web.Razor.RazorModuleBase" %&gt;</value></data><data name="ControlTitle_createmodule.Text" xml:space="preserve"><value>יצור מודול</value></data><data name="SourceFile.Text" xml:space="preserve"><value>תסריט מקור - {0}</value></data><data name="plSource.Text" xml:space="preserve"><value>מקור התסריט:</value></data><data name="scriptsLabel.Help" xml:space="preserve"><value>בחר את התסריט שאתה רוצה להשתמש בו מהרשימה.</value></data><data name="scriptsLabel.Text" xml:space="preserve"><value>בחר תסריט:</value></data><data name="plAddPage.Help" xml:space="preserve"><value>סמוך על התיבה הזו כדי ליצור דף בדיקה עבור המודול החדש שלך.</value></data><data name="plAddPage.Text" xml:space="preserve"><value>הוסף דף ניסוי?</value></data><data name="plDescription.Help" xml:space="preserve"><value>הזן תיאור עבור המודול.</value></data><data name="plDescription.Text" xml:space="preserve"><value>תיאור:</value></data><data name="plFolder.Help" xml:space="preserve"><value>הזן את שם התיקיה עבור המודול החדש.  התיקיה הזו תהיה ילדה של "DesktopModules/RazorModules"</value></data><data name="plFolder.Text" xml:space="preserve"><value>תיקיה:</value></data><data name="plName.Help" xml:space="preserve"><value>הזן שם ידידותי למודול.</value></data><data name="plName.Text" xml:space="preserve"><value>שם המודול:</value></data><data name="cmdCreate.Text" xml:space="preserve"><value>יצור מודול</value></data><data name="SourceControl.Text" xml:space="preserve"><value>מודול שליטה - {0}</value></data><data name="valFolder.Text" xml:space="preserve"><value>התיקיה נדרשה.&lt;br/&gt;</value></data><data name="valName.Text" xml:space="preserve"><value>השם נדרש.&lt;br/&gt;</value></data><data name="FolderExists.Text" xml:space="preserve"><value>התיקיה שבחרת כבר קיימת.  בבקשה בחר שם אחר.</value></data><data name="ManifestCreationError.Text" xml:space="preserve"><value>הייתה שגיאה בלתי צפויה ביצירת המניפסט.  בבקשה ראה את מראה האירועים עבור מידע נוסף.</value></data><data name="ManifestText.Text" xml:space="preserve"><value>&lt;dotnetnuke type="Package" version="5.0"&gt;
+  &lt;packages&gt;
+    &lt;package name="{0}" type="Module" version="01.00.00"&gt;
+      &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+      &lt;description&gt;{1}&lt;/description&gt;
+      &lt;owner&gt;
+        &lt;name/&gt;
+        &lt;organization/&gt;
+        &lt;url/&gt;
+        &lt;email/&gt;
+      &lt;/owner&gt;
+      &lt;license src="license.txt"/&gt;
+      &lt;releaseNotes src="releaseNotes.txt" /&gt;
+      &lt;dependencies&gt;
+        &lt;dependency type="coreversion"&gt;07.00.00&lt;/dependency&gt;
+        &lt;dependency type="type"&gt;מערכת.&lt;/dependency&gt;
+      &lt;/dependencies&gt;
+      &lt;components&gt;
+        &lt;component type="Module"&gt;
+          &lt;desktopModule&gt;
+            &lt;moduleName&gt;{0}&lt;/moduleName&gt;
+            &lt;foldername&gt;מודולים/{2}&lt;/foldername&gt;
+            &lt;businessControllerClass /&gt;
+            &lt;supportedFeatures /&gt;
+            &lt;moduleDefinitions&gt;
+              &lt;moduleDefinition&gt;
+                &lt;friendlyName&gt;{0}&lt;/friendlyName&gt;
+                &lt;defaultCacheTime&gt;0&lt;/defaultCacheTime&gt;
+                &lt;moduleControls&gt;
+                  &lt;moduleControl&gt;
+                    &lt;controlKey /&gt;
+                    &lt;controlSrc&gt;מודולים של שולחן העבודה/מודולים של הלייזר/{2}/{3}&lt;/controlSrc&gt;
+                    &lt;supportsPartialRendering&gt;שקר&lt;/supportsPartialRendering&gt;
+                    &lt;controlTitle /&gt;
+                    &lt;controlType&gt;תצוגה&lt;/controlType&gt;
+                    &lt;iconFile /&gt;
+                    &lt;helpUrl /&gt;
+                    &lt;viewOrder&gt;0&lt;/viewOrder&gt;
+                  &lt;/moduleControl&gt;
+                &lt;/moduleControls&gt;
+              &lt;/moduleDefinition&gt;
+            &lt;/moduleDefinitions&gt;
+          &lt;/desktopModule&gt;
+        &lt;/component&gt;
+        &lt;component type="File"&gt;
+          &lt;files&gt;
+            &lt;basePath&gt;מודולים של שולחן העבודהName\Rמודול{2}&lt;/basePath&gt;
+            &lt;file&gt;
+              &lt;name&gt;{3}&lt;/name&gt;
+            &lt;/file&gt;
+            &lt;file&gt;
+              &lt;name&gt;{4}&lt;/name&gt;
+            &lt;/file&gt;
+          &lt;/files&gt;
+        &lt;/component&gt;
+      &lt;/components&gt;
+    &lt;/package&gt;
+  &lt;/packages&gt;
+&lt;/dotnetnuke&gt;</value></data><data name="ModuleControlCreationError.Text" xml:space="preserve"><value>הייתה שגיאה בלתי צפויה בעת יצירת הבקרה של המודול.  בבקשה ראה את מראה האירועים עבור מידע נוסף.</value></data><data name="ScriptCopyError.Text" xml:space="preserve"><value>התרחשה שגיאה בלתי צפויה בעת העתק התסריט לתיקיית היעד.  בבקשה ראה את מראה האירועים עבור מידע נוסף.</value></data><data name="ImportControl.ErrorMessage" xml:space="preserve"><value>התרחשה שגיאה בעת ייבוא הבקרה של המודול, בבקשה ראו את יומן האירועים לפרטים נוספים</value></data><data name="TabExists.Text" xml:space="preserve"><value>שם הדף קיים בשם המודול הזה.  המודול נוצר, אך דף הבדיקה לא נוצר.</value></data></root>

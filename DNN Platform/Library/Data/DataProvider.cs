@@ -308,7 +308,7 @@ namespace DotNetNuke.Data
                 IDataReader dr = null;
                 try
                 {
-                    dr = PetaPocoHelper.ExecuteReader(connectionString, CommandType.StoredProcedure, owner + qualifier + "GetDatabaseVersion");
+                    dr = SqlHelper.ExecuteReader(connectionString, CommandType.StoredProcedure, owner + qualifier + "GetDatabaseVersion");
                 }
                 catch (SqlException ex)
                 {

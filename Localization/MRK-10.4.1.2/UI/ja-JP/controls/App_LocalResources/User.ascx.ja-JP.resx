@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFirstName.Text" xml:space="preserve"><value>名前:</value></data><data name="plLastName.Text" xml:space="preserve"><value>姓:</value></data><data name="plUserName.Text" xml:space="preserve"><value>ユーザ名:</value></data><data name="plUserName.Help" xml:space="preserve"><value>ユーザ名を選択してください。  ユーザ名が既に存在する場合は、代替名を選択する機会が与えられます。</value></data><data name="plPassword.Text" xml:space="preserve"><value>パスワード:</value></data><data name="plPassword.Help" xml:space="preserve"><value>パスワードを選択してください。</value></data><data name="plConfirm.Text" xml:space="preserve"><value>確認:</value></data><data name="plConfirm.Help" xml:space="preserve"><value>確認するためにパスワードを再入力してください。</value></data><data name="plEmail.Text" xml:space="preserve"><value>メールアドレス:</value></data><data name="valFirstName.Text" xml:space="preserve"><value>&lt;br&gt;名前が必要です。</value></data><data name="valLastName.Text" xml:space="preserve"><value>&lt;br&gt;姓は必要です。</value></data><data name="valUsername.Text" xml:space="preserve"><value>&lt;br&gt;ユーザ名が必要です。</value></data><data name="valPassword.Text" xml:space="preserve"><value>&lt;br&gt;パスワードが必要です。</value></data><data name="valConfirm1.Text" xml:space="preserve"><value>&lt;br&gt;パスワードの確認が必要です。</value></data><data name="valConfirm2.Text" xml:space="preserve"><value>&lt;br&gt;入力したパスワードの値が一致しません。</value></data><data name="valEmail1.Text" xml:space="preserve"><value>&lt;br&gt;メールアドレスが必要です。</value></data><data name="valEmail2.Text" xml:space="preserve"><value>&lt;br&gt;メールアドレスは有効でなければなりません。</value></data><data name="plFirstName.Help" xml:space="preserve"><value>あなたの名前を入力してください。</value></data><data name="plLastName.Help" xml:space="preserve"><value>姓を入力してください。</value></data><data name="plEmail.Help" xml:space="preserve"><value>メールアドレスを入力してください。</value></data><data name="plWebsite.Text" xml:space="preserve"><value>ウェブサイト:</value></data><data name="plWebsite.Help" xml:space="preserve"><value>ウェブサイトのアドレスを入力してください。</value></data><data name="plIM.Text" xml:space="preserve"><value>インスタントメッセンジャー ID:</value></data><data name="plIM.Help" xml:space="preserve"><value>インスタントメッセンジャー (Skype, Yahoo, Google など) の ID を入力してください。</value></data></root>

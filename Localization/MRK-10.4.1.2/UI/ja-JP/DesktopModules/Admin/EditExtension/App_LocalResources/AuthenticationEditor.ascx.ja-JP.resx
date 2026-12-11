@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>認証タイプ:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>認証システムのタイプ (例: LiveID, OpenID など)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>この認証システムを有効にするにはチェックしてください。</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>起動？</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>この認証システムのログイン制御のソース</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>ログイン制御ソース:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>この認証システムのログオフ制御のソース</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>ログアウト制御ソース:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>この認証システムの設定コントロールのソース</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>設定 コントロールソース:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>認証の設定</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>認証設定を更新</value></data><data name="HostHelp.Text" xml:space="preserve"><value>このエディタでは認証プロバイダを設定します。  ソースファイルの場所を設定し、プロバイダを有効にできます。  プロバイダはウェブサイト管理者に利用可能であり、そのウェブサイトのためにプロバイダを設定できる。</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>このエディタでは認証プロバイダを設定します。 </value></data><data name="NoSettings.Text" xml:space="preserve"><value>この認証システムには設定する設定がありません。</value></data></root>

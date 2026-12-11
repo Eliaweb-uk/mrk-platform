@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Ordner:</value></data><data name="plFolder.Help" xml:space="preserve"><value>Wählen Sie den Exportordner aus, in dem die Vorlage gespeichert werden soll.</value></data><data name="plFile.Text" xml:space="preserve"><value>Name der Vorlage:</value></data><data name="plFile.Help" xml:space="preserve"><value>Geben Sie einen Namen für die Seitenvorlage ein.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Export</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>Exportieren der Seite</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Exportieren der Seite&lt;/h1&gt;&lt;p&gt;Administratoren können Inhalte für die angegebene Seite exportieren.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Beim Export ist ein Fehler aufgetreten.</value></data><data name="Validation.Text" xml:space="preserve"><value>Sie müssen einen Ordner und Vorlagennamen für den Export angeben.</value></data><data name="Root.Text" xml:space="preserve"><value>Wurzel</value></data><data name="plDescription.Help" xml:space="preserve"><value>Geben Sie eine Beschreibung für diese Vorlage ein.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Beschreibung: 100% Polyester</value></data><data name="plContent.Help" xml:space="preserve"><value>Aktivieren Sie dieses Kontrollkästchen, um den Modulinhalt einzuschließen.</value></data><data name="plContent.Text" xml:space="preserve"><value>Inhalt einschließen:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Die Seitenvorlage wurde erstellt, um &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>Sie müssen eine Beschreibung der Vorlage angeben.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>Sie müssen einen Dateinamen für die Vorlage angeben.</value></data></root>

@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>Экспорт қилиш учун камида бир саҳифани танлашингиз керак.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Саҳифалар</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Саҳифалар</value></data><data name="Description.Label" xml:space="preserve"><value>Тасвирлаш</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Уй каталоги</value></data><data name="Title.Label" xml:space="preserve"><value>Сарлавҳа</value></data><data name="Delete.Text" xml:space="preserve"><value>Олиб ташлаш</value></data><data name="Edit.Text" xml:space="preserve"><value>Таҳрирлаш</value></data><data name="Settings.Text" xml:space="preserve"><value>Параметрлар</value></data><data name="View.Text" xml:space="preserve"><value>Кўрсатиш</value></data><data name="Hidden.Text" xml:space="preserve"><value>Саҳифа менюда яширинган</value></data><data name="Cancel.Text" xml:space="preserve"><value>Бекор қилиш</value></data><data name="Continue.Text" xml:space="preserve"><value>Давом этиш</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Ёқтирилмаган тилларни қўшиш тугатилди. Фақат она саҳифага тегишли тиллар қўшилган.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>Локализацияни янгилаш модуллар сони кўплигига қараб бир неча дақиқа вақт талаб қилиши мумкин. Илтимос, жараён тугагунча кутинг.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>Бас, қилинди.</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Саҳифани жойга кўчириб олиш</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Саҳифани ўзидан фарзанд сифатида олиб ташлаш мумкин эмас.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Илтимос, бу саҳифани ўчиришни исташингизни тасдиқланг.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Марҳамат қилиб саҳифани хоҳланган жойга олиб боринг.</value></data><data name="Search.Text" xml:space="preserve"><value>Қидириш</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Саҳифа номи</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Саҳифа сарлавҳаси</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Хатолик юз берди.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Модулни ўчиришни истайсизми? "[MODULETITLE]Бу саҳифадан?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Сайт харитаси</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>Ишончлиликни киритинг (0 ва 1.0 орасида). Бу сайтингиздаги бошқа саҳифалар билан солиштирганда бу саҳифа Google'да қандай ўрин олганини аниқлашда ёрдам беради (0.5 - олдиндан белгиланган).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Саҳифа боши теги</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Ҳар қандай теги киритинг (яъни Бу саҳифа учун HTMLнинг "HEAD" тегида кўрсатилиши керак бўлган META теги (мета-теги)</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Тег қўшиш</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>Номлар</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Ном талаб этилади</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Ном аллақачон мавжуд</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Ном 30 ёки ундан кам ҳарфдан иборат бўлиши керак</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Мазмун</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Мазмун талаб этилади</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Бу тегишли тегни йўқ қилишни хоҳлайсизми?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>Олиб ташлаш</value></data><data name="AddUrl.Text" xml:space="preserve"><value>URL қўшиш</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>Ушбу саҳифа учун URLлар</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL тури</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Юклаб олинган</value></data><data name="None.Text" xml:space="preserve"><value>Йўқ</value></data><data name="Include.Text" xml:space="preserve"><value>Қўшиш</value></data><data name="Exclude.Text" xml:space="preserve"><value>Қолганларини чиқариб ташлаш</value></data><data name="Security.Text" xml:space="preserve"><value>Хавфсизлик</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Хавфсиз алоқа</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Бу саҳифа хавфсиз алоқа (SSL)ни қўллаш учун мажбурий бўлиши керакми ёки йўқлигини кўрсатинг. Бу параметр фақат администратор сайт параметрларида SSL'ни ишга туширган бўлсагина ишга туширилади.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>Индекслашга рухсат бериш</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Бу параметр саҳифани қидирув кросслари индекслаши ёки қилмаслигини назорат қилади. У ROBOTS мета тег учун INDEX/NOINDEX қийматларини қўллайди.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Кэш параметрлари</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Чиқувчи кеш провайдери</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Бу саҳифа учун фойдаланиладиган провайдерни танланг.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Кэш муддати (сонияларда)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Саҳифани кешга жойлаштириш учун вақтни (секундларда) киритинг. Бу тўлиқ сон бўлиши керак.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Параметрларни олдиндан киритиш/чиқариш</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Агар INCLUDE га қўйилса, барча савол-жадвал параметрлари қиймати ўзгаришлари чиқим кешида янги элементни ҳосил қилади. Агар EXCLUDE га қўйилса, сўров string параметрлари кешдаги саҳифани ўзгартириш учун фойдаланилмайди.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Кэш тасдиқлашида параметрларни киритиш</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Кэшланган саҳифалар вариантларида INCLUDED бўлиши керак бўлган (комма билан ажратилган) сўров string параметрлари номлари рўйхати. Бу параметр фақат юқоридаги олдинги режалаштириб қўйилган EXCLUDE талаб string параметрларини кешда сақланган саҳифа вариантларидан чиқариб ташлаш учун тўғри келади.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Кэш тасдиқлашида параметрларни четга чиқариш</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>Кэшланган саҳифалар вариантларидан EXCLUDE қилинадиган (комма билан ажратилган) сўров string параметрлари номлари рўйхати. Бу параметр фақат юқоридаги олдинги қиймат INCLUDE деб белгиланганда, яъни кешдаги саҳифалар ўзгаришларидан сўралаётган string параметрлари киритилгандагина амал қилади.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Сўнгги ўзгариш</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Ушбу саҳифа учун кэшлаш учун максимал вариантлар сонини киритинг. Бу тўлиқ сон бўлиши керак. (Эслатиб ўтамиз, бу хусусият хизматни рад этиш ҳужумларини олдини олади.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Бу саҳифадаги модуллар</value></data><data name="NoModules.Text" xml:space="preserve"><value>Бу саҳифада ҳеч қандай модуллар йўқ.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Кўпроқ</value></data><data name="Appearance.Text" xml:space="preserve"><value>Кўриниши</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Кўринишнинг пастки саҳифаларга нусхасини олиш</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Ҳуқуқларни қуйидаги саҳифаларга кўчириш</value></data><data name="Layout.Text" xml:space="preserve"><value>Таркиби</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Саҳифа контейнери</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Саҳифа услуб варақаси</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Саҳифа мавзуси</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Сайланган мавзу бу саҳифага қўлланилади.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Сайланган кўриниш бу саҳифага қўлланилади.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Танланган контейнер бу саҳифадаги барча модулларга қўлланилади.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Мавзу кўриниши ва контейнерни кўриш</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Бу майдон талаб этилади</value></data><data name="AddPage.Text" xml:space="preserve"><value>Саҳифа қўшиш</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Саҳифа параметрлари</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Бир неча саҳифа қўшиш</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Кўпроқ филтрлар</value></data><data name="Clear.Text" xml:space="preserve"><value>Очиқ</value></data><data name="Apply.Text" xml:space="preserve"><value>_Қўллаш</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Бу саҳифа номи. Сиз киритган матн меню тизимида кўрсатилади.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Менюда кўрсатиш</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Сиз саҳифани асосий навигация менюсига киритиш ёки киритмаслик ҳақида танлаш ҳуқуқига эгасиз. Агар саҳифа менюга киритилмаган бўлса, унда унинг саҳифа URL'ига асосланиб унга боғланиш мумкин.</value></data><data name="Name.Text" xml:space="preserve"><value>Номлар</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Тақвимни ишга тушириш</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Бу саҳифа учун вақт жадвалини ишга тушириш.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Бошлаш санаси</value></data><data name="EndDate.Text" xml:space="preserve"><value>Охири</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Саҳифанинг сарлавҳасини киритинг. Мазкур сарлавҳа браузер ойнаси сарлавҳасида кўрсатилади. SEO учун 50 - 60 белгидан фойдаланиш тавсия этилади</value></data><data name="Keywords.Text" xml:space="preserve"><value>Калит сўзлар</value></data><data name="Tags.Text" xml:space="preserve"><value>Теглар</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Ҳозирги саҳифа</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Сайтингиздаги мавжуд саҳифага қайта йўналтириш.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Мукаммал ёки нисбий URL'га қайта йўналтириш.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Доимий қайта йўналтириш</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Агар клиентга бу саҳифа доимий кўчирилган деб ҳисобланишини хабар қилишни истасангиз, бу қутини танланг. Бу қидирув моторларига ресурсга тўғридан-тўғри боғланиш учун URL'ларини ўзгартиришга имкон беради. Агар LinkType None бўлса, бу эътиборга олинмайди.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Қўнғироқни янги ойнада очиш</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Пайвандни янги браузер ойнасида очиш</value></data><data name="Save.Text" xml:space="preserve"><value>Захиралаш</value></data><data name="Details.Text" xml:space="preserve"><value>Тафсилотлар</value></data><data name="Permissions.Text" xml:space="preserve"><value>Ҳуқуқлар</value></data><data name="Modules.Text" xml:space="preserve"><value>Модуллар</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Кўпроқ</value></data><data name="Created.Text" xml:space="preserve"><value>Яратилган</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] томонидан [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Саҳифа онаси</value></data><data name="Status.Text" xml:space="preserve"><value>Ҳолат</value></data><data name="PageType.Text" xml:space="preserve"><value>Саҳифа тури</value></data><data name="PageId.Text" xml:space="preserve"><value>Саҳифа ID</value></data><data name="Standard.Text" xml:space="preserve"><value>Стандарт</value></data><data name="Existing.Text" xml:space="preserve"><value>Мурожаат</value></data><data name="File.Text" xml:space="preserve"><value>Файл</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>Фақат шу саҳифа учун юкланадиган услублар варақаси. Файл ҳозирги веб-сайтнинг уй каталогида ёки унинг остидаги папкада бўлиши керак.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>саҳифа контейнерини ўрнатиш</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>саҳифа кўринишини белгилаш</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>саҳифа мавзусини қўйиш</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Саҳифага қайтиш</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Ўғирликлар сақланмаган</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Авто</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>Кўриниши қуйидаги саҳифаларга муваффақиятли кўчирилди</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>Ҳуқуқлар ота саҳифаларга муваффақиятли кўчирилди</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Модуль[MODULETITLE]" муваффақиятли ўчирилди</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Саҳифа параметрларини йиғиш</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Қўшиш учун кўп саҳифалар</value></data><data name="AddPages.Text" xml:space="preserve"><value>Саҳифа(лар)ни қўшиш</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Саҳифа(лар)ни тасдиқлаш</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Бу мавзуда ҳеч қандай контейнерлар йўқ</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Бу мавзуда ҳеч қандай кўриниш йўқ</value></data><data name="NoThemes.Text" xml:space="preserve"><value>Сайтингизда мавзулар йўқ</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Илтимос, контейнерларни юклаш учун мавзуни танланг</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Илтимос, кўринишларни юклаш учун мавзуни танланг</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Илтимос, бу ишга киришиш учун кўриниш ва контейнерни танлашингиз керак.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Сиз очишни хоҳлайсизми? Сизга гуноҳкор бўлганлар учун. Бас, давом эттираверинглар. </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Шу номдаги саҳифа мавжуд {0} URL йўли бир хил {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Худди шу URL йўли билан саҳифа мавжуд {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Сиз танлаган саҳифа номи саҳифа иерархиясининг шу даражасидаги бошқа саҳифа учун аллақачон фойдаланилган.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>Бу номдаги саҳифа ўчирилган файллар орасида мавжуд.  Бу саҳифани тиклаш учун Сочиқдан фойдаланинг.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>Ҳар бир сатр учун битта саҳифа, иерархияни яратиш учун "&gt;" билан олдиндан</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] дан [PAGES_TOTAL] саҳифалар яратилди.</value></data><data name="System.Text" xml:space="preserve"><value>Система</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Таб номи бўш</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} Саҳифанинг номи нодуруст.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Сайт URL'и URL'да ишлатилмайдиган ёки URL'да ишлатилиши мумкин бўлмаган белгилардан иборат.   Ушбу белгилар олиб ташланди.  Ўғирланган URL'ни қабул қилиш учун Янгилаш тугмасини яна босинг.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Илтимос, бу шахсий URL учун тўғри сайт aliasини танланг.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>URL мавжуд URLнинг дубликатидир.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>Талаб нодуруст</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>URL'га йўл ва барча мувофиқ Querystring параметрлари билан мос келадиган Redirect URL'га қўшимча сўров string'ини қўшинг. Соровчи сўзлар URL'нинг URL'даги биринчи ? белгисидан ўнг томондаги сегменти. Мисол учун example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Сўров сатри</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Агар танланган сайт aliasи асосий сайт aliasидан фарқ қилса, фойдаланиш вариантини танланг.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Танланган сайтнинг aliasи</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Саҳифа ва бола саҳифалар</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>Она саҳифаси билан бир хил</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Фақат бу саҳифа</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Маълум бир aliasни қўллаш учун саҳифанинг aliasини танланг.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Сайт тахаллуслари</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>URL учун йўлни кўрсатинг. http:// ёки сайт aliasини киритманг.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL йўли</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>'Фаол' ёки 'Бошқа йўлга йўналтириш'ни танланг. Фаол, URL саҳифа учун URL сифатида фойдаланилишини ва HTTP ҳолати коди 200 ни қайтаришини англатади. 'Ўзгариш' киритилган URL ҳозирги саҳифа учун фаол URLга ўзгартирилишини англатади.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL тури</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Юкланган URL мавжуд эмас.  Агар таклиф қилинган вариантни қабул қилишни истасангиз, "Саҳнага олиш" тугмасини босинг.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Бу URL'ни олиб ташлашни хоҳлайсизми?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Маълум қилинмаган &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Сизда насл саҳифаларига рухсатларни кўчириб олиш учун рухсат йўқ</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>Шаблон сифатида сақлаш</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Саҳифа параметрларига қайтиш</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Саҳифани нусхалаш</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Дарак ота</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Модул параметрлари</value></data><data name="TopPage.Text" xml:space="preserve"><value>Бош саҳифа</value></data><data name="Folder.Text" xml:space="preserve"><value>Жилд</value></data><data name="TemplateName.Text" xml:space="preserve"><value>Шаблон номи</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Мазмунни киритиш</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Шаблон сақланадиган экспорт жузвини танланг.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Саҳифа шаблонининг номини киритинг.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Ушбу шаблоннинг тавсифини киритинг.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Модул мазмунини киритиш учун бу қутини танланг.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Жилдларни қидириш</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Саҳифа шаблонини яратиш учун {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>Саҳифа нозик маданиятга айлантирилмайди, чунки унда бола саҳифалар бор.</value></data><data name="Detached.Text" xml:space="preserve"><value>Айри {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Бу модул ўчирилган ва сепкакка қўйилган.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Модуль: {0}&lt;br/&gt;Модуль номи: {1}&lt;br/&gt;Ҳурматли: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>Сизда ушбу модулнинг номини ўзгартириш учун етарлича рухсат йўқ.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Таржима қилинмаган {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Илтимос {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Эслатиб ўтиш учун стандарт тил {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Таржима қилинган {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Таржимонларни хабардор қилишда бирор нарса хато бўлди.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>Таржимонлар муваффақиятли хабардор қилинди.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>Қуйидаги саҳифада таржима учун тайёр янги мазмун бор&lt;br/&gt;Саҳифа: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Таржима учун тайёр янги мазмун</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Саҳифани таржима қилинадиган қилиб қўйиш</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Саҳифани бетараф қилиш</value></data><data name="Site.Text" xml:space="preserve"><value>Сайт</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Саҳифа шаблони тўғри xml ҳужжати эмас.  Илтимос, бошқа шаблонни танланг ва яна урининг.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Ёмғир</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Таржимонларни хабардор қилиш</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Локализацияни янгилаш</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Бу "Тилга қараб" саҳифаси бўлиб, сайтнинг барча тилларида кўриниши мумкин. Тилга оид бетараф саҳифалар таржима қилинмайди.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>Буни таржима қилинадиган саҳифага ўзгартириш учун бу ерда тугмани босинг.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Умумий:</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Умумий: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Таржимонларга хабар юбориш</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Таржимонларга юбориш учун хабарни киритинг</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Модулни нусхалаш</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Таржима қилинган</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Чоп этилган</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Бу саҳифанинг барча таржима қилинган версияларини ўчиради. Фақат саҳифанинг стандарт маданият версияси қолади. Буни қилишни хоҳлайсизми?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Саҳифа муваффақиятли янгиланди</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Саҳифа муваффақиятли ўчирилди</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Саҳифани ўчириш</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Агар саҳифа ўчирилган бўлса, унда ҳеч қандай навигация менюсида босиб ўтиш мумкин эмас. Бу параметр бола меню элементлари учун жой эгаларини тақдим этиш учун фойдаланилади.</value></data><data name="Description.Text" xml:space="preserve"><value>Тасвирлаш</value></data><data name="Title.Text" xml:space="preserve"><value>Сарлавҳа</value></data><data name="AddRole.Text" xml:space="preserve"><value>Қўшиш</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Рол қўшиш учун ёзишга киришинг</value></data><data name="AddUser.Text" xml:space="preserve"><value>Қўшиш</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>Фойдаланувчини қўшиш учун ёзишни бошланг</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Таҳрирлаш</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Ҳуқуқларни рол бўйича ўрнатиш учун ролни қўшиш</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>Ҳуқуқларни фойдаланувчи томонидан ўрнатиш учун фойдаланувчини қўшиш</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Гуруҳ бўйича филтрлаш:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>ЎЙИН БЎЙИЧА РУХСАТЛАР</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>ФОЙДАЛАНИШЧИ УЧУН РУХСАТЛАР</value></data><data name="Role.Text" xml:space="preserve"><value>Рол</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Яширилган</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Кўринувчи</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>Ожизлаштирилган</value></data><data name="User.Text" xml:space="preserve"><value>Фойдаланувчи</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Сайтнинг стандарти</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Кэшни тозалаш - бу саҳифа</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Жорий кеш сони: {0} Бу саҳифа учун вариантлар</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>Кэш муддати тўлиқ сон бўлиши керак.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>"Сақлаш" бутун сон бўлиши керак.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Тегларни қўшиш</value></data><data name="On.Text" xml:space="preserve"><value>Ўчириш</value></data><data name="Off.Text" xml:space="preserve"><value>Охирги</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Она саҳифаси</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>Фойдаланувчига бу усулга киришга рухсат йўқ.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Маҳсулот топилмади.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Саҳифа топилди.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Саҳифа ID учун тўғри рақамни кўрсатишингиз керак</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Юқоридаги саҳифа ID'си кўрсатилмаган</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Ёки саҳифа ID, ёки саҳифа номи --name флаги билан кўрсатилиши керак.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Агар -- ни кўрсатсангиз{0} байроқ, у True ёки False га қўйилиши керак.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>Маълум қилишда --{0}, сиз тўғри саҳифа (таб) ID рақамини киритишингиз керак</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Саҳифа топилмади.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>Бу...{0} байроқ қиймати тўғри саҳифа (Таб) ID бўлиши керак;.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>Саҳифа мавжуд эмас.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>Саҳифа яратилди</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Янги саҳифа яратилмади</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} талаб этилади.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Сизлар ё рост айтинглар, ё ёлғон!{0} байроқ.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>-- учун кўрсатилган саҳифа топилмади{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>Бу...{0} байроқ қиймати сиз янгилаётган саҳифа билан бир хил бўлмаслиги керак</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Янгилаш учун ҳеч нарса йўқ! Нима янгиланишини -- каби байроқлар билан айтинг{0} --{1} --{2} --{3}, ва ҳоказо</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Порталдаги саҳифани ўчириб, уни кўчирма нусхага юборади. Қолаверса, бу усул болали саҳифалар, Хост саҳифалари ёки //Admin йўлидаги саҳифаларни ўчириб ташлаш имконини бермайди.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Охирги саҳифа ID'сини очиқчасига кўрсатади. Байроқ номи керак эмас. Сиз ID қийматини биринчи аргумент сифатида беришингиз мумкин. Агар зарур бўлса &lt;span class="mono"&gt;--parent&lt;/span&gt; белгиланмаган.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Охирги саҳифанинг номи (боши эмас).</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>Саҳифа иерархиясида саҳифанинг онасининг Page/Tab ID'си. Фақат --name параметри ўчириш параметри сифатида кўрсатилган ва саҳифа тагида бўлмаса, зарур.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Саҳифа ID бўйича саҳифани ўчириш&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Бошқа ота-она остидаги саҳифани ном бўйича ўчир&lt;/h4&gt;
+    &lt;p&gt;Эътибор: Ҳозирда Prompt сизга фарзандлари бўлган саҳифаларни ўчириб ташлашингизга рухсат бермайди&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Маълум қилинган саҳифа ҳақида маълумот беради.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Саҳифалар Таблар&lt;/strong&gt;: Тарихий сабабларга кўра, DNN
+        саҳифаларга &amp;quot;Таблар&amp;quot;. Қачонки эслатма кўрсанг, бас, сен: «Менга эслатма бер», дерсан. &lt;em&gt;табулатура&lt;/em&gt;
+        ёки &lt;em&gt;саҳифа&lt;/em&gt;Улар тенгдирлар. Соатдан қайтарилган қийматлар одатда
+        DNNнинг ички номлаш қоидаларини қўллаш (шунинг учун &lt;em&gt;табулатура&lt;/em&gt;), гарчи Promptнинг ўз синтаксисида одатда сўздан фойдаланилса ҳам &lt;em&gt;саҳифа&lt;/em&gt; ўрнига &lt;em&gt;табулатура&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Қайта олиш учун саҳифа ID'ни аниқ кўрсатади. Байроқни қўллаш талаб этилмайди. Сиз ID қийматини биринчи аргумент сифатида беришингиз мумкин.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Саҳифа номи (сарлавҳа эмас).</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>Саҳифа иерархиясида саҳифанинг онасининг Page/Tab ID'си. Фақат --name параметри get параметри сифатида кўрсатилган ва саҳифа илдизда бўлмасагина зарур.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Саҳифалар бўйича (Таб) ID'ни олиш&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Саҳифа номи бўйича саҳифани олиш&lt;/h4&gt;
+        &lt;p&gt;
+            Эътибор: бу усул фақат порталдаги саҳифаларни олиши учун сиз бу усул билан Хост саҳифаларини ололмайсиз. Хост саҳифалари техник жиҳатдан портал ташқарисида яшайди. Лекин уларни саҳифа ID (DNN тилидаги TabID) ёрдамида олишингиз мумкин.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Номлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Уй&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Сарлавҳа&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Менинг веб-сайтим&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ота-она ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Мавзу&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Йўл&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Уй&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;рост&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Калит сўзлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, сўров&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Тасвирлаш&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;GNOME, GNOME спектри...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Саҳифа номи ва онаси бўйича саҳифани олиш&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Номлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Саҳифа&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Сарлавҳа&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Саҳифа&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Ота-она ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Мавзу&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Йўл&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Саҳифа&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;рост&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Калит сўзлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Тасвирлаш&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;1-саҳифа менинг отам. Саҳифа 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>DNN портали ичида кўрсатилган саҳифага ўтиш</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Навигация қилишни хоҳлаган саҳифанинг саҳифа (Таб) ID-сини кўрсатинг. Унинг очиқ қўлланилиши &lt;span class="mono"&gt;--id&lt;/span&gt; байроқ керак эмас. Буйруқ номидан кейин Page ID'ни биринчи аргумент сифатида ўтказинг</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Саҳифа номи (сарлавҳа эмас).</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>Саҳифа иерархиясида саҳифанинг онасининг Page/Tab ID'си. Фақат --name goto параметри сифатида кўрсатилган ва саҳифа илдизда бўлмасагина зарур.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Сайтдаги саҳифага ўтиш&lt;/h4&gt;
+    &lt;p&gt;Бу буйруқ браузерни Page ID 74 бўлган саҳифага олиб боради&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Маълум қилинган шартларга асосланган саҳифалар рўйхатини олиш&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Саҳифалар Таблар&lt;/strong&gt;: Тарихий сабабларга кўра, DNN
+        саҳифаларга &amp;quot;Таблар&amp;quot;. Қачонки эслатма кўрсанг, бас, сен: «Менга эслатма бер», дерсан. &lt;em&gt;табулатура&lt;/em&gt;
+        ёки &lt;em&gt;саҳифа&lt;/em&gt;Улар тенгдирлар. Соатдан қайтарилган қийматлар одатда
+        DNNнинг ички номлаш қоидаларини қўллаш (шунинг учун &lt;em&gt;табулатура&lt;/em&gt;), гарчи Promptнинг ўз синтаксисида одатда сўздан фойдаланилса ҳам &lt;em&gt;саҳифа&lt;/em&gt; ўрнига &lt;em&gt;табулатура&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Агар &lt;span class="mono"&gt;рост&lt;/span&gt;, фақатгина ўчирилган саҳифалар (DNN'нинг кўчирмахонасида) қайтарилади. Агар &lt;span class="mono"&gt;ёлғон&lt;/span&gt; Шундан сўнг фақатгина ўчирилмаган саҳифалар қайтарилади. Агар байроқ кўрсатилган бўлса, лекин қиймати йўқ бўлса, &lt;span class="mono"&gt;рост&lt;/span&gt; Уни ўлдирмоқчи бўлдилар. Агар байроқ кўрсатилмаган бўлса, ўчириш ва ўчиришмаган саҳифалар ҳам қайтарилади.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Фақат иборага мос келадиган саҳифаларни олиш. Астероид wildcard'ни ишлатиш мумкин (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 ёки кўпроқ белгига мос келади.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>Бола саҳифаларини олишни истаган она саҳифасининг саҳифа ID (Таб ID) лари. Агар биринчи аргумент тўғри саҳифа ID бўлса, --parentid флагини очиқчасига ишлатишингизга ҳожат йўқ</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Фақат йўли ифодага мос келадиган саҳифаларни олиш. Астероид wildcard'ни ишлатиш мумкин (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 ёки кўпроқ белгига мос келади.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Фақат ифодага мос келадиган саҳифаларни олиш. Астероид wildcard'ни ишлатиш мумкин (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 ёки кўпроқ белгига мос келади.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Фақат исмлари иборага мос келадиган саҳифаларни олиш. Астероид wildcard'ни ишлатиш мумкин (&lt;span class="mono"&gt;*&lt;/span&gt;) 0 ёки кўпроқ белгига мос келади.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Жорий порталдаги барча саҳифаларни рўйхатга олиш&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Номлар&lt;/th&gt;
+                    &lt;th&gt;Сарлавҳа&lt;/th&gt;
+                    &lt;th&gt;Ота-она ID&lt;/th&gt;
+                    &lt;th&gt;Мавзу&lt;/th&gt;
+                    &lt;th&gt;Йўл&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Охирги марта ўчирилган&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Уй&lt;/td&gt;
+                    &lt;td&gt;Уй 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;
+                    &lt;td&gt;//Уй&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Саҳифа&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Саҳифа&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Фаоллик фишлари&lt;/td&gt;
+                    &lt;td&gt;Фаоллик фишлари&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//ФаолиятФайли&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Саҳифалар топилди&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Она саҳифанинг бола саҳифаларини рўйхатга олиш&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Номлар&lt;/th&gt;
+                    &lt;th&gt;Сарлавҳа&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;Ота-она ID&lt;/th&gt;
+                    &lt;th&gt;Мавзу&lt;/th&gt;
+                    &lt;th&gt;Йўл&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Охирги марта ўчирилган&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Сайт параметрлари&lt;/td&gt;
+                    &lt;td&gt;Сайт параметрлари&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Администратор//Сайт параметрлари&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Кўпайтиришлар&lt;/td&gt;
+                    &lt;td&gt;Кўпайтиришлар&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Администратор//Кўчирмалар&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Хавфсизлик роллари&lt;/td&gt;
+                    &lt;td&gt;Хавфсизлик роллари&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Администратор//Хавфсизлик Роллари&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Саҳифалар топилди&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Оқибат қутисидаги барча саҳифаларни рўйхатга олиш&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Номлар&lt;/th&gt;
+                    &lt;th&gt;Сарлавҳа&lt;/th&gt;
+                    &lt;th&gt;Ота-она ID&lt;/th&gt;
+                    &lt;th&gt;Мавзу&lt;/th&gt;
+                    &lt;th&gt;Йўл&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Охирги марта ўчирилган&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Саҳифа&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;Саҳифа&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;рост&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 саҳифа топилди&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ҳаммасини рўйхатга олиш &amp;quot;Идора қилиш&amp;quot; Администратор менюсидаги саҳифалар&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Номлар&lt;/th&gt;
+                    &lt;th&gt;Сарлавҳа&lt;/th&gt;
+                    &lt;th&gt;Ота-она ID&lt;/th&gt;
+                    &lt;th&gt;Мавзу&lt;/th&gt;
+                    &lt;th&gt;Йўл&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;Охирги марта ўчирилган&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Файл бошқаруви&lt;/td&gt;
+                    &lt;td&gt;Файл бошқаруви&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Администратор//&lt;/span&gt;Файл&lt;span class="bg-info"&gt;Идора қилиш&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Сайт қайта йўналтириш бошқаруви&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Администратор//&lt;/span&gt;Сайт манзили&lt;span class="bg-info"&gt;Идора қилиш&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Ускуна кўриниш бошқаруви&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Администратор//&lt;/span&gt;Қўлланмани кўриш&lt;span class="bg-info"&gt;Идора қилиш&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;рост&lt;/td&gt;
+                    &lt;td&gt;ёлғон&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;Саҳифалар топилди&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Саҳифанинг саҳифа ҳажми. Максимум 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Маълумотларни кўрсатиш учун саҳифа рақами.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Агар &lt;span class="mono"&gt;рост&lt;/span&gt;Агар , фақат навигация менюсида кўринадиган саҳифалар қайтарилади. Агар &lt;span class="mono"&gt;ёлғон&lt;/span&gt; Бас, фақат махфий қилинган саҳифаларгина қайтарилур. Агар байроқ кўрсатилган бўлса, лекин қиймати йўқ бўлса, &lt;span class="mono"&gt;рост&lt;/span&gt; Уни ўлдирмоқчи бўлдилар. Агар байроқ кўрсатилмаган бўлса, кўринадиган ва яширин саҳифалар ҳам қайтарилади.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Порталда янги саҳифа яратиш</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган таъриф</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Саҳифа учун ишлатиладиган калит сўзлар</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган ном. У &lt;code&gt;--name&lt;/code&gt; Агар биринчи аргумент байроқ эмас, string бўлса, байроқ очиқ эълон қилиниши керак эмас.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Агар бу саҳифанинг боласи бўлишини истасангиз, бу саҳифанинг ID'сини кўрсатинг &lt;span class="mono"&gt;--parent&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган кўрсаткич сарлавҳаси</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган бошқа URL. Агар кўрсатилмаган бўлса, &lt;span class="mono"&gt;--name&lt;/span&gt; URL яратилганда DNN томонидан фойдаланилади</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Агар тўғри бўлса, саҳифа сайтнинг навигация менюсида кўринади</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Янги саҳифа яратиш (минимал синтаксис)&lt;/h4&gt;
+    &lt;h5&gt;Маълумотлар &lt;span class="mono"&gt;--name&lt;/span&gt; байроқ&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Ёритилган қўллаш &lt;span class="mono"&gt;--name&lt;/span&gt; байроқ&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Номлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Янги саҳифа&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Сарлавҳа&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ота-она ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Мавзу&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Йўл&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//МенингЯнгиСаҳифам&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;рост&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Калит сўзлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Тасвирлаш&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Қойида параметрлар билан бола саҳифасини яратиш&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Номлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Менинг ости саҳифам&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Сарлавҳа&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Бу саҳифанинг остидаги сарлавҳа&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Ота-она ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Контейнер&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;нуль&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Мавзу&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Йўл&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//МениЯнгиСаҳифа//МениТаъминотСаҳифа&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;рост&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Калит сўзлар&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;намуна, остидаги саҳифа, савол, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Тасвирлаш&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Маълум саҳифанинг хоссаларини ўрнатади ёки янгилайди</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган таъриф</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>Янгилашингиз керак бўлган саҳифанинг ID'си.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Саҳифа учун ишлатиладиган калит сўзлар</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган ном</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Агар бу саҳифанинг боласи бўлишини истасангиз, бу саҳифанинг ID'сини кўрсатинг &lt;span class="mono"&gt;--parent&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган кўрсаткич сарлавҳаси</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>Саҳифа учун фойдаланиладиган бошқа URL. Агар кўрсатилмаган бўлса, &lt;span class="mono"&gt;--name&lt;/span&gt; URL яратилганда DNN томонидан фойдаланилади</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Агар тўғри бўлса, саҳифа сайтнинг навигация менюсида кўринади</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Саҳифанинг хоссаларини янгилаш&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Номлар&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Саҳифа&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Сарлавҳа&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Янги саҳифа сарлавҳаси&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ота-она ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Контейнер&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;нуль&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Мавзу&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Йўл&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//МенингЯнгиСаҳифам&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;рост&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Калит сўзлар&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Тасвирлаш&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Саҳифанинг онасини ўзгартириш&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Номлар&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Саҳифа2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Сарлавҳа&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Саҳифа 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Ота-она ID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Контейнер&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;нуль&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Мавзу&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Йўл&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;Саҳифа&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;рост&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Калит сўзлар&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;намуна, остидаги саҳифа, савол, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Тасвирлаш&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Саҳифа буйруқлари</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>Сизда саҳифани қўшиш учун рухсат йўқ.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>Сизда бу саҳифани ўзгартиришга рухсат йўқ</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>Сизда бу саҳифани нусхалаш учун рухсат йўқ.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>Сизда саҳифани бошқариш учун рухсат йўқ</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>Сизда саҳифани кўриш учун рухсат йўқ</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>Сизда саҳифани ўчириб ташлаш учун рухсат йўқ.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Сиз махсус саҳифани ўчириб ташлай олмайсиз.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Янги</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Нусха олиш</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Илтимос</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Ўғирланган сана доираси бўйича филтрлаш</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Саҳифа тури бўйича филтрлаш</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Чоп этиш ҳолати бўйича филтрлаш</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Нақша</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>Умум филтрлар</value></data><data name="lblNone.Text" xml:space="preserve"><value>Йўқ</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>Саҳифалар топилди.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Чоп этилган</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>ТЕГ ФИЛЬТРЛАРИ</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>ҲАММАНИ ҚАЙТА БОШЛАШ</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>ҲАММАНИ ЯШАРТИРИШ</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>Ҳозирча саҳифа танланмаган.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Саҳифа муваффақиятли яратилди</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Саналар оралиғи</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>Санадан</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Саҳифа топилди</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Чоп этиш санаси</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>Ҳолатни эълон қилиш</value></data><data name="lblAll.Text" xml:space="preserve"><value>Ҳаммаси</value></data><data name="lblFile.Text" xml:space="preserve"><value>Файл</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Стандарт</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Ўғирланган сана</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Саҳифа топилмади.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Саҳифа қидириш натижалари</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Теглар бўйича филтрлаш учун ёзишни бошланг.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Ўғирланган саналар диапазони</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>босиш {save|[ENTER]} Ёки {cancel|[ESC]} тўхтатиш</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Файл тизимини кўриш</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Расм</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Файлни олиб ташлаш ёки параметрни танлаш</value></data><data name="DragOver.Text" xml:space="preserve"><value>Файлни олиб ташлаш</value></data><data name="LinkButton.Text" xml:space="preserve"><value>URL ҳаволасини киритинг</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>босиш {save|[ENTER]} Ёки {cancel|[ESC]} тўхтатиш</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL боғлови</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Файлларни қидириш...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Жилдларни қидириш...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Файл юклаб олиш</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Юклаб олиш тугади</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Юклаб олиш муваффақиятсиз якунланди</value></data><data name="Uploading.Text" xml:space="preserve"><value>Юклаб олинди...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Хато формат</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>Абсолют ёки нисбий URL талаб этилади.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>Сизда қайта йўналтириш саҳифасини кўриш учун рухсат йўқ.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Ўгириладиган саҳифа керак.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>Юқоридаги файллар керак.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] саҳифалар тасдиқланди.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Мазмунни ўзгартириш</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Албатта, сен абадий қолгувчисан. &lt;b&gt;олиб ташлаш&lt;/b&gt; '&lt;b&gt;{0}&lt;/b&gt;Бу саҳифанинг таржимаси. Сиз давом эттиришни истайсизми?</value></data><data name="IconFile.Help" xml:space="preserve"><value>Саҳифа тасвири мавзу ёки меню тизими томонидан ҳар бир саҳифа учун фойдаланиладиган тасвирдир</value></data><data name="IconFile.Text" xml:space="preserve"><value>Кичик тасвирча</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>Саҳифа тасвири мавзу ёки меню тизими томонидан ҳар бир саҳифа учун фойдаланиладиган тасвирдир</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Кўп тасвир</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Ушбу модул учун локализацияни ишга тушириш учун босинг</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Ушбу модул учун локализацияни ўчириб қўйиш учун босинг</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Модул таржима қилингандек белгилаш учун танланг</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Модулни таржима қилиниши кутилаётгани сифатида белгилаш учун танловни олиб ташланг</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Барча модулларни таржима қилинган деб белгилаш учун танланг</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Барча модулларни таржима қилиниши кутилаётгани сифатида белгилаш учун танловни олиб ташланг</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Барча модулларни локаллаштириш учун босинг</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Барча модуллар учун локализацияни ўчириш учун босинг</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Бу саҳифани бу тил учун таржима қилинган деб белгилаш учун танланг</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Бу саҳифани бу тил учун таржима қилиниши кутилаётгани сифатида белгилаш учун танловни олиб ташланг</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Бу саҳифани бу тил учун чоп этилган деб белгилаш учун танланг</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Бу саҳифани бу тил учун чоп этиш кутилаётгани сифатида белгилаш учун танловни олиб ташланг</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Бу локаллаштирилган ўртоқлашилган модул</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Она саҳифаси кўрсатилмаган</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Чоп этиш санаси бўйича филтрлаш</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>Иш оқими бўйича филтрлаш</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>Иш оқими</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>Иш оқими параметрлари</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Версияни бошқаришни ишга тушириш</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>Агар бу ишга туширилган бўлса, DNN таҳрирлаш жараёнида эълон қилинган саҳифанинг янги версиясини яратади ва тарихда бир неча эски версияларни сақлаб қолади.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Мазмун иш оқимини ишга тушириш</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>Агар ишга туширилган бўлса, DNN саҳифани таҳрирлаш жараёнида танланган мазмун иш оқимини мажбурий бажаради.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Кўрсатиш</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Саҳифани кўриш учун рухсат беради.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Қўшиш</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Бола саҳифаларни қўшиш имконини беради.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Мазмун</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Саҳифанинг мазмунини таҳрирлашга рухсат беради.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Нусха олиш</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Саҳифани нусхалаш имконини беради.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>Олиб ташлаш</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Саҳифани ўчиришга рухсат беради.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>Экспорт</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Саҳифани экспорт қилишга рухсат беради.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>Импорт</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Саҳифани импорт қилишга рухсат беради.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>Ишлаб чиқариш</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Ҳуқуқлардан ташқари саҳифа параметрларини бошқаришга рухсат беради.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>Югуриш</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Саҳифани навигация менюларида кўриш имконини беради.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Таҳрирлаш</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Модулларни қўшиш ва рухсатларни ўзгартиришни ўз ичига олган тўлиқ назоратни амалга оширишга имкон беради.</value></data></root>

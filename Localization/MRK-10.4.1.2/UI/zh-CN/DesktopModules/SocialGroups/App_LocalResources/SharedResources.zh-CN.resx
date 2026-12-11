@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>无障碍</value></data><data name="Cancel.Text" xml:space="preserve"><value>取消</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>创建一个群组</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>创建组</value></data><data name="Description.Text" xml:space="preserve"><value>说明</value></data><data name="documents.Text" xml:space="preserve"><value>文件</value></data><data name="GroupName.Required" xml:space="preserve"><value>组名称是必填项。 </value></data><data name="GroupName.Text" xml:space="preserve"><value>集团名称</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>从您的电脑中选择一张图片,最大文件大小为2.5MB</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>集體照片</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;成员资格待定&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>加入</value></data><data name="members.Text" xml:space="preserve"><value>成员</value></data><data name="photos.Text" xml:space="preserve"><value>照片</value></data><data name="posts.Text" xml:space="preserve"><value>员额</value></data><data name="Private.Help" xml:space="preserve"><value>(除了会员之外,没有人可以看到)</value></data><data name="Private.Text" xml:space="preserve"><value>私人</value></data><data name="Public.Help" xml:space="preserve"><value>(每个人都可以看到和加入)</value></data><data name="Public.Text" xml:space="preserve"><value>公共</value></data><data name="Remove.Text" xml:space="preserve"><value>删除</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>指示必填字段</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>您输入的名称已被使用。</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;公司名称:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;说明：&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;类型: 集团 &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;群组创建者:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>该 [groupitem:GroupName] 该组正在等待批准。</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>恭喜你  您的群组已被批准! 点击下面的链接访问您的群组。&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>该 [groupitem:GroupName] 已被批准。</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;公司名称:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;说明：&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;类型: 集团 &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;群组创建者:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>该 [groupitem:GroupName] 已创建 0 个新项目</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>您请求的页面不存在! &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; 集团。  我们很遗憾地通知您,我们目前无法批准您的团体申请。</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>您的新群组请求已被拒绝。</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>创建新的组</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>您所请求的页面不存在 !  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>没有找到组。</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>这是样本组的描述。  这个群组不存在。  您看到这是因为您第一次设置模块,或者您是管理员,并且没有组ID导航到此页面。</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>社会团体</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>设置社会群组</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>社交群组模块允许用户浏览、查看和创建群组。  配置模块的最佳方法是创建一个列出您的群组的页面和另一个查看群组详细信息的页面。  您可以访问模块设置,以自行配置模块,或者单击下面的自动配置按钮。  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;如果您不熟悉该模块,建议使用 Auto Configure 选项。&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>拒绝此群组</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;评论新成员:&lt;/b&gt; 用户必须申请加入此组并获得组管理员的批准。</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>您的加入请求 &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; 已核准。</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>欢迎来到 [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; 已请求加入 [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] 想加入 [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>我们很遗憾地告诉您,您的加入请求已被拒绝。 &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; 已被拒绝。</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>对您的加入请求的回复 [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>休假小组</value></data><data name="Pending.Text" xml:space="preserve"><value>成员资格待定</value></data><data name="RejectMember.Text" xml:space="preserve"><value>拒绝</value></data><data name="EditGroup.Text" xml:space="preserve"><value>编辑组</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;编辑组&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>加入集团</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>自动配置</value></data><data name="SearchButton.Text" xml:space="preserve"><value>搜索</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>搜索词必填。</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>该名称无效 - 角色不能包含以下字符: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

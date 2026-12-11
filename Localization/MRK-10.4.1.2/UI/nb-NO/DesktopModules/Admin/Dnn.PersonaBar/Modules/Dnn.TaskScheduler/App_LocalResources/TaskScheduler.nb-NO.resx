@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Vis planstatus</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Vis tidsplanhistorikk</value></data><data name="plType.Text" xml:space="preserve"><value>Fullt klassenavn og samling</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Slå på planlegging</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Frekvens</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Angi tidsperioden for å bestemme hvor ofte denne oppgaven skal kjøres.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Minutter</value></data><data name="Days.Text" xml:space="preserve"><value>Dager</value></data><data name="Hours.Text" xml:space="preserve"><value>Timer</value></data><data name="Weeks.Text" xml:space="preserve"><value>Uker</value></data><data name="Months.Text" xml:space="preserve"><value>Måneder</value></data><data name="Years.Text" xml:space="preserve"><value>År</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Prøv tidsforløpet på nytt</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Angi tidsperioden for å kjøre denne oppgaven på nytt etter en feil.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Behold planhistorikk</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Velg antall elementer som skal beholdes i planleggingsloggen.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Kjør ved hendelse</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Velg "Programstart" for å kjøre denne hendelsen når web-appen starter. Merk at hendelser som kjører på APPLICATION_END, kanskje ikke kjører pålitelig på noen verter.</value></data><data name="None.Text" xml:space="preserve"><value>Ingen</value></data><data name="All.Text" xml:space="preserve"><value>Alle</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Ta igjen oppgaver</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Merk av i denne boksen for å kjøre denne hendelsen én gang for hver frekvens som ble savnet under servernedbrudd.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Objektavhengigheter</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Skriv inn tabellene eller andre objekter som denne hendelsen er avhengig av.  Eksempel: "Brukere,BrukereOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Endringene dine er lagret.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>Planleggingselementet er slettet.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Klarte ikke slette planelementet. Vennligst prøv igjen senere.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Rediger oppgave</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Om tidsplan&lt;/h1&gt;&lt;p&gt;Lar deg planlegge oppgaver som skal kjøres med angitte intervaller.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Dette er det fullstendige klassenavnet etterfulgt av navnet på samlingen.  For eksempel "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Tjenernavn:</value></data><data name="plServers.Help" xml:space="preserve"><value>Filtrer planlagte oppgaver etter en enkelt server, eller velg Alle for å vise alle oppgaver.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Sekunder</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Kryss av her for å slå på planlegging for denne jobben.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Skriv inn et navn for den planlagte jobben.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Vennlig navn</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Kjør nå</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Slett</value></data><data name="RunNow.Text" xml:space="preserve"><value>Elementet er lagt til i tidsplanen for umiddelbar utførelse.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>Typen planelement er påkrevd.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Frekvensområdet er fra 1 til 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Du må angi Frekvens-verdien fra 1 til 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>Frekvensområdet for forsøk på nytt er fra 1 til 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Planlegg startdato/ - klokkeslett</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Skriv inn startdato/ - tid for planlagt jobb.  Merk: Hvis serveren er nede på det planlagte tidspunktet eller andre jobber allerede kjører, kjøres jobben så snart serveren er tilkoblet igjen.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Verdiene for frekvens og forsøk på nytt er ugyldige fordi intervallet for forsøk på nytt overstiger frekvensintervallet.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Legg til element i tidsplanen</value></data><data name="Type.Header" xml:space="preserve"><value>Type</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Aktivert</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>Tidsavbrudd for nytt forsøk</value></data><data name="NextStart.Header" xml:space="preserve"><value>Neste start</value></data><data name="NextStart.Label" xml:space="preserve"><value>Neste start</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>Historie</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Hver</value></data><data name="Minute.Text" xml:space="preserve"><value>minutt</value></data><data name="Hour.Text" xml:space="preserve"><value>Time</value></data><data name="Day.Text" xml:space="preserve"><value>Dag</value></data><data name="n/a.Text" xml:space="preserve"><value>ikke tilgjengelig</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Planlegg</value></data><data name="Name.Header" xml:space="preserve"><value>Oppgavenavn</value></data><data name="History.Text" xml:space="preserve"><value>Vis historie</value></data><data name="Status.Text" xml:space="preserve"><value>Vis status</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Logg</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Planleggermodus:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>Timer-metoden opprettholder en egen tråd for å utføre planlagte oppgaver mens arbeidsprosessen er i live. Alternativt utfører forespørselsmetoden oppgaver når HTTP-forespørsler er gjort.  Du kan også deaktivere planleggeren ved å velge Deaktivert.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Avslått</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Tidsmålermetode</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Forespørselsmetode</value></data><data name="Settings.Text" xml:space="preserve"><value>Innstillinger</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Planlegg forsinkelse:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Antall minutter systemet skal vente før det kjører planlagte jobber etter en omstart. Standard er 1 min.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>Verdien skal være i minutter.</value></data><data name="Started.Header" xml:space="preserve"><value>Startet</value></data><data name="Ended.Header" xml:space="preserve"><value>Ferdig</value></data><data name="Duration.Header" xml:space="preserve"><value>Varighet (sekunder)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Lykket</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Start/Slutt/Neste start</value></data><data name="Notes.Header" xml:space="preserve"><value>Notater</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Oppgavehistorikk</value></data><data name="Description.Header" xml:space="preserve"><value>Beskrivelse</value></data><data name="Start.Header" xml:space="preserve"><value>Start/Slutt/Neste</value></data><data name="Server.Header" xml:space="preserve"><value>Kjørte på tjener</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Status:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Maks. tråder:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Aktive tråder:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Ledige tråder:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Kommando:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Elementer behandles</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Objektavhengigheter: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Utløst av: </value></data><data name="Thread.Header" xml:space="preserve"><value>Tråd: </value></data><data name="Servers.Header" xml:space="preserve"><value>Tjenere: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Elementer i kø</value></data><data name="Overdue.Header" xml:space="preserve"><value>Forsinket (sekunder): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Tid igjen: </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Det er ingen oppgaver i køen</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Når du har oppgaver i kø eller behandling, vil de vises her.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>Planleggeren er for øyeblikket deaktivert.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Manuelt stoppet fra planleggerens statusside</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Start</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Stopp</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Lagre</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Planlegg status</value></data><data name="Stop.Header" xml:space="preserve"><value>Stopp</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>OPPGAVEKØ</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Planleggingshistorikk</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Oppgavehistorikk: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Avbryt</value></data><data name="Update.Text" xml:space="preserve"><value>Oppdater</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>IKKE SETTET</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>Venter på åpen tråd</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>Løpende hendelsesplan</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>Kjører timeren</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>Kjører forespørsel tidsplan</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>Venter på forespørsel</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>Avslutter</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Planleggerinnstillingene er oppdatert.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Klarte ikke oppdatere planinnstillinger. Vennligst prøv igjen senere.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>Planleggeren startet vellykket.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Klarte ikke starte planleggeren. Vennligst prøv igjen senere.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>Planleggeren stoppet vellykket.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Klarte ikke å stoppe planleggeren. Vennligst prøv igjen senere.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Startplan</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Stopp tidsplan</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>For å unngå feil, anbefales det sterkt å sette opp denne planleggeren til å kjøre på følgende webserver(e):&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Fortsette likevel?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Planlegg startforsinkelse (min):</value></data><data name="processing.Text" xml:space="preserve"><value>Behandler &amp; # 160; …</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Klarte ikke legge til dette elementet i planen. Vennligst prøv igjen senere.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>Kjørte på tjener</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>Varighet (sekunder)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Planlegger</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>Planelementet ble oppdatert.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Klarte ikke oppdatere planelementet. Vennligst prøv igjen senere.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Planleggingselementet ble opprettet.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Klarte ikke opprette planelementet. Vennligst prøv igjen senere.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Er du sikker på at du vil slette dette planelementet?</value></data><data name="Yes.Text" xml:space="preserve"><value>Ja</value></data><data name="No.Text" xml:space="preserve"><value>Nei</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Er du sikker på at du vil avbryte endringene dine?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Tjenertid:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Legg til oppgave</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} 1-20 av 30 resultater per side</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Viser {0}-{1} av {2} resultater</value></data><data name="Servers.Text" xml:space="preserve"><value>Tjenere</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>Mindre enn et minutt</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>minutt</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>minutter</value></data><data name="HourSingular.Text" xml:space="preserve"><value>time</value></data><data name="HourPlural.Text" xml:space="preserve"><value>timer</value></data><data name="DaySingular.Text" xml:space="preserve"><value>dag</value></data><data name="DayPlural.Text" xml:space="preserve"><value>dager</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Klarte ikke å hente oppgavedetaljene. Vennligst se hendelsesloggen for mer informasjon.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Når angitt, --{0} Flagget kan ikke være tomt.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Når angitt, --{0} Flagg må være et tall.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Når angitt, --{0} Flagg må være sant eller usann.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>- Det er...{0} Flagg er påkrevd.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Du må angi ID- en til det planlagte elementet ved å bruke --{0} flagg eller ved å sende tallet som det første argumentet.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>Oppgaven er allerede deaktivert.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>Oppgaven er allerede aktivert.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Fant ingen oppgave med id {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Oppgave {0} Siden ble ikke funnet.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Ingen oppgaver funnet.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Oppgaven er oppdatert.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Klarte ikke å oppdatere oppgaven.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Henter detaljer for den angitte planleggingsoppgaven. DNN refererer til disse som tidsplaner eller planleggere. Spørring refererer til dem som oppgaver.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>Plan-ID for elementet du vil hente. Hvis du sender ID som den første verdien etter kommandonavnet, trenger du ikke eksplisitt å bruke &lt;span class="mono"&gt;-- id&lt;/span&gt; flaggnavn.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Hent en oppgave&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultater&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PlanID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;VennligName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Meldingssendinger&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;TypeName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Dette programmet kan bare kjøre på Windows.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;NesteStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aktivert&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Opprettet&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Startdato&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Henter en liste over planlagte oppgaver basert på de angitte kriteriene. DNN refererer til disse som tidsplaner eller planleggere. Spørring refererer til dem som oppgaver.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Når angitt, vil Spør returnere oppgaver som er aktivert (hvis dette flagget er satt til sant) eller deaktivert (hvis dette er satt til usann). Hvis dette flagget ikke er angitt, returnerer Spør oppgaver uavhengig av om de er aktivert eller ikke.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Når angitt, vil Spør returnere oppgaver hvis vennlige navn samsvarer med uttrykket. Dette støtter jokertegn-matching via stjernen ( &lt;span class="mono"&gt;*&lt;/span&gt; ) for å representere null (0) eller flere tegn.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Vis alle oppgaver&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultater&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;PlanID&lt;/th&gt;
+      &lt;th&gt;VennligName&lt;/th&gt;
+      &lt;th&gt;NesteStart&lt;/th&gt;
+      &lt;th&gt;Aktivert&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagingDispatch&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Tøm mellomlageret&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Tøm klientavhengighetsfiler&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Tøm loggbuffer&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Tøm modulmellomlageret&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 oppgaver funnet&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Vis alle aktiverte oppgaver&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultater&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;PlanID&lt;/th&gt;
+      &lt;th&gt;VennligName&lt;/th&gt;
+      &lt;th&gt;NesteStart&lt;/th&gt;
+      &lt;th&gt;Aktivert&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;MessagingDispatch&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Tøm modulmellomlageret&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Tøm planhistorikk&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Søk: Søkerobot&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 oppgaver funnet&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Vis alle oppgaver som begynner med &amp;quot;rens&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultater&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;PlanID&lt;/th&gt;
+      &lt;th&gt;VennligName&lt;/th&gt;
+      &lt;th&gt;NesteStart&lt;/th&gt;
+      &lt;th&gt;Aktivert&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm mellomlageret&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm klientavhengighetsfiler&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm loggbuffer&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm modulmellomlageret&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm mellomlageret for utdata&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm planhistorikk&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Rens brukere som er pålogget&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 oppgaver funnet&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Vis alle aktiverte oppgaver som begynner med &amp;quot;rens&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultater&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;PlanID&lt;/th&gt;
+      &lt;th&gt;VennligName&lt;/th&gt;
+      &lt;th&gt;NesteStart&lt;/th&gt;
+      &lt;th&gt;Aktivert&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm modulmellomlageret&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Tøm planhistorikk&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 oppgaver funnet&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Angi eller oppdatere egenskapene for den angitte planlagte oppgaven.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Når sann, vil den angitte oppgaven bli aktivert. Når dette er falskt, vil den angitte oppgaven bli deaktivert.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>Plan-ID for aktiviteten du vil oppdatere. Du kan unngå å eksplisitt skrive inn &lt;span class="mono"&gt;-- id&lt;/span&gt; Flagg ved å bare sende Schedule ID som det første argumentet.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Slå av &amp;quot;Tøm planhistorikk&amp;quot; Oppgave&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultater&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PlanID&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;VennligName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Tøm planhistorikk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;TypeName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Dette er en del av DotNetNuke. Services. Scheduling. PurgeScheduleHistory.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;NesteStart&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Aktivert&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;falsk&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Opprettet&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Startdato&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 oppgave oppdatert
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Planleggerkommandoer</value></data></root>

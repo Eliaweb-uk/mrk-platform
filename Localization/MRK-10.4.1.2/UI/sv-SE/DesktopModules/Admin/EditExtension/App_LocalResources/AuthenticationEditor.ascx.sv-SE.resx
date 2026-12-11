@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AuthenticationType.Text" xml:space="preserve"><value>Typ av autentisering:</value></data><data name="AuthenticationType.Help" xml:space="preserve"><value>Typ av autentiseringssystem (t.ex. LiveID, OpenID etc)</value></data><data name="IsEnabled.Help" xml:space="preserve"><value>Markera för att aktivera detta autentiseringssystem.</value></data><data name="IsEnabled.Text" xml:space="preserve"><value>Aktiverad?</value></data><data name="LoginControlSrc.Help" xml:space="preserve"><value>Källan till inloggningskontrollen för detta autentiseringssystem</value></data><data name="LoginControlSrc.Text" xml:space="preserve"><value>Inloggningskontroll Källa:</value></data><data name="LogoffControlSrc.Help" xml:space="preserve"><value>Källan till utloggningskontrollen för det här autentiseringssystemet</value></data><data name="LogoffControlSrc.Text" xml:space="preserve"><value>Kontrollkälla för utloggning:</value></data><data name="SettingsControlSrc.Help" xml:space="preserve"><value>Källan till inställningskontrollen för det här autentiseringssystemet</value></data><data name="SettingsControlSrc.Text" xml:space="preserve"><value>Inställningar Kontrollkälla:</value></data><data name="AuthenticationSettings.Text" xml:space="preserve"><value>Inställningar för autentisering</value></data><data name="cmdUpdate.Text" xml:space="preserve"><value>Uppdatera autentiseringsinställningar</value></data><data name="HostHelp.Text" xml:space="preserve"><value>I den här redigeraren kan du konfigurera autentiseringsprovidern.  Du kan konfigurera platsen för källfilerna och du kan aktivera providern.  Aktiverade providers är tillgängliga för webbplatsadministratörer som sedan kan konfigurera providern för sin webbplats.</value></data><data name="AdminHelp.Text" xml:space="preserve"><value>I den här redigeraren kan du konfigurera autentiseringsprovidern. </value></data><data name="NoSettings.Text" xml:space="preserve"><value>Det här autentiseringssystemet har inga inställningar att konfigurera.</value></data></root>

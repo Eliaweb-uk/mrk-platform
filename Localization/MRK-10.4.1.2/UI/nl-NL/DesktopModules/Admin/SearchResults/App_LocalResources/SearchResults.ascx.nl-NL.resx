@@ -1,0 +1,74 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Advanced.Text" xml:space="preserve"><value>Geavanceerd</value></data><data name="Date.Text" xml:space="preserve"><value>Datum</value></data><data name="lblAdvancedDates.Help" xml:space="preserve"><value>Beperk de zoekresultaten die binnen de opgegeven tijd worden gewijzigd.</value></data><data name="lblAdvancedDates.Text" xml:space="preserve"><value>Laatst gewijzigd: 1 jaar geleden</value></data><data name="lblAdvancedScope.Help" xml:space="preserve"><value>Beperk de zoekresultaten van de opgegeven bron.</value></data><data name="lblAdvancedScope.Text" xml:space="preserve"><value>Filter:</value></data><data name="lblAdvancedTags.Help" xml:space="preserve"><value>Beperk de zoekresultaten met de opgegeven tags.</value></data><data name="lblAdvancedTags.Text" xml:space="preserve"><value>Filteren op tags:</value></data><data name="NoResults.Text" xml:space="preserve"><value>Geen resultaten gevonden.</value></data><data name="optionAll.Text" xml:space="preserve"><value>Allemaal</value></data><data name="optionDay.Text" xml:space="preserve"><value>1 dag</value></data><data name="optionMonth.Text" xml:space="preserve"><value>30 dagen garantie</value></data><data name="optionQuarter.Text" xml:space="preserve"><value>90 dagen</value></data><data name="optionWeek.Text" xml:space="preserve"><value>7 dagen</value></data><data name="optionYear.Text" xml:space="preserve"><value>1 jaar</value></data><data name="Relevance.Text" xml:space="preserve"><value>Relevantie</value></data><data name="ResultPerPage.Text" xml:space="preserve"><value>Resultaten per pagina:</value></data><data name="Source.Text" xml:space="preserve"><value>Bron:</value></data><data name="Tags.Text" xml:space="preserve"><value>Tags:</value></data><data name="btnClear.Text" xml:space="preserve"><value>Geavanceerd wissen</value></data><data name="btnSearch.Text" xml:space="preserve"><value>Zoeken</value></data><data name="lblAdvancedExactSearch.Help" xml:space="preserve"><value>Zoekresultaten moeten een exacte overeenkomst voor de zoekwoorden zijn.</value></data><data name="lblAdvancedExactSearch.Text" xml:space="preserve"><value>Exact zoeken:</value></data><data name="linkAdvancedTip.Text" xml:space="preserve"><value>Geavanceerde tips voor</value></data><data name="AdvancedSearchHint.Text" xml:space="preserve"><value>&lt;table class="dnnSearchResult-hint-tbl dnnTableDisplay"&gt;
+
+                
+				&lt;tr&gt;
+                    &lt;th style="width: 150px"&gt;&lt;span&gt;Type&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th style="width: 250px"&gt;&lt;span&gt;Voorbeeld&lt;/span&gt;
+                    &lt;/th&gt;
+                    &lt;th&gt;&lt;span&gt;Opmerkingen&lt;/span&gt;
+                    &lt;/th&gt;
+				&lt;/tr&gt;
+         
+
+                &lt;tr&gt;
+                    &lt;td&gt;Fuzzy&lt;/td&gt;
+                    &lt;td&gt;waterkoker&lt;b&gt;~&lt;/b&gt;&lt;/td&gt;
+                    &lt;td&gt;Bevat termen die dicht bij het woord liggen &lt;i&gt;waterkoker&lt;/i&gt;, zoals &lt;i&gt;runderen&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Wild&lt;/td&gt;
+                    &lt;td&gt;kat*&lt;/td&gt;
+                    &lt;td&gt;Bevat termen die beginnen met &lt;i&gt;kat&lt;/i&gt;, zoals &lt;i&gt;categorie&lt;/i&gt; en de exacte termijn &lt;i&gt;kat&lt;/i&gt; zelf&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Exact-single&lt;/td&gt;
+                    &lt;td&gt;oranje&lt;/td&gt;
+                    &lt;td&gt;Bevat de term &lt;i&gt;oranje&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Exacte zin&lt;/td&gt;
+                    &lt;td&gt;"Dnn is geweldig"&lt;/td&gt;
+                    &lt;td&gt;Bevat de exacte fase &lt;i&gt;DNN is geweldig&lt;/i&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;OR&lt;/td&gt;
+                    &lt;td&gt;Oranje fiets fietsen&lt;/td&gt;
+                    &lt;td&gt;Bevat de term &lt;i&gt;oranje&lt;/i&gt; of &lt;i&gt;fiets&lt;/i&gt;, of beide. &lt;b&gt;&lt;i&gt;OR&lt;/i&gt;, indien gebruikt, moet in hoofdletters worden geschreven&lt;/b&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;oranje &lt;b&gt;OR&lt;/b&gt; fiets&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;AND&lt;/td&gt;
+                    &lt;td&gt;oranje &lt;b&gt;AND&lt;/b&gt; fiets&lt;/td&gt;
+                    &lt;td&gt;Bevat beide &lt;i&gt;oranje&lt;/i&gt; en &lt;i&gt;fiets&lt;/i&gt;. &lt;b&gt;&lt;i&gt;AND&lt;/i&gt; Moet in hoofdletters zijn&lt;/b&gt;&lt;/td&gt;&lt;/td&gt;
+                &lt;/tr&gt;
+
+                &lt;tr&gt;
+                    &lt;td&gt;Combo&lt;/td&gt;
+                    &lt;td&gt;(agile &lt;b&gt;OR&lt;/b&gt; (extreem) &lt;b&gt;AND&lt;/b&gt; methodologie&lt;/td&gt;
+                    &lt;td&gt;Bevat &lt;i&gt;methodologie&lt;/i&gt; en moet ook bevatten &lt;i&gt;Agile&lt;/i&gt; en/of &lt;i&gt;extreem&lt;/i&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;</value></data><data name="LastModified.Text" xml:space="preserve"><value>Bijgewerkt: 1 week geleden</value></data><data name="AddTag.Text" xml:space="preserve"><value>Een tag toevoegen</value></data><data name="AllFeaturesSelected.Text" xml:space="preserve"><value>Allemaal</value></data><data name="Author.Text" xml:space="preserve"><value>Auteur:</value></data><data name="Comments.Text" xml:space="preserve"><value>Reacties:</value></data><data name="Likes.Text" xml:space="preserve"><value>Likes: 0</value></data><data name="Views.Text" xml:space="preserve"><value>Aantal keer bekeken:</value></data><data name="CurrentPageIndex.Text" xml:space="preserve"><value>Pagina:</value></data><data name="ResultsCount.Text" xml:space="preserve"><value>Over {0} Resultaten</value></data><data name="DefaultText.Text" xml:space="preserve"><value>Zoekterm invoeren</value></data></root>

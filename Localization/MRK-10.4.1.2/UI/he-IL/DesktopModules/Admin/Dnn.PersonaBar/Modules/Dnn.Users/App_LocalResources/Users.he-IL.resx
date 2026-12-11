@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>כל</value></data><data name="Deleted.Text" xml:space="preserve"><value>מוחזק</value></data><data name="nav_Users.Text" xml:space="preserve"><value>משתמשים</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>משתמשים רשומים</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>משתמשים עיקריים</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>לא מורשה</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>חיפוש משתמשים</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>הגדרות חשבון</value></data><data name="Add.Text" xml:space="preserve"><value>הוסף</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>התחל להקליד כדי להוסיף תפקיד למשתמש זה.</value></data><data name="Approved.Help" xml:space="preserve"><value>מציין אם המשתמש הזה מוסמך לאתר.</value></data><data name="Approved.Text" xml:space="preserve"><value>מורשה:</value></data><data name="Authorized.Header" xml:space="preserve"><value>מצב</value></data><data name="Authorized.Text" xml:space="preserve"><value>מורשה</value></data><data name="btnApply.Text" xml:space="preserve"><value>יישום</value></data><data name="btnCancel.Text" xml:space="preserve"><value>בטל</value></data><data name="btnCreate.Text" xml:space="preserve"><value>יצירת</value></data><data name="btnSave.Text" xml:space="preserve"><value>שמור</value></data><data name="Cancel.Text" xml:space="preserve"><value>בטל</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>האתר הזה מתוכנן כך שידרוש מהמשתמשים להזין שאלה ותשובה כדי לקבל תזכורות לסיסמה.  הגדרה זו אינה תואמת עם הוספת משתמשים על ידי מנהל, ולכן היא לא זמינה לאתר זה.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>ההגדרות שלך דורשת מהמשתמש להזין שאלה ותשובה עבור התזכורת לסיסמה.  כאשר ההגדרה הזו מופעלת, המנהלים אינם יכולים לשנות את הסיסמה של משתמש, ולכן האפשרות לא זמינה עבור האתר הזה.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>שינוי סיסמה</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>הסיסמה שונה בהצלחה</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>אישור משתמש</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>הכריח שינוי סיסמה</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>סר את ההרשאה למשתמש</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>חשבון</value></data><data name="Created.Header" xml:space="preserve"><value>הצטרף</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>תאריך היווצרות חשבון המשתמש הזה.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>תאריך יצירה:</value></data><data name="Delete.Text" xml:space="preserve"><value>מחק</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה להסיר את '{0}'תפקיד מ'{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה למחוק את המשתמש הזה?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>מחיקת משתמש</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>הפוך למשתמש רגיל</value></data><data name="DisplayName.Help" xml:space="preserve"><value>הזן שם תצוגה.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>שם תצוגה:</value></data><data name="Email.Header" xml:space="preserve"><value>דוא" ל</value></data><data name="Email.Help" xml:space="preserve"><value>הזן כתובת דואר אלקטרוני תקינה.</value></data><data name="Email.Text" xml:space="preserve"><value>כתובת דוא" ל:</value></data><data name="Expires.Header" xml:space="preserve"><value>נגמר</value></data><data name="FirstName.Help" xml:space="preserve"><value>הזן שם פרטי.</value></data><data name="FirstName.Text" xml:space="preserve"><value>שם פרטי:</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>הכריח שינוי סיסמה</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>מציין אם המשתמש הזה ימוחק.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>מוחזק:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>מציין אם המשתמש נמצא ברשת.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>המשתמש מחובר:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>הוא בעל</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>תאריך הפעילות האחרונה של המשתמש באתר.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>תאריך הפעילות האחרונה:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>תאריך הנעילה האחרונה של המשתמש הזה מהאתר בגלל ניסיונות התחברות כושלים חוזרים ונשנים.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>תאריך הנעילה האחרון:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>תאריך ההתחברות האחרונה של המשתמש לאתר.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>תאריך ההתחברות האחרון:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>תאריך שינוי הסיסמה האחרון של המשתמש.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>שינוי סיסמה אחרון:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>מציין אם המשתמש נכלא כעת מהאתר בגלל ניסיונות התחברות כושלים חוזרים ונשנים.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>נעול:</value></data><data name="UserId.Text" xml:space="preserve"><value>זיהוי משתמש:</value></data><data name="UserId.Help" xml:space="preserve"><value>המזהה הייחודי של המשתמש.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>הגדרות פרופיל</value></data><data name="ManageRoles.title" xml:space="preserve"><value>תפקידים של משתמשים</value></data><data name="ManageSettings.title" xml:space="preserve"><value>הגדרות חשבון</value></data><data name="Name.Header" xml:space="preserve"><value>שם</value></data><data name="Never.Text" xml:space="preserve"><value>לעולם לא.</value></data><data name="NoRoles.Text" xml:space="preserve"><value>לא נמצאו תפקידים.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>אפשרות "שחזור סיסמה" אינה זמינה כרגע.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>עליך להזין סיסמה תקינה.  בבקשה וודאו עם מנהל האתר אם אינכם יודעים את דרישות הסיסמה.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>ניהול סיסמה</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>הסיסמה החדשה שלך לא התקבלה מסיבות אבטחה.  בבקשה הזן סיסמה שלא השתמשת בה בעבר והיא ארוכה ומספיק מורכבת כדי לעמוד בדרישות המורכבות של האתר.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>הסיסמה החדשה שלך לא התקבלה מסיבות אבטחה. בבקשה בחר סיסמה שלא השתמשו בה לפני כן.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>אם שם המשתמש שנכנס היה נכון, אתה אמור לקבל דוא" ל חדש בקרוב עם קישור לאפס מחדש של הסיסמה שלך.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>הסיסמה החדשה והסיסמה לאישור חייבים להתאים.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>הזן מחדש את הסיסמה החדשה שלך כדי לאשר.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>אישור סיסמה:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>הזן את הסיסמה החדשה שלך.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>סיסמה חדשה:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>הפעל את המשתמש העליון</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>האם אתה בטוח שאתה רוצה להסיר את המשתמש הזה באופן קבוע?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>הסר את המשתמש באופן קבוע</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>שלח קישור לאפס סיסמה</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>שחזר משתמש</value></data><data name="Role.Header" xml:space="preserve"><value>תפקיד</value></data><data name="Roles.Title" xml:space="preserve"><value>תפקידים</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>דף {0} של {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>מציג {0}-{1} של {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>שלח דוא" ל</value></data><data name="Start.Header" xml:space="preserve"><value>התחל</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>מציין אם המשתמש הזה חייב לעדכן את הסיסמה שלו.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>עדכון סיסמה:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>המשתמש אושר בהצלחה.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>המשתמש הוסר בהצלחה.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>התיקיה שמכילה את קבצי המשתמש הזה.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>תיקיית משתמש:</value></data><data name="Username.Help" xml:space="preserve"><value>הזן שם משתמש. הוא חייב להיות באורך מינימלי של הגדרות והוא חייב להיות ערך אלפביתי- מספרי.</value></data><data name="Username.Text" xml:space="preserve"><value>שם משתמש:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>המשתמש חייב לעדכן את הסיסמה בעת ההתחברות הבאה.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>המשתמש שוחזר בהצלחה</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} משתמשים לדף</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>מציג {0}-{1} של {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>המשתמש לא אושר.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>המשתמש תוקן בהצלחה.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>צפייה בפרופיל</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>הוסף משתמש</value></data><data name="Confirm.Help" xml:space="preserve"><value>הזן מחדש את הסיסמה כדי לאשר.</value></data><data name="Confirm.Text" xml:space="preserve"><value>אישור סיסמה:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>הסיסמה והסיסמה לאישור חייבים להתאים.</value></data><data name="LastName.Help" xml:space="preserve"><value>הזן שם משפחה.</value></data><data name="LastName.Text" xml:space="preserve"><value>שם משפחה:</value></data><data name="Notify.Text" xml:space="preserve"><value>שלח דוא" ל למשתמש חדש</value></data><data name="Password.Help" xml:space="preserve"><value>הזן סיסמה עבור המשתמש הזה.</value></data><data name="Password.Text" xml:space="preserve"><value>סיסמה:</value></data><data name="Random.Help" xml:space="preserve"><value>סמוך על התיבה הזו כדי ליצור סיסמה אקראית.</value></data><data name="Random.Text" xml:space="preserve"><value>סיסמה אקראית</value></data><data name="UserCreated.Text" xml:space="preserve"><value>המשתמש נוצר בהצלחה.</value></data><data name="Confirm.Required" xml:space="preserve"><value>אתה חייב לספק אישור סיסמה.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>השם המוצג אינו תקין.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>שם מסך נדרש.</value></data><data name="Email.RegExError" xml:space="preserve"><value>עליך להזין כתובת דוא" ל תקינה.</value></data><data name="Email.Required" xml:space="preserve"><value>דואר אלקטרוני נדרש.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>השם הפרטי לא תקין.</value></data><data name="FirstName.Required" xml:space="preserve"><value>השם הפרטי נדרש.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>שם משפחה לא תקין.</value></data><data name="LastName.Required" xml:space="preserve"><value>שם משפחה נדרש.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>אתה חייב לספק אישור סיסמה.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>אתה חייב לספק סיסמה.</value></data><data name="Password.Required" xml:space="preserve"><value>אתה חייב לספק סיסמה.</value></data><data name="Username.RegExError" xml:space="preserve"><value>שם המשתמש שנכנס אינו תקין.</value></data><data name="Username.Required" xml:space="preserve"><value>שם משתמש נדרש.</value></data><data name="noUsers.Text" xml:space="preserve"><value>לא נמצאו משתמשים.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>הראה: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>הפוך למשתמש רגיל</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>אין לך מספיק זכויות כדי לבצע את הפעולה הזו.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>תשובה לא נכונה לסיסמה.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>הרישום נכשל. בבקשה נסה מאוחר יותר.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>לא ניתן למחוק את המשתמש.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>שם המשתמש חייב להיות ייחודי.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>המשתמש לא נמצא.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>לא ניתן להסיר את המשתמש.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>לא ניתן לשחזר את המשתמש.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>לא ניתן להקצות תפקיד שלא אושר.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>לא ניתן לפתוח את המשתמש.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>פתיחת משתמש</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>המשתמש נפתח בהצלחה.</value></data><data name="AccountData.Text" xml:space="preserve"><value>נתוני חשבון</value></data><data name="False.Text" xml:space="preserve"><value>שקר</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>כבה</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>הוא</value></data><data name="True.Text" xml:space="preserve"><value>נכון.</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>לא ניתן לנקות משתמש שלא הוסר קודם. נסה. delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>לא ניתן לנתח את {0} תאריך{1}'. נסה להשתמש בפורמט YYYY-MM-DD.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>דואר אלקטרוני נשלח למשתמש.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>אם אתה מפרט את...{0} דגל, הוא חייב להיות מוגדר ל True או False.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>דגל לא תקין...{0}'. התכוונת...{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>אין מה לעדכן. בבקשה העבירו דגל אחד או יותר עם ערכים לעדכון על המשתמש או הקלדו 'help' set-user'לעוד עזרה</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>לא עברה זיהוי משתמש. אין מה לעשות.</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>אתה חייב להגדיר דגל אחד ורק אחד: --{0}, --{1}או...{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>הסיסמה של המשתמש נקבעה מחדש.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>המשתמש הזה לא הוסר. אין מה לשחזר.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles לא יכול להיות ריק.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>כדי לחפש משתמש, עליך להגדיר --id (מזהה משתמש), --email (דואר אלקטרוני של משתמש) או --name (שם משתמש).</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>תאריך התחלה לא יכול להיות קטן מתאריך סיום.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>המשתמש כבר מנותק. רוצה למחוק באופן קבוע? השתמש ב- "purge- user"</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>המשתמש נמצא, אך המערכת אינה יכולה למחוק אותו.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>עליך להזין מזהה משתמש תקף כאריגום הראשון או באמצעות הדגל -- id.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>המשתמש הוסר באופן קבוע מהאתר.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;הוסף תפקיד למשתמש&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;הוסף תפקיד רב- מילים למשתמש&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;הוסף מספר תפקידים למשתמש&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>הוספת תפקיד אבטחה אחד או יותר של DNN למשתמש.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>תאריך סיום של התפקיד.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>זיהוי המשתמש של המשתמש שאליו התפקידים יווספו. אם מספר מועבר כארגומט ראשון, אין צורך ב-
+            להשתמש ב &lt;span class="mono"&gt;-- id&lt;/span&gt; דגל באופן מפורש</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>מחרוזת של שמות תפקידים DNN המופרדים בנקודות כדי להשתמש במשתמש.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>תאריך הפעולה של התפקיד.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>לא ניתן למצוא את התפקיד{0} '{1}הפרמטר -- roles מקבל רק תפקידים קיימים.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>מחק את המשתמש המופיע בפורטל. לאחר המיסוך, המשתמש עדיין יכול להיות משוחרר. כדי למחוק את המשתמש באופן קבוע, הפעל את הפקודה הבאה עם &lt;code&gt;purge-user&lt;/code&gt; פקודה.</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>זיהוי המשתמש של המשתמש. אם הדגל לא בשימוש, אז המזהה של המשתמש חייב להיות הארגומנט הראשון.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>אם זה נכון, &amp;quot;ביטול רישום המשתמש&amp;quot; ישלח דואר אלקטרוני של הודעה (בדרך כלל למנהל האתר)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;מחיקת משתמש&lt;/h4&gt;
+    &lt;p&gt;זהו המשתמש עם זיהוי משתמש 345. המשתמש לא ימוחק באופן קבוע בנקודה זו. זה בסוג של פח מיחזור. אתה יכול להשתמש &lt;code&gt;get-user 345&lt;/code&gt; כדי לראות את פרטים המשתמש ואתה תראה ש &lt;code&gt;IsDeleted&lt;/code&gt; התכונה היא עכשיו True.  אז, אתה יכול להשתמש ב &lt;code&gt;restore-user&lt;/code&gt; פקודה לשחזר את רשומות המשתמש או שאתה יכול לשחזר את המשתמש בעזרת ממשק המשתמש של DNN. אם אתה רוצה למחוק את המשתמש באופן קבוע, אז אתה צריך להריץ פקודה שנייה: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;זוהי הצורה המפורשת יותר של הקוד המוצג לעיל.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;מחיקת משתמש ושליחת הודעה&lt;/h4&gt;
+    &lt;p&gt;זה מחק את המשתמש עם מזהה משתמש של 345 ושלח הודעת דוא"ל. כמו שאמרנו, המשתמש לא יימחק באופן קבוע בנקודה זו. אם אתה רוצה למחוק את המשתמש באופן קבוע, אז אתה צריך להריץ פקודה שנייה: &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;זוהי הצורה המפורשת יותר של הקוד המוצג לעיל.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>כתובת הדואר האלקטרוני של המשתמש שאותה ניתן להחזיר. אתה יכול להשתמש בכוכב (&lt;span class="mono"&gt; * &lt;/span&gt;) כאות שווא
+          כדי להציג 0 או יותר תווים.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>מפרט באופן מפורש את UserId של המשתמש שנקלט.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>שם המשתמש של המשתמש שנקלט. אתה יכול להשתמש בכוכב (&lt;span class="mono"&gt; * &lt;/span&gt;) כאות שווא
+          כדי להציג 0 או יותר תווים.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;קח את המשתמש הנוכחי&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;קח משתמש לפי מזוהה משתמש&lt;/h4&gt;
+
+    &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- id&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא מספר שלם, ההודעה תניח שהוא מזוהה עם משתמש&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- id&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;אתה יכול להשתמש באופן מפורש &lt;span class="mono"&gt;-- id&lt;/span&gt; דגל כדי למנוע בלבול&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג' סמית&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;דוא" ל&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מערכת ההפעלה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם פרטי&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משפחה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ההתחברות האחרונה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;יש אישור&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;קח משתמש באמצעות דואר אלקטרוני&lt;/h4&gt;
+
+    &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא מכיל את הסמל at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      התזכורת תניח שזה דואר אלקטרוני&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;אתה יכול להשתמש באופן מפורש &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל כדי למנוע בלבול&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג' סמית&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;דוא" ל&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מערכת ההפעלה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם פרטי&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משפחה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ההתחברות האחרונה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;יש אישור&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;חיפוש משתמש באמצעות דואר אלקטרוני בעזרת סימני שווא&lt;/h4&gt;
+    &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;
+      כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא מכיל את הסמל at (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      ההודעה תניח שזה דואר אלקטרוני. רק רשומה של משתמש מתאימה ראשונה תוחזר. נסה להשתמש &lt;span class="mono"&gt;list-users&lt;/span&gt;      אם אתה רוצה למצוא את כל המשתמשים המתואמים.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג' סמית&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;דוא" ל&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מערכת ההפעלה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם פרטי&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משפחה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ההתחברות האחרונה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;יש אישור&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;קח משתמש לפי שם משתמש&lt;/h4&gt;
+    &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא אינו מספר ולא מכיל את הסמל at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), התזכורת תניח שזה שם משתמש&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;אתה יכול להשתמש באופן מפורש &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל כדי למנוע בלבול&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג' סמית&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;דוא" ל&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מערכת ההפעלה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם פרטי&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משפחה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ההתחברות האחרונה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;יש אישור&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;חיפוש משתמש על פי שם המשתמש בעזרת סימני שווא&lt;/h4&gt;
+    &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא אינו מספר ולא מכיל את הסמל at (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;), התזכורת תניח שזה שם משתמש&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (ערך לא יכול להיות לו סימן @ או להיפרש כספר שלם כדי שזה יעבוד)
+    עבודה)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משתמש&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג' סמית&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;דוא" ל&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;מערכת ההפעלה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם פרטי&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;ג'ון.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;שם משפחה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;סמית.&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ההתחברות האחרונה&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;יש אישור&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;נכון&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>מצא משתמשים על בסיס דואר אלקטרוני או שם משתמש. תמיכה בהתאמת חלקית על דואר אלקטרוני או שם משתמש. אתה יכול לחפש רק על פי דגל אחד בכל פעם. דגלים לא יכולים להיות משולבים.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>דפוס חיפוש לחיפוש בכתובת הדואר האלקטרוני של המשתמש. אתה יכול להשתמש בכוכב (&lt;span class="mono"&gt; * &lt;/span&gt;) כאות שווא כדי להציג 0 או יותר תווים</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>גודל הדף עבור הדף. מקסימום הוא 500.</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>מספר דף להצגת רשומות.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>שם תפקיד האבטחה של DNN שאותם חברים אתה רוצה לרשום. חשוב: חיפוש באמצעות סימני שווא אינו מופעל עבור הדגל הזה ברגע זה. שמות התפקידים אינם רגישים לכותרות קטנות או גדולות, אבל הפערים צריכים להתאים.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>דפוס חיפוש לחיפוש בשם המשתמש. אתה יכול להשתמש בכוכב (&lt;span class="mono"&gt; * &lt;/span&gt;) כאות שווא כדי להציג 0 או יותר תווים</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;רשימה של כל המשתמשים בפורטל הנוכחי&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;חיפוש משתמשים לפי דואר אלקטרוני&lt;/h4&gt;
+        &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא מכיל את הסמל at (&lt;span class="mono"&gt; @ &lt;/span&gt;), ההודעה תניח שזה דואר אלקטרוני&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;משתמש&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם משתמש&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ג' סמית&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;דוא" ל&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;מערכת ההפעלה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ג'ון סמית.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם פרטי&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ג'ון.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם משפחה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;סמית.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ההתחברות האחרונה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;חיפוש משתמשים לפי דואר אלקטרוני בעזרת סימני שווא&lt;/h4&gt;
+        &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא מכיל את הסמל at (&lt;span class="mono"&gt; @ &lt;/span&gt;), ההודעה תניח שזה דואר אלקטרוני&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- email&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;משתמש&lt;/th&gt;
+                    &lt;th&gt;שם משתמש&lt;/th&gt;
+                    &lt;th&gt;דוא" ל&lt;/th&gt;
+                    &lt;th&gt;מערכת ההפעלה&lt;/th&gt;
+                    &lt;th&gt;שם פרטי&lt;/th&gt;
+                    &lt;th&gt;שם משפחה&lt;/th&gt;
+                    &lt;th&gt;ההתחברות האחרונה&lt;/th&gt;
+                    &lt;th&gt;יש אישור&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;ג' סמית&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;ג'ון סמית.&lt;/td&gt;
+                    &lt;td&gt;ג'ון.&lt;/td&gt;
+                    &lt;td&gt;סמית.&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;ג' סמיתסון&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;ג'רי סמיתסון.&lt;/td&gt;
+                    &lt;td&gt;ג'רי.&lt;/td&gt;
+                    &lt;td&gt;סמית'סון.&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08: 15: 28.123-07: 00&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;חיפוש משתמשים לפי שם משתמש&lt;/h4&gt;
+        &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא אינו מספר ולא מכיל את הסמל at (&lt;span class="mono"&gt; @ &lt;/span&gt;), התזכורת תניח שזה שם משתמש&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;משתמש&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם משתמש&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ג' סמית&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;דוא" ל&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;מערכת ההפעלה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ג'ון סמית.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם פרטי&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;ג'ון.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;שם משפחה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;סמית.&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ההתחברות האחרונה&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;יש אישור&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;נכון&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;נוצר&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09: 31: 38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;הוא מוחזק&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;שקר&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;חיפוש משתמש על פי שם המשתמש בעזרת סימני שווא&lt;/h4&gt;
+        &lt;h5&gt;שימוש בלתי מפורש של &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;p&gt;כאשר מפרטים ערך יחיד אחרי שם הפקודה, אם הוא אינו מספר ולא מכיל את הסמל at (&lt;span class="mono"&gt; @ &lt;/span&gt;), התזכורת תניח שזה שם משתמש&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;שימוש מפורש ב &lt;span class="mono"&gt;-- username&lt;/span&gt; דגל&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;משתמש&lt;/th&gt;
+                    &lt;th&gt;שם משתמש&lt;/th&gt;
+                    &lt;th&gt;דוא" ל&lt;/th&gt;
+                    &lt;th&gt;ההתחברות האחרונה&lt;/th&gt;
+                    &lt;th&gt;הוא מוחזק&lt;/th&gt;
+                    &lt;th&gt;יש אישור&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;ג' סמית&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09: 31: 38.413-07: 00&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;ג' סמיתסון&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08: 15: 28.123-07: 00&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;רשימת משתמשים בתפקיד אבטחה DNN&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;משתמש&lt;/th&gt;
+                    &lt;th&gt;שם משתמש&lt;/th&gt;
+                    &lt;th&gt;דוא" ל&lt;/th&gt;
+                    &lt;th&gt;ההתחברות האחרונה&lt;/th&gt;
+                    &lt;th&gt;הוא מוחזק&lt;/th&gt;
+                    &lt;th&gt;יש אישור&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;מנהל&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06: 03: 10-07: 00&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;100% 1 שעות&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09: 31: 38.413-07: 00&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;ג' סמית&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12: 23: 39-07: 00&lt;/td&gt;
+                    &lt;td&gt;שקר&lt;/td&gt;
+                    &lt;td&gt;נכון&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>יוצר רשומה חדשה של משתמש בפורטל</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>האם חשבון המשתמש מאושר. ברירת המחדל היא נכונה אם לא הוגדרה.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>כתובת הדואר האלקטרוני של המשתמש</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>שם המשתמש</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>שם המשפחה של המשתמש</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>אם נכון, דואר אלקטרוני של המערכת יועבר למשתמש בכתובת הדואר האלקטרוני של המשתמש. סוג הדואר האלקטרוני נקבע
+            על פי סוג הרישום. אם זה לא מועבר, ההגדרות ברירת המחדל של השער יתקבלו. אם האתר
+            מצב הרשמה הוא אף אחד, לא יועבר דואר אלקטרוני ללא קשר לערך של &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>הסיסמה לחשבון המשתמש. אם לא נקבע, סיסמה אקראית תיוצר. שימו לב שאם אתה לא
+            גורמים למשתמש לשנות את הסיסמה שלו, אתה צריך לוודא ש &lt;em&gt;מישהו&lt;/em&gt; מודיעים לו על הסיסמה.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>שם המשתמש של המשתמש</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;יצור משתמש חדש עם הערכים הנדרשים בלבד&lt;/h4&gt;
+    &lt;p&gt;זה יוצר סיסמה אקראית ומקביל אותה למשתמש שנוצר לאחרונה. שם ההצגה נוצר על ידי קשר
+      השם הראשון והשני. שימו לב שמכיוון ש"ואן דורן" מכיל ריבוע, עלינו להציב אותו בתוך ציטוטים כפולים. ה...
+      השם המוצג כתוצאה יהיה "אריק ואן דורן".&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>קובע את תוסף הסיסמה לאיתור מחדש עבור המשתמש. &lt;em&gt;הוא לא מחדש אוטומטית את הסיסמה של המשתמש&lt;/em&gt;. ברירת המחדל,
+    הפקודה הזו תשלח את הדוא" ל של הסיסמה לאפס למשתמש. אתה יכול להגביל את ההתנהגות הזו על ידי הגדרת &lt;code&gt;--notify&lt;/code&gt;    דגל עם ערך של &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>זיהוי המשתמש של המשתמש אליו יש לשלוח קישור לאפס סיסמה.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>אם נכון, דואר אלקטרוני של המערכת יועבר למשתמש בכתובת הדואר האלקטרוני של המשתמש.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>מאפשר לך להגדיר ערכים שונים הקשורים למשתמש המסוים.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>מצב אישור של המשתמש.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>השם שיופיע עבור המשתמש.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>כתובת הדואר האלקטרוני שתוקבע עבור המשתמש.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>השם הפרטי של המשתמש.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>UserId של המשתמש שעדכן. הערך הזה נדרש, אבל אם תעבור את הערך כאריגנט הראשון אחרי ה-
+                    שם הפקודה, אתה לא צריך להשתמש באופן מפורש ב &lt;span class="mono"&gt;-- id&lt;/span&gt; דגל. (ראו דוגמאות למטה)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>שם המשפחה של המשתמש.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>הסיסמה החדשה שתוקבע למשתמש. הסיסמה חייבת להיות תקינה לפי חוקי הסיסמה של האתר.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>שם המשתמש שעליו להגדיר עבור המשתמש.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;אישור/סיפוק משתמש&lt;/h4&gt;
+        &lt;p&gt;
+            אישור/הסרת אישור למשתמש עם מזהה משתמש של 345. בדוגמה זו, true מועבר עבור &lt;span class="mono"&gt;--approve&lt;/span&gt;            דגל.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;שינוי שם משתמש של משתמש&lt;/h4&gt;
+        &lt;p&gt;משנה את שם המשתמש של המשתמש עם מזהה משתמש 345 ל &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;שינוי תכונות שם המשתמש&lt;/h4&gt;
+        &lt;p&gt;
+            קובע את השם הראשון, האחרון והשמות המופיעים עבור המשתמש עם זיהוי של 345. שימו לב ש &lt;em&gt;ג'ון.&lt;/em&gt; ו &lt;em&gt;סמית.&lt;/em&gt;            לא צריך להיות מוקף ציטוטים אבל &lt;em&gt;ג'וני סמית.&lt;/em&gt; מאחר שזה יותר ממילה אחת.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>מאפשר לך להציג את המידע של המשתמש הנוכחי, או לחפש משתמש לפי מזוהה המשתמש שלו, שם משתמש או כתובת דואר אלקטרוני.
+    תמיכה בחיפוש חלקי. מחזיר את המשתמש הראשון שנמצא.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>פקודות משתמש</value></data><data name="Answer.Help" xml:space="preserve"><value>הזן תשובה לשאלה של הסיסמה.</value></data><data name="Answer.Required" xml:space="preserve"><value>אתה חייב לספק תשובה של סיסמה.</value></data><data name="Answer.Text" xml:space="preserve"><value>תשובה לסיסמה:</value></data><data name="Question.Help" xml:space="preserve"><value>הזן שאלה של סיסמה שתשתמש בה בעת קבלת הסיסמה.</value></data><data name="Question.Required" xml:space="preserve"><value>עליך לספק שאלה לסיסמה.</value></data><data name="Question.Text" xml:space="preserve"><value>שאלה לסיסמה:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>הסכים לתנאי</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>לא הסכים לתנאי העסקה.</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>בקשה להסרה</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>המשתמש הסכים לתנאי השימוש</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>המשתמש לא הסכים לתנאי השימוש</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>המשתמש ביקש הסרה מהאתרName</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>המשתמש הסכים לתנאי השימוש והצהרת הפרטיות של האתר הזה באמצעות מנגנון ההסכמה למידע</value></data><data name="LastConsented.Help" xml:space="preserve"><value>הפעם האחרונה שהמשתמש הסכים לתנאי השימוש של האתר הזה. אם התנאים השתנו מאז, המשתמש עשוי להיות מסומן כמי שלא הסכים</value></data><data name="LastConsented.Text" xml:space="preserve"><value>תאריך הסכמה אחרון</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>הסר משתמשים שהושמטו</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>האם אתה רוצה להסיר באופן קבוע את המשתמשים שנמחקו? אתה לא יכול לבטל את המבצע הזה.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>כל המשתמשים המוחקים הוסרנו</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>לא ניתן להסיר את כל המשתמשים</value></data></root>

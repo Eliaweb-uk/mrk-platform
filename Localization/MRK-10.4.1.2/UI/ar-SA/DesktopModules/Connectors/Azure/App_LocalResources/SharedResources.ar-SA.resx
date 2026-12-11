@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AccountName.Text" xml:space="preserve"><value>اسم حساب التخزين:</value></data><data name="AccountKey.Text" xml:space="preserve"><value>مفتاح حساب التخزين:</value></data><data name="Container.Text" xml:space="preserve"><value>اسم الحاوية:</value></data><data name="AuthenticationFailure.ErrorMessage" xml:space="preserve"><value>حدث خطأ في التوثيق.</value></data><data name="AccessDenied.ErrorMessage" xml:space="preserve"><value>ولم يسمح له بالوصول إلى المكان.</value></data><data name="AccountNotFound.ErrorMessage" xml:space="preserve"><value>لم يتم العثور على الحساب المحدد.</value></data><data name="ErrorInvalidContainerName.Text" xml:space="preserve"><value>اسم الحاوية المدخل غير صحيح.</value></data><data name="SelectContainer.Text" xml:space="preserve"><value>-اختار حاوية-</value></data><data name="ErrorRequiredFields.Text" xml:space="preserve"><value>ويلزم توفير مفتاح الوصول إلى التخزين واسم حساب التخزين.</value></data><data name="ErrorMappingNameExists.Text" xml:space="preserve"><value>اسم الاتصال موجود بالفعل.</value></data><data name="InvalidAccountKey.ErrorMessage" xml:space="preserve"><value>المدخل ليس مفتاح حساب تخزين صحيح.</value></data><data name="InvalidAccountName.ErrorMessage" xml:space="preserve"><value>المدخل ليس اسم حساب تخزين صحيح.</value></data><data name="AccountNameCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>اسم حساب التخزين لا يمكن أن يكون فارغا.</value></data><data name="AccountKeyCannotBeEmpty.ErrorMessage" xml:space="preserve"><value>لا يمكن أن يكون مفتاح حساب التخزين فارغا.</value></data></root>

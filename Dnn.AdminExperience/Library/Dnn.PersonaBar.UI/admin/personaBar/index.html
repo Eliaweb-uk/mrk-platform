@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <title>PersonaBar</title>
@@ -6,8 +6,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, minimum-scale=1.0" />
     <style>
         #topLevelMenu .hovermenu > ul, ul.personabarnav {list-style-type: none;}
+        #personabar-wrap {direction: ltr;}
+        html[dir="rtl"] :is(#personabar-panels, .hovermenu, #confirmation-dialog, #notification-dialog, #personaBar-loadingbar) {direction: rtl; text-align: start;}
+        html[dir="rtl"] #personabar-panels :is(label, h1, h2, h3, input[type="text"], textarea) {text-align: start;}
     </style>
     <script type="text/javascript">
+        var portalDocument = window.parent.document.documentElement;
+        document.documentElement.lang = portalDocument.lang || "en-US";
+        document.documentElement.dir = portalDocument.dir.toLowerCase() === "rtl" ? "rtl" : "ltr";
         window.Sys = !window.Sys ? window.top.Sys : window.Sys;
         window.dnn = !window.dnn ? window.top.dnn : window.dnn;
 

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Indstillinger for gruppemodul</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Vælg den rollegruppe, der indeholder de roller, du vil have vist.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Standardrollegruppe</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Vælg den side, hvor brugerne skal gå for at oprette nye grupper.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Markér dette afkrydsningsfelt for at tillade brugere at filtrere grupper.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Aktivér gruppesøgning</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Indtast antallet af grupper, der vises pr. side.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Sidestørrelse på gruppeliste</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Vælg sorteringsretningen for listen over grupper.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Sortér efter retning</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Vælg det felt, der skal bruges til at sortere listen over grupper.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Sortér liste efter</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Du kan ændre standardskabelonen for at tilpasse visningen af gruppelisten.  Almindelige tokens er: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Skabelon til gruppeliste</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Markér dette felt for kun at vise grupper, som den aktuelle bruger tilhører.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Vis kun brugergrupper</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Sæt kryds i dette felt hvis nye grupper skal godkendes af en gruppe moderator.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Gruppeoprettelse kræver godkendelse</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Vælg den side, hvor brugerne skal gå for at få vist en bestemt gruppe.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Du kan ændre standardskabelonen for at tilpasse visningen af gruppelisten.  Almindelige tokens er: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Ugyldig sidestørrelse angivet. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Vælg den tilstand, som modulet skal vises i.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Modulvisningstilstand</value></data></root>

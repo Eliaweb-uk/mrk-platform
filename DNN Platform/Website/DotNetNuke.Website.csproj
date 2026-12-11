@@ -716,6 +716,7 @@
     <Compile Include="Install\UpgradeWizard.aspx.designer.cs">
       <DependentUpon>UpgradeWizard.aspx</DependentUpon>
     </Compile>
+    <Compile Include="Install\WizardPresentation.cs" />
     <Compile Include="Install\WizardUser.ascx.cs">
       <DependentUpon>WizardUser.ascx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
@@ -1393,6 +1394,8 @@
     <Content Include="DNN.ico" />
     <Content Include="ErrorPage.aspx" />
     <Content Include="favicon.ico" />
+    <Content Include="favicon-32x32.png" />
+    <Content Include="apple-touch-icon.png" />
     <Content Include="Global.asax" />
     <Content Include="Icons\Sigma\About_16x16_Standard.png" />
     <Content Include="Icons\Sigma\About_32x32_Standard.png" />
@@ -2571,6 +2574,7 @@
     <Content Include="images\icon_wizard_32px.gif" />
     <Content Include="images\installer-feedback-states-sprite.png" />
     <Content Include="images\InstallWizardBg.png" />
+    <Content Include="images\eliaweb-mark.png" />
     <Content Include="images\left-tile.gif" />
     <Content Include="images\loading.gif" />
     <Content Include="images\lock.gif" />
@@ -2698,8 +2702,10 @@
     <Content Include="Install\Install.htm" />
     <Content Include="Install\Install.template.htm" />
     <Content Include="Install\installbg.gif" />
+    <Content Include="Install\MrkWizard.css" />
     <Content Include="Install\JavaScriptLibrary\PlaceHolder.txt" />
     <Content Include="Install\Language\PlaceHolder.txt" />
+    <Content Include="Install\Language\Platform.Core.*.resources" />
     <Content Include="Install\Module\PlaceHolder.txt" />
     <Content Include="Install\Portal\PlaceHolder.txt" />
     <Content Include="Install\Scripts\PlaceHolder.txt" />
@@ -3028,6 +3034,50 @@
     <None Include="Install\App_LocalResources\Installwizard.aspx.it-IT.resx" />
     <None Include="Install\App_LocalResources\Installwizard.aspx.nl-NL.resx" />
     <None Include="Install\App_LocalResources\Installwizard.aspx.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.en-GB.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.en-GB.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.en-AU.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.en-AU.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.fa-IR.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.fa-IR.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.ar-SA.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.ar-SA.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.he-IL.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.he-IL.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.ur-PK.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.ur-PK.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.ps-AF.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.ps-AF.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.pt-PT.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.pt-PT.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.zh-CN.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.zh-CN.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.ja-JP.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.ja-JP.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.ko-KR.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.ko-KR.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.cy-GB.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.cy-GB.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.nb-NO.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.nb-NO.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.sv-SE.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.sv-SE.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.fi-FI.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.fi-FI.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.ru-RU.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.ru-RU.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.uk-UA.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.uk-UA.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.da-DK.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.da-DK.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.hi-IN.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.hi-IN.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.tr-TR.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.tr-TR.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.az-Latn-AZ.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.az-Latn-AZ.resx" />
+    <None Include="Install\App_LocalResources\Installwizard.aspx.uz-Latn-UZ.resx" />
+    <None Include="Install\App_LocalResources\UpgradeWizard.aspx.uz-Latn-UZ.resx" />
     <None Include="Install\App_LocalResources\UpgradeWizard.aspx.de-DE.resx" />
     <None Include="Install\App_LocalResources\UpgradeWizard.aspx.es-ES.resx" />
     <None Include="Install\App_LocalResources\UpgradeWizard.aspx.fr-FR.resx" />

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plRoleGroupName.Text" xml:space="preserve"><value>グループ名:</value></data><data name="plRoleGroupName.Help" xml:space="preserve"><value>ロールグループの名前を入力してください。</value></data><data name="plDescription.Text" xml:space="preserve"><value>説明:</value></data><data name="plDescription.Help" xml:space="preserve"><value>ロールグループの説明を入力します。</value></data><data name="valRoleGroupName.Text" xml:space="preserve"><value>有効な名前を入力してください。</value></data><data name="ControlTitle_editgroup.Text" xml:space="preserve"><value>ロールグループを編集</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;ロールグループを編集する&lt;/h1&gt;&lt;p&gt;管理者は，自分のウェブサイトに定義されたセキュリティ役割グループを管理できる。 このモジュールは、新しいグループを追加し、既存のグループを修正し、グループを削除することができます。&lt;/p&gt;</value></data><data name="DuplicateRoleGroup.Text" xml:space="preserve"><value>同じ名前の役割グループが既に存在します。 新しいグループは追加されなかった。</value></data></root>

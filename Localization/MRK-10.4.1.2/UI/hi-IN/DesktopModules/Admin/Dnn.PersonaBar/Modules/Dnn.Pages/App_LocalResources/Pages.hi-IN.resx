@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>निर्यात के लिए आपको कम से कम एक पृष्ठ चुनना होगा.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>पृष्ठ</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>पृष्ठ</value></data><data name="Description.Label" xml:space="preserve"><value>वर्णन</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>होम डिरेक्ट्री</value></data><data name="Title.Label" xml:space="preserve"><value>शीर्षक</value></data><data name="Delete.Text" xml:space="preserve"><value>मिटाएँ (D)</value></data><data name="Edit.Text" xml:space="preserve"><value>संपादन</value></data><data name="Settings.Text" xml:space="preserve"><value>विन्यास (S)</value></data><data name="View.Text" xml:space="preserve"><value>दृश्य</value></data><data name="Hidden.Text" xml:space="preserve"><value>पृष्ठ मेन्यू में छुपा है</value></data><data name="Cancel.Text" xml:space="preserve"><value>रद्द करें</value></data><data name="Continue.Text" xml:space="preserve"><value>जारी रखें</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>शेष भाषाओं में यह प्रथा नहीं है। केवल भाषाई भेदों के आधार पर ही इनका वर्गीकरण किया गया है।</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>मॉड्यूलों की संख्या के आधार पर लोकेलिज़ेशन अद्यतन करने में कुछ मिनट लग सकते हैं. कृपया प्रतीक्षा करें जब तक प्रक्रिया पूरी तरह से समाप्त नहीं हो जाती.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>किया!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>पृष्ठ को स्थान में खींच लाएँ</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>आप एक पृष्ठ को अपने आप के रूप में खींचा नहीं जा सकता.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;कृपया पुष्टि करें कि आप इस पृष्ठ को मिटाना चाहते हैं.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>कृपया पृष्ठ को वांछित स्थान पर खींच लाएँ.</value></data><data name="Search.Text" xml:space="preserve"><value>खोज</value></data><data name="page_name_tooltip" xml:space="preserve"><value>पृष्ठ नाम</value></data><data name="page_title_tooltip" xml:space="preserve"><value>पृष्ठ शीर्षक</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>एक त्रुटि हुई.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>क्या आप वाक़ई मॉड्यूल को मिटाना चाहते हैं? "[MODULETITLE]इस पृष्ठ से "</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>साइटमैप प्राथमिकता</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>वांछित प्राथमिकता भरें (0 तथा 1.0के बीच). यह निर्धारित करने में मदद करता है कि इस पृष्ठ को आपके साइट पर अन्य पृष्ठों के संबंध में गूगल में रैंक किया जाता है (0.5 डिफ़ॉल्ट है)।</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>पृष्ठ शीर्षक टैग</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>कोई टैग भरें (i. e. इस प्रकार के "अनुच्छेद" को HTML में "पेज" (Page) कहते हैं और HTML में "पेज" को "एक्सटेंशन" (Extension) कहते हैं।</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>टैग जोड़ें</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>नाम</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>नाम आवश्यक है</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>नाम पहले से ही मौजूद है</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>नाम 30 अक्षर या कम होना चाहिए</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>विषयवस्तु</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>सामग्री आवश्यक है</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>क्या आप वाक़ई इस टैग को मिटाना चाहते हैं?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>मिटाएँ (D)</value></data><data name="AddUrl.Text" xml:space="preserve"><value>यूआरएल जोड़ें</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>इस पृष्ठ के लिए यूआरएल</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>यूआरएल क़िस्म</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>द्वारा बनाया गया</value></data><data name="None.Text" xml:space="preserve"><value>कोई नहीं</value></data><data name="Include.Text" xml:space="preserve"><value>शामिल करें</value></data><data name="Exclude.Text" xml:space="preserve"><value>बाहर करें</value></data><data name="Security.Text" xml:space="preserve"><value>सुरक्षा</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>सुरक्षित कनेक्शन</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>निर्दिष्ट करें कि क्या इस पृष्ठ को सुरक्षित कनेक्शन (एसएसएल) के उपयोग के लिए मजबूर किया जाना चाहिए. यह विकल्प सिर्फ तब सक्षम किया जाएगा जब प्रशासक साइट विन्यास में एसएसएल सक्षम करे.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>अनुक्रमण स्वीकारें</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>यह विन्यास नियंत्रित करता है कि क्या खोज क्रॉलर द्वारा पृष्ठ को अनुक्रमित किया जाना चाहिए. यह ROBOTS मेटा टैग के लिए INDEX/NOINDEX मूल्यों का उपयोग करता है।</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>कैश विन्यास</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>आउटपुट कैश प्रदाता</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>इस पृष्ठ के लिए उपयोग में आने वाले प्रदाता को चुनें.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>कैश अवधि (सेकण्ड)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>पृष्ठ कैश करने के लिए अवधि (सेकण्डों में) भरें. यह पूर्णांक होना चाहिए.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>डिफ़ॉल्ट से पैरामीटर शामिल करें / बाहर करें</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>यदि यह INCLUDE के लिए सेट किया जाता है, तो सभी क्वेरीस्ट्रिंग पैरामीटर मूल्य भिन्नताओं का परिणाम आउटपुट कैश में एक नई वस्तु में होगा। यदि EXCLUDE पर सेट किया जाता है, क्वेरीस्ट्रिंग पैरामीटर कैश किए गए पृष्ठ को बदलने के लिए उपयोग में नहीं लिया जाएगा.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>कैश वैलिडेशन में पैरामीटर शामिल करें</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>कैश किए गए पृष्ठों के भिन्नताओं में शामिल करने के लिए क्वेरीस्ट्रिंग पैरामीटर नामों की एक सूची (कमों द्वारा अलग) यह विन्यास केवल तब वैध है जब ऊपर डिफ़ॉल्ट कैश किए पृष्ठ भिन्नताओं से क्वेरीस्ट्रिंग पैरामीटरों को बाहर करने के लिए सेट किया जाता है.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>कैश वैलिडेशन में पैरामीटरों को बाहर करें</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>कैश किए गए पृष्ठों के भिन्नताओं से बाहर करने के लिए क्वेरीस्ट्रिंग पैरामीटर नामों की एक सूची (कमों द्वारा अलग) यह विन्यास केवल तब वैध है जब ऊपर डिफ़ॉल्ट कैश किए पृष्ठ भिन्नताओं से क्वेरीस्ट्रिंग पैरामीटरों को शामिल करने के लिए सेट किया जाता है.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>सीमा द्वारा भिन्न</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>इस पृष्ठ के लिए कैश करने के लिए वेरिएशन की अधिकतम संख्या भरें. यह पूर्णांक होना चाहिए. (टिप, यह विशेषता सेवा हमलों के संभावित अस्वीकृति को रोकती है.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>इस पृष्ठ पर मॉड्यूल</value></data><data name="NoModules.Text" xml:space="preserve"><value>इस पृष्ठ में कोई मॉड्यूल नहीं है.</value></data><data name="Advanced.Text" xml:space="preserve"><value>उन्नत</value></data><data name="Appearance.Text" xml:space="preserve"><value>उपस्थिति</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>अवतार पृष्ठों में नकल करें</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>डिसीडेंटल पृष्ठों में अनुमतियाँ नक़ल करें</value></data><data name="Layout.Text" xml:space="preserve"><value>खाका</value></data><data name="PageContainer.Text" xml:space="preserve"><value>पृष्ठ कंटेनर</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>पृष्ठ स्टाइलशीट</value></data><data name="PageTheme.Text" xml:space="preserve"><value>पृष्ठ प्रसंग</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>चयनित प्रसंग इस पृष्ठ पर लागू किया जाएगा.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>चयनित खाका इस पृष्ठ पर लागू किया जाएगा.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>चयनित कंटेनर इस पृष्ठ पर सभी मॉड्यूलों में लागू किया जाएगा.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>प्रसंग खाका तथा कंटेनर पूर्वावलोकन</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>यह क्षेत्र आवश्यक है</value></data><data name="AddPage.Text" xml:space="preserve"><value>पृष्ठ जोड़ें</value></data><data name="PageSettings.Text" xml:space="preserve"><value>पृष्ठ विन्यास</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>बहु पृष्ठ जोड़ें</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>उन्नत फ़िल्टर</value></data><data name="Clear.Text" xml:space="preserve"><value>साफ करें</value></data><data name="Apply.Text" xml:space="preserve"><value>लागू करें</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>यह पृष्ठ का नाम है. जो पाठ आप प्रविष्ट करेंगे वह मेन्यू सिस्टम में दिखाया जाएगा.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>मेन्यू में दिखाएँ</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>यह मुख्य रूप से मेन्यू में दिखाई देता है, लेकिन इसमें पृष्ठों के बीच भी अंतर होता है। यदि कोई पृष्ठ मेन्यू में शामिल नहीं है, तो आप अभी भी इसकी पृष्ठ यूआरएल के आधार पर लिंक कर सकते हैं।</value></data><data name="Name.Text" xml:space="preserve"><value>नाम</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>शेड्यूलिंग सक्षम करें</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>इस पृष्ठ के लिए शेड्यूलिंग सक्षम करें.</value></data><data name="StartDate.Text" xml:space="preserve"><value>प्रारंभ तिथि</value></data><data name="EndDate.Text" xml:space="preserve"><value>अंत तिथि</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>पृष्ठ के लिए शीर्षक भरें. शीर्षक ब्राउज़र विंडो शीर्षक में दिखाया जाएगा. एसईओ के लिए यह अनुशंसित है कि 50 - 60 अक्षरों का उपयोग करें</value></data><data name="Keywords.Text" xml:space="preserve"><value>शब्द- कुंजी</value></data><data name="Tags.Text" xml:space="preserve"><value>टैग</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>मौजूदा पृष्ठ</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>अपने साइट पर मौजूदा पृष्ठ को रीडायरेक्ट करें.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>एक निरपेक्ष या सापेक्ष यूआरएल पर रीडायरेक्ट करें.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>स्थायी रीडायरेक्ट</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>इस बक्से को चेक करें यदि आप क्लाएंट को सूचित करना चाहते हैं कि यह पृष्ठ स्थायी रूप से खिसका हुआ माना जाएगा. यह खोज इंजन को अपने URL को संसाधन के साथ सीधे लिंक करने के लिए बदलने की अनुमति देता है। यदि लिंकटाइप कोई नहीं है तो इसे अनदेखा किया जाता है.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>लिंक नए विंडो में खोलें</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>लिंक नए ब्राउज़र विंडो में खोलें</value></data><data name="Save.Text" xml:space="preserve"><value>सहेजें</value></data><data name="Details.Text" xml:space="preserve"><value>विवरण</value></data><data name="Permissions.Text" xml:space="preserve"><value>अनुमतियाँ</value></data><data name="Modules.Text" xml:space="preserve"><value>मॉड्यूल्स</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>अधिक</value></data><data name="Created.Text" xml:space="preserve"><value>बनाया गया</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] द्वारा [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>पृष्ठ पैरेन्ट</value></data><data name="Status.Text" xml:space="preserve"><value>स्थिति</value></data><data name="PageType.Text" xml:space="preserve"><value>पृष्ठ क़िस्म</value></data><data name="PageId.Text" xml:space="preserve"><value>पृष्ठ आईडी</value></data><data name="Standard.Text" xml:space="preserve"><value>मानक</value></data><data name="Existing.Text" xml:space="preserve"><value>मौजूदा</value></data><data name="File.Text" xml:space="preserve"><value>फ़ाइल</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>एक स्टाइलशीट जो सिर्फ इस पृष्ठ के लिए लोड किया जाएगा. फ़ाइल को होम डिरेक्ट्री या वर्तमान वेब साइट के उप फ़ोल्डर में होना चाहिए.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>पृष्ठ कंटेनर सेट करें</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>पृष्ठ लेआउट सेट करें</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>पृष्ठ प्रसंग सेट करें</value></data><data name="BackToPages.Text" xml:space="preserve"><value>पृष्ठ पर वापस जाएँ</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>परिवर्तन सहेजे नहीं गए हैं</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>स्वचालित</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>उपस्थिति को descendant पृष्ठों में सफलतापूर्वक नक़ल किया गया है</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>अनुमतियाँ सफलतापूर्वक नीचे वाले पृष्ठों में नक़ल कर ली गईं</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>मॉड्यूल "[MODULETITLE]" सफलतापूर्वक मिटाया गया</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>पृष्ठ विन्यास</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>जोड़ने के लिए मल्टीपल पृष्ठ</value></data><data name="AddPages.Text" xml:space="preserve"><value>पृष्ठ जोड़ें</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>पृष्ठ वेलिड करें</value></data><data name="NoContainers.Text" xml:space="preserve"><value>इस प्रसंग में कोई कंटेनर नहीं है</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>इस प्रसंग में कोई खाका नहीं है</value></data><data name="NoThemes.Text" xml:space="preserve"><value>आपके साइट में कोई प्रसंग नहीं है</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>कृपया, कंटेनर लोड करने के लिए एक प्रसंग चुनें</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>कृपया, खाका लोड करने के लिए एक प्रसंग चुनें</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>कृपया, इस ऑपरेशन को करने के लिए आपको एक खाका तथा एक कंटेनर चुनना होगा.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>क्या आप वाक़ई बंद करना चाहते हैं? परिवर्तन किए गए हैं और वे खो जाएँगे. क्या आप जारी रखना चाहते हैं? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>इसी नाम का एक पृष्ठ पहले से ही मौजूद है, {0} एक ही यूआरएल पथ पर {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>एक ही यूआरएल पथ के साथ पहले से ही एक पृष्ठ है {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>पृष्ठ नाम जिसे आपने चुना है वह पहले से ही पृष्ठ पदानुक्रम के उसी स्तर पर अन्य पृष्ठ के लिए प्रयोग में है.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>इस नाम का एक पृष्ठ रद्दी की टोकरी में मौजूद है.  इस पृष्ठ को पुनर्स्थापित करने के लिए रद्दी की टोकरी का उपयोग करें.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>प्रति पंक्ति एक पृष्ठ, पदानुक्रम बनाने के लिए "&gt;" के साथ प्रारंभ</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] के [PAGES_TOTAL] पृष्ठ बनाया गया.</value></data><data name="System.Text" xml:space="preserve"><value>तंत्र</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>टैब नाम रिक्त है</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} अवैध पृष्ठ शीर्षक है.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>प्रविष्ट पृष्ठ यूआरएल में ऐसे अक्षर हैं जो यूआरएल में प्रयोग नहीं किए जा सकते या यूआरएल के लिए अवैध अक्षर हैं.   इन अक्षरों को हटा दिया गया है.  परिवर्धित यूआरएल स्वीकारने के लिए अद्यतन बटन को फिर से क्लिक करें.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>इस मनपसंद यूआरएल के लिए कृपया एक वैध साइट उपनाम चुनें.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>यूआरएल एक मौजूदा यूआरएल की नक़ल है.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>निवेदन अवैध है</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>एक वैकल्पिक क्वेरीस्ट्रिंग जोड़ें रीडायरेक्ट यूआरएल में जो कि पथ तथा कोई भी मिलता जुलता क्वेरीस्ट्रिंग पैरामीटर के साथ यूआरएल पर मेल खाए. क्वेरीस्ट्रिंग यूआरएल में पहले ? के दाएँ ओर यूआरएल का खंड है. उदाहरण के लिए example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>क्वैरी स्ट्रिंग</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>यदि चुना गया साइट उपनाम प्राथमिक साइट उपनाम से भिन्न है, उपयोग विकल्प चुनें.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>चयनित साइट उपनाम उपयोग</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>पृष्ठ तथा शाखा पृष्ठ</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>पैरेन्ट पृष्ठ के समान</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>सिर्फ इस पृष्ठ पर</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>विशिष्ट उपनाम का प्रयोग करने के लिए पृष्ठ के लिए उपनाम चुनें.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>साइट उपनाम</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>यूआरएल के लिए पथ निर्दिष्ट करें. http: // या साइट एलिसा प्रविष्ट नहीं करें.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>यूआरएल पथ</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>'सक्रिय' या 'पुनर्निर्देशित' चुनें. सक्रिय का अर्थ है कि यूआरएल पृष्ठ के यूआरएल के रूप में प्रयोग किया जाएगा तथा एचटीटीपी स्थिति कोड 200 लौटाएगा. 'रिडायरेक्ट' का मतलब है कि प्रविष्ट यूआरएल वर्तमान पृष्ठ के लिए सक्रिय यूआरएल में रीडायरेक्ट किया जाएगा.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>यूआरएल क़िस्म</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>जमा किया गया यूआरएल उपलब्ध नहीं है.  यदि आप सुझाए गए विकल्प को स्वीकारना चाहते हैं, कृपया सहेजें क्लिक करें.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>क्या आप वाक़ई इस यूआरएल को मिटाना चाहते हैं?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; कोई उल्लेखित नहीं &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>आपके पास उप- पृष्ठों में अनुमतियों को नक़ल करने की अनुमति नहीं है</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>टैम्प्लेट के रूप में सहेजें</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>पृष्ठ विन्यास में वापस जाएँ</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>नक़ल पृष्ठ</value></data><data name="BranchParent.Text" xml:space="preserve"><value>शाखा पैरेन्ट</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>मॉड्यूल विन्यास</value></data><data name="TopPage.Text" xml:space="preserve"><value>शीर्ष पृष्ठ</value></data><data name="Folder.Text" xml:space="preserve"><value>फ़ोल्डर</value></data><data name="TemplateName.Text" xml:space="preserve"><value>टैम्प्लेट नाम</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>विषयवस्तु शामिल करें</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>निर्यात फ़ोल्डर चुनें जहाँ टैम्प्लेट सहेजा जाएगा.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>पृष्ठ टैम्प्लेट के लिए नाम भरें.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>इस टैम्प्लेट का वर्णन भरें.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>मॉड्यूल सामग्री शामिल करने के लिए इस बक्से को चेक करें.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>फ़ोल्डर ढूंढें</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>पृष्ठ टैम्प्लेट को बनाने के लिए बनाया गया है {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>पृष्ठ को तटस्थ संस्कृति में परिवर्तित नहीं किया जा सकता, क्योंकि वहाँ बाल पृष्ठ हैं.</value></data><data name="Detached.Text" xml:space="preserve"><value>अलग {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>यह मॉड्यूल मिटाया गया है तथा रद्दी की टोकरी में मौजूद है.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>मॉड्यूल: {0}&lt;br/&gt;मॉड्यूल शीर्षक: {1}&lt;br/&gt;श्री: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>इस मॉड्यूल के शीर्षक को संपादित करने के लिए आपके पास पर्याप्त अनुमतियाँ नहीं हैं.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>अनुवाद नहीं {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>संदर्भ {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>संदर्भ डिफ़ॉल्ट भाषा {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>अनुवाद {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>अनुवादकों को सूचित करने में कुछ गलत हो गया.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>अनुवादक सफलतापूर्वक सूचित.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>निम्न पृष्ठ में अनुवाद के लिए नई सामग्री है&lt;br/&gt;पृष्ठ: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>अनुवाद के लिए नई सामग्री तैयार है</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>पृष्ठ अनुवाद योग्य बनाएँ</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>पृष्ठ न्यूट्रल बनाएँ</value></data><data name="Site.Text" xml:space="preserve"><value>साइट</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>पृष्ठ टैम्प्लेट वैध एक्सएमएल दस्तावेज़ नहीं है.  कृपया एक अलग टैम्प्लेट चुनें तथा फिर कोशिश करें.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>गुम भाषाएँ जोड़ें</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>अनुवादक को सूचित करें</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>स्थानीयकरण अद्यतन करें</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>यह एक "भाषा तटस्थ" पृष्ठ है, जिसका अर्थ है कि पृष्ठ साइट की हर भाषा में दिखाई देगा। भाषा तटस्थ पृष्ठ अनुवादित नहीं हो सकते.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>इसे अनुवाद योग्य पृष्ठ में बदलने के लिए यहाँ बटन पर क्लिक करें.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>साझा: सही</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>साझा: गलत</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>अनुवादकों को सूचना भेजें</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>अनुवादकों को भेजने के लिए संदेश भरें</value></data><data name="CopyModule.Text" xml:space="preserve"><value>मॉड्यूल की नक़ल बनाएँ</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>अनुवाद</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>प्रकाशित</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>यह पृष्ठ के सभी अनुवादित संस्करणों को मिटा देगा. केवल पृष्ठ का डिफ़ॉल्ट संस्कृति संस्करण ही शेष रहेगा। क्या आप वाकई यह करना चाहते हैं?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>पृष्ठ सफलतापूर्वक अद्यतन किया गया</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>पृष्ठ सफलतापूर्वक मिटाया गया</value></data><data name="DisableLink.Text" xml:space="preserve"><value>पृष्ठ अक्षम करें</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>यदि पृष्ठ अक्षम है तो किसी भी नेविगेशन मेन्यू में क्लिक नहीं किया जा सकता. यह विकल्प शाखा मेन्यू वस्तुओं के लिए प्लेसहोल्डर प्रदान करने के लिए उपयोग में आता है.</value></data><data name="Description.Text" xml:space="preserve"><value>वर्णन</value></data><data name="Title.Text" xml:space="preserve"><value>शीर्षक</value></data><data name="AddRole.Text" xml:space="preserve"><value>जोड़ें</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>भूमिका जोड़ने के लिए टाइप करना प्रारंभ करें</value></data><data name="AddUser.Text" xml:space="preserve"><value>जोड़ें</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>उपयोक्ता जोड़ने के लिए टाइप करना प्रारंभ करें</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>संपादन</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>भूमिका द्वारा अनुमतियाँ सेट करने के लिए एक भूमिका जोड़ें</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>उपयोक्ता द्वारा अनुमतियाँ सेट करने के लिए उपयोक्ता जोड़ें</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>समूह द्वारा फ़िल्टर:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>भूमिका द्वारा अनुमतियाँ</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>उपयोक्ता द्वारा अनुमतियाँ</value></data><data name="Role.Text" xml:space="preserve"><value>भूमिका</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>छुपा</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>दृश्य</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>अक्षम</value></data><data name="User.Text" xml:space="preserve"><value>उपयोक्ता</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>साइट डिफ़ॉल्ट</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>कैश साफ करें - यह पृष्ठ</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>मौज़ूदा कैश गिनती: {0} इस पृष्ठ के लिए भिन्नताएँ</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>कैश अवधि पूर्णांक होना चाहिए.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>सीमा द्वारा भिन्न होना एक पूर्णांक होना चाहिए.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>टैग जोड़ें</value></data><data name="On.Text" xml:space="preserve"><value>चालू</value></data><data name="Off.Text" xml:space="preserve"><value>बन्द</value></data><data name="ParentPage.Text" xml:space="preserve"><value>पैरेन्ट पृष्ठ</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>उपयोक्ता को इस विधि पर पहुँचने की अनुमति नहीं है.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>त्रुटि: फ़ाइल नहीं मिला.</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>पृष्ठ मिला.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>पृष्ठ आईडी के लिए आपको एक वैध संख्या निर्दिष्ट करना होगा</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>कोई वैध पृष्ठ आईडी निर्दिष्ट नहीं है</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>या तो पृष्ठ आईडी या पृष्ठ नाम -- name फ्लैग के साथ निर्दिष्ट किया जाना चाहिए.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>यदि आप निर्दिष्ट करते हैं --{0} फ्लैग, इसे सही या गलत पर सेट करना चाहिए.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>जब निर्दिष्ट करें --{0}, आपको एक वैध अंकीय पृष्ठ (टैब) आईडी देना होगा</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>कोई पृष्ठ नहीं मिला.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>यह -{0} फ्लैग का मूल्य वैध पृष्ठ (टैब) आईडी होना चाहिए.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>पृष्ठ मौजूद नहीं है.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>पृष्ठ बनाया गया है</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>नया पृष्ठ बनाने में अक्षम</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} आवश्यक है.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>आप के लिए सही या गलत पास करना चाहिए -{0} फ्लैग.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>-- के लिए निर्दिष्ट पृष्ठ ढूंढने में अक्षम{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>यह -{0} फ्लैग मूल्य उस पृष्ठ के समान नहीं हो सकता है जिसे आप अद्यतन करने की कोशिश कर रहे हैं</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>अद्यतन के लिए कुछ नहीं! फ्लैग जैसे कि -- के साथ अद्यतन करने के लिए क्या बताएं{0} --{1} --{2} --{3}, इत्यादि</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>पोर्टल के भीतर एक पृष्ठ को मिटाता है और इसे रद्दी की टोकरी में भेजता है. इस प्रकार के संदेशों को भेजने के लिए, किसी भी प्रकार की जानकारी, जैसे कि नाम, पता, या ईमेल आईडी, आवश्यक नहीं है।</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>मिटाने के लिए पृष्ठ आईडी को स्पष्ट रूप से निर्दिष्ट करता है. इसका प्रयोग फ्लैग नाम के लिए नहीं किया जाता है। आप सिर्फ प्रथम तर्क के रूप में आईडी मूल्य प्रदान कर सकते हैं. आवश्यक यदि &lt;span class="mono"&gt;--parent&lt;/span&gt; निर्दिष्ट नहीं है.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>मिटाने के लिए पृष्ठ का नाम (शीर्षक नहीं)</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>पृष्ठ पदानुक्रम में पृष्ठ के माता-पिता का पृष्ठ/टैब आईडी. केवल आवश्यक है यदि --name को मिटाने के पैरामीटर के रूप में निर्दिष्ट किया गया है तथा पृष्ठ रूट पर नहीं है.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;पृष्ठ आईडी द्वारा पृष्ठ मिटाएँ&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;अन्य पैरेन्ट के तहत नाम से पृष्ठ मिटाएँ&lt;/h4&gt;
+    &lt;p&gt;नोट: इस समय, प्रोम्प्ट आपको किसी भी पृष्ठ को मिटाने की अनुमति नहीं देगा जिसके बच्चों हों&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;उल्लेखित पृष्ठ पर जानकारी प्रदान करता है.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;पृष्ठ बनाम टैब&lt;/strong&gt;: ऐतिहासिक कारणों से, डीएनएन
+        आंतरिक रूप से पृष्ठों को इस रूप में संदर्भित करता है &amp;quot;टैब&amp;quot;. तो, जब भी आप एक संदर्भ देखो &lt;em&gt;टैब&lt;/em&gt;
+        या &lt;em&gt;पृष्ठ&lt;/em&gt;, याद रखें कि वे समान हैं. प्रोम्प्ट से लौटाए गए मान आमतौर पर
+        डीएनएन के आंतरिक नामकरण सम्मेलनों का उपयोग करें (अतः &lt;em&gt;टैब&lt;/em&gt;), हालांकि प्रोम्ट का अपना सिंटेक्स आमतौर पर शब्द का उपयोग करेगा &lt;em&gt;पृष्ठ&lt;/em&gt; के बजाए &lt;em&gt;टैब&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>इस प्रकार के रिकॉर्ड को रिकॉर्डिंग रिकॉर्ड कहते हैं। ध्वज का उपयोग आवश्यक नहीं है। आप सिर्फ प्रथम तर्क के रूप में आईडी मूल्य प्रदान कर सकते हैं.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>पृष्ठ का नाम (शीर्षक नहीं)</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>पृष्ठ पदानुक्रम में पृष्ठ के माता-पिता का पृष्ठ/टैब आईडी. केवल आवश्यक है यदि --name को GET पैरामीटर के रूप में निर्दिष्ट किया गया है और पृष्ठ रूट पर नहीं है.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;पृष्ठ से पृष्ठ (टैब) आईडी प्राप्त करें&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;पृष्ठ नाम से पृष्ठ प्राप्त करें&lt;/h4&gt;
+        &lt;p&gt;
+            नोट: इस विधि का उपयोग करके आप होस्ट पृष्ठों को प्राप्त नहीं कर सकते क्योंकि यह केवल पोर्टल के भीतर पृष्ठों को प्राप्त करता है. पोर्टल के बाहर होस्ट पृष्ठ तकनीकी रूप से रहते हैं। आप, हालांकि, पृष्ठ की आईडी (डीएनएन भाषा में टैबआईडी) का उपयोग करके उन्हें प्राप्त कर सकते हैं।
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;टैब आईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;घर&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;शीर्षक&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;मेरा वेब साइट&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;पैरेंटआईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;कंटेनर&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;नूल&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;प्रसंग&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]स्किन/एपर्चर/डिफ़ॉल्ट.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;पथ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//घर&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;मेन्यू में शामिल करें&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;सही&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;यूआरएल&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;शब्द- कुंजी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;डीएनएन, जानिए बेहतर, पूछें&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;वर्णन&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;गूगल, गूगल सीमा पर...&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;पृष्ठ नाम तथा पैरेन्ट द्वारा पृष्ठ प्राप्त करें&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;टैब आईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;पृष्ठ 1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;शीर्षक&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;पृष्ठ 1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;पैरेंटआईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;कंटेनर&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;नूल&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;प्रसंग&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;पथ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;पृष्ठ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;मेन्यू में शामिल करें&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;सही&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;यूआरएल&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;शब्द- कुंजी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;वर्णन&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;पृष्ठ 1 मेरे माता-पिता है. पृष्ठ 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>डीएनएन पोर्टल के भीतर उल्लेखित पृष्ठ पर नेविगेट करता है</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>जिस पृष्ठ पर आप नेविगेट करना चाहते हैं, उसका पृष्ठ (टैब) आईडी उल्लेखित करें. इसका स्पष्ट प्रयोग &lt;span class="mono"&gt;--id&lt;/span&gt; फ्लैग की आवश्यकता नहीं है. कमांड नाम के बाद प्रथम तर्क के रूप में सिर्फ पृष्ठ आईडी को पारित करें</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>पृष्ठ का नाम (शीर्षक नहीं)</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>पृष्ठ पदानुक्रम में पृष्ठ के माता-पिता का पृष्ठ/टैब आईडी. केवल आवश्यक है यदि -- name को goto पैरामीटर के रूप में निर्दिष्ट किया गया है तथा पृष्ठ रूट पर नहीं है.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;साइट के भीतर एक पृष्ठ पर जाएँ&lt;/h4&gt;
+    &lt;p&gt;यह कमांड ब्राउज़र को पृष्ठ आईडी 74 के साथ एक पृष्ठ पर ले जाता है&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;निर्दिष्ट मानदंड के आधार पर पृष्ठों की सूची प्राप्त करता है&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;पृष्ठ बनाम टैब&lt;/strong&gt;: ऐतिहासिक कारणों से, डीएनएन
+        आंतरिक रूप से पृष्ठों को इस रूप में संदर्भित करता है &amp;quot;टैब&amp;quot;. तो, जब भी आप एक संदर्भ देखो &lt;em&gt;टैब&lt;/em&gt;
+        या &lt;em&gt;पृष्ठ&lt;/em&gt;, याद रखें कि वे समान हैं. प्रोम्प्ट से लौटाए गए मान आमतौर पर
+        डीएनएन के आंतरिक नामकरण सम्मेलनों का उपयोग करें (अतः &lt;em&gt;टैब&lt;/em&gt;), हालांकि प्रोम्ट का अपना सिंटेक्स आमतौर पर शब्द का उपयोग करेगा &lt;em&gt;पृष्ठ&lt;/em&gt; के बजाए &lt;em&gt;टैब&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>यदि &lt;span class="mono"&gt;सही&lt;/span&gt;, केवल वे पृष्ठ जो मिटाए गए हैं (जैसे डीएनएन के रद्दी की टोकरी में) लौटाए जाएँगे. यदि &lt;span class="mono"&gt;गलत&lt;/span&gt; तब सिर्फ वे पृष्ठ जो मिटाए नहीं गए हैं वापस दिए जाएँगे. यदि फ्लैग निर्दिष्ट है लेकिन कोई मूल्य नहीं है, तो &lt;span class="mono"&gt;सही&lt;/span&gt; मान लिया गया है. यदि फ्लैग निर्दिष्ट नहीं है, तो मिटाए गए तथा मिटाए नहीं गए दोनों पृष्ठ लौटाए जाएँगे.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>सिर्फ वे पृष्ठ प्राप्त करें जिनका नाम एक्सप्रेशन से मेल खाता है. तारा वाइल्डकार्ड का प्रयोग कर सकता है (&lt;span class="mono"&gt;*&lt;/span&gt;)0या अधिक अक्षरों के साथ मेल खाएँ.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>पृष्ठ आईडी (टैब आईडी) पैरेंट पृष्ठ का जिसके बाल पृष्ठ आप प्राप्त करना चाहते हैं. यदि प्रथम तर्क एक वैध पृष्ठ आईडी है, तो आपको -- parentid फ्लैग को स्पष्ट रूप से प्रयोग करने की आवश्यकता नहीं है</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>सिर्फ वे पृष्ठ प्राप्त करें जिनका पथ एक्सप्रेशन से मेल खाता है. तारा वाइल्डकार्ड का प्रयोग कर सकता है (&lt;span class="mono"&gt;*&lt;/span&gt;)0या अधिक अक्षरों के साथ मेल खाएँ.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>सिर्फ वे पृष्ठ प्राप्त करें जिनका स्किन एक्सप्रेशन से मेल खाता है. तारा वाइल्डकार्ड का प्रयोग कर सकता है (&lt;span class="mono"&gt;*&lt;/span&gt;)0या अधिक अक्षरों के साथ मेल खाएँ.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>सिर्फ वे पृष्ठ लाएँ जिनका शीर्षक एक्सप्रेशन से मेल खाता है. तारा वाइल्डकार्ड का प्रयोग कर सकता है (&lt;span class="mono"&gt;*&lt;/span&gt;)0या अधिक अक्षरों के साथ मेल खाएँ.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;वर्तमान पोर्टल में सभी पृष्ठों की सूची&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;टैब आईडी&lt;/th&gt;
+                    &lt;th&gt;नाम&lt;/th&gt;
+                    &lt;th&gt;शीर्षक&lt;/th&gt;
+                    &lt;th&gt;पैरेंटआईडी&lt;/th&gt;
+                    &lt;th&gt;प्रसंग&lt;/th&gt;
+                    &lt;th&gt;पथ&lt;/th&gt;
+                    &lt;th&gt;मेन्यू में शामिल करें&lt;/th&gt;
+                    &lt;th&gt;मिटाया गया&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;घर&lt;/td&gt;
+                    &lt;td&gt;पुरुष ३&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]स्किन/एपर्चर/डिफ़ॉल्ट.ascx&lt;/td&gt;
+                    &lt;td&gt;//घर&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;पृष्ठ 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;पृष्ठ1&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;क्रिया फीड&lt;/td&gt;
+                    &lt;td&gt;क्रिया फीड&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;// क्रिया फीड&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;पृष्ठ मिला&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;पैरेंट पृष्ठ के चाइल्ड पृष्ठों की सूची&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;टैब आईडी&lt;/th&gt;
+                    &lt;th&gt;नाम&lt;/th&gt;
+                    &lt;th&gt;शीर्षक&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;पैरेंटआईडी&lt;/th&gt;
+                    &lt;th&gt;प्रसंग&lt;/th&gt;
+                    &lt;th&gt;पथ&lt;/th&gt;
+                    &lt;th&gt;मेन्यू में शामिल करें&lt;/th&gt;
+                    &lt;th&gt;मिटाया गया&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;साइट विन्यास&lt;/td&gt;
+                    &lt;td&gt;साइट विन्यास&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//प्रशासक//साइटसेटिंग&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;एक्सटेंशन&lt;/td&gt;
+                    &lt;td&gt;एक्सटेंशन&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//प्रशासक//विस्तार&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;सुरक्षा भूमिकाएँ&lt;/td&gt;
+                    &lt;td&gt;सुरक्षा भूमिकाएँ&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//प्रशासक//सुरक्षा भूमिकाएँ&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 पृष्ठ मिले&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;रद्दी में सभी पृष्ठों की सूची बनाएँ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;टैब आईडी&lt;/th&gt;
+                    &lt;th&gt;नाम&lt;/th&gt;
+                    &lt;th&gt;शीर्षक&lt;/th&gt;
+                    &lt;th&gt;पैरेंटआईडी&lt;/th&gt;
+                    &lt;th&gt;प्रसंग&lt;/th&gt;
+                    &lt;th&gt;पथ&lt;/th&gt;
+                    &lt;th&gt;मेन्यू में शामिल करें&lt;/th&gt;
+                    &lt;th&gt;मिटाया गया&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;पृष्ठ 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;पृष्ठ1&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 पृष्ठ मिला&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;सभी सूचीबद्ध करें &amp;quot;प्रबंधन&amp;quot; प्रशासक मेन्यू पर पृष्ठ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;टैब आईडी&lt;/th&gt;
+                    &lt;th&gt;नाम&lt;/th&gt;
+                    &lt;th&gt;शीर्षक&lt;/th&gt;
+                    &lt;th&gt;पैरेंटआईडी&lt;/th&gt;
+                    &lt;th&gt;प्रसंग&lt;/th&gt;
+                    &lt;th&gt;पथ&lt;/th&gt;
+                    &lt;th&gt;मेन्यू में शामिल करें&lt;/th&gt;
+                    &lt;th&gt;मिटाया गया&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;फ़ाइल प्रबंधन&lt;/td&gt;
+                    &lt;td&gt;फ़ाइल प्रबंधन&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;// प्रशासक //&lt;/span&gt;फ़ाइल&lt;span class="bg-info"&gt;प्रबंधन&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;साइट रीडायरेक्शन प्रबंधन&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;// प्रशासक //&lt;/span&gt;साइट रीडायरेक्शन&lt;span class="bg-info"&gt;प्रबंधन&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;उपकरण पूर्वावलोकन प्रबंधन&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;// प्रशासक //&lt;/span&gt;उपकरण पूर्वावलोकन&lt;span class="bg-info"&gt;प्रबंधन&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;सही&lt;/td&gt;
+                    &lt;td&gt;गलत&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 पृष्ठ मिले&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>पृष्ठ के लिए पृष्ठ आकार. अधिकतम 500 है.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>रिकॉर्ड दिखाने के लिए पृष्ठ संख्या.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>यदि &lt;span class="mono"&gt;सही&lt;/span&gt;, सिर्फ वे पृष्ठ लौटाए जाएँगे जो नेविगेशन मेन्यू में दिखाई देंगे. यदि &lt;span class="mono"&gt;गलत&lt;/span&gt; तब केवल गुप्त पत्र वापस किए जाएंगे। यदि फ्लैग निर्दिष्ट है लेकिन कोई मूल्य नहीं है, तो &lt;span class="mono"&gt;सही&lt;/span&gt; मान लिया गया है. यदि फ्लैग निर्दिष्ट नहीं है, तो दोनों दृश्यमान तथा छुपे पृष्ठ लौटाए जाएँगे.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>पोर्टल के भीतर एक नया पृष्ठ बनाता है</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में वर्णन</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में लेने के लिए कुंजीशब्द</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में लिया जाने वाला नाम. द. &lt;code&gt;--name&lt;/code&gt; फ्लैग को स्पष्ट रूप से घोषित नहीं किया जाना चाहिए यदि पहला तर्क एक स्ट्रिंग है और फ्लैग नहीं है.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>यदि आप चाहते हैं कि यह पृष्ठ का उप- पृष्ठ हो, तो उस पृष्ठ की आईडी को निर्दिष्ट करें &lt;span class="mono"&gt;--parent&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में प्रदर्शित शीर्षक</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में एक मनपसंद यूआरएल. यदि निर्दिष्ट नहीं है, तो &lt;span class="mono"&gt;-- नाम&lt;/span&gt; यूआरएल बनाने के दौरान डीएनएन द्वारा उपयोग में आता है</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>यदि सही है, पृष्ठ साइट के नेविगेशन मेनू में दिखाई देगा</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;नया पृष्ठ बनाएँ (न्यूनतम सिंटेक्स)&lt;/h4&gt;
+    &lt;h5&gt;अस्पष्ट उपयोग &lt;span class="mono"&gt;-- नाम&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;एक्सप्लीसिटिव इस्तेमाल &lt;span class="mono"&gt;-- नाम&lt;/span&gt; फ्लैग&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;टैब आईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;नया पृष्ठ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;शीर्षक&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;पैरेंटआईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;कंटेनर&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;नूल&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रसंग&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;पथ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//मेरा नया पृष्ठ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;मेन्यू में शामिल करें&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;यूआरएल&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;शब्द- कुंजी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;वर्णन&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;अतिरिक्त विकल्पों के साथ एक शाखा पृष्ठ बनाएँ&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;टैब आईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;नाम&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;मेरा सब- पृष्ठ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;शीर्षक&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;यह उप- पृष्ठ शीर्षक है&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;पैरेंटआईडी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;कंटेनर&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;नूल&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;प्रसंग&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;पथ&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//मेरा नया पृष्ठ//मेरा उपपृष्ठ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;मेन्यू में शामिल करें&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;सही&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;यूआरएल&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;शब्द- कुंजी&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;उदाहरण, उप- पृष्ठ, प्रॉम्प्ट, जानिए बेहतर&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;वर्णन&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>उल्लेखित पृष्ठ के गुणों को सेट या अद्यतन करता है</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में वर्णन</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>पृष्ठ की आईडी जिसे आप अद्यतन करना चाहते हैं.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में लेने के लिए कुंजीशब्द</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में लिया जाने वाला नाम</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>यदि आप चाहते हैं कि यह पृष्ठ का उप- पृष्ठ हो, तो उस पृष्ठ की आईडी को निर्दिष्ट करें &lt;span class="mono"&gt;--parent&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में प्रदर्शित शीर्षक</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>पृष्ठ के लिए उपयोग में एक मनपसंद यूआरएल. यदि निर्दिष्ट नहीं है, तो &lt;span class="mono"&gt;-- नाम&lt;/span&gt; यूआरएल बनाने के दौरान डीएनएन द्वारा उपयोग में आता है</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>यदि सही है, पृष्ठ साइट के नेविगेशन मेनू में दिखाई देगा</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;पृष्ठ के गुण अद्यतन करें&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;टैब आईडी&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;नाम&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;पृष्ठ25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;शीर्षक&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;नया पृष्ठ शीर्षक&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;पैरेंटआईडी&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;कंटेनर&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;नूल&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;प्रसंग&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;पथ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//मेरा नया पृष्ठ&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;मेन्यू में शामिल करें&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;सही&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;यूआरएल&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;शब्द- कुंजी&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;वर्णन&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;पृष्ठ का पैरेंट बदलें&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;टैब आईडी&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;नाम&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;पृष्ठ2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;शीर्षक&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;पृष्ठ 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;पैरेंटआईडी&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;कंटेनर&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;नूल&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;प्रसंग&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;पथ&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;// पृष्ठ3// पृष्ठ2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;मेन्यू में शामिल करें&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;सही&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;यूआरएल&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;शब्द- कुंजी&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;उदाहरण, उप- पृष्ठ, प्रॉम्प्ट, जानिए बेहतर&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;वर्णन&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>पृष्ठ कमांड</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>पृष्ठ जोड़ने के लिए आपके पास अनुमति नहीं है.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>आपके पास इस पृष्ठ को संपादित करने की अनुमति नहीं है</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>इस पृष्ठ की नक़ल करने के लिए आपके पास अनुमति नहीं है.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>आपके पास पृष्ठ प्रबंधन करने की अनुमति नहीं है</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>आपके पास पृष्ठ को देखने की अनुमति नहीं है</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>पृष्ठ को मिटाने के लिए आपके पास अनुमति नहीं है.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>आप विशेष पृष्ठ को मिटा नहीं सकते.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>नया</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>नक़ल</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>संदर्भ</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>परिवर्धित तिथि सीमा के द्वारा फ़िल्टर करें</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>पृष्ठ क़िस्म के द्वारा फ़िल्टर करें</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>प्रकाशित स्थिति के द्वारा फ़िल्टर करें</value></data><data name="lblDraft.Text" xml:space="preserve"><value>ड्राफ्ट</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>सामान्य फ़िल्टर</value></data><data name="lblNone.Text" xml:space="preserve"><value>कोई नहीं</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>पृष्ठों पर।</value></data><data name="lblPublished.Text" xml:space="preserve"><value>प्रकाशित</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>टैग फ़िल्टर</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>सबको संकुचित करें</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>सभी फैलाएँ</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>कोई पृष्ठ चयनित नहीं है.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>पृष्ठ सफलतापूर्वक बनाया गया</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>तारीख़ सीमा</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>तिथि से</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>पृष्ठ मिला</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>प्रकाशित तिथि</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>स्थिति प्रकाशित करें</value></data><data name="lblAll.Text" xml:space="preserve"><value>सभी</value></data><data name="lblFile.Text" xml:space="preserve"><value>फ़ाइल</value></data><data name="lblNormal.Text" xml:space="preserve"><value>मानक</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>परिवर्धित तिथि</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>कोई पृष्ठ नहीं मिला.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>खोज परिणाम</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>टैग के द्वारा फ़िल्टर करने के लिए टाइप करना प्रारंभ करें.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>परिवर्धित तिथि सीमा</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>दबाएँ {save|[ENTER]} सहेजना, या {cancel|[ESC]} रद्द करें</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>फ़ाइल तंत्र ब्राउज़ करें</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>छवि</value></data><data name="DragDefault.Text" xml:space="preserve"><value>फ़ाइल खींचकर छोड़ें या विकल्प चुनें</value></data><data name="DragOver.Text" xml:space="preserve"><value>फ़ाइल खींचकर डालें</value></data><data name="LinkButton.Text" xml:space="preserve"><value>यूआरएल लिंक भरें</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>दबाएँ {save|[ENTER]} सहेजना, या {cancel|[ESC]} रद्द करें</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>यूआरएल लिंक</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>फ़ाइलें ढूंढें...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>फ़ोल्डर ढूंढें...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>फ़ाइल अपलोड करें</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>अपलोड पूर्ण</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>अपलोड असफल</value></data><data name="Uploading.Text" xml:space="preserve"><value>अपलोड कर रहा है...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>गलत फ़ॉर्मेट</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>एक निरपेक्ष या सापेक्ष यूआरएल आवश्यक है.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>आपके पास रीडायरेक्ट पृष्ठ को देखने की अनुमति नहीं है.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>इस पर रीडायरेक्ट करने के लिए पृष्ठ आवश्यक है.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>वैध फ़ाइल आवश्यक है.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] पृष्ठों को वैध बनाया गया.</value></data><data name="EditContent.Text" xml:space="preserve"><value>विषय- वस्तु संपादित करें</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>आप स्थायी रूप से करने के बारे में हैं &lt;b&gt;हटाएँ&lt;/b&gt; '&lt;b&gt;{0}&lt;/b&gt;इस पृष्ठ का अनुवाद क्या आप सुनिश्चित हैं कि आप आगे बढ़ना चाहते हैं?</value></data><data name="IconFile.Help" xml:space="preserve"><value>पृष्ठ प्रतीक एक छवि है जो आपके प्रसंग या मेन्यू तंत्र द्वारा प्रत्येक पृष्ठ के लिए उपयोग में लिया जा सकता है</value></data><data name="IconFile.Text" xml:space="preserve"><value>छोटा प्रतीक</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>पृष्ठ प्रतीक एक छवि है जो आपके प्रसंग या मेन्यू तंत्र द्वारा प्रत्येक पृष्ठ के लिए उपयोग में लिया जा सकता है</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>बड़ा प्रतीक</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>इस मॉड्यूल के लिए लोकेलाइजेशन सक्षम करने के लिए क्लिक करें</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>इस मॉड्यूल के लिए लोकेलाइजेशन अक्षम करने के लिए क्लिक करें</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>मॉड्यूल को अनुवादित होने के रूप में फ्लैग करने के लिए जाँचें</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>मॉड्यूल को अप्रत्याशित अनुवाद के रूप में फ्लैग करने के लिए अनचेक करें</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>सभी मॉड्यूल को अनुवादित होने के रूप में फ्लैग करने के लिए जाँचें</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>सभी मॉड्यूल को अप्रत्याशित अनुवाद के रूप में फ्लैग करने के लिए अनचेक करें</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>सभी मॉड्यूल स्थानीय बनाने के लिए क्लिक करें</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>सभी मॉड्यूलों के लिए लोकेलिज़ेशन अक्षम करने के लिए क्लिक करें</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>इस पृष्ठ को इस भाषा के लिए अनुवादित होने के रूप में चिह्नित करने के लिए जाँचें</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>इस भाषा के लिए अपेक्षित अनुवाद के रूप में इस पृष्ठ को चिह्नित करने के लिए चेक- आउट करें</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>इस पृष्ठ को इस भाषा के लिए प्रकाशित होने के रूप में चिह्नित करने के लिए जाँचें</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>इस भाषा के लिए इस पृष्ठ को प्रकाशित करने के लिए प्रतीक्षारत के रूप में चिह्नित करने के लिए इसे अनचेक करें</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>यह एक स्थानीयकृत साझा मॉड्यूल है</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>कोई पैरेंट पृष्ठ नहीं दिया गया</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>प्रकाशित तिथि के अनुसार फ़िल्टर करें</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>वर्कफ्लो के द्वारा फ़िल्टर करें</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>कार्यप्रवाह</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>वर्कफ्लो विन्यास</value></data><data name="EnabledVersioning" xml:space="preserve"><value>संस्करण नियंत्रण सक्षम करें</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>जब सक्षम किया जाता है, डीएनएन संपादन के दौरान प्रकाशित पृष्ठ का नया संस्करण बनाएगा और इतिहास में कई पुराने संस्करणों को बनाए रखेगा.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>विषयवस्तु वर्कफ्लो सक्षम करें</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>जब सक्षम किया जाता है, डीएनएन पृष्ठ संपादन के प्रकाशन प्रक्रिया के दौरान चयनित सामग्री वर्कफ्लो को लागू करेगा.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>दृश्य</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>पृष्ठ को देखने की अनुमति देता है.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>जोड़ें</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>1. लिंग भेदभाव को समाप्त करना।</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>विषयवस्तु</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>पृष्ठ की सामग्री संपादित करने देता है.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>नक़ल</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>पृष्ठ की नक़ल करने देता है.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>मिटाएँ (D)</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>पृष्ठ को मिटाने की अनुमति देता है.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>निर्यात</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>पृष्ठ निर्यात करने की अनुमति देता है.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>आयात</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>पृष्ठ आयात करने की अनुमति देता है.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>प्रबंधित करें</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>अनुमतियों को छोड़कर पृष्ठ विन्यास प्रबंधन करने देता है.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>नेविगेट करें</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>नेविगेशन मेन्यू में पृष्ठ को देखने की अनुमति देता है.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>संपादन</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>यह सभी प्रकार के परिवर्तनों को सहन करता है, जिसमें परिवर्तनशीलता और परिवर्तनशीलता शामिल हैं।</value></data></root>

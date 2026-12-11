@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="InvalidPortal.Text" xml:space="preserve"><value>잘못된 포털입니다.</value></data><data name="JobNotExist.Text" xml:space="preserve"><value>그런 일은 없어!</value></data><data name="JobStatus_Cancelled.Text" xml:space="preserve"><value>취소됨</value></data><data name="JobStatus_DoneFailure.Text" xml:space="preserve"><value>실패</value></data><data name="JobStatus_DoneSuccess.Text" xml:space="preserve"><value>성공</value></data><data name="JobStatus_InProgress.Text" xml:space="preserve"><value>진행 중</value></data><data name="JobStatus_Submitted.Text" xml:space="preserve"><value>제출됨</value></data><data name="JobType_Export.Text" xml:space="preserve"><value>사이트 내보내기</value></data><data name="JobType_Import.Text" xml:space="preserve"><value>사이트 가져오기</value></data><data name="NotPortalAdmin.Text" xml:space="preserve"><value>사용자가 포털 관리자가 아닙니다</value></data></root>

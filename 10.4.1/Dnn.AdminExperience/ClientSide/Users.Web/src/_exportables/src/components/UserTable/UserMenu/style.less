@@ -1,0 +1,26 @@
+@import "~@dnnsoftware/dnn-react-common/styles/index.less";
+#users-container {
+    .dnn-user-menu {
+        &.menu-popup {
+            position: absolute;
+        }
+        .dnn-user-change-password {
+            width: 400px;
+            right: -18px;
+            top: 35px;
+            left: auto;
+        }
+    }
+}
+
+
+// START Persian-DnnSoftware
+.rtl #users-container {
+  .dnn-user-menu {
+    .dnn-user-change-password {
+      right: unset;
+      left: -18px;
+    }
+  }
+}
+// END Persian-DnnSoftware

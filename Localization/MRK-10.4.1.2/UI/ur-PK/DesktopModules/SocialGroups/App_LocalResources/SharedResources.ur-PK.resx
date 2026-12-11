@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>رسائی</value></data><data name="Cancel.Text" xml:space="preserve"><value>منسوخ</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>گروپ بنائیں</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>گروپ بنائیں</value></data><data name="Description.Text" xml:space="preserve"><value>بیان</value></data><data name="documents.Text" xml:space="preserve"><value>دستاویزات</value></data><data name="GroupName.Required" xml:space="preserve"><value>گروپ کا نام ضروری ہے. </value></data><data name="GroupName.Text" xml:space="preserve"><value>گروپ کا نام</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>آپکے کمپیوٹر سے ایک تصویر منتخب کریں، زیادہ تر فائلیں 2.5MB کی سائز کی ہیں</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>گروپ تصویر</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;میمبرشیپ انتظار میں&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>شامل ہوں</value></data><data name="members.Text" xml:space="preserve"><value>رکن</value></data><data name="photos.Text" xml:space="preserve"><value>فوٹو</value></data><data name="posts.Text" xml:space="preserve"><value>پوسٹ</value></data><data name="Private.Help" xml:space="preserve"><value>(کوئی بھی نہیں دیکھ سکتے مگر ارکان)</value></data><data name="Private.Text" xml:space="preserve"><value>نجی</value></data><data name="Public.Help" xml:space="preserve"><value>(ہر کوئی دیکھ سکتا ہے اور شامل ہو)</value></data><data name="Public.Text" xml:space="preserve"><value>عوامي</value></data><data name="Remove.Text" xml:space="preserve"><value>حذف</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>لازمي ميدانوں کو اشارہ کريں</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>نام جو آپ نے داخل کیا ہے پہلے ہی استعمال میں ہے.</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;گروپ کا نام:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;بیان:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;گروپ قسم: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;گروپ بنانے والا:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>´ظ [groupitem:GroupName] گروپ منظوری کے انتظار میں ہے.</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>مبارک ہو!  آپ کا گروپ منظور کیا گیا ہے! آپ کے گروپ کو رسائی حاصل کرنے کے لیے نیچے کی لینک پر کلک کریں.&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>´ظ [groupitem:GroupName] گروپ منظور کیا گیا ہے.</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;گروپ کا نام:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;بیان:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;گروپ قسم: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;گروپ بنانے والا:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>´ظ [groupitem:GroupName] گروپ بنایا گیا ہے.</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>آپ نے اس کو بنانے کے لئے درخواست کی &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; گروپ  ہم آپ کو اطلاع دینے کے لئے افسوس کرتے ہیں کہ ہم اس وقت آپ کی گروپ درخواست کو منظور نہیں کرسکتے.</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>آپ کا نیا گروپ درخواست رد کر دیا گیا ہے.</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>نیا گروپ بنائیں</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>ہم آپ کے درخواست کردہ گروپ کو تلاش نہیں کر سکے۔  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>کوئی گروپ نہیں ملا.</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>یہ نمونے کے گروپ کے لیے وضاحت ہے.  یہ گروپ واقعی موجود نہیں ہے.  آپ اس کو دیکھ رہے ہیں کیونکہ آپ ماڈول کو پہلی بار قائم کر رہے ہیں یا آپ انتظامی ہیں اور اس صفحے پر گروپ ID کے بغیر چلا رہے ہیں.</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>مثالي سماجي گروپ</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>سماجی گروپ قائم کریں</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>سماجی گروپ ماڈول صارفين کو گروپوں کو براؤز کرنے، دیکھنے اور بنانے کی اجازت دیتا ہے.  ماڈول کو کنفگ کرنے کا بہترین طریقہ آپ کے گروپوں کی فہرست کے لیے ایک صفحہ بنانے اور گروپ کی تفصیلات دیکھنے کے لیے دوسرا صفحہ بنانا ہے.  آپ ماڈول کو خود سے ترتیب دینے کے لیے ماڈول کی ترتیبات تک رسائی حاصل کرسکتے ہیں یا آپ خودکار ترتیب بٹن پر کلک کر سکتے ہیں.  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;اگر آپ ماڈول سے واقف نہیں ہیں تو ہم خودکار ترتیبات اختیار کا استعمال کرنے کی سفارش کرتے ہیں.&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>اس گروپ کو رد کریں</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;نئے ارکان کا جائزہ:&lt;/b&gt; صارفين کو اس گروپ میں شامل ہونے کے لیے درخواست کرنی چاہیے اور گروپ منیجر کی طرف سے منظوری حاصل کرنی چاہیے۔</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>آپ کی درخواست شامل ہونے کے لیے &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; منظور کیا گیا ہے.</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>خوش آمدید [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; شامل ہونے کے لیے درخواست کی ہے [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] شامل ہونا چاہتا ہے [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>ہم آپ کو بتانا افسوس ہے کہ آپ کی درخواست شامل کرنے کے لئے &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; انکار کیا گیا ہے.</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>آپ کی درخواست کو شامل ہونے کے لئے جواب [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>گروپ چھوڑیں</value></data><data name="Pending.Text" xml:space="preserve"><value>میمبرشیپ انتظار میں</value></data><data name="RejectMember.Text" xml:space="preserve"><value>رد کريں</value></data><data name="EditGroup.Text" xml:space="preserve"><value>گروپ</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;گروپ&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>گروپ میں شامل ہوں</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>خودکار ترتیب</value></data><data name="SearchButton.Text" xml:space="preserve"><value>تلاش</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>تلاش لفظ ضروری ہے.</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>نام غلط ہے - رولز میں زير حروف نہیں ہو سکتے: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

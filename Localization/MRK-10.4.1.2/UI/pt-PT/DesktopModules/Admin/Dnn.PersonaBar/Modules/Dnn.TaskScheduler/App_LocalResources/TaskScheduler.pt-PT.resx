@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>Ver status da agenda</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>Ver cronograma histórico</value></data><data name="plType.Text" xml:space="preserve"><value>Nome completo da classe e montagem</value></data><data name="plEnabled.Text" xml:space="preserve"><value>Ativar a Agenda</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>Frequência</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>Defina o período de tempo para determinar a frequência com que esta tarefa será executada.</value></data><data name="Minutes.Text" xml:space="preserve"><value>Ata</value></data><data name="Days.Text" xml:space="preserve"><value>Dias</value></data><data name="Hours.Text" xml:space="preserve"><value>Horas</value></data><data name="Weeks.Text" xml:space="preserve"><value>Semanas</value></data><data name="Months.Text" xml:space="preserve"><value>Meses</value></data><data name="Years.Text" xml:space="preserve"><value>Anos</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>Retenha o lapso de tempo</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>Defina o período de tempo para reexecutar esta tarefa após uma falha.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>Reter o histórico de agendamento</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>Selecione o número de itens a serem retidos no histórico da agenda.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>Correr no Evento</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>Selecione "Iniciar aplicativo" para executar esse evento quando o aplicativo da Web for iniciado. Observe que os eventos executados em APPLICATION_END podem não ser executados de forma confiável em alguns hosts.</value></data><data name="None.Text" xml:space="preserve"><value>Nenhum</value></data><data name="All.Text" xml:space="preserve"><value>Todos</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>Catch Up Tarefas</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>Marque esta caixa para executar este evento uma vez para cada frequência que foi perdida durante qualquer tempo de inatividade do servidor.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>Dependências de objetos</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>Insira as tabelas ou outros objetos dos quais esse evento depende.  Por exemplo, "Usuários, UsuáriosOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>Suas alterações foram salvas.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>O item de agendamento foi excluído.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>Não foi possível excluir o item de agendamento. Por favor, tente novamente mais tarde.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>Editar tarefa</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Sobre o Schedule&lt;/h1&gt;&lt;p&gt;Permite agendar tarefas para serem executadas em intervalos especificados.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>Este é o nome completo da classe seguido pelo nome do assembly.  Por exemplo, "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>Nome do servidor:</value></data><data name="plServers.Help" xml:space="preserve"><value>Filtrar tarefas agendadas por um único servidor ou escolher Todas para ver todas as tarefas.</value></data><data name="Seconds.Text" xml:space="preserve"><value>Segundos</value></data><data name="plEnabled.Help" xml:space="preserve"><value>Marque esta caixa para habilitar a programação para este trabalho.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>Digite um nome para o trabalho agendado.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>Nome amigável</value></data><data name="cmdRun.Text" xml:space="preserve"><value>Run NowTradução</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>Apagar</value></data><data name="RunNow.Text" xml:space="preserve"><value>Item adicionado ao cronograma para execução imediata.</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>O tipo de item de agendamento é obrigatório.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>A escala de frequência é de 1 a 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>Você deve definir o valor de Frequência de 1 a 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>O intervalo de frequência de repetição é de 1 a 999999.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>Data/Hora de Início</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>Insira a data/hora de início para o trabalho agendado.  Nota: Se o servidor estiver inativo no horário agendado ou se outras tarefas já estiverem em execução, a tarefa será executada assim que o servidor voltar a estar online.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>Os valores para frequência e retentar são inválidos como o intervalo de retentar excede o intervalo de frequência.</value></data><data name="AddContent.Action" xml:space="preserve"><value>Adicionar item ao calendário</value></data><data name="Type.Header" xml:space="preserve"><value>Tipo</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>Ativado</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>Tempo de espera</value></data><data name="NextStart.Header" xml:space="preserve"><value>Próximo início</value></data><data name="NextStart.Label" xml:space="preserve"><value>Próximo início</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>História</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>Cada</value></data><data name="Minute.Text" xml:space="preserve"><value>Minuto</value></data><data name="Hour.Text" xml:space="preserve"><value>Hora</value></data><data name="Day.Text" xml:space="preserve"><value>Dia</value></data><data name="n/a.Text" xml:space="preserve"><value>n/a</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>Calendário</value></data><data name="Name.Header" xml:space="preserve"><value>Nome da tarefa</value></data><data name="History.Text" xml:space="preserve"><value>Ver o histórico</value></data><data name="Status.Text" xml:space="preserve"><value>Ver o status</value></data><data name="ViewLog.Header" xml:space="preserve"><value>Registo</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>Modo de agendamento:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>O método Timer mantém um thread separado para executar tarefas agendadas enquanto o processo de trabalho está ativo. Alternativamente, o Método de solicitação executa tarefas quando as solicitações HTTP são feitas.  Você também pode desativar o agendador selecionando Desativado.</value></data><data name="Disabled.Text" xml:space="preserve"><value>Desabilitado</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>Método do temporizador</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>Método de solicitação</value></data><data name="Settings.Text" xml:space="preserve"><value>Configurações</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>Programação de atraso:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>Número de minutos que o sistema deve esperar antes de executar qualquer tarefa agendada após uma reinicialização. O padrão é 1 min.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>O valor deve ser em minutos.</value></data><data name="Started.Header" xml:space="preserve"><value>Iniciado</value></data><data name="Ended.Header" xml:space="preserve"><value>Terminado</value></data><data name="Duration.Header" xml:space="preserve"><value>Duração (em segundos)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>Sucesso</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>Início/fim/próximo início</value></data><data name="Notes.Header" xml:space="preserve"><value>Notas</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>Histórico de tarefas</value></data><data name="Description.Header" xml:space="preserve"><value>Descrição</value></data><data name="Start.Header" xml:space="preserve"><value>Iniciar/finalizar/seguinte</value></data><data name="Server.Header" xml:space="preserve"><value>Ran no servidor</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>Status:</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>Max de Tópicos:</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>Tópicos ativos: 1</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>Tópicos de discussão:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>Comando:</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>Processamento de itens</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>Dependências de objetos: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>Acionado por: </value></data><data name="Thread.Header" xml:space="preserve"><value>Thread: </value></data><data name="Servers.Header" xml:space="preserve"><value>Servidores: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>Itens em Fila</value></data><data name="Overdue.Header" xml:space="preserve"><value>Atraso (em segundos): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>Tempo restante: 1 hora </value></data><data name="NoTasks.Text" xml:space="preserve"><value>Não há tarefas na fila</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>Sempre que você tiver tarefas em fila ou processamento, elas aparecerão aqui.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>O agendador está desativado.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>Parado manualmente a partir da página de status do agendador</value></data><data name="cmdStart.Text" xml:space="preserve"><value>Iniciar</value></data><data name="cmdStop.Text" xml:space="preserve"><value>Pare!</value></data><data name="cmdSave.Text" xml:space="preserve"><value>Salvar</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>Status do agendamento</value></data><data name="Stop.Header" xml:space="preserve"><value>Pare!</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>FILA DE TAREFAS</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>Agendar o histórico</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>Histórico de tarefas: </value></data><data name="Cancel.Text" xml:space="preserve"><value>Cancelar</value></data><data name="Update.Text" xml:space="preserve"><value>Atualização</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>NÃO CONFIGURADO</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>Esperando por um novo post</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>HORÁRIO DO EVENTO</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>RUNNING TIMER PROGRAMAÇÃO</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>ESCALA DE SOLICITAÇÃO DE CORRIDA</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>À ESPERA DE PEDIDO</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>ENCERRAMENTO</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>Configurações do agendador atualizadas com sucesso.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>Não foi possível atualizar as configurações de agendamento. Por favor, tente novamente mais tarde.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>O agendador foi iniciado com sucesso.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>Não foi possível iniciar o agendador. Por favor, tente novamente mais tarde.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>O agendador parou com sucesso.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>Não foi possível parar o agendador. Por favor, tente novamente mais tarde.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>Iniciar a programação</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>Parar o cronograma</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>Para evitar falhas, é altamente recomendável configurar este agendador para rodar nos seguintes servidores web:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;Proceder de qualquer maneira?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>Atraso de início da programação (min):</value></data><data name="processing.Text" xml:space="preserve"><value>A processar...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>Não foi possível adicionar este item à agenda. Por favor, tente novamente mais tarde.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>RUN ON SERVER</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>DURAÇÃO (em segundos)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>Agendador</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>O item foi atualizado com sucesso.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>Não foi possível atualizar o item de agendamento. Por favor, tente novamente mais tarde.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>Item agendado criado com sucesso.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>Não foi possível criar o item de agendamento. Por favor, tente novamente mais tarde.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>Tem certeza de que deseja excluir este item de agenda?</value></data><data name="Yes.Text" xml:space="preserve"><value>Sim</value></data><data name="No.Text" xml:space="preserve"><value>Não</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>Tem certeza de que deseja cancelar suas alterações?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>Tempo do servidor:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>Adicionar tarefa</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} Resultados por página</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>Mostrar {0}-{1} de {2} resultados</value></data><data name="Servers.Text" xml:space="preserve"><value>Servidores</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>menos de um minuto</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>minuto</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>minutos</value></data><data name="HourSingular.Text" xml:space="preserve"><value>hora</value></data><data name="HourPlural.Text" xml:space="preserve"><value>horas</value></data><data name="DaySingular.Text" xml:space="preserve"><value>dia</value></data><data name="DayPlural.Text" xml:space="preserve"><value>dias</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>Falha ao obter os detalhes da tarefa. Por favor, consulte o log de eventos para mais detalhes.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>Quando especificado, o --{0} O campo não pode estar vazio.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>Quando especificado, o --{0} flag deve ser um número.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>Quando especificado, o --{0} flag deve ser True ou False.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>O...{0} flag é necessário.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>Você deve especificar o ID do item agendado usando --{0} flag ou passando o número como o primeiro argumento.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>A tarefa já está desabilitada.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>A tarefa já está ativada.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>Nenhuma tarefa encontrada com id {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>Tarefa {0} Não foi encontrado.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} Nenhuma tarefa encontrada.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>Tarefa atualizada com sucesso.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>Falha ao atualizar a tarefa.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>Recupera detalhes para a tarefa do agendador especificada. DNN refere-se a estes como agendas ou itens de agendamento. O Prompt se refere a eles como tarefas.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>O ID de agendamento para o item que você deseja recuperar. Se você passar o ID como o primeiro valor após o nome do comando, você não precisa usar explicitamente o &lt;span class="mono"&gt;--id&lt;/span&gt; Nome da bandeira.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Obter uma tarefa&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultados&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Amigável&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Envio de mensagens&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Tipo&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;O DotNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler é um aplicativo de mensagens instantâneas.&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PróximoComeçar&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ativado&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Criado&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Data de início&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>Recupera uma lista de tarefas agendadas com base nos critérios especificados. DNN refere-se a estes como agendas ou itens de agendamento. O Prompt se refere a eles como tarefas.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>Quando especificado, o Prompt retornará tarefas que estão habilitadas (se esse sinalizador estiver definido como true) ou desabilitadas (se estiver definido como false). Se este sinalizador não for especificado, o Prompt retornará tarefas independentemente do status habilitado.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>Quando especificado, Prompt retornará tarefas cujo Friendly Name corresponde à expressão. Isso suporta a correspondência de wildcard através do asterisco ( &lt;span class="mono"&gt;*&lt;/span&gt; ) para representar zero (0) ou mais caracteres.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Lista todas as tarefas&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultados&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;Amigável&lt;/th&gt;
+      &lt;th&gt;PróximoComeçar&lt;/th&gt;
+      &lt;th&gt;Ativado&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Mensagem&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;Limpar o Cache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;Limpar arquivos de dependência do cliente&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Buffer de log de purga&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Purge Module Cache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 tarefas encontradas&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Lista todas as tarefas habilitadas&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultados&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;Amigável&lt;/th&gt;
+      &lt;th&gt;PróximoComeçar&lt;/th&gt;
+      &lt;th&gt;Ativado&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Mensagem&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;Purge Module Cache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;Histórico de programação de purga&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;Pesquisar: Site rastreador&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 tarefas encontradas&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Lista todas as tarefas cujo nome começa com &amp;quot;purga&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultados&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;Amigável&lt;/th&gt;
+      &lt;th&gt;PróximoComeçar&lt;/th&gt;
+      &lt;th&gt;Ativado&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Limpar o Cache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Limpar arquivos de dependência do cliente&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Buffer de log de purga&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge Module Cache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purgar o cache de saída&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Histórico de programação de purga&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Limpar usuários online&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 tarefas encontradas&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;Lista todas as tarefas habilitadas cujo nome começa com &amp;quot;purga&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultados&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;Amigável&lt;/th&gt;
+      &lt;th&gt;PróximoComeçar&lt;/th&gt;
+      &lt;th&gt;Ativado&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge Module Cache&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Histórico de programação de purga&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;verdadeiro&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 tarefas encontradas&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>Definir ou atualizar propriedades na tarefa agendada especificada.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>Quando true, a tarefa especificada será ativada. Quando false, a tarefa especificada será desabilitada.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>O ID de agendamento da tarefa que você deseja atualizar. Você pode evitar digitar explicitamente o &lt;span class="mono"&gt;--id&lt;/span&gt; flag apenas passando o ID do Schedule como o primeiro argumento.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;Desactivar o &amp;quot;Histórico de programação de purga&amp;quot; Tarefa&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;Resultados&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;ScheduleId&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Amigável&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;Histórico de programação de purga&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Tipo&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;PróximoComeçar&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Ativado&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;CatchUp&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;false&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Criado&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Data de início&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 tarefa atualizada
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>Comandos do Scheduler</value></data></root>

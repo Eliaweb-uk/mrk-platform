@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>Du måste välja minst en sida som ska exporteras.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>Sidor</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>Sidor</value></data><data name="Description.Label" xml:space="preserve"><value>Beskrivning</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>Hemkatalog</value></data><data name="Title.Label" xml:space="preserve"><value>Titel</value></data><data name="Delete.Text" xml:space="preserve"><value>Radera</value></data><data name="Edit.Text" xml:space="preserve"><value>Redigera</value></data><data name="Settings.Text" xml:space="preserve"><value>Inställningar</value></data><data name="View.Text" xml:space="preserve"><value>Visa</value></data><data name="Hidden.Text" xml:space="preserve"><value>Sidan är dold i menyn</value></data><data name="Cancel.Text" xml:space="preserve"><value>Avbryt</value></data><data name="Continue.Text" xml:space="preserve"><value>Fortsätt</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>Klar med att lägga till saknade språk. Endast språk som tillhör den överordnade sidan lades till.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>Uppdatering av lokalisering kan ta några minuter beroende på antalet moduler. Vänta tills processen är klar.</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>- Klart!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>Dra sidan till plats</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>Du kan inte dra en sida som ett barn av sig själv.</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;Bekräfta att du vill radera denna sida.&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>Dra sidan till önskad plats.</value></data><data name="Search.Text" xml:space="preserve"><value>Sök</value></data><data name="page_name_tooltip" xml:space="preserve"><value>Sidnamn</value></data><data name="page_title_tooltip" xml:space="preserve"><value>Sidtitel</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>Ett fel har uppstått.</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>Är du säker på att du vill radera modulen "[MODULETITLE]" från denna sida?</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>Sitemap Prioritet</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>Ange önskad prioritet (mellan 0 och 1,0). Det här hjälper dig att avgöra hur sidan rankas i Google jämfört med andra sidor på webbplatsen (standardvärdet är 0,5).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>Sidhuvudets taggar</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>Ange eventuella taggar (dvs. Metataggar (meta tags) som ska visas i "HEAD"-taggen i HTML för denna sida.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>Lägg till tagg</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>Namn</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>Namn är obligatoriskt</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>Namnet finns redan</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>Namnet måste vara 30 tecken eller mindre</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>Innehåll</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>Innehållet är obligatoriskt</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>Är du säker på att du vill radera denna tagg?</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>Radera</value></data><data name="AddUrl.Text" xml:space="preserve"><value>Lägg till URL</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>Webbadresser för denna sida</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>URL- typ</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>Genererad av</value></data><data name="None.Text" xml:space="preserve"><value>Ingen</value></data><data name="Include.Text" xml:space="preserve"><value>Inkludera</value></data><data name="Exclude.Text" xml:space="preserve"><value>Uteslut</value></data><data name="Security.Text" xml:space="preserve"><value>Säkerhet</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>Säker anslutning till internet</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>Ange om sidan ska tvingas använda en säker anslutning (SSL) eller inte. Det här alternativet aktiveras endast om administratören har aktiverat SSL i webbplatsinställningarna.</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>Tillåt indexering</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>Den här inställningen styr om en sida ska indexeras av söktjänstsökrobotar. Den använder INDEX/NOINDEX-värden för metataggen ROBOTS.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>Cacheinställningar</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>Leverantör av utdatacache</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>Välj den leverantör som ska användas för den här sidan.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>Cachetid (sekunder)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>Ange varaktigheten (i sekunder) för cachelagring av sidan. Detta måste vara ett heltal.</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>Inkludera / exkludera Params som standard</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>Om den är inställd på INCLUDE kommer alla variationer i frågesträngsparametervärdet att resultera i ett nytt objekt i utdatacachen. Om den är inställd på EXCLUDE används inte frågesträngsparametrar för att ändra den cachelagrade sidan.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>Inkludera parametrar i cachevalidering</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>En lista över parameternamn för frågesträngar (avgränsade med kommatecken) som ska INKLUDERA i variationerna av cachelagrade sidor. Den här inställningen gäller endast när standardinställningen ovan är EXCLUDE frågesträngsparametrar från cachelagrade sidvarianter.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>Uteslut parametrar i cachevalidering</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>En lista med namn på frågesträngsparametrar (avgränsade med kommatecken) som ska EXKLUDERAS från variationerna av cachelagrade sidor. Den här inställningen gäller endast när standardinställningen ovan är inställd på INCLUDE frågesträngsparametrar från cachelagrade sidvarianter.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>Variera efter gräns</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>Ange det maximala antalet varianter som ska cachelagras för sidan. Detta måste vara ett heltal. (Observera att den här funktionen förhindrar potentiella DoS-attacker.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>Moduler på denna sida</value></data><data name="NoModules.Text" xml:space="preserve"><value>Denna sida har inga moduler.</value></data><data name="Advanced.Text" xml:space="preserve"><value>Avancerat</value></data><data name="Appearance.Text" xml:space="preserve"><value>Utseende</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>Kopiera utseende till nedstigande sidor</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Kopiera behörigheter till nedstigande sidor</value></data><data name="Layout.Text" xml:space="preserve"><value>Layout</value></data><data name="PageContainer.Text" xml:space="preserve"><value>Sidbehållare</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>Sida stilmall</value></data><data name="PageTheme.Text" xml:space="preserve"><value>Sidtema</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>Det valda temat kommer att användas på denna sida.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>Den valda layouten kommer att tillämpas på denna sida.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>Den valda containern kommer att tillämpas på alla moduler på den här sidan.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>Förhandsgranska tema layout och container</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>Detta fält är obligatoriskt</value></data><data name="AddPage.Text" xml:space="preserve"><value>Lägg till sida</value></data><data name="PageSettings.Text" xml:space="preserve"><value>Sida inställningar</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>Lägg till flera sidor</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>Avancerade filter</value></data><data name="Clear.Text" xml:space="preserve"><value>Rensa</value></data><data name="Apply.Text" xml:space="preserve"><value>Ansökan</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>Detta är namnet på sidan. Texten du anger kommer att visas i menyn.</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>Visa i menyn</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>Du har möjlighet att välja om sidan ska finnas med i huvudnavigeringsmenyn eller inte. Om en sida inte finns med i menyn kan du ändå länka till den baserat på dess URL.</value></data><data name="Name.Text" xml:space="preserve"><value>Namn</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>Aktivera schemaläggning</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>Aktivera schemaläggning för den här sidan.</value></data><data name="StartDate.Text" xml:space="preserve"><value>Startdatum</value></data><data name="EndDate.Text" xml:space="preserve"><value>Slutdatum</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>Ange en titel för sidan. Titeln visas i webbläsarfönstrets titel. För SEO rekommenderas att använda 50 - 60 tecken</value></data><data name="Keywords.Text" xml:space="preserve"><value>Nyckelord</value></data><data name="Tags.Text" xml:space="preserve"><value>Taggar</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>Befintlig sida</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>Omdirigera till en befintlig sida på din webbplats.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>Omdirigera till en absolut eller relativ URL.</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>Permanent omdirigering</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>Markera den här rutan om du vill meddela klienten att denna sida ska betraktas som permanent flyttad. Detta skulle göra det möjligt för sökmotorer att ändra sina webbadresser så att de länkar direkt till resursen. Detta ignoreras om LinkType är Ingen.</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>Öppna länk i nytt fönster</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>Öppna länk i nytt webbläsarfönster</value></data><data name="Save.Text" xml:space="preserve"><value>Spara</value></data><data name="Details.Text" xml:space="preserve"><value>Detaljer</value></data><data name="Permissions.Text" xml:space="preserve"><value>Behörigheter</value></data><data name="Modules.Text" xml:space="preserve"><value>Moduler</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>Mer</value></data><data name="Created.Text" xml:space="preserve"><value>Skapad</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] av [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>Föräldrasida</value></data><data name="Status.Text" xml:space="preserve"><value>Status</value></data><data name="PageType.Text" xml:space="preserve"><value>Sidtyp</value></data><data name="PageId.Text" xml:space="preserve"><value>Sid- ID</value></data><data name="Standard.Text" xml:space="preserve"><value>Standard</value></data><data name="Existing.Text" xml:space="preserve"><value>Befintlig</value></data><data name="File.Text" xml:space="preserve"><value>Fil</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>En stilmall som endast kommer att läsas in för denna sida. Filen måste finnas i hemkatalogen eller en undermapp på den aktuella webbplatsen.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>Ange sidbehållare</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>ställa in sidlayouten</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>ställ in sidtema</value></data><data name="BackToPages.Text" xml:space="preserve"><value>Tillbaka till sidan</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>Ändringar har inte sparats</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>Automatisk</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>Utseendet har kopierats till underordnade sidor</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>Behörigheter har kopierats till underordnade sidor</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>Modul "[MODULETITLE]" har tagits bort framgångsrikt</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>Bulksidans inställningar</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>Bulk sidor att lägga till</value></data><data name="AddPages.Text" xml:space="preserve"><value>Lägg till sida (r)</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>Validera sida (er)</value></data><data name="NoContainers.Text" xml:space="preserve"><value>Detta tema har inga behållare</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>Detta tema har inga layouter</value></data><data name="NoThemes.Text" xml:space="preserve"><value>Din webbplats har inga teman</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>Välj ett tema för att ladda containers</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>Välj ett tema för att ladda layouter</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>Du måste välja en layout och en container för att utföra denna åtgärd.</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>Är du säker på att du vill stänga? Ändringar har gjorts och kommer att gå förlorade. Vill du fortsätta? </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>Det finns redan en sida med samma namn, {0} på samma URL-sökväg {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>Det finns redan en sida med samma URL-sökväg {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>Sidnamnet du valde används redan för en annan sida på samma nivå i sidhierarkin.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>En sida med det här namnet finns i papperskorgen.  För att återställa den här sidan använder du papperskorgen.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>En sida per rad, föregås av "&gt;" för att skapa hierarki</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] av [PAGES_TOTAL] 10 sidor skapades.</value></data><data name="System.Text" xml:space="preserve"><value>System</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>Fliknamnet är tomt</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} Detta är en ogiltig sidtitel.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Den angivna sidadressen innehåller tecken som inte kan användas i en URL eller som är otillåtna tecken för en URL.   Dessa tecken har tagits bort.  Klicka på knappen Uppdatera igen för att godkänna den ändrade URL:en.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>Välj ett giltigt webbplatsalias för den här anpassade webbadressen.</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>Webbadressen är en dubblett av en befintlig webbadress.</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>Begäran är ogiltig</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>Lägg till en valfri frågesträng i omdirigeringsadressen för att matcha en URL med en sökväg och eventuella matchande frågesträngsparametrar. Querystring är segmentet av URL:en till höger om det första ? i URL:en. t.ex. example.com/url-to-redirect?id=123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>Frågesträng</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>Om det valda platsalias är annorlunda än det primära platsalias väljer du användningsalternativet.</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>Användning av valt webbplatsalias</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>Sida och underordnade sidor</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>Samma som överordnad sida</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>Endast denna sida</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>Välj alias för sidan om du vill använda ett specifikt alias.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>Site Alias</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>Ange sökvägen för URL:en. Ange inte http:// eller webbplatsens alias.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>URL- sökväg</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>Välj "Aktiv" eller "Omdirigera". Aktiv innebär att webbadressen kommer att användas som webbadressen för sidan och returnerar en HTTP-statuskod på 200. "Omdirigera" betyder att den angivna webbadressen kommer att omdirigeras till den aktiva webbadressen för den aktuella sidan.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>URL- typ</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Den skickade URL:en är inte tillgänglig.  Om du vill acceptera det föreslagna alternativet, klicka på Spara.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>Är du säker på att du vill ta bort den här webbadressen?</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>&lt; Ingen specificerad &gt; </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>Du har inte behörighet att kopiera behörigheter till underordnade sidor</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>Spara som mall</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>Tillbaka till sidans inställningar</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>Duplicera sida</value></data><data name="BranchParent.Text" xml:space="preserve"><value>Föräldraföretag för gren</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>Modulinställningar</value></data><data name="TopPage.Text" xml:space="preserve"><value>Till toppen av sidan</value></data><data name="Folder.Text" xml:space="preserve"><value>Mapp</value></data><data name="TemplateName.Text" xml:space="preserve"><value>Mallnamn</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>Inkludera innehåll</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>Välj exportmappen där mallen ska sparas.</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>Ange ett namn för sidmallen.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>Ange en beskrivning av mallen.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>Markera den här rutan för att inkludera modulinnehållet.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>Sök i mappar</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Sidmallen har skapats för att {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>Sidan kan inte konverteras till en neutral kultur, eftersom det finns underordnade sidor.</value></data><data name="Detached.Text" xml:space="preserve"><value>Fristående {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>Denna modul tas bort och finns i papperskorgen.</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>Modul: {0}&lt;br/&gt;Modultitel: {1}&lt;br/&gt;Herr: {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>Du har inte tillräckliga behörigheter för att redigera titeln på denna modul.</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>Inte översatt ännu {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>Referens {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>Standardspråk för referens {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>Översatt {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>Något gick fel när du skulle meddela översättarna.</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>Översättare har blivit underrättade.</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>Följande sida har nytt innehåll som är redo för översättning&lt;br/&gt;Sida: &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>Nytt innehåll redo för översättning</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>Gör sidan översättbar</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>Gör sidan neutral</value></data><data name="Site.Text" xml:space="preserve"><value>Plats</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>Sidmallen är inte ett giltigt XML-dokument.  Välj en annan mall och försök igen.</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>Lägg till saknade språk</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>Meddela översättare</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>Uppdatera lokalisering</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>Detta är en "Språkneutral" sida, vilket innebär att sidan kommer att synas på alla språk på webbplatsen. Språkneutrala sidor kan inte översättas.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>För att ändra detta till en översättbar sida, klicka på knappen här.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>Delad: true</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>Delad: false</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>Skicka ett meddelande till översättare</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>Ange ett meddelande att skicka till översättare</value></data><data name="CopyModule.Text" xml:space="preserve"><value>Kopiera modul</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>Översatt</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>Publicerad</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>Detta kommer att ta bort alla översatta versioner av sidan. Endast standardversionen av sidan för kulturen kommer att finnas kvar. Är du säker på att du vill göra det här?</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>Sidan uppdaterades</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>Sidan raderades</value></data><data name="DisableLink.Text" xml:space="preserve"><value>Inaktivera sida</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>Om sidan är inaktiverad kan den inte klickas i någon navigeringsmeny. Detta alternativ används för att tillhandahålla platshållare för underordnade menyalternativ.</value></data><data name="Description.Text" xml:space="preserve"><value>Beskrivning</value></data><data name="Title.Text" xml:space="preserve"><value>Titel</value></data><data name="AddRole.Text" xml:space="preserve"><value>Lägg till</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>Börja skriva för att lägga till en roll</value></data><data name="AddUser.Text" xml:space="preserve"><value>Lägg till</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>Börja skriva för att lägga till en användare</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>Redigera</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>Lägga till en roll för att ange behörigheter efter roll</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>Lägg till en användare för att ange behörigheter per användare</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>Filtrera efter grupp:</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>Behörigheter efter roll</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>Behörigheter av användare</value></data><data name="Role.Text" xml:space="preserve"><value>Roll</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>Dold</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>Synligt</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>Inaktiverad</value></data><data name="User.Text" xml:space="preserve"><value>Användare</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>Standard för webbplats</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>Rensa cacheminnet - Denna sida</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>Aktuell cacheräkning: {0} Visa variationer för denna sida</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>Cachevaraktighet måste vara ett heltal.</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>Variera efter gräns måste vara ett heltal.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>Lägg till taggar</value></data><data name="On.Text" xml:space="preserve"><value>På</value></data><data name="Off.Text" xml:space="preserve"><value>Av</value></data><data name="ParentPage.Text" xml:space="preserve"><value>Föräldrasida</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>Användaren har inte behörighet att använda den här metoden.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>Sidan hittades inte</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>Sidan hittades inte.</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>Du måste ange ett giltigt nummer för sid-ID</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>Inget giltigt sid-ID angett</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>Antingen Sida Id eller Sida Namn med flagga --name bör anges.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>Om du anger --{0} flagga, måste den ställas in på True eller False.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>När du anger --{0}, måste du ange ett giltigt numeriskt sid-ID (Flik-ID)</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>Inga sidor hittades.</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>- Det...{0} flaggens värde måste vara ett giltigt sid-ID (Flik);.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>Sidan finns inte.</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>Sidan har flyttats.</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>Det går inte att skapa den nya sidan</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} Ett lösenord krävs.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>Du måste ange Sant eller Falskt för --{0} flagga.</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>Sidan du sökte kunde inte hittas.{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>- Det...{0} flag värdet kan inte vara samma som sidan du försöker uppdatera</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>Inget att uppdatera! Berätta vad som ska uppdateras med flaggor som --{0} --{1} --{2} --{3}, etc.</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>Tar bort en sida i portalen och skickar den till papperskorgen. För ökad säkerhet tillåter inte den här metoden borttagning av sidor med barn, värdsidor eller sidor i //Admin-sökvägen.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>Anger uttryckligen sid-ID:t som ska tas bort. Användning av flaggans namn är inte obligatoriskt. Du kan helt enkelt ange ID-värdet som det första argumentet. Krävs om &lt;span class="mono"&gt;-- parentes&lt;/span&gt; är inte specificerad.</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>Namnet (inte titeln) på sidan som ska raderas.</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>Sida/Flik-ID för sidans överordnade sida i sidhierarkin. Krävs endast om --name anges som delete parameter och sidan inte är i roten.</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Ta bort sida efter sida ID&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;Ta bort sida efter namn under en annan överordnad sida&lt;/h4&gt;
+    &lt;p&gt;OBS: För närvarande tillåter inte Prompt dig att ta bort sidor som har barnsidor.&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Tillhandahåller information om den angivna sidan.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Sidor vs. Flikar&lt;/strong&gt;: Av historiska skäl, DNN
+        internt hänvisar till sidor som &amp;quot;flikar&amp;quot;. Så, när du ser en hänvisning till &lt;em&gt;flik&lt;/em&gt;
+        eller &lt;em&gt;sida&lt;/em&gt;, kom ihåg att de är likvärdiga. Värden som returneras från Prompt kommer vanligtvis
+        använda DNN:s interna namnkonventioner (därav &lt;em&gt;flik&lt;/em&gt;), även om Prompts egen syntax brukar använda ordet &lt;em&gt;sida&lt;/em&gt; istället för &lt;em&gt;flik&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>Anger explicit sid-ID som ska hämtas. Användning av flaggan är inte obligatorisk. Du kan helt enkelt ange ID-värdet som det första argumentet.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>Namnet (inte titeln) på sidan.</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>Sida/Flik-ID för sidans överordnade sida i sidhierarkin. Krävs endast om --name anges som get-parameter och sidan inte är i roten.</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Hämta sida för sida (Flik) ID&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;Få sida efter sidnamn&lt;/h4&gt;
+        &lt;p&gt;
+            OBS! Du kan inte hämta värdsidor med den här metoden eftersom den bara hämtar sidor i en portal. Värdsidor finns tekniskt sett utanför portalen. Du kan dock hämta dem med hjälp av sidans ID (TabID i DNN-jargong).
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Namn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Hem&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Titel&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Min hemsida -&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Behållare&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sökväg&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Hem&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;sant&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nyckelord&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;DNN, KnowBetter, Prompt&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Beskrivning&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Gnome, gnome på sortimentet....&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Hämta sida efter sidnamn och förälder&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Namn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Sida 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Titel&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Sida 1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Behållare&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Sökväg&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Sidan1//Sidan1a&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;sant&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Nyckelord&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;Beskrivning&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Sida 1 är min förälder. Sida 1a av 1&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>Navigera till den angivna sidan i DNN-portalen</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>Ange sid-ID (flik) för den sida som du vill navigera till. Explicit användning av &lt;span class="mono"&gt;-- id&lt;/span&gt; flagga behövs inte. Skicka bara in sid-ID som det första argumentet efter kommandonamnet</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>Namnet (inte titeln) på sidan.</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>Sida/Flik-ID för sidans överordnade sida i sidhierarkin. Krävs endast om --name anges som goto-parameter och sidan inte är i roten.</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Navigera till en sida på webbplatsen&lt;/h4&gt;
+    &lt;p&gt;Detta kommando navigerar webbläsaren till en sida med sid-ID 74&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;Hämtar en lista över sidor baserat på de angivna kriterierna&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;Sidor vs. Flikar&lt;/strong&gt;: Av historiska skäl, DNN
+        internt hänvisar till sidor som &amp;quot;flikar&amp;quot;. Så, när du ser en hänvisning till &lt;em&gt;flik&lt;/em&gt;
+        eller &lt;em&gt;sida&lt;/em&gt;, kom ihåg att de är likvärdiga. Värden som returneras från Prompt kommer vanligtvis
+        använda DNN:s interna namnkonventioner (därav &lt;em&gt;flik&lt;/em&gt;), även om Prompts egen syntax brukar använda ordet &lt;em&gt;sida&lt;/em&gt; istället för &lt;em&gt;flik&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>Om &lt;span class="mono"&gt;sant&lt;/span&gt;, kommer endast sidor som har raderats (dvs i DNNs papperskorg) att returneras. Om &lt;span class="mono"&gt;falsk&lt;/span&gt; då kommer endast sidor som inte har tagits bort att returneras. Om flaggan är angiven men inte har något värde, &lt;span class="mono"&gt;sant&lt;/span&gt; är antaget. Om flaggan inte anges returneras både borttagna och icke-borttagna sidor.</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>Hämta endast sidor vars namn matchar uttrycket. Kan använda jokertecknet asterisk (&lt;span class="mono"&gt;*&lt;/span&gt;) för att matcha 0 eller fler tecken.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>Sid-ID (Flik-ID) för den överordnade sidan vars underordnade sidor du vill hämta. Om det första argumentet är ett giltigt sid-ID behöver du inte explicit använda flaggan --parentid</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>Hämta endast sidor vars sökväg matchar uttrycket. Kan använda jokertecknet asterisk (&lt;span class="mono"&gt;*&lt;/span&gt;) för att matcha 0 eller fler tecken.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>Hämta endast sidor vars skal matchar uttrycket. Kan använda jokertecknet asterisk (&lt;span class="mono"&gt;*&lt;/span&gt;) för att matcha 0 eller fler tecken.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>Hämta endast sidor vars titel matchar uttrycket. Kan använda jokertecknet asterisk (&lt;span class="mono"&gt;*&lt;/span&gt;) för att matcha 0 eller fler tecken.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Lista alla sidor i aktuell portal&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Namn&lt;/th&gt;
+                    &lt;th&gt;Titel&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Sökväg&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;ÄrRaderad&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;Hem&lt;/td&gt;
+                    &lt;td&gt;Hem 3&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]Skins/Aperture/default.ascx&lt;/td&gt;
+                    &lt;td&gt;Hem&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Sida 1 av 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/Sida1&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;Aktivitetsflöde&lt;/td&gt;
+                    &lt;td&gt;Aktivitetsflöde&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Sök på sidan&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33 sidor hittades&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Lista underordnade sidor till överordnad sida&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Namn&lt;/th&gt;
+                    &lt;th&gt;Titel&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Sökväg&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;ÄrRaderad&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;Webbplatsinställningar&lt;/td&gt;
+                    &lt;td&gt;Webbplatsinställningar&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//SiteInställningar&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;Tillägg&lt;/td&gt;
+                    &lt;td&gt;Tillägg&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//Förlängningar&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;Säkerhetsroller&lt;/td&gt;
+                    &lt;td&gt;Säkerhetsroller&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//Admin//Säkerhetsroller&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 sidor hittades&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Lista alla sidor i papperskorgen&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Namn&lt;/th&gt;
+                    &lt;th&gt;Titel&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Sökväg&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;ÄrRaderad&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;Sida 1 av 1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/Sida1&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;sant&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 sida hittades&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Lista alla &amp;quot;Förvaltning&amp;quot; Sidor på Adminmenyn&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;TabID&lt;/th&gt;
+                    &lt;th&gt;Namn&lt;/th&gt;
+                    &lt;th&gt;Titel&lt;/th&gt;
+                    &lt;th&gt;ParentId&lt;/th&gt;
+                    &lt;th&gt;Tema&lt;/th&gt;
+                    &lt;th&gt;Sökväg&lt;/th&gt;
+                    &lt;th&gt;IncludeInMenu&lt;/th&gt;
+                    &lt;th&gt;ÄrRaderad&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;Filhantering och fildelning&lt;/td&gt;
+                    &lt;td&gt;Filhantering och fildelning&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;Fil&lt;span class="bg-info"&gt;Förvaltning&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;Hantering av omdirigering av webbplats&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;SiteRedirection&lt;span class="bg-info"&gt;Förvaltning&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;Hantering av enhetsförhandsgranskning&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;//Admin//&lt;/span&gt;DevicePreview&lt;span class="bg-info"&gt;Förvaltning&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;sant&lt;/td&gt;
+                    &lt;td&gt;falsk&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 sidor hittades&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>Sidstorlek för sidan. Max är 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>Sidnummer för att visa poster.</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>Om &lt;span class="mono"&gt;sant&lt;/span&gt;, kommer endast sidor som är synliga i navigeringsmenyn att returneras. Om &lt;span class="mono"&gt;falsk&lt;/span&gt; då endast sidor som är dolda kommer att returneras. Om flaggan är angiven men inte har något värde, &lt;span class="mono"&gt;sant&lt;/span&gt; är antaget. Om flaggan inte anges returneras både synliga och dolda sidor.</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>Skapar en ny sida i portalen</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>Beskrivningen som ska användas för sidan</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>Nyckelord att använda för sidan</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>Namnet som ska användas för sidan. Den &lt;code&gt;--name&lt;/code&gt; flag behöver inte deklareras explicit om det första argumentet är en sträng och inte en flagga.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>Om du vill att den här sidan ska vara underordnad en sida anger du sidans ID som &lt;span class="mono"&gt;-- parentes&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>Visningsrubriken som ska användas för sidan</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>En anpassad URL som ska användas för sidan. Om inget anges, &lt;span class="mono"&gt;-- name&lt;/span&gt; används av DNN när URL:en skapas</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>Om det är sant kommer sidan att synas i webbplatsens navigeringsmeny</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;Skapa en ny sida (minimisyntax)&lt;/h4&gt;
+    &lt;h5&gt;Implicita användningsvillkor &lt;span class="mono"&gt;-- name&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;Explicit användning &lt;span class="mono"&gt;-- name&lt;/span&gt; flagga&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Namn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Ny sida!&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Titel&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Behållare&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sökväg&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Min nya sida&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nyckelord&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Beskrivning&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;Skapa en underordnad sida med ytterligare alternativ&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;TabID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Namn&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Min subsida&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Titel&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;Detta är undersidans titel&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ParentId&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Behållare&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;null&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Tema&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Sökväg&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//Sök på sidan&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;IncludeInMenu&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;sant&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Nyckelord&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;prov, undersida, prompt, KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;Beskrivning&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>Anger eller uppdaterar egenskaper för den angivna sidan</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>Beskrivningen som ska användas för sidan</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>ID för sidan som du vill uppdatera.</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>Nyckelord att använda för sidan</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>Namnet som ska användas för sidan</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>Om du vill att den här sidan ska vara underordnad en sida anger du sidans ID som &lt;span class="mono"&gt;-- parentes&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>Visningsrubriken som ska användas för sidan</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>En anpassad URL som ska användas för sidan. Om inget anges, &lt;span class="mono"&gt;-- name&lt;/span&gt; används av DNN när URL:en skapas</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>Om det är sant kommer sidan att synas i webbplatsens navigeringsmeny</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;Uppdatera egenskaper för en sida&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Namn&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Sida 25&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Titel&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Ny sida!&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ParentId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Behållare&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Tema&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Sökväg&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//Min nya sida&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;sant&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Nyckelord&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Beskrivning&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;Ändra överordnad sida&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;TabID&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Namn&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Sida 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Titel&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;Sida 2 av 2&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ParentId&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Behållare&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;null&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Tema&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Sökväg&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;//Sidan 3 av 10&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;IncludeInMenu&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;sant&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Nyckelord&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;prov, undersida, prompt, KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;Beskrivning&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>Sidkommandon</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>Du har inte behörighet att lägga till en sida.</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>Du har inte behörighet att redigera denna sida</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>Du har inte behörighet att kopiera denna sida.</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>Du har inte behörighet att hantera sidan</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>Du har inte behörighet att visa denna sida.</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>Du har inte behörighet att radera sidan.</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>Du kan inte radera en specialsida.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>Ny</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>Kopiera</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>Referens</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>Filtrera efter ändrat datumintervall</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>Filtrera efter sidtyp</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>Filtrera efter Publiceringsstatus</value></data><data name="lblDraft.Text" xml:space="preserve"><value>Utkast</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>Allmänna filter</value></data><data name="lblNone.Text" xml:space="preserve"><value>Ingen</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>Sidan hittades inte.</value></data><data name="lblPublished.Text" xml:space="preserve"><value>Publicerad</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>Taggfilter</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>Kollapsera alla</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>Expandera alla</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>Ingen sida är för närvarande vald.</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>Sidan skapades</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>Datumintervall</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>Från datum</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>Sidan hittades inte</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>Publiceringsdatum</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>Publiceringsstatus</value></data><data name="lblAll.Text" xml:space="preserve"><value>Alla</value></data><data name="lblFile.Text" xml:space="preserve"><value>Fil</value></data><data name="lblNormal.Text" xml:space="preserve"><value>Standard</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>Ändrad datum</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>Sidan hittades inte.</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>Sökresultat för sidan</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>Börja skriva för att filtrera efter taggar.</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>Ändrad datumintervall</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>Press {save|[ENTER]} att spara, eller {cancel|[ESC]} Klicka för att avbryta</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>Bläddra i filsystemet</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>Bild</value></data><data name="DragDefault.Text" xml:space="preserve"><value>Dra och släpp en fil eller välj ett alternativ</value></data><data name="DragOver.Text" xml:space="preserve"><value>Dra och släpp en fil</value></data><data name="LinkButton.Text" xml:space="preserve"><value>Ange URL Länk</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>Press {save|[ENTER]} att spara, eller {cancel|[ESC]} Klicka för att avbryta</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>URL- länk</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>Sök i filer...</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>Sök i mappar...</value></data><data name="UploadButton.Text" xml:space="preserve"><value>Ladda upp en fil</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>Uppladdning slutförd</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>Uppladdning misslyckades</value></data><data name="Uploading.Text" xml:space="preserve"><value>Läs in mer...</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>Fel format</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>En absolut eller relativ URL krävs.</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>Du har inte behörighet att visa omdirigeringssidan.</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>Sidan du vill omdirigera till krävs.</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>Giltig fil krävs.</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] 10 sidor validerades.</value></data><data name="EditContent.Text" xml:space="preserve"><value>Redigera innehåll</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>Du är på väg att permanent &lt;b&gt;ta bort&lt;/b&gt; den&lt;b&gt;{0}&lt;/b&gt;' översättning av denna sida. Är du säker på att du vill fortsätta?</value></data><data name="IconFile.Help" xml:space="preserve"><value>Sidikonen är en bild som kan användas av ditt tema eller menysystem för varje sida</value></data><data name="IconFile.Text" xml:space="preserve"><value>Liten ikon</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>Sidikonen är en bild som kan användas av ditt tema eller menysystem för varje sida</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>Stor ikon</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>Klicka för att aktivera lokalisering för denna modul</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>Klicka för att inaktivera lokalisering för denna modul</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>Kontrollera att flagga modulen som översatt</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>Avmarkera för att flagga modulen som väntande översättning</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>Markera för att flagga alla moduler som översatta</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>Avmarkera för att flagga alla moduler som väntande översättning</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Klicka för att lokalisera alla moduler</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>Klicka för att inaktivera lokalisering för alla moduler</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>Markera för att flagga denna sida som översatt för detta språk</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>Avmarkera för att flagga denna sida som väntande översättning för detta språk</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>Markera för att flagga denna sida som publicerad för detta språk</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>Avmarkera för att flagga denna sida som väntande publicering för detta språk</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>Detta är en lokaliserad delad modul</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>Ingen överordnad sida tillhandahålls</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>Filtrera efter Publiceringsdatum</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>Filtrera efter arbetsflöde</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>Arbetsflöde</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>Inställningar för arbetsflöde</value></data><data name="EnabledVersioning" xml:space="preserve"><value>Aktivera versionshantering</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>När det är aktiverat kommer DNN att skapa en ny version av den publicerade sidan under redigering och behålla flera äldre versioner i historiken.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>Aktivera innehållsarbetsflöde</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>När det är aktiverat kommer DNN att tillämpa det valda innehållsarbetsflödet under publiceringsprocessen för sidredigeringar.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>Visa</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>Tillåter visning av sidan.</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>Lägg till</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>Tillåter att lägga till barnsidor.</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>Innehåll</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>Tillåter redigering av innehållet på sidan.</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>Kopiera</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>Tillåter kopiering av sidan.</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>Radera</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>Tillåter att sidan raderas.</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>Exportera</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>Tillåter export av sidan.</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>Importera</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>Tillåter import av sidan.</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>Hantera</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>Tillåter att hantera sidans inställningar förutom behörigheter.</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>Navigera</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>Tillåter visning av sidan i navigeringsmenyer.</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>Redigera</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>Tillåter full kontroll inklusive att lägga till moduler och ändra behörigheter.</value></data></root>

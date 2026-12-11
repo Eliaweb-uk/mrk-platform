@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>Erişim</value></data><data name="Cancel.Text" xml:space="preserve"><value>İptal Et</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>Bir Grup Yarat</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>Grup Yarat</value></data><data name="Description.Text" xml:space="preserve"><value>Açıklama</value></data><data name="documents.Text" xml:space="preserve"><value>belgeler</value></data><data name="GroupName.Required" xml:space="preserve"><value>Grup adı gereklidir. </value></data><data name="GroupName.Text" xml:space="preserve"><value>Grup Adı</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>Bilgisayarınızdan bir resim seçin, maksimum dosya boyutu 2.5MB</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>Grup Resimleri</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;Üyelik Bekleniyor&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>Katıl</value></data><data name="members.Text" xml:space="preserve"><value>üyeler</value></data><data name="photos.Text" xml:space="preserve"><value>fotoğraflar</value></data><data name="posts.Text" xml:space="preserve"><value>yazılar</value></data><data name="Private.Help" xml:space="preserve"><value>(Üyelerden başka kimse göremez)</value></data><data name="Private.Text" xml:space="preserve"><value>Özel</value></data><data name="Public.Help" xml:space="preserve"><value>(herkes görebiliyor ve katılabiliyor)</value></data><data name="Public.Text" xml:space="preserve"><value>Kamusal</value></data><data name="Remove.Text" xml:space="preserve"><value>Sil</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Gereken alanları göster</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>Giriş yaptığınız isim zaten kullanılıyor.</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;Grup Adı:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Açıklama:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Grup Tipi: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Grup Yaratıcısı:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>- Bu... [groupitem:GroupName] Grup onay beklemektedir.</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>Tebrikler!  Grupunuz onaylandı! Grupunuza ulaşmak için aşağıdaki bağlantıya tıklayınız.&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>- Bu... [groupitem:GroupName] Grup onaylandı.</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;Grup Adı:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Açıklama:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Grup Tipi: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Grup Yaratıcısı:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>- Bu... [groupitem:GroupName] Grup oluşturuldu.</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>Bu sayfanın oluşturulmasını istediniz. &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; Grup.  Grup isteğinizi şu anda onaylayamadığımızı maalesef bildirmek zorunda kaldık.</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>Yeni grup isteğiniz reddedildi.</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>Yeni Grup Yarat</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>İstediğiniz grubu bulamadık.  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>Grup bulunamamıştır.</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>Bu örnek grubu için tanımlamadır.  Bu grup gerçekten var değil.  Bunu gördüğünüz için, modülü ilk kez ayarlıyor ya da yöneticisiniz ve bu sayfaya grup tanımlayıcısı olmadan yöneldiniz.</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>Örnek Sosyal Grup</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>Sosyal Gruplar Kurun</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>Sosyal Gruplar modülünün kullanıcıların grupları görüntüleme, görüntüleme ve oluşturmalarına olanak tanır.  Modülü ayarlamak için en iyi yol gruplarınızı listelemek için bir sayfa ve grup ayrıntılarını görmek için başka bir sayfa yaratmaktır.  Modülü kendi başına ayarlamak için modülün ayarlarına erişebiliyorsunuz ya da alttaki otomatik ayarlama düğmesine tıklayabilirsiniz.  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;Eğer modülünüzü iyi tanımıyorsanız Otomatik Yapılandırma seçeneğini kullanmanızı tavsiye ederiz.&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>Bu grubu reddet</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;Yeni Üyeleri Görüntüle:&lt;/b&gt; Kullanıcılar bu gruba katılmak için başvuruda bulunmalı ve bir grup yöneticisi tarafından onaylanmalıdır.</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>Katılmak istediğiniz &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; onaylandı.</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>Hoş geldiniz. [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; katılmak istedi [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] katılmak istiyor [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>Maalesef, katılma isteğinizin &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; - Reddedildi.</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>Katılma isteğinize cevap [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>Gruptan Çık</value></data><data name="Pending.Text" xml:space="preserve"><value>Üyelik Bekleniyor</value></data><data name="RejectMember.Text" xml:space="preserve"><value>Reddedildi</value></data><data name="EditGroup.Text" xml:space="preserve"><value>Grup Düzenle</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;Grup Düzenle&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>Grup</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>Otomatik Yapılandırma</value></data><data name="SearchButton.Text" xml:space="preserve"><value>Ara</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>Arama terimi gereklidir.</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>Adı geçersiz - roller aşağıdaki karakterleri içeremez: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

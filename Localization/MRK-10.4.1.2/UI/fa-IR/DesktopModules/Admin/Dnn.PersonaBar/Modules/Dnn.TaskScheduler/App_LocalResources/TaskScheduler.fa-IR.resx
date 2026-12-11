@@ -1,0 +1,335 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>نمایش وضعیت برنامه</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>نمایش تاریخچه برنامه</value></data><data name="plType.Text" xml:space="preserve"><value>نام کامل کلاس به همراه Assembly</value></data><data name="plEnabled.Text" xml:space="preserve"><value>فعال نمودن برنامه :</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>گذشت زمان :</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>برای مثال : عدد "5" و انتخاب "دقیقه" باعث می شود که این وظیفه هر 5 دقیفه  اجرا گردد. برای غیرفعال نمودن زمانبندی در اجرای وظایف این گزینه را خالی بگذارید.</value></data><data name="Minutes.Text" xml:space="preserve"><value>دقیقه</value></data><data name="Days.Text" xml:space="preserve"><value>روز</value></data><data name="Hours.Text" xml:space="preserve"><value>ساعت</value></data><data name="Weeks.Text" xml:space="preserve"><value>هفته</value></data><data name="Months.Text" xml:space="preserve"><value>ماه ها</value></data><data name="Years.Text" xml:space="preserve"><value>سال</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>سعی مجدد در تکرار :</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>برای مثال : عدد "5" و انتخاب "دقیقه" باعث می شود که پس از خطا هر 5 دقیفه مجددا سعی نماید. برای غیرفعال نمودن سعی مجدد در تکرار این گزینه را خالی بگذارید.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>نگهداری تاریخچه برنامه :</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>برای مثال : برای نگهداری 10 ردیف از تاریخچه برنامه این رویداد عدد 10 را وارد نمایید</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>اجرا در رویداد:</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>"اجرای برنامه" را برای اجرای این رویداد در زمان شروع اجرا در نظر داشته باشید که  APPLICATION_END   ممکن است بر روی برخی از هاست ها بدرستی کار نکند.</value></data><data name="None.Text" xml:space="preserve"><value>هیچ کدام</value></data><data name="All.Text" xml:space="preserve"><value>همه</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>شروع برنامه</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>فعال کردن Catch Up Tasks</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>در صورتی که این گزینه فعال باشد حتی اگر وب سرور خارج از سرویس باشد همزمان با برگشت به سرویس دهی، این رویداد برای هر تکرار در زمان غیرفعال بودن سرور یکبار اجرا می گردد.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>وابستگی به اشیاء:</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>جدول ها یا دیگر اشیائی که این رویداد به آن ها وابسته می باشد را وارد نمایید. برای مثال : "SiteLog,Users,UsersOnline"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>تغییرات شما ذخیره شد.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>گزینه برنامه حذف گردید</value></data><data name="DeleteError.Text" xml:space="preserve"><value>زمان بندی حذف نشد لطفا دوباره تکرار کنید!</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>ویرایش برنامه</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;درباره ماژول زمانبند &lt;/h1&gt;&lt;p&gt;امکان برنامه ریزی فعالیت ها را برای کارها می دهد تا در زمان مناسب اجرا شوند.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>این نام کلاس است که در ادامه نام assembly می آید، مانند :  "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>اجرا بر روی سرورهای :</value></data><data name="plServers.Help" xml:space="preserve"><value>وب سروری که این برنامه می بایست روی آن اجرا شود را انتخاب نمایید</value></data><data name="Seconds.Text" xml:space="preserve"><value>ثانیه</value></data><data name="plEnabled.Help" xml:space="preserve"><value>برای فعالسازی برنامه این گزینه را فعال نمایید.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>برای این فعالیت در برنامه نامی وارد نمایید</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>نام مناسب :</value></data><data name="cmdRun.Text" xml:space="preserve"><value>اجرا</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>حذف</value></data><data name="RunNow.Text" xml:space="preserve"><value>گزینه برای اجرا به برنامه اضافه شد</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>نوع گزینه برای برنامه الزامی است</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>محدوده تکرار از 1 تا 999999.</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>محدوده تکرار از 1 تا 999999.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>محدوده فرکانس امتحان مجدد از 1 تا 999999 است.</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>تاریخ/زمان شروع را برنامه ریزی کنید</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>تاریخ/زمان شروع کار برنامه ریزی شده را وارد کنید. توجه: اگر سرور در زمان برنامه‌ریزی‌شده از کار بیفتد یا سایر کارها از قبل در حال اجرا باشند، به محض اینکه سرور به حالت آنلاین بازگردد، کار اجرا می‌شود.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>مقادیر فرکانس و سعی مجدد نامعتبر هستند زیرا فاصله سعی مجدد از بازه فرکانس بیشتر است.</value></data><data name="AddContent.Action" xml:space="preserve"><value>افزودن گزینه برای برنامه</value></data><data name="Type.Header" xml:space="preserve"><value>نوع</value></data><data name="Enabled.Header" xml:space="preserve"><value>فعال</value></data><data name="Enabled.Label" xml:space="preserve"><value>فعال</value></data><data name="Frequency.Header" xml:space="preserve"><value>تکرار</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>تکرار گذشت زمان</value></data><data name="NextStart.Header" xml:space="preserve"><value>شروع بعدی</value></data><data name="NextStart.Label" xml:space="preserve"><value>شروع بعدی</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>تاریخچه</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>هر</value></data><data name="Minute.Text" xml:space="preserve"><value>دقیقه</value></data><data name="Hour.Text" xml:space="preserve"><value>ساعت</value></data><data name="Day.Text" xml:space="preserve"><value>روز</value></data><data name="n/a.Text" xml:space="preserve"><value>قابل استفاده نیست</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>برنامه</value></data><data name="Name.Header" xml:space="preserve"><value>نام وظیفه</value></data><data name="History.Text" xml:space="preserve"><value>نمایش تاریخچه</value></data><data name="Status.Text" xml:space="preserve"><value>نمایش وضعیت</value></data><data name="ViewLog.Header" xml:space="preserve"><value>گزارش</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>حالت زمان بندی:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>روش تایمر یک رشته مجزا برای اجرای وظایف برنامه ریزی شده در زمانی که فرآیند کارگر زنده است حفظ می کند. روش دیگر، زمانی که درخواست های HTTP انجام می شود، روش درخواست، وظایف را اجرا می کند. همچنین می توانید با انتخاب گزینه Disabled، زمانبندی را غیرفعال کنید.</value></data><data name="Disabled.Text" xml:space="preserve"><value>غیرفعال</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>روش تایمر</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>نوع درخواست</value></data><data name="Settings.Text" xml:space="preserve"><value>تنظیمات</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>تاخیر زمان بندی:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>تعداد دقایقی که سیستم باید قبل از اجرای کارهای برنامه ریزی شده پس از راه اندازی مجدد منتظر بماند. پیش فرض 1 دقیقه است.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>مقدار باید در چند دقیقه باشد.</value></data><data name="Started.Header" xml:space="preserve"><value>شروع شده</value></data><data name="Ended.Header" xml:space="preserve"><value>اتمام یافته</value></data><data name="Duration.Header" xml:space="preserve"><value>مدت زمان &lt;br&gt;(ثانیه)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>موفق</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>شروع/پایان/شروع بعدی</value></data><data name="Notes.Header" xml:space="preserve"><value>نکات</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>تاریخچه برنامه</value></data><data name="Description.Header" xml:space="preserve"><value>شرح</value></data><data name="Start.Header" xml:space="preserve"><value>شروع/پایان/بعدی</value></data><data name="Server.Header" xml:space="preserve"><value>اجرا بر روی سرور</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>وضعیت جاری :</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>حداکثر موضوعات</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>موضوعات فعال :</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>موضوعات آزاد :</value></data><data name="lblCommand.Text" xml:space="preserve"><value>دستور :</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>گزینه های درحال اجرا</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>شناسه</value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>وابستگی اشیاء:</value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>شروع شده توسط</value></data><data name="Thread.Header" xml:space="preserve"><value>موضوع</value></data><data name="Servers.Header" xml:space="preserve"><value>سرورها</value></data><data name="lblQueue.Text" xml:space="preserve"><value>گزینه های در صف</value></data><data name="Overdue.Header" xml:space="preserve"><value>دیرکرد  (ثانیه)</value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>زمان باقی مانده (ثانیه)</value></data><data name="NoTasks.Text" xml:space="preserve"><value>هیچ وظیفه ای در صف نیست و هیچ وظیفه ای در حال اجرا نمی باشد</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>برنامه ریزی هم اینک غیرفعال می باشد.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>به صورت دستی از صفحه وضعیت برنامه ریز متوقف شده است.</value></data><data name="cmdStart.Text" xml:space="preserve"><value>شروع</value></data><data name="cmdStop.Text" xml:space="preserve"><value>توقف</value></data><data name="cmdSave.Text" xml:space="preserve"><value>ذخیره</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>وضعیت برنامه</value></data><data name="Stop.Header" xml:space="preserve"><value>توقف</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>صف وظایف</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>زمان بندی</value></data><data name="TabHistory.Text" xml:space="preserve"><value>تاریخچه</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>تاریخچه زمان بندی</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>تاریخچه وظیفه:</value></data><data name="Cancel.Text" xml:space="preserve"><value>لغو</value></data><data name="Update.Text" xml:space="preserve"><value>بروز رسانی</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>تنظیم نشده</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>در انتظار باز شدن رشته (Thread)</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>در حال اجرا برنامه رویداد</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>در حال اجرای برنامه تایمر</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>در حال اجرای برنامه درخواست</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>در انتظار درخواست</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>خاموش کردن</value></data><data name="STOPPED.Text" xml:space="preserve"><value>متوقف</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>بروز رسانی تنظیمات زمان بندی با موفقیت انجام شد.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>بروز رسانی تنظیمات زمان بندی با شکست مواجه شد!.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>زمان بندی با موفقیت شروع شد.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>شروع زمان بندی با خطا مواجه شد!لطفا دوباره تکرار کنید.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>زمان بندی متوقف شد.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>زمان بندی متوقف نشد!لطفا دوباره تکرار کنید.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>شروع زمان بندی</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>توقف زمان بندی</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>تاخیر در شروع زمان بندی (دقیقه):</value></data><data name="processing.Text" xml:space="preserve"><value>در حال پردازش ...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>نمی‌توان این مورد را به زمان‌بندی اضافه کرد. لطفا بعدا تلاش کنید.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>شرح</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>روی سرور اجرا شد</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>مدت زمان (ثانیه)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>موفق</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>شروع/پایان</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>زمان بندی</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>گزینه برنامه با موفقیت ایجاد شده است.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>نمی توانید گزینه برنامه را بروز رسانی کنید. لطفا بعدا تلاش کنید.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>گزینه برنامه با موفقیت ایجاد شده است.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>نمی توانید گزینه برنامه را ایجاد کنید. لطفا بعدا تلاش کنید.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>آیا مطمئن هستید که میخواهید این گزینه برنامه را حذف کنید؟</value></data><data name="Yes.Text" xml:space="preserve"><value>بله</value></data><data name="No.Text" xml:space="preserve"><value>خیر</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>آیا مطمئن هستید که میخواهید ذخیره تنظیمات را لغو کنید؟</value></data><data name="ServerTime.Text" xml:space="preserve"><value>زمان سرور</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>افزودن وظیفه جدید</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} نتایج در هر صفحه</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>نمایش {0}-{1} از {2} نتایج</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>کمتر از یک دقیقه</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>دقیقه</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>دقیقه</value></data><data name="HourSingular.Text" xml:space="preserve"><value>ساعت</value></data><data name="HourPlural.Text" xml:space="preserve"><value>ساعت</value></data><data name="DaySingular.Text" xml:space="preserve"><value>روز</value></data><data name="DayPlural.Text" xml:space="preserve"><value>روز</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>واکشی جزئیات کار انجام نشد. لطفا گزارش رویداد را برای جزئیات بیشتر ببینید.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>وقتی مشخص شد، پرچم --{0} نمی تواند خالی باشد.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>وقتی مشخص شد، پرچم --{0} باید یک عدد باشد.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>وقتی مشخص شد، پرچم --{0} باید درست یا نادرست باشد.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>پرچم --{0} مورد نیاز است.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>شما باید شناسه مورد زمان‌بندی‌شده را با استفاده از پرچم --{0} یا با ارسال عدد به عنوان اولین آرگومان مشخص کنید.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>وظیفه قبلاً غیرفعال شده است.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>وظیفه قبلاً فعال شده است.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>هیچ وظیفه ای با شناسه {0} یافت نشد.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} وظیفه پیدا شد.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>وظیفه با موفقیت به روز شد.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>به روز رسانی وظیفه انجام نشد.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>جزئیات مربوط به Task Scheduler مشخص شده را بازیابی می کند. DNN به این موارد به عنوان زمان‌بندی یا گزینه‌های زمان‌بندی اشاره می‌کند. Prompt به آنها به عنوان وظایف اشاره می کند.</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>شناسه زمانبندی موردی که می خواهید بازیابی کنید. اگر ID را به عنوان اولین مقدار بعد از نام فرمان ارسال کنید، نیازی به استفاده صریح از نام پرچم &lt;span class="mono"&gt;--id&lt;/span&gt; ندارید.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دریافت یک وظیفه&lt;/h4&gt;
+   &lt;code class="block"&gt;
+     تکلیف 11
+   &lt;/code&gt;
+   یا
+   &lt;code class="block"&gt;
+     دریافت وظیفه --id 11
+   &lt;/code&gt;
+
+   &lt;h4&gt;نتایج&lt;/h4&gt;
+   &lt;table class="command-result-tbl"&gt;
+     &lt;tr&gt;
+       &lt;td&gt;ScheduleId&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;11&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;FreindlyName&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;ارسال پیام&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;TypeName&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;DotNteNuke.Services.Social.Messaging.Scheduler.CoreMessagingScheduler,DotNetNuke&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;NextStart&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;فعال&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;درست&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;CatchUp&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;نادرست&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;ایجاد شد&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+     &lt;/tr&gt;
+     &lt;tr&gt;
+       &lt;td&gt;تاریخ شروع&lt;/td&gt;
+       &lt;td&gt;:&lt;/td&gt;
+       &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+     &lt;/tr&gt;
+   &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>فهرستی از وظایف برنامه ریزی شده را بر اساس معیارهای مشخص شده بازیابی می کند. DNN به این موارد به عنوان زمان‌بندی یا گزینه‌های زمان‌بندی اشاره می‌کند. Prompt به آنها به عنوان وظایف اشاره می کند.</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>وقتی مشخص شد، Prompt وظایفی را که فعال هستند (اگر این پرچم روی درست تنظیم شده باشد) یا غیرفعال شده است (اگر روی نادرست تنظیم شده باشد) برمی گرداند. اگر این پرچم مشخص نشده باشد، Prompt وظایف را بدون در نظر گرفتن وضعیت فعال آنها برمی گرداند.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>هنگامی که مشخص شد، Prompt وظایفی را که نام دوستانه آنها با عبارت مطابقت دارد، برمی گرداند. این از تطبیق حروف عام از طریق ستاره ( &lt;span class="mono"&gt;*&lt;/span&gt; ) برای نمایش صفر (0) یا بیشتر نویسه ها پشتیبانی می کند.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;فهرست همه وظایف&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    فهرست وظایف
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FriendlyName&lt;/th&gt;
+      &lt;th&gt;NextStart&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Dispatch پیام&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;پاک کردن حافظه پنهان&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;فایل‌های وابستگی مشتری را پاک کنید&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;Purge Log Buffer&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;پاکسازی حافظه پنهان ماژول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 کار پیدا شد&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;فهرست همه وظایف فعال شده&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    فهرست وظایف درست است
+  &lt;/code&gt;
+  یا
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FriendlyName&lt;/th&gt;
+      &lt;th&gt;NextStart&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;Dispatch پیام&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;پاکسازی حافظه پنهان ماژول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:19:50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;تاریخچه برنامه پاکسازی&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;جستجو: خزنده سایت&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:09:09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 کار پیدا شد&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt; فهرست همه وظایفی که نام آنها با &amp;quot;پاکسازی&amp;quot; شروع می شود&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    پاکسازی فهرست وظایف*
+  &lt;/code&gt;
+  یا
+  &lt;code class="block"&gt;
+    فهرست وظایف -- پاکسازی نام *
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FriendlyName&lt;/th&gt;
+      &lt;th&gt;NextStart&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پاکسازی حافظه پنهان&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پاک کردن فایل‌های وابستگی مشتری&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;Purge Log Buffer&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پاکسازی حافظه پنهان ماژول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پاک کردن حافظه پنهان خروجی&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تاریخچه برنامه پاکسازی&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پاکسازی کاربران آنلاین&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+      &lt;td&gt;نادرست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 کار پیدا شد&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;فهرست تمام وظایف فعال شده که نام آنها با &amp;quot;پاکسازی&amp;quot; شروع می شود&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  یا
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  یا
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;نتایج&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;ScheduleId&lt;/th&gt;
+      &lt;th&gt;FriendlyName&lt;/th&gt;
+      &lt;th&gt;NextStart&lt;/th&gt;
+      &lt;th&gt;فعال&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;پاکسازی حافظه پنهان ماژول&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09:17:20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;تاریخچه برنامه پاکسازی&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;درست&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 کار پیدا شد&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>ویژگی ها را روی کار زمان بندی شده مشخص شده تنظیم یا به روز کنید.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>وقتی درست باشد، وظیفه مشخص شده فعال خواهد شد. وقتی نادرست باشد، وظیفه مشخص شده غیرفعال می شود.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>شناسه زمانبندی کاری که می خواهید به روز کنید. شما می‌توانید از تایپ صریح پرچم &lt;span class="mono"&gt;--id&lt;/span&gt; صرفاً با ارسال شناسه زمان‌بندی به عنوان اولین آرگومان اجتناب کنید.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;غیرفعال کردن وظیفه «پاک‌سازی تاریخچه زمان‌بندی»&lt;/h4&gt;
+&lt;code class="block"&gt;
+  set-task 3 --enabled false
+&lt;/code&gt;
+یا
+&lt;code class="block"&gt;
+  set-task --id 3 --enabled false
+&lt;/code&gt;
+
+&lt;h4&gt;نتایج&lt;/h4&gt;
+&lt;table class="command-result-tbl"&gt;
+  &lt;tr&gt;
+    &lt;td&gt;ScheduleId&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;3&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;FreindlyName&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;پاک‌سازی تاریخچه زمان‌بندی&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;TypeName&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;DotNetNuke.Services.Scheduling.PurgeScheduleHistory, DOTNETNUKE&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;NextStart&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;2017-01-02T09:08:55.2867143-07:00&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Enabled&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;false&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;CatchUp&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;false&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Created&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;StartDate&lt;/td&gt;
+    &lt;td&gt;:&lt;/td&gt;
+    &lt;td&gt;2017-01-02T09:47:31.79&lt;/td&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td colspan="3"&gt;
+      ۱ وظیفه به‌روزرسانی شد
+    &lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>دستورات زمانبندی</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>هر زمان که وظایفی در صف یا پردازش داشته باشید، در اینجا ظاهر می شوند.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>وظیفه {0} پیدا شد.</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>برای جلوگیری از خرابی، توصیه می‌شود این زمان‌بندی را طوری تنظیم کنید که روی سرور(های وب) زیر اجرا شود:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;به هر حال ادامه می‌دهید؟</value></data><data name="Servers.Text" xml:space="preserve"><value>سرور ها</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Inhalt bearbeiten</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Das Text/HTML Modul rendert Klartext, Rich Text oder HTML. Es stehen fünf verschiedene Bearbeitungsansichten zur Verfügung: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Grundlegende Textbox / Text&lt;/strong&gt;: Rendert einfache Text- und HTML-Tags.  Text, der in eine neue Zeile eingegeben wird, wird als Zeilenumbruch dargestellt. Der Textstil ist der Normal-Stil, wie in Ihrer Stilvorlage festgelegt.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Einfaches Textfeld / HTML&lt;/strong&gt;: Zeigt den Grundtext im HTML-Format an.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Einfaches Textfeld / Raw&lt;/strong&gt;: Zeigt den Grundtext im HTML-Format an. Text, der in einer neuen Zeile eingegeben wird, wird nicht als Zeilenumbruch dargestellt.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / HTML&lt;/strong&gt;: Ermöglicht das Einfügen von HTML aus anderen Quellen.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Rich Text Editor / Design für Webseiten&lt;/strong&gt;: Eine vollständige Textverarbeitung oder WYSIWYG (What You See is What You Get) Editor mit Funktionen wie Hyperlinks, E-Mail-Links, File Manager Bildgalerie, Aufzählungszeichen, Rechtschreibprüfung und vieles mehr.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;Darüber hinaus unterstützt das Modul auch Versionsverwaltung und Workflow.  In der Community Edition stehen zwei Workflow-Modi zur Verfügung: Direct Publish und Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Klicken Sie hier, um Ihre Inhalte einzugeben</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Wählen Sie im Aktionsmenü "Bearbeiten" (Bleistiftsymbol) die Option "Inhalt bearbeiten".</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Sie müssen im Bearbeitungsmodus sein, um Inhalte einzugeben. Anschließend können Sie das Modul-Aktionsmenü oder die Modul-Aktionsschaltflächen verwenden, um Inhalte zu verwalten.</value></data><data name="Workflow.Action" xml:space="preserve"><value>Workflow</value></data><data name="MyWork.Action" xml:space="preserve"><value>Meine Arbeit</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Bold</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Einzug</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Kursiv</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Outdent</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Unterstrichen</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Abbrechen</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Link erstellen</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Edit</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Justify Center</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Links ausrichten</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Justify Right</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Sorted List</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Save</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Unsortierte Liste</value></data></root>

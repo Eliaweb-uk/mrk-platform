@@ -1,0 +1,54 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Accessibility.Text" xml:space="preserve"><value>Tillgänglighet</value></data><data name="Cancel.Text" xml:space="preserve"><value>Avbryt</value></data><data name="CreateGroup.Text" xml:space="preserve"><value>Skapa en grupp</value></data><data name="CreateGroupButton.Text" xml:space="preserve"><value>Skapa en grupp</value></data><data name="Description.Text" xml:space="preserve"><value>Beskrivning</value></data><data name="documents.Text" xml:space="preserve"><value>dokument</value></data><data name="GroupName.Required" xml:space="preserve"><value>Gruppnamn krävs. </value></data><data name="GroupName.Text" xml:space="preserve"><value>Gruppnamn</value></data><data name="GroupPicture.Help" xml:space="preserve"><value>Välj en bild från din dator, maximal filstorlek är 2.5MB</value></data><data name="GroupPicture.Text" xml:space="preserve"><value>Gruppbild på väggen</value></data><data name="GroupViewTemplate.Text" xml:space="preserve"><value>&lt;div class="GroupViewTop"&gt;
+    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/div&gt;
+    &lt;div class="GroupViewHeader"&gt;
+        &lt;h1&gt;[groupitem:GroupName]&lt;/h1&gt;
+        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+    &lt;/div&gt;
+&lt;div class="dnnRight dnnClear"&gt;
+[IsOwner]
+[GROUPEDITBUTTON] 
+[/IsOwner]
+[IsMember]
+[IsNotOwner]
+ &lt;a href="#" id="LeaveGroup-[groupitem:RoleId]"&gt;{resx:LeaveGroup}&lt;/a&gt;
+[/IsNotOwner]
+[/IsMember]
+[IsNotMember]
+[AllowJoin]
+ &lt;a href="#" id="JoinGroup-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:JoinGroup}&lt;/a&gt;
+[/AllowJoin]
+[/IsNotMember]
+[IsPendingMember]
+ &lt;i&gt;Medlemskap pågående&lt;/i&gt;
+[/IsPendingMember]
+&lt;/div&gt;
+&lt;/div&gt;</value></data><data name="Join.Text" xml:space="preserve"><value>Gå med</value></data><data name="members.Text" xml:space="preserve"><value>ledamöter</value></data><data name="photos.Text" xml:space="preserve"><value>bilder</value></data><data name="posts.Text" xml:space="preserve"><value>inlägg</value></data><data name="Private.Help" xml:space="preserve"><value>(ingen kan se det förutom medlemmar)</value></data><data name="Private.Text" xml:space="preserve"><value>Privat</value></data><data name="Public.Help" xml:space="preserve"><value>(alla kan se och gå med)</value></data><data name="Public.Text" xml:space="preserve"><value>Allmän</value></data><data name="Remove.Text" xml:space="preserve"><value>Ta bort</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Indikerar obligatoriska fält</value></data><data name="GroupListTemplate.Text" xml:space="preserve"><value>&lt;div class="dgdGroupQuickInfoWrap dnnClear"&gt;
+                    &lt;div class="dgdAvatar dnnLeft"&gt;&lt;a href="[groupviewurl]"&gt;&lt;img src="[groupitem:PhotoURL]" alt="[groupitem:GroupName]" /&gt;&lt;/a&gt;&lt;/div&gt;
+                    &lt;div class="dgdGroupQuickInfo dnnLeft"&gt;
+                        &lt;h3&gt;&lt;a href="[groupviewurl]" title="[groupitem:GroupName]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;/h3&gt;
+                        &lt;p&gt;[groupitem:GroupDescription]&lt;/p&gt;
+                        &lt;ul&gt;
+                            &lt;li class="posts-icn"&gt;[groupitem:stat_status] {resx:posts}&lt;/li&gt;
+                            &lt;li class="member-icn"&gt;[groupitem:UserCount] {resx:members}&lt;/li&gt;
+                            &lt;li class="photo-icn"&gt;[groupitem:stat_photo] {resx:photos}&lt;/li&gt;
+                            &lt;li class="docs-icn"&gt;[groupitem:stat_file] {resx:documents}&lt;/li&gt;
+                            [IsNotMember]
+                            &lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnTertiaryAction" id="groupJoin-[groupitem:RoleId]" groupid="[groupitem:RoleId]" groupViewTabId ="[GroupViewTabId]"&gt;{resx:Join}&lt;/a&gt;&lt;/li&gt;[/IsNotMember] 
+[IsPendingMember]&lt;li class="join-group-icn"&gt;&lt;a href="#" title="" class="dnnDisabled"&gt;{resx:Pending}&lt;/a&gt;&lt;/li&gt;[/IsPendingMember]
+                        &lt;/ul&gt;
+                    &lt;/div&gt;
+                &lt;/div&gt;</value></data><data name="GroupNameDuplicate.Text" xml:space="preserve"><value>Namnet du har angett används redan.</value></data><data name="GroupPendingNotification.Body" xml:space="preserve"><value>&lt;b&gt;Namn på grupp:&lt;/b&gt; &lt;a href="[groupitem:URL]" target="_blank"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Beskrivning:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Grupp typ: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Grupp skapare:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;</value></data><data name="GroupPendingNotification.Subject" xml:space="preserve"><value>Den [groupitem:GroupName] gruppen väntar på godkännande.</value></data><data name="GroupApprovedNotification.Body" xml:space="preserve"><value>Grattis till er!  Din grupp har godkänts! Klicka på länken nedan för att komma till din grupp.&lt;br /&gt;&lt;br /&gt;&lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;br /&gt;</value></data><data name="GroupApprovedNotification.Subject" xml:space="preserve"><value>Den [groupitem:GroupName] gruppen har godkänts.</value></data><data name="GroupCreatedNotification.Body" xml:space="preserve"><value>&lt;b&gt;Namn på grupp:&lt;/b&gt; &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt;&lt;br /&gt;&lt;b&gt;Beskrivning:&lt;/b&gt; [groupitem:Description]&lt;br /&gt;&lt;b&gt;Grupp typ: &lt;/b&gt; [groupitem:GroupType]&lt;br /&gt;&lt;b&gt;Grupp skapare:&lt;/b&gt; [groupitem:GroupCreatorName]&lt;br /&gt;
+</value></data><data name="GroupCreatedNotification.Subject" xml:space="preserve"><value>Den [groupitem:GroupName] En grupp har skapats.</value></data><data name="GroupRejectedNotification.Body" xml:space="preserve"><value>Du har begärt att skapa sidan &lt;b&gt;[groupitem:GroupName]&lt;/b&gt; grupp.  Vi måste tyvärr meddela att vi inte kan godkänna din gruppförfrågan för tillfället.</value></data><data name="GroupRejectedNotification.Subject" xml:space="preserve"><value>Din nya gruppförfrågan har avvisats.</value></data><data name="CreateNewGroup.Text" xml:space="preserve"><value>Skapa ny grupp</value></data><data name="GroupIdNotFound.Text" xml:space="preserve"><value>Vi kunde inte hitta gruppen du begärde.  </value></data><data name="NoGroupsFound.Text" xml:space="preserve"><value>Inga grupper hittades.</value></data><data name="Sample_RoleDescription.Text" xml:space="preserve"><value>Detta är beskrivningen för provgruppen.  Den här gruppen finns inte.  Du ser detta eftersom du ställer in modulen för första gången eller du är administratör och navigerade till den här sidan utan ett grupp-id.</value></data><data name="Sample_RoleName.Text" xml:space="preserve"><value>Exempel på social grupp</value></data><data name="SetupHeader.Text" xml:space="preserve"><value>Konfigurera sociala grupper</value></data><data name="SetupIntro.Text" xml:space="preserve"><value>Modulen Sociala grupper gör det möjligt för användare att bläddra, visa och skapa grupper.  Det bästa sättet att konfigurera modulen är att skapa en sida för att lista dina grupper och en annan sida för att visa gruppdetaljer.  Du kan komma åt modulinställningarna för att konfigurera modulen själv eller så kan du klicka på knappen Autokonfigurera nedan.  &lt;br /&gt;&lt;br /&gt;&lt;b&gt;Vi rekommenderar att du använder alternativet Autokonfigurera om du inte är bekant med modulen.&lt;/b&gt;</value></data><data name="RejectGroup.Text" xml:space="preserve"><value>Avvisa denna grupp</value></data><data name="MembersMustBeApproved.Text" xml:space="preserve"><value>&lt;b&gt;Recensera nya medlemmar:&lt;/b&gt; Användare måste begära att få gå med i den här gruppen och godkännas av en grupphanterare.</value></data><data name="GroupMemberApprovedNotification.Body" xml:space="preserve"><value>Din förfrågan om att gå med &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; har godkänts.</value></data><data name="GroupMemberApprovedNotification.Subject" xml:space="preserve"><value>Välkommen till oss! [groupitem:GroupName]!</value></data><data name="GroupMemberPendingNotification.Body" xml:space="preserve"><value>&lt;a href="[ProfileUrl]" target="_blank"&gt;[DisplayName]&lt;/a&gt; har begärt att få gå med [groupitem:GroupName].</value></data><data name="GroupMemberPendingNotification.Subject" xml:space="preserve"><value>[DisplayName] vill gå med [groupitem:GroupName]</value></data><data name="GroupMemberRejectedNotification.Body" xml:space="preserve"><value>Vi beklagar att din begäran om att gå med i &lt;a href="[groupitem:URL]"&gt;[groupitem:GroupName]&lt;/a&gt; har nekats.</value></data><data name="GroupMemberRejectedNotification.Subject" xml:space="preserve"><value>Svar på din förfrågan om att gå med [groupitem:GroupName]</value></data><data name="LeaveGroup.Text" xml:space="preserve"><value>Lämna grupp</value></data><data name="Pending.Text" xml:space="preserve"><value>Medlemskap pågående</value></data><data name="RejectMember.Text" xml:space="preserve"><value>Avvisa</value></data><data name="EditGroup.Text" xml:space="preserve"><value>Redigera grupp</value></data><data name="GroupEditUrl.Text" xml:space="preserve"><value>&lt;a href="{0}"&gt;Redigera grupp&lt;/a&gt;</value></data><data name="JoinGroup.Text" xml:space="preserve"><value>Gå med i grupp</value></data><data name="AutoConfigure.Text" xml:space="preserve"><value>Konfigurera automatiskt</value></data><data name="SearchButton.Text" xml:space="preserve"><value>Sök</value></data><data name="GroupSearch.Required" xml:space="preserve"><value>Sökord krävs.</value></data><data name="GroupName.Invalid" xml:space="preserve"><value>Namnet är ogiltigt - roller kan inte innehålla följande tecken: &amp; $ + , / ? ~ # &lt; &gt; ( ) ¿ ¡ « » ! . : * ' [ ]</value></data></root>

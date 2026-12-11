@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} フォルダのタイプ</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>フォルダマッピングを編集</value></data><data name="Description.Text" xml:space="preserve"><value>このダイアログを使って新しいフォルダタイプを定義します。</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>同じ名前のマッピングは既に存在します。  変更は保存されませんでした。</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>フォルダプロバイダの設定</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>一般設定</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>使用するフォルダプロバイダを選択します。</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>フォルダプロバイダ</value></data><data name="NameLabel.Help" xml:space="preserve"><value>このフォルダマッピングの名前を入力してください。</value></data><data name="NameLabel.Text" xml:space="preserve"><value>ネーム</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>必要なフィールドを指定します。</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- フォルダプロバイダを選択-</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>フォルダタイプを更新した後、このタイプを使用するフォルダの同期が行われます。  これは、基準に合致するフォルダの数に依存して、しばらくかかるかもしれません。</value></data><data name="Update.Text" xml:space="preserve"><value>更新</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>フォルダプロバイダが必要です。</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>名前が必要です。</value></data></root>

@@ -1,0 +1,502 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="All.Text" xml:space="preserve"><value>모두</value></data><data name="Deleted.Text" xml:space="preserve"><value>삭제됨</value></data><data name="nav_Users.Text" xml:space="preserve"><value>사용자</value></data><data name="RegisteredUsers.Text" xml:space="preserve"><value>등록된 사용자</value></data><data name="SuperUsers.Text" xml:space="preserve"><value>수퍼유저</value></data><data name="UnAuthorized.Text" xml:space="preserve"><value>허가되지 않음</value></data><data name="SearchPlaceHolder.Text" xml:space="preserve"><value>사용자 검색</value></data><data name="AccountSettings.Text" xml:space="preserve"><value>계정 설정</value></data><data name="Add.Text" xml:space="preserve"><value>추가</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>이 사용자에 역할을 추가하려면 입력하기 시작합니다.</value></data><data name="Approved.Help" xml:space="preserve"><value>이 사용자가 사이트에 대한 권한을 가진지 여부를 나타냅니다.</value></data><data name="Approved.Text" xml:space="preserve"><value>승인됨:</value></data><data name="Authorized.Header" xml:space="preserve"><value>상태</value></data><data name="Authorized.Text" xml:space="preserve"><value>승인됨</value></data><data name="btnApply.Text" xml:space="preserve"><value>적용</value></data><data name="btnCancel.Text" xml:space="preserve"><value>취소</value></data><data name="btnCreate.Text" xml:space="preserve"><value>만들기</value></data><data name="btnSave.Text" xml:space="preserve"><value>저장</value></data><data name="Cancel.Text" xml:space="preserve"><value>취소</value></data><data name="CannotAddUser.Text" xml:space="preserve"><value>이 사이트는 사용자가 질문과 답변을 입력하여 비밀번호 알림을 받도록 구성되어 있습니다.  이 구성은 관리자가 사용자를 추가하는 것과 호환되지 않으므로 이 사이트에서 비활성화되었습니다.</value></data><data name="CannotChangePassword.Text" xml:space="preserve"><value>구성에 따라 사용자가 암호 알림에 대한 질문과 답변을 입력해야 합니다.  이 설정을 적용하면 관리자는 사용자의 암호를 변경할 수 없으므로 이 사이트에서 이 기능을 사용하지 않도록 설정했습니다.</value></data><data name="ChangePassword.Text" xml:space="preserve"><value>비밀번호 변경</value></data><data name="ChangeSuccessful.Text" xml:space="preserve"><value>비밀번호가 성공적으로 변경되었습니다</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>사용자 인증</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>비밀번호 강제 변경</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>사용자 승인 취소</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>계정 잠금 해제</value></data><data name="Created.Header" xml:space="preserve"><value>참여함</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>이 사용자 계정이 생성된 날짜.</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>생성 날짜:</value></data><data name="Delete.Text" xml:space="preserve"><value>삭제</value></data><data name="DeleteRole.Confirm" xml:space="preserve"><value>'% 1' 을( 를) 제거하시겠습니까?{0}'rol from' 로부터{1}'?</value></data><data name="DeleteUser.Confirm" xml:space="preserve"><value>이 사용자를 삭제하시겠습니까?</value></data><data name="DeleteUser.Text" xml:space="preserve"><value>사용자 삭제</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>일반 사용자로 만들기</value></data><data name="DisplayName.Help" xml:space="preserve"><value>표시 이름을 입력합니다.</value></data><data name="DisplayName.Text" xml:space="preserve"><value>표시 이름:</value></data><data name="Email.Header" xml:space="preserve"><value>전자 우편</value></data><data name="Email.Help" xml:space="preserve"><value>유효한 이메일 주소를 입력하십시오.</value></data><data name="Email.Text" xml:space="preserve"><value>이메일 주소 :</value></data><data name="Expires.Header" xml:space="preserve"><value>만료일</value></data><data name="FirstName.Help" xml:space="preserve"><value>이름을 입력하십시오.</value></data><data name="FirstName.Text" xml:space="preserve"><value>이름: 로그인</value></data><data name="ForceChangePassword.Text" xml:space="preserve"><value>비밀번호 강제 변경</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>이 사용자가 삭제되었는지 여부를 나타냅니다.</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>삭제됨:</value></data><data name="IsOnLine.Help" xml:space="preserve"><value>사용자가 현재 온라인 상태인지 여부를 나타냅니다.</value></data><data name="IsOnLine.Text" xml:space="preserve"><value>사용자가 온라인입니다:</value></data><data name="IsOwner.Text" xml:space="preserve"><value>소유자입니다</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>이 사용자가 사이트에서 마지막으로 활동한 날짜입니다.</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>마지막 활동 날짜:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>이 사용자가 반복적으로 실패한 로그인으로 인해 사이트에서 마지막으로 잠겨진 날짜입니다.</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>마지막 잠금 해제일:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>이 사용자가 사이트에 마지막으로 로그인한 날짜.</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>마지막 로그인 날짜:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>이 사용자가 마지막으로 비밀번호를 변경한 날짜입니다.</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>마지막 비밀번호 변경:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>반복적으로 실패한 로그인으로 인해 사용자가 현재 사이트에서 잠겨 있는지 여부를 나타냅니다.</value></data><data name="LockedOut.Text" xml:space="preserve"><value>잠겨 있음:</value></data><data name="UserId.Text" xml:space="preserve"><value>사용자 ID:</value></data><data name="UserId.Help" xml:space="preserve"><value>사용자의 고유 식별자입니다.</value></data><data name="ManageProfile.title" xml:space="preserve"><value>프로필 설정</value></data><data name="ManageRoles.title" xml:space="preserve"><value>사용자 역할</value></data><data name="ManageSettings.title" xml:space="preserve"><value>계정 설정</value></data><data name="Name.Header" xml:space="preserve"><value>메시지</value></data><data name="Never.Text" xml:space="preserve"><value>절대로</value></data><data name="NoRoles.Text" xml:space="preserve"><value>역할이 없습니다.</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>암호 재설정 옵션은 현재 사용할 수 없습니다.</value></data><data name="PasswordInvalid.Text" xml:space="preserve"><value>올바른 비밀번호를 입력해야 합니다.  비밀번호 요구 사항을 모르는 경우 사이트 관리자에게 확인하십시오.</value></data><data name="PasswordManagement.Text" xml:space="preserve"><value>비밀번호 관리</value></data><data name="PasswordResetFailed.Text" xml:space="preserve"><value>보안상의 이유로 새 비밀번호를 받아들이지 않았습니다.  이전에 사용한 적이 없고 사이트의 암호 복잡도 요구 사항을 충족할 수 있을 정도로 길고 복잡한 암호를 입력하십시오.</value></data><data name="PasswordResetFailed_PasswordInHistory.Text" xml:space="preserve"><value>보안상의 이유로 새 비밀번호를 받아들이지 않았습니다. 이전에 사용되지 않은 암호를 선택하십시오.</value></data><data name="PasswordSent.Text" xml:space="preserve"><value>입력한 사용자 이름이 올바르면 비밀번호를 재설정하는 링크가 포함된 새 이메일을 곧 받게 됩니다.</value></data><data name="NewConfirmMismatch.ErrorMessage" xml:space="preserve"><value>새로운 암호와 확인 암호가 일치해야 합니다.</value></data><data name="NewConfirm.Help" xml:space="preserve"><value>확인하려면 새 암호를 다시 입력하십시오.</value></data><data name="NewConfirm.Text" xml:space="preserve"><value>비밀번호 확인:</value></data><data name="NewPassword.Help" xml:space="preserve"><value>새 암호를 입력합니다.</value></data><data name="NewPassword.Text" xml:space="preserve"><value>새 비밀번호:</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>슈퍼 사용자 만들기</value></data><data name="RemoveUser.Confirm" xml:space="preserve"><value>이 사용자를 영구적으로 삭제하시겠습니까?</value></data><data name="RemoveUser.Text" xml:space="preserve"><value>사용자 영구적으로 제거</value></data><data name="ResetPassword.Text" xml:space="preserve"><value>비밀번호 재설정 링크 보내기</value></data><data name="RestoreUser.Text" xml:space="preserve"><value>사용자 복원</value></data><data name="Role.Header" xml:space="preserve"><value>역할</value></data><data name="Roles.Title" xml:space="preserve"><value>역할</value></data><data name="rolesPageInfoText.Text" xml:space="preserve"><value>페이지 {0} 날짜 {1}</value></data><data name="rolesSummaryText.Text" xml:space="preserve"><value>보이는 중 {0}-{1} 날짜 {2}</value></data><data name="SendEmail.Text" xml:space="preserve"><value>전자 우편 보내기</value></data><data name="Start.Header" xml:space="preserve"><value>시작</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>이 사용자가 암호를 강제로 업데이트해야 하는지 여부를 나타냅니다.</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>비밀번호 업데이트:</value></data><data name="UserAuthorized.Text" xml:space="preserve"><value>사용자 인증이 성공했습니다.</value></data><data name="UserDeleted.Text" xml:space="preserve"><value>사용자가 성공적으로 삭제되었습니다.</value></data><data name="UserFolder.Help" xml:space="preserve"><value>이 사용자의 파일을 저장하는 폴더입니다.</value></data><data name="UserFolder.Text" xml:space="preserve"><value>사용자 폴더:</value></data><data name="Username.Help" xml:space="preserve"><value>사용자 이름을 입력하십시오. 이 값은 구성된 최소 길이 이상이어야 하며 알파벳 숫자 값이어야 합니다.</value></data><data name="Username.Text" xml:space="preserve"><value>사용자 이름:</value></data><data name="UserPasswordUpdateChanged.Text" xml:space="preserve"><value>사용자는 다음 로그인에서 비밀번호를 업데이트해야 합니다.</value></data><data name="UserRestored.Text" xml:space="preserve"><value>사용자 성공적으로 복원됨</value></data><data name="usersPageSizeOptionText.Text" xml:space="preserve"><value>{0} 페이지당 사용자</value></data><data name="usersSummaryText.Text" xml:space="preserve"><value>보이는 중 {0}-{1} 날짜 {2}</value></data><data name="UserUnAuthorized.Text" xml:space="preserve"><value>사용자가 성공적으로 승인을 취소했습니다.</value></data><data name="UserUpdated.Text" xml:space="preserve"><value>성공적으로 업데이트되었습니다.</value></data><data name="ViewProfile.Text" xml:space="preserve"><value>프로필 보기</value></data><data name="btnCreateUser.Text" xml:space="preserve"><value>사용자 추가</value></data><data name="Confirm.Help" xml:space="preserve"><value>확인하려면 암호를 다시 입력합니다.</value></data><data name="Confirm.Text" xml:space="preserve"><value>비밀번호 확인:</value></data><data name="ConfirmMismatch.ErrorMessage" xml:space="preserve"><value>비밀번호와 확인 비밀번호가 일치해야 합니다.</value></data><data name="LastName.Help" xml:space="preserve"><value>성을 입력하십시오.</value></data><data name="LastName.Text" xml:space="preserve"><value>이름:</value></data><data name="Notify.Text" xml:space="preserve"><value>새 사용자에게 이메일 보내기</value></data><data name="Password.Help" xml:space="preserve"><value>이 사용자의 암호를 입력하십시오.</value></data><data name="Password.Text" xml:space="preserve"><value>비밀번호:</value></data><data name="Random.Help" xml:space="preserve"><value>임의의 암호를 생성하려면 이 상자를 선택하십시오.</value></data><data name="Random.Text" xml:space="preserve"><value>무작위 암호</value></data><data name="UserCreated.Text" xml:space="preserve"><value>사용자가 성공적으로 생성되었습니다.</value></data><data name="Confirm.Required" xml:space="preserve"><value>암호 확인을 제공해야 합니다.</value></data><data name="DisplayName.RegExError" xml:space="preserve"><value>표시 이름이 잘못되었습니다.</value></data><data name="DisplayName.Required" xml:space="preserve"><value>표시 이름이 필요합니다.</value></data><data name="Email.RegExError" xml:space="preserve"><value>유효한 이메일 주소를 입력해야 합니다.</value></data><data name="Email.Required" xml:space="preserve"><value>이메일이 필요합니다.</value></data><data name="FirstName.RegExError" xml:space="preserve"><value>이름이 잘못되었습니다.</value></data><data name="FirstName.Required" xml:space="preserve"><value>이름이 필요합니다.</value></data><data name="LastName.RegExError" xml:space="preserve"><value>성은 잘못되었습니다.</value></data><data name="LastName.Required" xml:space="preserve"><value>성은 필수입니다.</value></data><data name="NewConfirm.Required" xml:space="preserve"><value>암호 확인을 제공해야 합니다.</value></data><data name="NewPassword.Required" xml:space="preserve"><value>암호를 입력하십시오.</value></data><data name="Password.Required" xml:space="preserve"><value>암호를 입력하십시오.</value></data><data name="Username.RegExError" xml:space="preserve"><value>입력한 사용자 이름이 잘못되었습니다.</value></data><data name="Username.Required" xml:space="preserve"><value>사용자 이름이 필요합니다.</value></data><data name="noUsers.Text" xml:space="preserve"><value>사용자가 없습니다.</value></data><data name="ShowLabel.Text" xml:space="preserve"><value>보기: </value></data><data name="DemoteToRegularUser.Text" xml:space="preserve"><value>일반 사용자로 만들기</value></data><data name="InSufficientPermissions.Text" xml:space="preserve"><value>이 동작을 수행할 권한이 없습니다.</value></data><data name="InvalidPasswordAnswer.Text" xml:space="preserve"><value>비밀번호 답변이 잘못되었습니다.</value></data><data name="RegisterationFailed.Text" xml:space="preserve"><value>등록에 실패했습니다. 나중에 다시 시도해 주세요.</value></data><data name="UserDeleteError.Text" xml:space="preserve"><value>사용자를 삭제하는 데 실패했습니다.</value></data><data name="UsernameNotUnique.Text" xml:space="preserve"><value>사용자 이름은 고유해야 합니다.</value></data><data name="UserNotFound.Text" xml:space="preserve"><value>페이지를 찾을 수 없습니다.</value></data><data name="UserRemoveError.Text" xml:space="preserve"><value>사용자를 제거할 수 없습니다.</value></data><data name="UserRestoreError.Text" xml:space="preserve"><value>사용자를 복원할 수 없습니다.</value></data><data name="RoleIsNotApproved.Text" xml:space="preserve"><value>승인되지 않은 역할을 할당할 수 없습니다.</value></data><data name="UserUnlockError.Text" xml:space="preserve"><value>사용자 잠금을 해제하는 데 실패했습니다.</value></data><data name="cmUnlockUser.Text" xml:space="preserve"><value>사용자 잠금 해제</value></data><data name="UserUnLocked.Text" xml:space="preserve"><value>사용자가 성공적으로 잠금 해제되었습니다.</value></data><data name="AccountData.Text" xml:space="preserve"><value>계정 데이터</value></data><data name="False.Text" xml:space="preserve"><value>허위</value></data><data name="SwitchOff.Text" xml:space="preserve"><value>꺼짐</value></data><data name="SwitchOn.Text" xml:space="preserve"><value>켜짐</value></data><data name="True.Text" xml:space="preserve"><value>참</value></data><data name="Prompt_CannotPurgeUser.Text" xml:space="preserve"><value>먼저 삭제되지 않은 사용자를 삭제할 수 없습니다. 시도해 보기 delete-user.</value></data><data name="Prompt_DateParseError.Text" xml:space="preserve"><value>메시지를 읽을 수 없습니다. {0} 날짜{1}'. YYYY-MM-DD 형식을 사용해 보십시오.</value></data><data name="Prompt_EmailSent.Text" xml:space="preserve"><value>이메일이 사용자에게 전송되었습니다.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>명령어를 지정하면 --{0} 플래그는 True 또는 False로 설정되어야 합니다.</value></data><data name="Prompt_InvalidFlag.Text" xml:space="preserve"><value>잘못된 플래그 '--{0}'. 뭐라고 했어요?{1} ?</value></data><data name="Prompt_NothingToSetUser.Text" xml:space="preserve"><value>업데이트할 사항이 없습니다. 사용자에 대해 업데이트할 값을 가진 하나 이상의 플래그를 전달하거나 'help' 를 입력하십시오. set-user' 더 많은 도움말을 찾으려면</value></data><data name="Prompt_NoUserId.Text" xml:space="preserve"><value>사용자 ID가 전달되지 않았습니다. 할 일이 없어요</value></data><data name="Prompt_OnlyOneFlagRequired.Text" xml:space="preserve"><value>하나의 플래그만 지정해야 합니다. --{0}, --{1}, 또는 --{2}.</value></data><data name="Prompt_PasswordReset.Text" xml:space="preserve"><value>사용자 비밀번호가 재설정되었습니다.</value></data><data name="Prompt_RestoreNotRequired.Text" xml:space="preserve"><value>이 사용자는 삭제되지 않았습니다. 복원할 것이 없습니다.</value></data><data name="Prompt_RolesEmpty.Text" xml:space="preserve"><value>--roles 는 비어 있을 수 없습니다.</value></data><data name="Prompt_SearchUserParameterRequired.Text" xml:space="preserve"><value>사용자를 검색하려면 --id(UserId), --email(사용자 이메일), --name(사용자 이름) 중 하나를 지정해야 합니다.</value></data><data name="Prompt_StartDateGreaterThanEnd.Text" xml:space="preserve"><value>시작 날짜는 종료 날짜보다 작을 수 없습니다.</value></data><data name="Prompt_UserAlreadyDeleted.Text" xml:space="preserve"><value>사용자가 이미 삭제되었습니다. 영구적으로 삭제하시겠습니까? \"purge-user\" 사용</value></data><data name="Prompt_UserDeletionFailed.Text" xml:space="preserve"><value>사용자가 찾혔지만 시스템에서 삭제할 수 없습니다.</value></data><data name="Prompt_UserIdIsRequired.Text" xml:space="preserve"><value>첫 번째 인수로 유효한 User ID를 지정하거나 --id 플래그를 사용해야 합니다.</value></data><data name="Prompt_UserPurged.Text" xml:space="preserve"><value>사용자가 사이트에서 영구적으로 제거되었습니다.</value></data><data name="Prompt_AddRoles_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;사용자에 역할 추가&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles 23 --roles Editor&lt;/code&gt; OR
+    &lt;code class="block"&gt;add-roles --id 23 "Editor"&lt;/code&gt;
+    &lt;h4&gt;사용자에 다중 단어 역할 추가&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Article Reviewer"&lt;/code&gt;
+
+    &lt;h4&gt;사용자에 여러 역할 추가&lt;/h4&gt;
+    &lt;code class="block"&gt;add-roles --id 23 --roles "Editor, Writer, Article Reviewer"&lt;/code&gt;</value></data><data name="Prompt_AddRoles_Description.Text" xml:space="preserve"><value>사용자에게 하나 이상의 DNN 보안 역할을 추가합니다.</value></data><data name="Prompt_AddRoles_FlagEnd.Text" xml:space="preserve"><value>역할의 종료일.</value></data><data name="Prompt_AddRoles_FlagId.Text" xml:space="preserve"><value>역할이 추가될 사용자의 사용자 ID. 첫 번째 인수로 숫자를 전달하면, 필요하지 않습니다
+            를 사용하여 &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; 명시적으로 플래그</value></data><data name="Prompt_AddRoles_FlagRoles.Text" xml:space="preserve"><value>사용자에게 적용할 DNN 역할 이름의 쉼표로 구분된 문자열입니다.</value></data><data name="Prompt_AddRoles_FlagStart.Text" xml:space="preserve"><value>역할의 유효일.</value></data><data name="Prompt_AddRoles_NotFound.Text" xml:space="preserve"><value>역할을 찾을 수 없음{0} '{1}--roles 파라미터는 기존의 역할만 받아들입니다.</value></data><data name="Prompt_DeleteUser_Description.Text" xml:space="preserve"><value>포털에서 지정된 사용자를 삭제합니다. 삭제 후에도 사용자는 여전히 복구할 수 있습니다. 사용자를 영구적으로 삭제하려면 다음 명령을 실행합니다. &lt;code&gt;purge-user&lt;/code&gt; 명령을 내리세요</value></data><data name="Prompt_DeleteUser_FlagId.Text" xml:space="preserve"><value>사용자의 사용자 ID. 플래그가 사용되지 않으면, 사용자 ID가 첫 번째 인수가 되어야 한다.</value></data><data name="Prompt_DeleteUser_FlagNotify.Text" xml:space="preserve"><value>참이면, &amp;quot;사용자 등록 취소&amp;quot; 알림 이메일이 전송됩니다 (일반적으로 사이트 관리자)</value></data><data name="Prompt_DeleteUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;사용자 삭제&lt;/h4&gt;
+    &lt;p&gt;이 delete는 User ID가 345인 사용자입니다. 이 시점에서 사용자가 영구적으로 삭제되지 않습니다. 그것은 휴지통의 일종에 있습니다. 사용할 수 있습니다 &lt;code&gt;get-user 345&lt;/code&gt; 사용자 세부 정보를 볼 수 있으며, 당신은 그것을 볼 수 있습니다 &lt;code&gt;IsDeleted&lt;/code&gt; 속성이 이제 True입니다.  너는 죽을 수 있다. &lt;code&gt;restore-user&lt;/code&gt; 명령을 사용하여 사용자 레코드를 복구하거나 DNN의 사용자 인터페이스를 사용하여 사용자를 복구할 수 있습니다. 사용자를 영구적으로 삭제하려면 두 번째 명령을 실행해야 합니다. &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345&lt;/code&gt;
+    &lt;p&gt;이것은 위의 코드의 더욱 명확한 형태이다.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345&lt;/code&gt;
+
+    &lt;h4&gt;사용자 삭제 및 알림 보내기&lt;/h4&gt;
+    &lt;p&gt;이 삭제는 User ID가 345인 사용자를 삭제하고 이메일 알림을 보냅니다. 위와 같이, 사용자는 이 시점에서 영구적으로 삭제되지 않습니다. 사용자를 영구적으로 삭제하려면 두 번째 명령을 실행해야 합니다. &lt;code&gt;purge-user&lt;/code&gt;&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user 345 --notify true&lt;/code&gt;
+    &lt;p&gt;이것은 위의 코드의 더욱 명확한 형태이다.&lt;/p&gt;
+    &lt;code class="block"&gt;delete-user --id 345 --notify true&lt;/code&gt;</value></data><data name="Prompt_GetUser_FlagEmail.Text" xml:space="preserve"><value>검색 중인 사용자의 전자 메일 주소입니다. 별표를 사용할 수 있습니다 (&lt;span class="mono"&gt; * &lt;/span&gt;와일드카드로)
+          0개 이상의 문자를 나타내는 값입니다.</value></data><data name="Prompt_GetUser_FlagId.Text" xml:space="preserve"><value>검색되는 사용자에 대한 UserId를 명시적으로 지정합니다.</value></data><data name="Prompt_GetUser_FlagUsername.Text" xml:space="preserve"><value>검색 중인 사용자의 사용자 이름입니다. 별표를 사용할 수 있습니다 (&lt;span class="mono"&gt; * &lt;/span&gt;와일드카드로)
+          0개 이상의 문자를 나타내는 값입니다.</value></data><data name="Prompt_GetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;현재 사용자 가져오기&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      get-user
+    &lt;/code&gt;
+
+    &lt;h4&gt;사용자 ID로 사용자 가져오기&lt;/h4&gt;
+
+    &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명령 이름 뒤에 단일 값을 지정할 때 정수인 경우 Prompt는 사용자 ID로 가정합니다.&lt;/p&gt;
+    &lt;code class="block"&gt;get-user 345&lt;/code&gt;
+
+    &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명시적으로 사용할 수 있습니다 &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; 혼동을 피하기 위해 플래그&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --id 345&lt;/code&gt;
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;글꼴 크기&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;전자 우편&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;디스플레이&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존 스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;글꼴&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;마지막 로그인&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;권한이 있음&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;이메일로 사용자 가져오기&lt;/h4&gt;
+
+    &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명령 이름 뒤에 단일 값을 지정할 때, 그것이 at 기호를 포함한다면 (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      프롬프트는 이메일이라고 가정합니다&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith@sample.com&lt;/code&gt;
+
+    &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명시적으로 사용할 수 있습니다 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 혼동을 피하기 위해 플래그&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --email jsmith@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;글꼴 크기&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;전자 우편&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;디스플레이&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존 스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;글꼴&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;마지막 로그인&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;권한이 있음&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;와일드카드를 사용하여 이메일로 사용자 검색&lt;/h4&gt;
+    &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;
+      명령 이름 뒤에 단일 값을 지정할 때, 그것이 at 기호를 포함한다면 (&lt;span class="mono"&gt; @ &lt;/span&gt;),
+      프롬프트는 이메일이라고 가정합니다. 첫 번째 일치하는 사용자 레코드만 반환됩니다. 사용해 보기 &lt;span class="mono"&gt;list-users&lt;/span&gt;      모든 일치하는 사용자를 찾으려면 검색을 클릭하십시오.
+    &lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith*@sample.com&lt;/code&gt;
+    &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user --email jsmith*@sample.com&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;글꼴 크기&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;전자 우편&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;디스플레이&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존 스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;글꼴&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;마지막 로그인&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;권한이 있음&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;사용자 이름으로 사용자 가져 오기&lt;/h4&gt;
+    &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명령 이름 후에 단일 가치를 지정할 때, 그것이 수가 아니고 at 기호를 포함하지 않는 경우 (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) 프롬프트는 사용자 이름이라고 가정합니다&lt;/p&gt;
+    &lt;code class="block"&gt;get-user jsmith&lt;/code&gt;
+
+    &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명시적으로 사용할 수 있습니다 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 혼동을 피하기 위해 플래그&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith&lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;글꼴 크기&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;전자 우편&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;디스플레이&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존 스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;글꼴&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;마지막 로그인&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;권한이 있음&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;와일드카드를 사용하여 사용자 이름으로 사용자 검색&lt;/h4&gt;
+    &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;p&gt;명령 이름 후에 단일 가치를 지정할 때, 그것이 수가 아니고 at 기호를 포함하지 않는 경우 (
+      &lt;span class="mono"&gt; @ &lt;/span&gt;) 프롬프트는 사용자 이름이라고 가정합니다&lt;/p&gt;
+    &lt;code class="block"&gt;get-user --username jsmith*&lt;/code&gt;
+    &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+    &lt;code class="block"&gt;get-user jsmith*&lt;/code&gt; (값은 @ 기호를 가질 수 없거나 정수로 해석되어야 합니다.)
+    업무)
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 ID&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;345&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;사용자 이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;글꼴 크기&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;전자 우편&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;디스플레이&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존 스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;이름&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;존&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;글꼴&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;스미스&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;마지막 로그인&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;권한이 있음&lt;/td&gt;
+        &lt;td&gt;:&lt;/td&gt;
+        &lt;td&gt;참&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListUsers_Description.Text" xml:space="preserve"><value>이메일 또는 사용자 이름을 기반으로 사용자를 찾습니다. 이메일 또는 사용자 이름에 부분 일치 지원. 한 번에 플래그에 의해만 검색할 수 있습니다. 플래그는 결합할 수 없습니다.</value></data><data name="Prompt_ListUsers_FlagEmail.Text" xml:space="preserve"><value>사용자의 전자 메일 주소에서 검색할 검색 패턴입니다. 별표를 사용할 수 있습니다 (&lt;span class="mono"&gt; * &lt;/span&gt;) 와일드카드로 0 이상의 문자를 나타냅니다.</value></data><data name="Prompt_ListUsers_FlagMax.Text" xml:space="preserve"><value>페이지의 페이지 크기. 최대 500이야</value></data><data name="Prompt_ListUsers_FlagPage.Text" xml:space="preserve"><value>레코드를 보여줄 페이지 번호.</value></data><data name="Prompt_ListUsers_FlagRole.Text" xml:space="preserve"><value>구성원을 나열할 DNN 보안 역할의 이름입니다. 중요: 와일드카드 검색은 현재 이 플래그에 대해 활성화되지 않았습니다. 역할 이름은 대소문자를 구분하지 않지만 간격이 일치해야 합니다.</value></data><data name="Prompt_ListUsers_FlagUsername.Text" xml:space="preserve"><value>사용자 이름에서 검색할 검색 패턴. 별표를 사용할 수 있습니다 (&lt;span class="mono"&gt; * &lt;/span&gt;) 와일드카드로 0 이상의 문자를 나타냅니다.</value></data><data name="Prompt_ListUsers_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;현재 포털의 모든 사용자 목록&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-users
+        &lt;/code&gt;
+
+        &lt;h4&gt;이메일로 사용자 검색&lt;/h4&gt;
+        &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;p&gt;명령 이름 뒤에 단일 값을 지정할 때, 그것이 at 기호를 포함한다면 (&lt;span class="mono"&gt; @ &lt;/span&gt;), 프롬프트는 이메일이라고 가정합니다&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith@sample.com&lt;/code&gt;
+        &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith@sample.com&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;사용자 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;사용자 이름&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;글꼴 크기&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;전자 우편&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;디스플레이&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;존 스미스&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;이름&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;존&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;글꼴&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;스미스&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;마지막 로그인&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;와일드카드를 사용하여 이메일로 사용자 검색&lt;/h4&gt;
+        &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;p&gt;명령 이름 뒤에 단일 값을 지정할 때, 그것이 at 기호를 포함한다면 (&lt;span class="mono"&gt; @ &lt;/span&gt;), 프롬프트는 이메일이라고 가정합니다&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*@sample.com&lt;/code&gt;
+        &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- email 메일&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --email jsmith*@sample.com&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;사용자 ID&lt;/th&gt;
+                    &lt;th&gt;사용자 이름&lt;/th&gt;
+                    &lt;th&gt;전자 우편&lt;/th&gt;
+                    &lt;th&gt;디스플레이&lt;/th&gt;
+                    &lt;th&gt;이름&lt;/th&gt;
+                    &lt;th&gt;글꼴&lt;/th&gt;
+                    &lt;th&gt;마지막 로그인&lt;/th&gt;
+                    &lt;th&gt;권한이 있음&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;글꼴 크기&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;존 스미스&lt;/td&gt;
+                    &lt;td&gt;존&lt;/td&gt;
+                    &lt;td&gt;스미스&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;글꼴 크기&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;제리 스미스슨&lt;/td&gt;
+                    &lt;td&gt;제리&lt;/td&gt;
+                    &lt;td&gt;스미스&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00 에이전트 로그인&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;사용자 이름으로 사용자 검색&lt;/h4&gt;
+        &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;p&gt;명령 이름 후에 단일 가치를 지정할 때, 그것이 수가 아니고 at 기호를 포함하지 않는 경우 (&lt;span class="mono"&gt; @ &lt;/span&gt;) 프롬프트는 사용자 이름이라고 가정합니다&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith&lt;/code&gt;
+        &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;사용자 ID&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;사용자 이름&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;글꼴 크기&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;전자 우편&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;jsmith@sample.com&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;디스플레이&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;존 스미스&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;이름&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;존&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;글꼴&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;스미스&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;마지막 로그인&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;권한이 있음&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;참&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;생성됨&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;2016-12-06T09:31:38&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;삭제됨&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;틀렸습니다&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;와일드카드를 사용하여 사용자 이름으로 사용자 검색&lt;/h4&gt;
+        &lt;h5&gt;암시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;p&gt;명령 이름 후에 단일 가치를 지정할 때, 그것이 수가 아니고 at 기호를 포함하지 않는 경우 (&lt;span class="mono"&gt; @ &lt;/span&gt;) 프롬프트는 사용자 이름이라고 가정합니다&lt;/p&gt;
+        &lt;code class="block"&gt;list-users jsmith*&lt;/code&gt;
+        &lt;h5&gt;명시적 사용 &lt;span class="mono"&gt;-- username 사용자 이름&lt;/span&gt; 플래그&lt;/h5&gt;
+        &lt;code class="block"&gt;list-users --username jsmith*&lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;사용자 ID&lt;/th&gt;
+                    &lt;th&gt;사용자 이름&lt;/th&gt;
+                    &lt;th&gt;전자 우편&lt;/th&gt;
+                    &lt;th&gt;마지막 로그인&lt;/th&gt;
+                    &lt;th&gt;삭제됨&lt;/th&gt;
+                    &lt;th&gt;권한이 있음&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;345&lt;/td&gt;
+                    &lt;td&gt;글꼴 크기&lt;/td&gt;
+                    &lt;td&gt;jsmith@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-06T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;1095&lt;/td&gt;
+                    &lt;td&gt;글꼴 크기&lt;/td&gt;
+                    &lt;td&gt;jsmithson@sample.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-063T08:15:28.123-07:00 에이전트 로그인&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;DNN 보안 역할의 사용자 목록&lt;/h4&gt;
+        &lt;code class="block"&gt;list-users --role "Registered Users"&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;사용자 ID&lt;/th&gt;
+                    &lt;th&gt;사용자 이름&lt;/th&gt;
+                    &lt;th&gt;전자 우편&lt;/th&gt;
+                    &lt;th&gt;마지막 로그인&lt;/th&gt;
+                    &lt;th&gt;삭제됨&lt;/th&gt;
+                    &lt;th&gt;권한이 있음&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;2&lt;/td&gt;
+                    &lt;td&gt;관리자&lt;/td&gt;
+                    &lt;td&gt;admin@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T06:03:10-07:00 에 올려주세요&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;3&lt;/td&gt;
+                    &lt;td&gt;목요일1&lt;/td&gt;
+                    &lt;td&gt;tuser1@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-01T09:31:38.413-07:00 에이전트 리뷰&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;31&lt;/td&gt;
+                    &lt;td&gt;글꼴 크기&lt;/td&gt;
+                    &lt;td&gt;jsmith@mysite.com&lt;/td&gt;
+                    &lt;td&gt;2016-12-19T12:23:39-07:00 에 의해 작성됨&lt;/td&gt;
+                    &lt;td&gt;틀렸습니다&lt;/td&gt;
+                    &lt;td&gt;참&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_NewUser_Description.Text" xml:space="preserve"><value>포털에서 새 사용자 레코드를 만듭니다.</value></data><data name="Prompt_NewUser_FlagApproved.Text" xml:space="preserve"><value>사용자 계정이 인증되었는지 여부입니다. 지정되지 않으면 true로 기본값입니다.</value></data><data name="Prompt_NewUser_FlagEmail.Text" xml:space="preserve"><value>사용자의 이메일 주소</value></data><data name="Prompt_NewUser_FlagFirstname.Text" xml:space="preserve"><value>사용자의 이름</value></data><data name="Prompt_NewUser_FlagLastname.Text" xml:space="preserve"><value>사용자의 성</value></data><data name="Prompt_NewUser_FlagNotify.Text" xml:space="preserve"><value>true인 경우, 시스템 이메일은 사용자의 이메일 주소로 보내집니다. 이메일의 종류가 결정됩니다
+            등록 유형에 의해. 이것이 전달되지 않으면, 기본 포털 설정이 관찰됩니다. 사이트가
+            등록 모드가 없음으로 설정되면, 값에 관계없이 이메일이 전송되지 않습니다. &lt;code&gt;--notify&lt;/code&gt;.</value></data><data name="Prompt_NewUser_FlagPassword.Text" xml:space="preserve"><value>사용자 계정의 암호. 지정하지 않으면 임의의 암호가 생성됩니다. 당신이하지 않는 한 주의
+            사용자가 암호를 재설정하도록 강요하는 경우, 다음을 확인해야 합니다. &lt;em&gt;누군가&lt;/em&gt; 암호를 입력하세요.</value></data><data name="Prompt_NewUser_FlagUsername.Text" xml:space="preserve"><value>사용자의 사용자 이름</value></data><data name="Prompt_NewUser_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;필요한 값만으로 새 사용자 만들기&lt;/h4&gt;
+    &lt;p&gt;이렇게 하면 임의의 암호가 생성되어 새로 만들어진 사용자에게 할당됩니다. 표시 이름은 연결하여 생성됨
+      이름과 성을 입력하세요. "van Doorne" 는 공백을 포함하고 있기 때문에, 이중 인용구로 둘러싸야 한다는 것을 주의하자. 너희들
+      결과 표시 이름은 "에릭 반 도르네"가 될 것입니다.&lt;/p&gt;
+    &lt;code class="block"&gt;new-user --username edoorne --email edoorne@myemail.com --firstname Erik --lastname "van Doorne"&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_Description.Text" xml:space="preserve"><value>사용자에 대한 암호 재설정 토큰을 설정합니다. &lt;em&gt;사용자의 암호를 자동으로 재설정하지 않습니다.&lt;/em&gt;. 기본적으로,
+    이 명령은 사용자에게 비밀번호 재설정 이메일을 보냅니다. 이 동작을 재정의하려면 다음을 지정하십시오. &lt;code&gt;--notify&lt;/code&gt;    플래그의 값 &lt;code&gt;false&lt;/code&gt;</value></data><data name="Prompt_ResetPassword_FlagId.Text" xml:space="preserve"><value>비밀번호 재설정 링크를 보낼 사용자의 사용자 ID.</value></data><data name="Prompt_ResetPassword_FlagNotify.Text" xml:space="preserve"><value>true인 경우, 시스템 이메일은 사용자의 이메일 주소로 보내집니다.</value></data><data name="Prompt_ResetPassword_ResultHtml.Text" xml:space="preserve"><value>&lt;code class="block"&gt;
+    reset-password &lt;em&gt;userId&lt;/em&gt;
+  &lt;/code&gt;</value></data><data name="Prompt_SetUser_Description.Text" xml:space="preserve"><value>지정된 사용자와 관련된 다양한 값을 설정할 수 있습니다.</value></data><data name="Prompt_SetUser_FlagApproved.Text" xml:space="preserve"><value>사용자의 승인 상태.</value></data><data name="Prompt_SetUser_FlagDisplayname.Text" xml:space="preserve"><value>사용자에 대해 표시할 이름입니다.</value></data><data name="Prompt_SetUser_FlagEmail.Text" xml:space="preserve"><value>사용자에 대해 설정할 전자 메일 주소입니다.</value></data><data name="Prompt_SetUser_FlagFirstname.Text" xml:space="preserve"><value>사용자의 이름입니다.</value></data><data name="Prompt_SetUser_FlagId.Text" xml:space="preserve"><value>업데이트되는 사용자의 UserId. 이 값은 필요하지만, 첫 번째 인수로 전달하면 다음과 같습니다.
+                    명령어 이름을 명시적으로 사용할 필요가 없습니다. &lt;span class="mono"&gt;-- id 로 시작&lt;/span&gt; flag. (아래 예를 참조하십시오)</value></data><data name="Prompt_SetUser_FlagLastname.Text" xml:space="preserve"><value>사용자의 성.</value></data><data name="Prompt_SetUser_FlagPassword.Text" xml:space="preserve"><value>사용자에게 할당할 새 암호입니다. 비밀번호는 사이트의 비밀번호 규칙에 따라 유효해야 합니다.</value></data><data name="Prompt_SetUser_FlagUsername.Text" xml:space="preserve"><value>사용자에 대해 설정할 사용자 이름입니다.</value></data><data name="Prompt_SetUser_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;사용자 승인/승인취소&lt;/h4&gt;
+        &lt;p&gt;
+            사용자 ID 345를 가진 사용자를 승인/취소합니다. 이 예제에서 true 는 다음과 같이 전달됩니다. &lt;span class="mono"&gt;-- approve 로 승인&lt;/span&gt;            깃발
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --approve true
+        &lt;/code&gt;
+
+        &lt;h4&gt;사용자의 사용자 이름 변경&lt;/h4&gt;
+        &lt;p&gt;User ID 345인 사용자의 사용자 이름을 다음으로 변경합니다. &lt;em&gt;john.smith&lt;/em&gt;.&lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --username "john.smith"
+        &lt;/code&gt;
+
+        &lt;h4&gt;사용자 이름 변경 속성&lt;/h4&gt;
+        &lt;p&gt;
+            ID가 345인 사용자의 첫 번째, 마지막 및 표시 이름을 설정합니다. 주의하십시오 &lt;em&gt;존&lt;/em&gt; 그리고 &lt;em&gt;스미스&lt;/em&gt;            환경에 맞는 음식을 먹을 필요가 없습니다. &lt;em&gt;조니 스미스&lt;/em&gt; 1개 이상의 단어로 이루어져 있기 때문입니다.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;
+            set-user 345 --firstname John --lastname Smith --displayname "Johnny Smith"
+        &lt;/code&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>현재 사용자의 정보를 표시하거나 사용자 ID, 사용자 이름 또는 이메일 주소로 사용자를 검색할 수 있습니다.
+    부분 검색을 지원합니다. 찾은 첫 번째 사용자를 반환합니다.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>사용자 명령</value></data><data name="Answer.Help" xml:space="preserve"><value>암호 질문에 대한 답변을 입력합니다.</value></data><data name="Answer.Required" xml:space="preserve"><value>암호를 입력하세요.</value></data><data name="Answer.Text" xml:space="preserve"><value>비밀번호 답변:</value></data><data name="Question.Help" xml:space="preserve"><value>암호를 검색할 때 사용할 암호 질문을 입력합니다.</value></data><data name="Question.Required" xml:space="preserve"><value>암호 질문을 제공해야 합니다.</value></data><data name="Question.Text" xml:space="preserve"><value>비밀번호 질문:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>약관에 동의</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>약관에 동의하지 않았습니다.</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>제거 요청</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>사용자가 이용 약관에 동의했습니다.</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>사용자가 이용 약관에 동의하지 않았습니다.</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>사용자가 사이트에서 제거를 요청했습니다</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>사용자는 데이터 동의 메커니즘을 통해 이 사이트의 사용 약관 및 개인 정보 보호 정책에 동의했습니다.</value></data><data name="LastConsented.Help" xml:space="preserve"><value>사용자가 이 사이트의 약관에 동의한 마지막 시간. 이후 약관이 변경된 경우, 사용자는 동의하지 않은 것으로 표시될 수 있습니다.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>마지막 동의한 날짜</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>삭제된 사용자 제거</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>삭제된 사용자를 영구적으로 제거하시겠습니까? 이 작업을 실행 취소할 수 없습니다.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>모든 삭제된 사용자가 제거되었습니다.</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>모든 사용자를 제거할 수 없음</value></data></root>

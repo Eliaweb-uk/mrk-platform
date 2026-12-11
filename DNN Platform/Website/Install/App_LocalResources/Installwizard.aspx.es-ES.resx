@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -327,10 +327,10 @@ Utilice el Explorador de Windows para ver las carpetas de su sitio web ( {0} ). 
     <value>Iniciar la instalación</value>
   </data>
   <data name="InstallationComplete.Text" xml:space="preserve">
-    <value>Instalación completa</value>
+    <value>MRK Platform (DNN) se ha instalado correctamente.</value>
   </data>
   <data name="InstallationDone.Text" xml:space="preserve">
-    <value>Finalizado</value>
+    <value>MRK Platform (DNN) se ha instalado correctamente.</value>
   </data>
   <data name="InstallationIntroInfo.Text" xml:space="preserve">
     <value>El sistema se está instalando. Gracias por su espera...</value>
@@ -351,13 +351,13 @@ Utilice el Explorador de Windows para ver las carpetas de su sitio web ( {0} ). 
     <value>Instalando scripts de base de datos de Membership </value>
   </data>
   <data name="InstallTitle.Text" xml:space="preserve">
-    <value>Instalación</value>
+    <value>Instalar MRK Platform (DNN)</value>
   </data>
   <data name="InstallVersion.Text" xml:space="preserve">
     <value>Añadiendo versión de instalación</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;a class="videoLink" href="https://www.dnnsoftware.com/Resources/Training/Training-Videos/Installation.aspx" target="new"&gt;Ver el vídeo de instalación&lt;/a&gt;</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Visitar Eliaweb&lt;/a&gt;</value>
   </data>
   <data name="InvalidQualifier.Text" xml:space="preserve">
     <value>El prefijo de objetos tiene que empezar con una letra y no puede tener más de 20 caracteres.</value>
@@ -420,7 +420,7 @@ Utilice el Explorador de Windows para ver las carpetas de su sitio web ( {0} ). 
     <value>Cargando registros de instalación, por favor espere...</value>
   </data>
   <data name="PageTitle.Text" xml:space="preserve">
-    <value>Instalación</value>
+    <value>Instalar MRK Platform (DNN)</value>
   </data>
   <data name="Password.Help" xml:space="preserve">
     <value>Indique la contraseña del superusuario.</value>
@@ -507,7 +507,7 @@ Utilice el Explorador de Windows para ver las carpetas de su sitio web ( {0} ). 
     <value>Ver el sitio web</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Ver el sitio web</value>
+    <value>Visitar el sitio web</value>
   </data>
   <data name="WebsiteCreation.Text" xml:space="preserve">
     <value>Creación del sitio web</value>
@@ -532,5 +532,11 @@ Utilice el Explorador de Windows para ver las carpetas de su sitio web ( {0} ). 
   </data>
   <data name="DotNetVersion48Required.Text" xml:space="preserve">
     <value>Se requiere .Net Framework 4.8 Verifique las actualizaciones de Windows antes de continuar.</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>¿Con qué idioma desea comenzar?</value>
   </data>
 </root>

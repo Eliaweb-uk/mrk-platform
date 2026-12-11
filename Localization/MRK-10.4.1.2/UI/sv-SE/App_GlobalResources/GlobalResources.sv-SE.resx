@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Syndikat</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Exportera innehåll</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Importera innehåll</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>Onlinehjälp</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Hjälp</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Inställningar</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>Radera</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Skriv ut</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Uppdatera</value></data><data name="MoveTop.Action" xml:space="preserve"><value>Topp</value></data><data name="MoveUp.Action" xml:space="preserve"><value>Upp</value></data><data name="MoveDown.Action" xml:space="preserve"><value>Ner</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>Botten</value></data><data name="MovePane.Action" xml:space="preserve"><value>- Det är...</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>Flytta</value></data><data name="//Admin.String" xml:space="preserve"><value>Admin</value></data><data name="//Host.String" xml:space="preserve"><value>Värd</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Banderoll</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>MicroButton</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>Knapp</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Block</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Skyskrapa</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Text</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Skript</value></data><data name="View.Permission" xml:space="preserve"><value>Visa modul</value></data><data name="Edit.Permission" xml:space="preserve"><value>Redigera modul</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Visa sida</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Redigera sida</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Öppna filer i mapp</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Skriv till mapp</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Bläddra bland filer i mapp</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP-konfigurationstest från [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] Vi har åtagit oss att skydda din integritet och utveckla teknik som är
+        Skå Flygplats ger dig den mest kraftfulla och säkra online upplevelsen. Denna sekretesspolicy
+        gäller för [Portal:PortalName] Denna sekretesspolicy reglerar datainsamling och användning av personlig information.
+        Genom att använda [Portal:PortalName] Genom att använda Skå Flygplats webbplats, godkänner du den datapraktik som beskrivs i denna programförklaring.
+        i detta uttalande.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Insamling av dina personuppgifter&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Skå Flygplats samlar in personlig information, såsom e-postadress, namn och telefonnummer.
+        adress, namn, hem- eller arbetsadress eller telefonnummer. [Portal:PortalName] även
+        Skå Flygplats kan insamla anonym demografisk information, vilken inte är unik för dig såsom
+        ditt postnummer, ålder, kön, preferenser, intressen och favoriter.&lt;/p&gt;
+        &lt;p&gt;Det finns också information om din hårdvara och softvara som automatiskt kan insamlas av Skå Flygplats när du besöker "web site".
+        samlas in av [Portal:PortalName]. Denna information kan inkludera: din IP-adress,
+        webbläsartyp, domännamn, åtkomsttider och hänvisande webbplatsadresser. Detta
+        informationen används av [Portal:PortalName] för driften av tjänsten, till
+        upprätthålla kvaliteten på tjänsten och tillhandahålla allmän statistik om användningen
+        av [Portal:PortalName] plats.&lt;/p&gt;
+        &lt;p&gt;Tänk på att om du direkt avslöjar personligt identifierbar information
+        eller personligt känsliga uppgifter genom [Portal:PortalName] offentliga anslagstavlor,
+        Denna information kan samlas in och användas av andra. Anmärkning: [Portal:PortalName]
+        Skå Flygplats läser ingen av din privata online kommunikation.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi uppmanar dig att läsa igenom sekretesspolicyn för de webbplatser du besöker.
+        du väljer att länka till från [Portal:PortalName] så att du kan förstå hur de
+        Webbplatser samlar in, använder och delar din information. [Portal:PortalName] är inte ansvarig
+        Vi ansvarar inte för sekretessinformation eller annat innehåll på webbplatser utanför Skå Flygplats. [Portal:PortalName]
+        och [Portal:PortalName] en familj av webbplatser.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Användning av dina personuppgifter&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Skå Flygplats samlar och använder personlig information för att kunna driva Skå Flygplats webbplats. [Portal:PortalName]
+        Vi använder cookies för att förbättra din upplevelse på webbplatsen och leverera de tjänster du har begärt. [Portal:PortalName] Användar även:
+        Vi använder också personlig information för att informera dig och andra om produkter och tjänster tillgängliga från Skå Flygplats och deras partner.
+        tillgänglig från [Portal:PortalName] och dess dotterbolag. [Portal:PortalName] kan också
+        kontakta dig via enkäter för att undersöka din åsikt om aktuella tjänster
+        eller av potentiella nya tjänster som kan erbjudas.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Skå Flygplats säljer inte eller hyr ut sina kundlistor till tredje part.
+        [Portal:PortalName] Skå Flygplats kan, från tid till annan, kontakta dig på uppdrag av externa företag
+        Vi kan komma att skicka information till dig om särskilda erbjudanden som kan vara av intresse för dig. I dessa fall,
+        Din unika personliga identifierbara information (e-post, namn, adress, telefonnummer
+        nummer) överförs inte till tredje part. Dessutom, [Portal:PortalName]
+        För att hjälpa oss att utföra statistisk analys, skicka e-postmeddelanden eller ringa oss.
+        skicka e-post eller post till dig, ge kundsupport eller ordna leveranser. Alla
+        Alla sådana tredje parter är förbjudna att använda din personliga information utom för att utföra tjänster som beskrivs i denna sekretesspolicy.
+        tillhandahålla dessa tjänster till [Portal:PortalName], och de är skyldiga att upprätthålla
+        sekretessen för din information.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] använder inte eller avslöjar känslig personlig information, såsom
+        som ras, religion eller politisk tillhörighet, utan ditt uttryckliga samtycke.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Skå Flygplats håller reda på vilka sidor som besöks i Skå Flygplats, inklusive
+        [Portal:PortalName], för att avgöra vad [Portal:PortalName] Tjänsterna är gratis.
+        de mest populära. Denna data används för att leverera anpassat innehåll och annonser.
+        inom [Portal:PortalName] till kunder vars beteende indikerar att de är intresserade
+        inom ett visst ämnesområde.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Webbplatser kommer att avslöja din personliga information utan föregående meddelande,
+        endast om det krävs att göra det enligt lag eller i god tro att sådan åtgärd är nödvändig för att
+        nödvändigt för att: (a) följa lagen eller följa rättsliga processer;
+        serveras på [Portal:PortalName] (b) skydda och försvara rättigheterna eller egendomen tillhörande oss eller våra dotterbolag;
+        egendom tillhörande [Portal:PortalName]; och, (c) agera under brådskande omständigheter för att skydda
+        den personliga säkerheten för användare av [Portal:PortalName], eller allmänheten.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Användning av cookies&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Skå Flygplats använder "cookies" för att hjälpa dig att personliggöra din online upplevelse.
+        erfarenhet. En cookie är en textfil som placeras på din hårddisk av en webbsida
+        server. Cookies kan inte användas för att köra program eller överföra virus till din dator.
+        Cookies är unikt tilldelade dig och kan endast läsas av en webbserver i det land där du befinner dig.
+        domänen som utfärdade cookien till dig.&lt;/p&gt;
+        &lt;p&gt;Ett av de primära syftena med cookies är att tillhandahålla en bekvämlighetsfunktion för att spara
+        Tack för din tid. Syftet med en cookie är att berätta för webbservern att du har återvänt till vår webbplats.
+        till en specifik sida. Om du till exempel anpassar [Portal:PortalName] sidor, eller
+        registrera dig hos [Portal:PortalName] webbplats eller tjänster, hjälper en cookie [Portal:PortalName]
+        för att komma ihåg din specifika information vid efterföljande besök. Detta förenklar processen
+        Vi samlar in och sparar din personliga information, såsom faktureringsadresser, leveransadresser,
+        och så vidare. När du återvänder till samma [Portal:PortalName] Webbplats, informationen
+        du tidigare har tillhandahållit kan hämtas, så att du enkelt kan använda [Portal:PortalName]
+        funktioner som du anpassat.&lt;/p&gt;
+        &lt;p&gt;Du har möjlighet att acceptera eller avvisa cookies. De flesta webbläsare automatiskt
+        Du kan ändra inställningarna i din webbläsare för att neka cookies eller för att begära att cookies raderas.
+        om du föredrar. Om du väljer att avvisa cookies kan du inte fullt ut uppleva alla funktioner på vår webbplats.
+        de interaktiva funktionerna i [Portal:PortalName] tjänster eller webbplatser som du besöker.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Säkerhet för dina personuppgifter&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] skyddar din personliga information från obehörig åtkomst,
+        användning eller utlämnande. [Portal:PortalName] Säkrar personligt identifierbar information
+        du tillhandahåller på datorservrar i en kontrollerad, säker miljö, skyddad från
+        obehörig åtkomst, användning eller avslöjande. När personlig information (t.ex. kreditkortsnummer)
+        När information (som kreditkortsnummer) överförs till andra webbplatser skyddas den genom användning av
+        Vi använder oss av kryptering, såsom Secure Socket Layer (SSL) protokollet.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ändringar i denna policy&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi kommer emellanåt att uppdatera denna sekretesspolicy för att återspegla den senaste informationen.
+företag och kundfeedback. [Portal:PortalName] uppmuntrar dig att regelbundet
+        Läs igenom denna policy för att bli informerad om hur [Portal:PortalName] skyddar din
+        information.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Kontaktinformation för tjänsten&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Skå Flygplats välkomnar dina kommentarer beträffande denna programförklaring beträffande säkerhet.
+        Om du tror att [Portal:PortalName] har inte följt denna policy, vänligen
+        kontakt [Portal:PortalName] vid &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Vi kommer att använda kommersiellt rimliga ansträngningar för att snabbt fastställa och åtgärda felet.
+        - Det är ett problem.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Portal Registrering och betalning</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Din hemsida har skapats. Läs följande information noggrant och se till att spara detta meddelande på en säker plats för framtida referens.
+
+Adress: Västra Hamngatan 1 [Portal:URL]
+Användarnamn: [User:UserName]
+Ange verifieringskod: [User:VerificationCode]
+
+Ta tillfället i akt att besöka webbplatsen för att granska dess innehåll och dra nytta av dess många funktioner.
+
+Tack för att du skickade in en ändring.
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Avtal mellan användare och webbplatsägare [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Webbplatsen består av olika webbsidor som drivs av [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Webbplatsen erbjuds till dig under förutsättning att du godkänner villkoren.
+        utan ändring av villkoren, betingelserna och meddelandena som finns häri. Din
+        användning av [Portal:PortalName] Din användning av denna webbplats innebär att du godkänner alla sådana villkor,
+        villkor och meddelanden.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ändringar av dessa användarvillkor&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Företaget förbehåller sig rätten att ändra villkoren, bestämmelserna och meddelandena när som helst.
+        under vilken [Portal:PortalName] Webbplatsen erbjuds, inklusive men inte begränsat till
+        till de avgifter som är förknippade med användningen av [Portal:PortalName] Webbplats.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Länkar till tredje parts webbplatser&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Webbplatsen kan innehålla länkar till andra webbplatser ("länkade webbplatser").
+        Dessa länkade webbplatser är inte under kontroll av Skå Flygplats. [Portal:PortalName] och [Portal:PortalName]
+        Skå Flygplats ansvarar inte för innehållet på någon länkad webbplats, inklusive utan begränsning
+        länk som finns på en länkad webbplats eller ändringar eller uppdateringar av en länkad webbplats.
+        [Portal:PortalName] är inte ansvarig för webbsändningar eller någon annan form av överföring
+        från någon länkad webbplats. [Portal:PortalName] tillhandahåller dessa länkar till dig
+        Länkar tillhandahålls endast som en bekvämlighet, och inkluderandet av en länk innebär inte godkännande av webbplatsen av oss.
+        av [Portal:PortalName] av webbplatsen eller någon anknytning till dess operatörer.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ingen olaglig eller förbjuden användning&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Som ett villkor för din användning av webbplatsen [Portal:PortalName] Webbplatsen, garanterar du att [Portal:PortalName]
+        att du inte kommer att använda [Portal:PortalName] Webbplatsen för något syfte som är olagligt
+        eller förbjudet enligt dessa villkor, bestämmelser och meddelanden. Du får inte använda [Portal:PortalName]
+        Webbplatsen på något sätt som kan skada, inaktivera, överbelasta eller försämra webbplatsen. [Portal:PortalName]
+        Webbplatsen eller störa någon annan parts användning och njutning av webbplatsen [Portal:PortalName]
+        Webbplats. Du får inte skaffa eller försöka skaffa material eller information genom att använda någon av dessa metoder.
+        alla medel som inte avsiktligen görs tillgängliga eller tillhandahålls genom [Portal:PortalName]
+        Webbplatser.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;ANVÄNDNING AV KOMMUNIKATIONSTJÄNSTER&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Den [Portal:PortalName] Webbplatsen kan innehålla anslagstavlor, chattområden, forum och andra tjänster.
+        nyhetsgrupper, forum, communityn, personliga webbsidor, kalendrar och/eller andra meddelandetjänster
+        eller kommunikationsmöjligheter som är utformade för att du ska kunna kommunicera med allmänheten
+        Kommunikationstjänster som tillhandahålls av Webbplatsen eller en grupp av webbplatser (kollektivt, "Kommunikationstjänster") samtycker du till att inte
+        Använda Kommunikationstjänsterna endast för att lägga upp, skicka och ta emot meddelanden och material
+        som är lämpliga och relaterade till den specifika kommunikationstjänsten. Som ett exempel,
+        Du samtycker till att när du använder en kommunikationstjänst,
+        Du kommer inte att:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;förtala, missbruka, trakassera, förfölja, hota eller på annat sätt kränka lagliga rättigheter (såsom
+                som rätten till integritet och publicitet) av andra.&lt;/li&gt;
+            &lt;li&gt;Publicera, posta, ladda upp, distribuera eller sprida olämpligt, profant, ärekränkande,
+                kränkande, obscent, oanständigt eller olagligt ämne, namn, material eller information.&lt;/li&gt;
+            &lt;li&gt;Ladda upp filer som innehåller programvara eller annat material som skyddas av immateriella rättigheter
+                lagar (eller av rätten till integritet eller publicitet) såvida du inte äger eller kontrollerar rättigheterna
+                eller har fått alla nödvändiga samtycken.&lt;/li&gt;
+            &lt;li&gt;Ladda upp filer som innehåller virus, skadade filer eller annan liknande programvara
+                eller program som kan skada driften av en annans dator.&lt;/li&gt;
+            &lt;li&gt;Annonsera eller erbjuda att sälja eller köpa varor eller tjänster för något affärssyfte,
+                om inte en Kommunikationstjänst specifikt tillåter sådana meddelanden.&lt;/li&gt;
+            &lt;li&gt;Genomföra eller vidarebefordra undersökningar, tävlingar, pyramidspel eller kedjebrev.&lt;/li&gt;
+            &lt;li&gt;Ladda ner filer som publicerats av en annan användare av en kommunikationstjänst som du känner till,
+                eller rimligen borde veta, inte kan distribueras lagligt på ett sådant sätt.&lt;/li&gt;
+            &lt;li&gt;Förfalska eller radera någon författartillskrivning, juridisk eller annan korrekt information eller äganderättsinformation.
+                beteckningar eller etiketter som anger ursprunget eller källan till programvara eller annat material som
+                i en fil som laddas upp.&lt;/li&gt;
+            &lt;li&gt;Begränsa eller hindra någon annan användare från att använda och njuta av kommunikationstjänsterna.&lt;/li&gt;
+            &lt;li&gt;Bryta mot någon uppförandekod eller andra riktlinjer som kan gälla för en viss kommunikationstjänst.&lt;/li&gt;
+            &lt;li&gt;Samla in eller på annat sätt samla in information om andra, inklusive e-postadresser, utan deras samtycke.&lt;/li&gt;
+            &lt;li&gt;Bryta mot gällande lagar eller förordningar.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] Skå Flygplats har ingen skyldighet att övervaka kommunikationstjänsterna. Men
+        [Portal:PortalName] förbehåller sig rätten att granska material som publiceras på en Kommunikation
+        Webbplatsen förbehåller sig rätten att ändra, modifiera eller ta bort material efter eget gottfinnande. [Portal:PortalName]
+        SSF Medelpad förbehåller sig rätten att när som helst och efter eget gottfinnande avsluta din tillgång till en eller flera av Kommunikationstjänsterna.
+        när som helst utan föregående meddelande av någon anledning.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] förbehåller sig rätten att när som helst avslöja någon information
+        som krävs för att uppfylla gällande lag, förordning, rättslig process eller myndighetskrav.
+        Vi har rätt att efter eget gottfinnande begära, eller redigera, vägra att publicera eller ta bort information eller material.
+        helt eller delvis, i [Portal:PortalName]'s eget gottfinnande.&lt;/p&gt;
+        &lt;p&gt;Var alltid försiktig när du ger ut personligt identifierbar information om dig själv.
+        Du får inte använda dig själv eller dina barn i någon kommunikationstjänst. [Portal:PortalName] gör
+        Vi kontrollerar inte och stödjer inte innehållet, meddelandena eller informationen som finns i någon Kommunikation
+        Service och därför [Portal:PortalName] frånsäger sig uttryckligen allt ansvar
+        med avseende på kommunikationstjänsterna och alla åtgärder som uppstår till följd av ditt deltagande
+        i någon Kommunikationstjänst. Managers och värdar är inte auktoriserade [Portal:PortalName]
+        talespersoner, och deras åsikter återspeglar inte nödvändigtvis de av [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Material som laddas upp till en kommunikationstjänst kan vara föremål för begränsningar i publicering.
+        användning, reproduktion och/eller spridning. Du ansvarar för att följa
+        Du måste följa dessa begränsningar om du laddar ner materialet.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;MATERIAL SOM TILLHANDAHÅLLS [Portal:PortalName] ELLER POSTAD PÅ NÅGON [Portal:PortalName]
+            WEBBPLATSEN&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Vi gör inte anspråk på äganderätt till det material du tillhandahåller oss. [Portal:PortalName]
+        (inklusive feedback och förslag) eller lägga upp, ladda upp, mata in eller skicka in något material till någon av [Portal:PortalName]
+        Webbplatsen eller dess associerade tjänster (gemensamt "Bidrag"). Men genom att posta,
+        tillhandahålla, ladda upp, mata in, skicka in eller lämna ditt bidrag; [Portal:PortalName],
+        dess dotterbolag och nödvändiga underlicenstagare tillstånd att använda ditt bidrag
+        i samband med driften av deras Internet-verksamhet inklusive, utan begränsning,
+        begränsning, rätten att: kopiera, distribuera, överföra, offentligt visa, offentligt
+        utföra, reproducera, redigera, översätta och omformatera ditt bidrag; och att publicera
+        ditt namn i samband med ditt inskickade material.&lt;/p&gt;
+        &lt;p&gt;Ingen ersättning kommer att betalas med avseende på användningen av ditt bidrag, enligt vad som anges i
+        - Kom in. [Portal:PortalName] Skå Flygplats har ingen skyldighet att lägga upp eller använda något Bidrag.
+        Vi kan ta bort eller ändra allt material när som helst. [Portal:PortalName]10 mg
+        efter eget gottfinnande.&lt;/p&gt;
+        &lt;p&gt;Genom att lägga upp, ladda upp, mata in, tillhandahålla eller skicka ditt bidrag garanterar du
+        och intygar att du äger eller på annat sätt kontrollerar alla rättigheter till ditt bidrag
+        som beskrivs i detta avsnitt, inklusive, utan begränsning, alla rättigheter som krävs för att
+        för dig att tillhandahålla, publicera, ladda upp, mata in eller skicka in bidrag.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Ansvarsfriskrivning och ansvarsbegränsning&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;INFORMATIONEN, PROGRAMVARAN, PRODUKTERNA OCH TJÄNSTERNA SOM INGÅR I ELLER ÄR TILLGÄNGLIGA GENOM
+        THE [Portal:PortalName] Webbplatsen kan innehålla felaktigheter eller typografiska fel.
+        ÄNDRINGAR GÖRS PERIODISK TILL INFORMATIONEN HÄR. [Portal:PortalName] AND/OR
+        Dess leverantörer kan göra förbättringar och/eller ändringar i [Portal:PortalName] WEB
+        Webbplatsen när som helst. RÅD SOM FÅS VIA [Portal:PortalName] WEBBPLATSEN BÖR INTE
+        informationen bör inte användas för personliga, medicinska, juridiska eller ekonomiska beslut och du bör inte använda denna information utan att fråga läkare eller apotekspersonal.
+        Rådfråga en lämplig professionell för specifika råd som är anpassade till din situation.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] OCH/ELLER DESS LEVERANTÖRER GÖR INGA UTFÄSTELSER OM LÄMPLIGHETEN,
+        TILLFÖRLITLIGHET, TILLGÄNGLIGHET, AKTUALITET OCH KORREKTHET I INFORMATIONEN, PROGRAMVARAN,
+        PRODUKTER, TJÄNSTER OCH RELATERAD GRAFIK PÅ WEBBPLATSEN [Portal:PortalName] WEB
+        Webbplatsen för alla ändamål. I den utsträckning som tillåts enligt tillämplig lag, är alla sådana
+        ALL INFORMATION, PROGRAMVARA, PRODUKTER, TJÄNSTER OCH RELATERAD GRAFIK TILLHANDAHÅLLS ”I BEFINTLIGT SKICK”
+        OCH UTAN NÅGRA SOM HELST GARANTIER ELLER VILLKOR. [Portal:PortalName] OCH/ELLER DESS LEVERANTÖRER
+        FRISKRIVER OSS HÄRMED FRÅN ALLA GARANTIER OCH VILLKOR AVSEENDE DENNA INFORMATION, PROGRAMVARA,
+        PRODUKTER, TJÄNSTER OCH RELATERAD GRAFIK, INKLUSIVE ALLA UNDERFÖRSTÅDDA GARANTIER ELLER VILLKOR
+        LÄMPLIGHET FÖR ETT SÄRSKILT SYFTE, ÄGANDERÄTT OCH ICKE-INTRÅNG.&lt;/p&gt;
+        &lt;p&gt;I den utsträckning som tillåts enligt tillämplig lag, ska inte under några omständigheter [Portal:PortalName]
+        och/eller dess leverantörer vara ansvariga för eventuella direkta, indirekta, straffrättsliga, tillfälliga, speciella,
+        FÖLJDSKADOR ELLER NÅGRA SOM HELST SKADOR, INKLUSIVE, UTAN BEGRÄNSNING, SKADOR
+        förlust av användning, data eller vinst, som uppstår ur eller på något sätt är kopplat till
+        ANVÄNDNING ELLER PRESTANDA AV [Portal:PortalName] WEBBPLATSEN, MED FÖRSENING ELLER OFÖRMÅGA
+        ANVÄNDA WEBBPLATSEN [Portal:PortalName] WEBBPLATSEN ELLER RELATERAD TJÄNST, TILLHANDAHÅLLANDE AV ELLER
+        Underlåtenhet att tillhandahålla tjänster, eller för någon information, programvara, produkter, tjänster
+        OCH RELATERAD GRAFIK SOM FÅS GENOM [Portal:PortalName] WEBBPLATSEN ELLER PÅ ANNAT SÄTT
+        Användning av webbplatsen [Portal:PortalName] WEBBPLATSEN, OAVSETT OM DET ÄR PÅ BASIS AV KONTRAKT,
+        SKADESTÅND, FÖRSUMLIGHET, STRÄKT ANSVAR ELLER PÅ ANNAT SÄTT, ÄVEN OM [Portal:PortalName] OR
+        NÅGON AV DESS LEVERANTÖRER HAR BLIVIT INFORMERADE OM MÖJLIGHETEN FÖR SKADA. Eftersom vissa
+        STAT/JURISDIKTION TILLÅTER INTE UTESLUTANDE ELLER BEGRÄNSNING AV ANSVAR FÖR FÖLJDSKADOR ELLER
+        I vissa jurisdiktioner gäller inte ovanstående begränsning för dig. OM DU ÄR OTILLFÄLLIG
+        MED NÅGON DEL AV WEBBPLATSEN [Portal:PortalName] WEBBPLATSEN ELLER NÅGON AV DESSA VILLKOR
+        Om du inte godkänner dessa villkor, är din enda och exklusiva åtgärd att sluta använda webbplatsen. [Portal:PortalName]
+        Webbplatsen.&lt;/p&gt;
+        &lt;p&gt;Kontakta oss: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;UPPSÄGNING/ÅTKOMSTBEGRÄNSNING&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] förbehåller sig rätten att, efter eget gottfinnande, avsluta ditt konto.
+        tillgång till [Portal:PortalName] Webbplatsen och de relaterade tjänsterna eller någon del av dem
+        av dessa när som helst, utan föregående meddelande. ALLMÄNT I den utsträckning som tillåts enligt
+        Detta avtal regleras av lagarna i delstaten Washington, USA och lagen om
+        Du samtycker härmed till den exklusiva jurisdiktionen och platsen för domstolarna i San Mateo County,
+        Kalifornien, USA i alla tvister som uppstår ur eller relaterar till användningen av webbplatsen.
+        [Portal:PortalName] Webbplats. Användning av webbplatsen [Portal:PortalName] Webbplatsen är otillåten
+        i någon jurisdiktion som inte ger verkan till alla bestämmelser i dessa villkor och
+        villkor, inklusive utan begränsning denna punkt. Du samtycker till att ingen gemensam
+        (b) det inte finns något samarbete, partnerskap, anställningsförhållande eller agentförhållande mellan dig och oss;
+        [Portal:PortalName] som ett resultat av detta avtal eller användning av webbplatsen [Portal:PortalName]
+        Webbplats. [Portal:PortalName]'s utförande av detta avtal är föremål för befintliga
+        lagar och rättsliga förfaranden, och ingenting i detta avtal ska anses
+        av [Portal:PortalName]rätt att följa myndighets-, domstols- och brottsbekämpande krav
+        förfrågningar eller krav som rör din användning av webbplatsen [Portal:PortalName] Webbplats
+        eller information som tillhandahålls till eller samlas in av [Portal:PortalName] med avseende på sådana
+        användning. Om någon del av detta avtal bedöms vara ogiltig eller icke verkställbar
+        enligt gällande lag, inklusive men inte begränsat till garantifriskrivningarna
+        och ansvarsbegränsningar som anges ovan, då den ogiltiga eller icke verkställbara bestämmelsen
+        kommer att anses ersättas av en giltig, verkställbar bestämmelse som närmast matchar
+        avsikten med den ursprungliga bestämmelsen och resten av avtalet ska fortsätta att gälla.
+        i praktiken. Om inget annat anges häri utgör detta avtal hela avtalet mellan dig och oss.
+        avtal mellan användaren och [Portal:PortalName] med avseende på [Portal:PortalName]
+        Webbplatsen och den ersätter alla tidigare eller samtidiga meddelanden och förslag,
+        elektroniskt, muntligt eller skriftligt, mellan användaren och [Portal:PortalName] med
+        med avseende på [Portal:PortalName] Webbplats. En tryckt version av detta avtal
+        och av varje meddelande som ges i elektronisk form ska vara tillåtet i rättsliga eller administrativa
+        förfaranden som grundar sig på eller har samband med detta avtal i samma utsträckning som ett
+        på samma villkor som andra affärsdokument och register som ursprungligen genererats
+        och upprätthålls i tryckt form. Det är parternas uttryckliga önskan att detta avtal ska
+        Avtalet och alla tillhörande dokument ska upprättas på engelska.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Upphovsrätt och varumärken:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Allt innehåll i butikerna [Portal:PortalName] Webbplatsen är: [Portal:FooterText] och/eller
+        sina leverantörer. Alla rättigheter förbehållna.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Namnen på faktiska företag och produkter som nämns här kan vara varumärken som tillhör
+        av deras respektive ägare.&lt;/p&gt;
+        &lt;p&gt;Exempelföretag, organisationer, produkter, personer och händelser som beskrivs häri
+        Alla bilder är fiktiva. Ingen koppling till något verkligt företag, organisation, produkt, person,
+        eller händelse är avsedd eller bör härledas.&lt;/p&gt;
+        &lt;p&gt;Alla rättigheter som inte uttryckligen beviljas häri förbehålles.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Meddelanden och förfarande för att göra anspråk på upphovsrättsintrång&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Enligt titel 17, United States Code, avsnitt 512(c)(2), meddelanden om påstådda
+        Anmälan om intrång i upphovsrätten enligt amerikansk upphovsrättslagstiftning ska skickas till Service
+        Leverantörens utsedda ombud. ALLA FÖRFRÅGNINGAR SOM INTE ÄR RELEVANTA FÖR FÖLJANDE FÖRFARANDE
+        Får inget svar. Se Meddelande och förfarande för att göra anspråk på upphovsrätt
+        Överträdelse.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering av ny användare</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Datum: [Date:Current]
+Ditt namn: * [User:DisplayName]
+E- post: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering av ny användare</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Tack för att du registrerade dig på [Portal:PortalName]. Läs följande information noggrant och se till att spara detta meddelande på en säker plats för framtida referens.
+
+Adress: Västra Hamngatan 1 [Portal:URL]
+Användarnamn: [User:UserName]
+
+Dina kontouppgifter kommer att granskas av webbplatsadministratören och du kommer att få ett meddelande vid aktivering av kontot.
+
+Tack för att du skickade in en ändring.
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uppdatering av användarkonto</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Ditt användarkonto på [Portal:PortalName] har nyligen uppdaterats för att inkludera åtkomst till följande säkerhetsroll:
+
+Roll: [Custom:0]
+Beskrivning: [Custom:1]
+Datum för ikraftträdande: [Custom:2]
+Utgångsdatum: [Custom:3]
+
+Tack för att du skickade in en ändring.
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uppdatering av användarkonto</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Ditt användarkonto på [Portal:PortalName] har nyligen uppdaterats för att begränsa åtkomsten till följande säkerhetsroll:
+
+Roll: [Custom:0]
+Beskrivning: [Custom:1]
+
+Tack för att du skickade in en ändring.
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>För att återställa ditt lösenord, måste du ange ditt användarnamn och e-postadress.
+			Svara på lösenordsfrågan.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Påminnelse om lösenord</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Du har begärt en Token för återställning av lösenord från [Portal:PortalName].
+
+Logga in med följande information:
+
+Adress: Västra Hamngatan 1 [Portal:URL]
+Användarnamn:   [User:Username]
+
+Länk för att återställa lösenord: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+
+Med vänliga hälsningar,
+[Portal:PortalName]
+
+*Obs! Om du inte begärde en token för återställning av lösenord, ignorera detta meddelande.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Registreringen har godkänts för [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Tack för att du registrerade dig på [Portal:PortalName]. Din registrering har godkänts och ditt konto är nu aktivt.
+
+Adress: Västra Hamngatan 1 [Portal:URL]
+Användarnamn: [User:UserName]
+
+Tack för att du skickade in en ändring.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Meddelande om profiluppdatering</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Din profil på [Portal:PortalName] Denna sida har uppdaterats.
+
+Med vänliga hälsningar,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Avregistrera användare</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Datum: [Date:Current]
+Ditt namn: * [Profile:FirstName]
+Ditt namn: * [Profile:LastName]
+Enhet: [Profile:Unit]
+Gata: [Profile:Street]
+Stad: [Profile:City]
+Region: [Profile:Region]
+Land: [Profile:Country]
+Postnummer: 10000 [Profile:PostalCode]
+Telefon: [Profile:Telephone]
+E- post: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering av ny användare</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Vi är glada att meddela att du har lagts till som registrerad användare på [Portal:PortalName]. Läs följande information noggrant och se till att spara detta meddelande på en säker plats för framtida referens.
+
+Din e-postadress: [Portal:URL]
+Användarnamn: [User:UserName]
+
+Du kan använda följande länk för att slutföra din verifierade registrering:
+
+[Portal:FULLURL]Logga in med ditt användarnamn och lösenord.[Custom:0]&amp;Verifieringskod=[Custom:1]
+
+Tack för att du skickade in en ändring.
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Registrering av ny användare</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Vi är glada att meddela att du har lagts till som registrerad användare på [Portal:PortalName]. Läs följande information noggrant och se till att spara detta meddelande på en säker plats för framtida referens.
+
+Din e-postadress: [Portal:URL]
+Användarnamn: [User:UserName]
+
+Om du inte vet, eller inte kan komma ihåg, ditt lösenord, gå till [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] för att återställa den.
+Tack för att du skickade in en ändring.
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Anmälan om affiliate</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Kära [Custom:0],
+
+Ditt konto för [Portal:PortalName] Affiliate Program har skapats.
+
+För att börja tjäna belöningar, vänligen använd följande URL för att länka till vår webbplats:
+
+[Custom:1]
+
+Tack för att du skickade in en ändring.
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Banner: [Custom:0]
+Beskrivning: [Custom:1]
+Bild: [Custom:2]
+CPM / Kostnad: [Custom:3]
+Intryck: [Custom:4]
+Startdatum: [Custom:5]
+Slutdatum: [Custom:6]
+Antal visningar: [Custom:7]
+Klicka genom: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Datum: [Custom:0]
+Leverantörens namn: [Custom:1]
+Ditt namn: * [Custom:2]
+Ditt namn: * [Custom:3]
+Enhet: [Custom:4]
+Gata: [Custom:5]
+Stad: [Custom:6]
+Region: [Custom:7]
+Land: [Custom:8]
+Postnummer: 10000 [Custom:9]
+Telefon: [Custom:10]
+Fax: [Custom:11]
+Cell: [Custom:12]
+E- post: [Custom:13]
+Webbplats: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Ansökan om leverantör</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>Kära [Custom:0] [Custom:1],
+
+ [Custom:2], har registrerats hos oss. [Portal:PortalName].
+
+ Tack för att du skickade in en ändring.
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Ansökan om leverantör</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Användarkonto | Skånska Konstnärsförbundet</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>Ett försök gjordes att komma åt ett låst användarkonto (användarnamn: [Custom:0] ) på [Date:Current]. Du kanske vill undersöka denna fråga ytterligare...
+
+Tack för att du skickade in en ändring.
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Domännamn {0} Sidan finns inte i databasen&lt;/p&gt;
+   &lt;p&gt;Detta system stöder flera webbplatser från en enda databas / kodbas. Det görs genom att konvertera URL:en för klientwebbläsarbegäran till en giltig portalrad i databasen Portaler. Följande steg beskriver processen:&lt;/p&gt;
+    &lt;ol style="text-align: left; list-style-type: decimaltal list-style-position: utanför;"&gt;
+        &lt;li&gt;&lt;strong&gt;Webbserver bearbetning&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;När en webbserver tar emot en begäran från en klientwebbläsare jämför den filnamnstillägget på mål-URL-resurs med dess mappningar av programtillägg som definierats i IIS.&lt;/li&gt;
+                &lt;li&gt;Baserat på motsvarande matchning skickar IIS sedan begäran till den definierade körbara sökvägen (aspnet_isapi.dll för ASP.NET-begäranden).&lt;/li&gt;
+                &lt;li&gt;Motorn aspnet_isapi.dll bearbetar begäran i en ordnad serie av händelser som börjar med Application_BeginRequest.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb)&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Begäran URL tolkas baserat på "/" tecken&lt;/li&gt;
+                &lt;li&gt;Ett domännamn skapas med hjälp av vart och ett av de relevanta analyserade URL-segmenten.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Exempel:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Ditt namn: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx = Domännamn: 209.75.24.131&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Ditt namn: localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Ditt namn: www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Ditt namn: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Med hjälp av domännamnet frågar programmet databasen (PortalAlias-tabellen - kolumnen HTTPAlias) för att hitta en matchande post.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Obs! Om du installerar programmet på en fjärrserver måste du ändra värdet i fältet HTTPAlias i tabellen PortalAlias för posten med rätt PortalID, enligt de regler som definierats ovan. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN-konfigurationsfel&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;Din DNN-installation verkar ha ett problem med säkerhetsinställningarna (förmodligen behörigheter). DNN har omfattande filuppladdning kapacitet för innehåll, moduler och teman. Dessa funktioner kräver anpassade säkerhetsinställningar så att programmet kan skapa och ta bort filer på din webbplats.&lt;/p&gt;     &lt;p&gt;På din webbserver, bläddra till rotmappen för webbplatsen (C:\DotNetNuke som standard) med hjälp av Windows Explorer. Högerklicka på mappen och välj "Dela och säkerhet" från popup-menyn. Välj fliken "Säkerhet". Lägg till lämpligt användarkonto och ange lämpliga behörigheter för ASP.Net-användaren, som anges i avancerade inställningar för IIS-programpoolen som är värd för webbplatsen.&lt;/p&gt;     &lt;ul style="text-align: left; list-style-type: ingen; list-style-position: utanför;"&gt;         &lt;li&gt;&lt;strong&gt;Om du använder ett namngivet konto som inbyggt "NT AUTHORITY\N"ETWORK SERVICE"&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: cirkel;"&gt;                 &lt;li&gt;Användarkontot måste ha behörighet att läsa, skriva, läsa och köra samt ändra.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;Om du använder "ApplicationPoolIdentity" (rekommenderas)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: cirkel;"&gt;                 &lt;li&gt;Användarkonto för IIS AppPool\[AppPool Name] (ersätt [AppPool Name] IIS-programpoolen (med det verkliga namnet på IIS-programpoolen) måste ha behörigheterna Läs, Skriv, Läs och kör och Ändra.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Ett fel har uppstått.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>Bulk Email Report för '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Bulkmail- rapport&lt;/h1&gt;
+    Verksamheten startade vid: [Custom:0]&lt;br /&gt;
+    E- postmottagare: [Custom:1]&lt;br /&gt;
+    E- postmeddelanden: [Custom:2]&lt;br /&gt;
+    Operationen slutfördes: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Statusrapport: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>Verksamheten startade vid: [Custom:0]
+E- postmottagare:      [Custom:1]
+E- postmeddelanden:        [Custom:2]
+Operationen slutfördes:  [Custom:3]
+
+[Anpassad:4|Antal fel:     {0}
+Statusrapport:
+[Custom:5]
+--------------------------------
+[Anpassad: 6|Mottagare:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Inga fel uppstod vid sändningen.</value></data><data name="Return.Text" xml:space="preserve"><value>Återgå till sidan</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>Ett fel har inträffat.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Fel vid åtkomst [{0}:{1}], {0} är en okänd objektkälla token.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Fel vid åtkomst [{0}:{1}], tillgång till {1} är begränsad för datakälla {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Fel vid åtkomst [{0}:{1}], {1} är okänd för datakällan {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Distribuera modul</value></data><data name="Authentication.String" xml:space="preserve"><value>Autentisering</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MIT-licensen (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;Upphovsrätt (c) .NET Foundation och bidragsgivare&lt;/h3&gt;
+&lt;p&gt;Alla rättigheter reserverade.&lt;/p&gt;
+
+&lt;p&gt;Tillstånd beviljas härmed, utan kostnad, till varje person som erhåller en kopia av
+av denna programvara och tillhörande dokumentationsfiler ("Programvaran"), för att hantera
+i Programvaran utan begränsning, inklusive utan begränsning rättigheterna till
+använda, kopiera, ändra, sammanfoga, publicera, distribuera, underlicensiera och/eller sälja
+kopia av Programvaran och att tillåta personer till vilka Programvaran
+för att göra detta, med förbehåll för följande villkor:&lt;/p&gt;
+
+&lt;p&gt;Ovanstående copyrightmeddelande och detta tillstånd skall ingå i alla
+kopia eller väsentlig del av programvaran.&lt;/p&gt;
+
+&lt;p&gt;PROGRAMVARAN TILLHANDAHÅLLS I BEFINTLIGT SKICK, UTAN NÅGON SOM HELST GARANTI, UTTRYCKLIG ELLER UNDERFÖRSTÅDD,
+GARANTI, INKLUSIVE MEN INTE BEGRÄNSAT TILL GARANTIER FÖR SÄLJBARHET,
+LÄMPLIGHET FÖR ETT SÄRSKILT SYFTE OCH ICKE-INTRÅNG. I inget fall ska
+FÖRFATTARE ELLER UPPHOVSRÄTTSINNEHÅLLARE ANSVARAR INTE FÖR NÅGRA ANSPRÅK, SKADOR ELLER ANDRA
+ANSVAR, OAVSETT OM DET ÄR I EN KONTRAKTSFÖRSÄLJNING, SKADESTÅNDSFÖRSÄLJNING ELLER ANNAT, SOM UPPSTÅR AV,
+SOM UPPSTÅR PÅ GRUND AV ELLER I SAMBAND MED PROGRAMVARAN ELLER ANVÄNDNINGEN ELLER ANDRA
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Kunde inte ladda tema: {0}, Fel: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Uppdatering av användarkonto</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Ditt användarkonto på [Portal:PortalName] har nyligen uppdaterats för att ändra åtkomst till följande säkerhetsroll:
+
+Roll: [Custom:0]
+Beskrivning: [Custom:1]
+Datum för ikraftträdande: [Custom:2]
+Utgångsdatum: [Custom:3]
+
+Tack för att du skickade in en ändring.
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Den här cacheprovidern kräver inte funktionen PurgeCache.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Du har omdirigerats till den här standardinloggningssidan eftersom inloggningssidan som är inställd för denna webbplats inte innehåller en giltig modul för inloggning till DNN-kontot, eller så har behörigheterna inte ställts in korrekt.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Du har ändrat ditt lösenord på [Portal:PortalName].
+
+Logga in med följande information:
+
+Adress: Västra Hamngatan 1 [Portal:URL]
+Användarnamn:   [User:Username]
+
+Med vänliga hälsningar,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Lösenord uppdaterat</value></data><data name="ViewSource.Action" xml:space="preserve"><value>Utveckla</value></data><data name="EnglishName.Text" xml:space="preserve"><value>Engelska namn</value></data><data name="NativeName.Text" xml:space="preserve"><value>Inhemskt namn</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Neutral kultur</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>Avlokalisera</value></data><data name="Localize.Action" xml:space="preserve"><value>Lokalisera</value></data><data name="Translate.Action" xml:space="preserve"><value>Markera som översatt</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Markera som inte översatt</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler Admin</value></data><data name="Manage.Text" xml:space="preserve"><value>Hantera</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>Admin</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Redigera</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Om oss -</value></data><data name="//Home.String" xml:space="preserve"><value>Hem</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML Editor Manager</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Sökresultat för:</value></data><data name="//UserProfile.String" xml:space="preserve"><value>Användarprofil för 1000kr</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>Användare {1} inlämnad Bulkmail '{0}10 mg {2} mottagare. Kontrollera utskicksrapporten för misslyckade överföringar och avsändarens inkorg för returer.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail{0}' inlämnad</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>Nyheter &amp; kampanjer</value></data><data name="//OurProducts.String" xml:space="preserve"><value>Våra produkter och tjänster</value></data><data name="//Modules.Text" xml:space="preserve"><value>Moduler</value></data><data name="//Pages.Text" xml:space="preserve"><value>Sidor</value></data><data name="//Tools.Text" xml:space="preserve"><value>Verktyg</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>Tillagd RelationshipType {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>Borttagen relation {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Uppdaterad RelationshipType {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Tillagd relation {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Borttagen relation {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Uppdaterad relation {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>Tillagd UserRelationshipPreference ID {0} för användar-ID {1} och Relationship ID {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>Borttagen UserRelationshipPreference ID {0} för användar-ID {1} och Relationship ID {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>Uppdaterat UserRelationshipPreference ID {0} för användar-ID {1} och Relationship ID {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>Tillagd UserRelationship ID {0} Sök efter UserID {1}, på engelska, Relaterade produkter {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>Borttagna UserRelationship-ID {0} Sök efter UserID {1}, på engelska, Relaterade produkter {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>Uppdaterat UserRelationship-ID {0} Sök efter UserID {1}, på engelska, Relaterade produkter {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} vill vara vänner</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} vill vara vän med dig</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} följer nu dig</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Du följs nu av {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Aktivitetsflöde</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Vänner</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>Meddelanden</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Min profil -</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Nytt meddelande från {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Ämne: {0}
+
+{1}
+
+Svara inte på detta e-postmeddelande.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Portallänkar</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Logga användaren, datum och tid för varje klick</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Spåra antalet gånger som den här länken klickas på</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>Uppgraderingar av program</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Utföra allmänna uppgraderingar</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Kör skript</value></data><data name="LogStart.Text" xml:space="preserve"><value>Start </value></data><data name="LogEnd.Text" xml:space="preserve"><value>Slut </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>Behörigheter</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>- Det är... {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Släpp modul här</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Dra denna modul till en ny plats</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Flytta musen över en droppzon.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Släpp musknappen för att släppa Module här.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Stilguide</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Kontakta oss för mer information</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Filhantering och fildelning</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Den angivna sidadressen innehåller tecken som inte kan användas i en URL eller som är otillåtna tecken för en URL.   Dessa tecken har tagits bort.  Klicka på knappen Uppdatera igen för att godkänna den ändrade webbadressen.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Den skickade URL:en är inte tillgänglig.  Om du vill acceptera det föreslagna alternativet, klicka på Spara.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Problem med att visa e-post? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Klicka här för att se online.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Anmälningar&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Hantera dina prenumerationer&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Visa online&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Upphovsrätt [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Alla rättigheter förbehållna.&lt;/p&gt;
+                                    &lt;p&gt;Om du inte längre vill få e-postmeddelanden i framtiden, vänligen &lt;a href="[UNSUBSCRIBEURL]"&gt;Avsluta prenumeration&lt;/a&gt; Här.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Ditt lösenord på [Portal:PortalName] har ändrats.
+
+Kontakta webbplatsens administratör på följande e-postadress - [Portal:Email]
+
+Med vänliga hälsningar,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Lösenord uppdaterat</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Filhantering och fildelning</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Detta tillägg kräver Full Trust.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Detta tillägg kräver Reflection behörighet.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Detta tillägg kräver Web behörighet.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Acceptera&lt;/a&gt; | &lt;a href="{1}"&gt;Visa profil »&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Följ tillbaka till sidan&lt;/a&gt; | &lt;a href="{1}"&gt;Visa profil »&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Verifiera din e-postadress ändring genom att ange ditt lösenord igen.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Du har begärt en Token för återställning av lösenord från [Portal:PortalName], men ditt konto väntar på godkännande.
+Administratören för [Portal:PortalName] Vi har meddelat dig om att ditt konto har granskats och kommer att skicka ett nytt e-postmeddelande om återställning av lösenord om ditt konto godkänns.
+
+Med vänliga hälsningar,
+[Portal:PortalName]
+
+*Obs! Om du inte begärde en token för återställning av lösenord, ignorera detta meddelande.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Påminnelse om lösenord</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Följande användare har begärt en Token för återställning av lösenord från [Portal:PortalName], men användarkontot väntar på godkännande.
+Ditt namn: * [User:UserName]
+Ditt namn: * [User:DisplayName]
+
+När du har granskat användaren och om kontot är auktoriserat skickar du ett e-postmeddelande för återställning av lösenord till användaren.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Lösenordspåminnelse begärd för ej godkänd användare [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Tjänsten är inte tillgänglig</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Det finns för närvarande inga platser för denna installation.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Webbplatsen nåddes medan en installation/uppgradering pågick.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>Det pågår en installation. Försök igen senare.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>Kära [User:DisplayName],
+
+Ditt konto för [Portal:PortalName] Denna sida har blivit borttagen.
+
+Adress: Västra Hamngatan 1 [Portal:URL]
+Användarnamn: [User:UserName]
+
+Om du har några frågor, kontakta gärna administratören på [Portal:Email]
+
+Med vänliga hälsningar,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Ditt konto har blivit avstängt. [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>och,är,men,för,in,inte,sådan,att,deras,då,det,de,de,detta,var,vill,med</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>dnn, dotnetnuke</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>- Jag har den!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Läs mer om</value></data><data name="cc_message.Text" xml:space="preserve"><value>Denna webbplats använder cookies för att säkerställa att du får den bästa upplevelsen på vår webbplats.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Sidan skickades inte</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Sida{0}' är i '{1}' status och väntar på att skickas.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Godkännande av sida</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Sida{0}' är i '{1}' tillstånd och väntar på granskning och godkännande.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Sidan avvisades</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Redigeringen för sidan '{0}" förkastades, och det är nu i "{1}- Det är en stat.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Sida publicerad</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Sida{0}' har publicerats och är nu live.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Sidan har kasserats</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Redigeringar för sidan '{0}' har förkastats.</value></data><data name="Administrators.Role" xml:space="preserve"><value>Administratörer</value></data><data name="All Users.Role" xml:space="preserve"><value>Alla</value></data><data name="Superuser.Role" xml:space="preserve"><value>Superanvändare</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Oautentiserade användare</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Registrerade användare</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Overifierade användare</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Abonnenter</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Innehållsredaktörer och redaktörer</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Innehållshanterare och redaktörer</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>Administratörer kan komma åt och ändra allt innehåll på denna webbplats och kontrollera alla webbplatsinställningar. De kan hantera användarnas åtkomst till webbplatsen och även hantera andra administratörer.  Den här användartypen kan inte göra ändringar på systemnivå eller utföra privilegierade administrationsuppgifter som superanvändare kan.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Det här är en plattformshanterad roll (dvs. du kan inte lägga till eller ta bort användare från den här rollen). Denna roll representerar ALLA besökare på webbplatsen oavsett deras inloggnings-/kontostatus.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Innehållsredaktörer har tillåtelse att lägga till och ändra innehåll på denna webbplats. Den exakta funktionaliteten beror på vad modulerna som används på denna webbplats stöder.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>Innehållsansvariga kan bestämma vad som visas på webbplatsen. De kan ändra vad innehållsredaktörer har bidragit med och bestämma om detta publiceras eller inte. Den exakta funktionaliteten beror på vad modulerna som används på denna webbplats stöder.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Prenumeranter tillåter sig att kontaktas via e-post från denna webbplats. Användare kan ta bort sig själva från den här rollen så att de kan kontrollera detta.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>Superanvändare (ibland kallade värdanvändare) har "värd"-åtkomst till webbplatsen, vilket innebär att de kan komma åt och ändra innehåll från alla webbplatser i denna installation. Inklusive att lägga till och ta bort administratörer och andra superanvändare. De kan också utföra uppgifter på systemnivå, till exempel rensa cacheminnet, starta om programmet, hantera konfigurationsfiler och konfigurera globala inställningar.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Det här är en plattformshanterad roll (dvs. du kan inte tilldela användare till den här rollen). Den är avsedd att indikera användare som inte är inloggade.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Om denna webbplats använder kontoverifiering, då är alla användare som registrerar sig första delen av denna roll och inte "registrerade användare". Så snart de har verifierats (beroende på inställningen antingen genom att klicka på en e-postlänk eller av en administratör) så är användaren inte längre medlem i denna roll och blir en vanlig "registrerad användare".</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Alla användare som har ett konto på denna webbplats och (om verifiering har aktiverats) har verifierats.</value></data></root>

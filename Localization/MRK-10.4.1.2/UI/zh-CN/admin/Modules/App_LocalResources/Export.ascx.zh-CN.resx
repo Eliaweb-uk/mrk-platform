@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plFolder.Text" xml:space="preserve"><value>文件夹</value></data><data name="plFolder.Help" xml:space="preserve"><value>选择要导出文件的文件夹。</value></data><data name="plFile.Text" xml:space="preserve"><value>文件</value></data><data name="plFile.Help" xml:space="preserve"><value>输入导出文件的名称。</value></data><data name="cmdExport.Text" xml:space="preserve"><value>出口</value></data><data name="ControlTitle_exportmodule.Text" xml:space="preserve"><value>出口模块</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;出口模块&lt;/h1&gt;&lt;p&gt;管理员可以导出指定模块的内容。&lt;/p&gt;</value></data><data name="NoContent.Text" xml:space="preserve"><value>指定的模块没有任何内容。</value></data><data name="ExportNotSupported.Text" xml:space="preserve"><value>指定的模块不支持导出内容。</value></data><data name="Error.Text" xml:space="preserve"><value>导出过程中发生错误。</value></data><data name="Validation.Text" xml:space="preserve"><value>您必须指定要导出的文件夹和文件。</value></data><data name="Root.Text" xml:space="preserve"><value>根</value></data></root>

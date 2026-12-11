@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Grup Modül Ayarları</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>Göstermek istediğiniz rolleri içeren Rol Grubunu seçin.</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>Öntanımlı Rol Grubu</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>Kullanıcıların yeni gruplar oluşturmak için gidecekleri sayfayı seçin.</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>Kullanıcıların grupları filtrelemesine izin vermek için bu kutuyu işaretleyin.</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>Grup Aramasını Etkinleştir</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>Sayfa başına gösterilecek grup sayısına giriniz.</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>Grup Listesi Sayfa Boyutu</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>Grup listesi için sıralama yönünü seçin.</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>Sıralama Yönü</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>Grup listesini sıralamak için kullanılacak alanları seçin.</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>Listeyi Bu Açıdan Düzenle</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>Grup listesi görüntüsünü kişiselleştirmek için varsayılan şablonu değiştirebilirsiniz.  Ortak işaretler şunlardır: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>Grup Listesi Şablonu</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>Sadece mevcut kullanıcının ait olduğu grupları göstermek için bu kutuyu işaretleyin.</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>Sadece Kullanıcı Gruplarını Göster</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>Yeni grupların bir Grup moderatörü tarafından onaylanmasını istediğinizde bu kutuyu işaretleyin.</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>Grup Yaratımı Onay Gerekir</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>Kullanıcıların belirli bir grubu görmek için gidecekleri sayfayı seçin.</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>Grup listesi görüntüsünü kişiselleştirmek için varsayılan şablonu değiştirebilirsiniz.  Ortak işaretler şunlardır: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>Geçersiz sayfa boyutu belirtildi. (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>Modülün gösterileceği modu seçin.</value></data><data name="ViewMode.Text" xml:space="preserve"><value>Modül Görüntü Modu</value></data></root>

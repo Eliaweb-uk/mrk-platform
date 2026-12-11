@@ -1,0 +1,28 @@
+@import "~@dnnsoftware/dnn-react-common/styles/index";
+:local(.basicPackageInformation) {
+    .extension-type {
+        margin-bottom: 34px;
+    }
+    .version-dropdown {
+        width: 30%;
+        box-sizing: border-box;
+        margin-right: 5%;
+        vertical-align: bottom;
+        &:last-child {
+            margin-right: 0;
+        }
+    }
+}
+
+
+// START Persian-DnnSoftware
+.rtl :local(.basicPackageInformation) {
+  .version-dropdown {
+    margin-right: unset;
+    margin-left: 5%;
+    &:last-child {
+      margin-left: 0;
+    }
+  }
+}
+// END Persian-DnnSoftware

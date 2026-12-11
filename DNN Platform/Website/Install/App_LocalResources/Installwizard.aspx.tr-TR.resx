@@ -196,10 +196,10 @@
     <value>Dillerin Kurulumu</value>
   </data>
   <data name="InstallTitle.Text" xml:space="preserve">
-    <value>Kurulum</value>
+    <value>MRK Platform (DNN) Kurulumu</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;a class="videoLink" href="https://dnncommunity.org/How-To/-Download-and-Install" target="new"&gt;DNN Topluluğu web sitesini kontrol edin&lt;/a&gt;</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Eliaweb'i ziyaret et&lt;/a&gt;</value>
   </data>
   <data name="IsAbleToPerformDatabaseActionsCheck.Text" xml:space="preserve">
     <value>Veritabanı kullanıcısının gerekli işlemleri gerçekleştirebilme yeteneğini kontrol etme</value>
@@ -337,7 +337,7 @@
     <value>Süper Kullanıcı Oluşturma</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Web Sitesini Ziyaret Et</value>
+    <value>Web sitesini ziyaret et</value>
   </data>
   <data name="WebsiteCreation.Text" xml:space="preserve">
     <value>Web Sitesi Oluşturma</value>
@@ -355,7 +355,7 @@
     <value>Eski Dosyaları Silme</value>
   </data>
   <data name="InstallationDone.Text" xml:space="preserve">
-    <value>Tamamlandı</value>
+    <value>MRK Platform (DNN) kurulumu başarıyla tamamlandı.</value>
   </data>
   <data name="InstallingDataBaseScriptStep.Text" xml:space="preserve">
     <value>Veritabanı Betiği Yükleniyor</value>
@@ -458,10 +458,10 @@ Standart Veritabanı kurulum seçeneği mevcut değil</value>
     <value>Nesne Öneki bir harfle başlamalı ve en fazla 20 karakter olmalıdır.</value>
   </data>
   <data name="InstallationComplete.Text" xml:space="preserve">
-    <value>Kurulum Tamamlandı!</value>
+    <value>MRK Platform (DNN) kurulumu başarıyla tamamlandı.</value>
   </data>
   <data name="PageTitle.Text" xml:space="preserve">
-    <value>Kurulum</value>
+    <value>MRK Platform (DNN) Kurulumu</value>
   </data>
   <data name="TimerMinutes.Text" xml:space="preserve">
     <value>Dakika</value>
@@ -520,12 +520,6 @@ Standart Veritabanı kurulum seçeneği mevcut değil</value>
   <data name="PasswordRulesHeadText.Text" xml:space="preserve">
     <value>Şifre Politikası:</value>
   </data>
-  <data name="ConfirmPasswordUnmatched.Text" xml:space="preserve">
-    <value>Şifre eşleşmiyor</value>
-  </data>
-  <data name="ConfirmPasswordMatched.Text" xml:space="preserve">
-    <value>Şifre Eşleşti</value>
-  </data>
   <data name="UserName.Required" xml:space="preserve">
     <value>Kullanıcı adı zorunludur.</value>
   </data>
@@ -581,5 +575,11 @@ Windows Gezgini'ni kullanarak web sitenizin klasörlerine gidin ( {0} ). Klasör
   </data>
   <data name="InstallingSslStepSiteNotFound.Text" xml:space="preserve">
     <value>Site {0} bulunamadı, HTTPS ayarlanamadı</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Hangi dille başlamak istersiniz?</value>
   </data>
 </root>

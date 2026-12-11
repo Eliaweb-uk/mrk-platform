@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle.Text" xml:space="preserve"><value>{0} Тип теки</value></data><data name="ControlTitle_editfoldermapping.Text" xml:space="preserve"><value>Редагувати призначення тек</value></data><data name="Description.Text" xml:space="preserve"><value>За допомогою цього діалогового вікна ви можете визначити новий тип теки.</value></data><data name="DuplicateMappingName.Text" xml:space="preserve"><value>Вже існує відповідність з такою ж назвою.  Зміни не було збережено.</value></data><data name="FolderProviderSettings.Text" xml:space="preserve"><value>Параметри постачальника тек</value></data><data name="GeneralSettings.Text" xml:space="preserve"><value>Загальні параметри</value></data><data name="FolderProviderLabel.Help" xml:space="preserve"><value>Виберіть постачальника тек, який слід використовувати.</value></data><data name="FolderProviderLabel.Text" xml:space="preserve"><value>Надавач тек</value></data><data name="NameLabel.Help" xml:space="preserve"><value>Введіть назву цього призначення теки.</value></data><data name="NameLabel.Text" xml:space="preserve"><value>Назва</value></data><data name="RequiredFields.Text" xml:space="preserve"><value>Вказує на обов’ язкові поля.</value></data><data name="SelectFolderProvider.Text" xml:space="preserve"><value>- Виберіть постачальника тек -</value></data><data name="SyncWarning.Text" xml:space="preserve"><value>Після оновлення типу теки, буде виконано синхронізацію тек, які використовують цей тип.  Цей процес може зайняти деякий час, залежно від кількості тек, які відповідають критеріям.</value></data><data name="Update.Text" xml:space="preserve"><value>Оновити</value></data><data name="FolderProviderValidator.ErrorMessage" xml:space="preserve"><value>Потрібно вказати постачальника тек.</value></data><data name="NameValidator.ErrorMessage" xml:space="preserve"><value>Назва обов’ язковий.</value></data></root>

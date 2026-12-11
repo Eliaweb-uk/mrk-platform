@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>Erstatt symboler:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>Slå på &lt;strong&gt;Forbedret erstatning&lt;/strong&gt; for å erstatte symboler som "[object:property|format]" for objekter Tab, Module, PortalSettings eller User med de riktige miljøverdiene.&lt;br /&gt;
+        Merk: Inline redigering og modul caching vil bli deaktivert, hvis Token erstatning brukes.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>Administrer arbeidsflyter</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>Arbeidsflyt</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>Velge en arbeidsflyt for innholdspublisering</value></data><data name="chkReplace.Text" xml:space="preserve"><value>Erstatt eksisterende innstillinger?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>Innstillinger Hjelp</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>Innstillinger for HTML- modul</value></data><data name="Module.Text" xml:space="preserve"><value>Modul</value></data><data name="Page.Text" xml:space="preserve"><value>Side</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>Velg hvilket objekt denne arbeidsflyten gjelder for.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>Bruk arbeidsflyt på:</value></data><data name="Site.Text" xml:space="preserve"><value>Nettsted</value></data><data name="plDecorate.Help" xml:space="preserve"><value>Om HTML-kontrollene i innholdet skal dekoreres for å beholde samme visning på hele nettstedet.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>Bruk skjema dekorasjon:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>Definer maks lengde på beskrivelse som brukes i kjernesøk.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>Maks lengde på beskrivelse i søk:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>Du må skrive inn et antall av maks beskrivelse lengde.</value></data></root>

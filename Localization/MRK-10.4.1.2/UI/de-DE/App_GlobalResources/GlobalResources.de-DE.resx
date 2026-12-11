@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Syndikat</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Inhalt exportieren</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Inhalt importieren</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>Online Hilfe</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Hilfe</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Einstellungen</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>Löschen</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Drucken</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Aktualisieren</value></data><data name="MoveTop.Action" xml:space="preserve"><value>Top</value></data><data name="MoveUp.Action" xml:space="preserve"><value>Up</value></data><data name="MoveDown.Action" xml:space="preserve"><value>Down</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>Bottom</value></data><data name="MovePane.Action" xml:space="preserve"><value>To</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>Move</value></data><data name="//Admin.String" xml:space="preserve"><value>Admin</value></data><data name="//Host.String" xml:space="preserve"><value>Host</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Banner</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>MicroButton</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>Button</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Block</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Wolkenkratzer</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Text</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Skript</value></data><data name="View.Permission" xml:space="preserve"><value>View Module</value></data><data name="Edit.Permission" xml:space="preserve"><value>Modul bearbeiten</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Seite anzeigen</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Seite bearbeiten</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Dateien im Ordner öffnen</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Schreiben an Ordner</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Dateien im Ordner durchsuchen</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP-Konfigurationstest von [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] Wir verpflichten uns, Ihre Privatsphäre zu schützen und die neuesten Technologien zu entwickeln.
+        Wir bei 123 Chatrooms bieten Ihnen die leistungsfähigsten und sichersten Online-Erlebnisse. Diese Datenschutzerklärung
+        Gilt für die [Portal:PortalName] Diese Datenschutzerklärung regelt die Datenerfassung und -nutzung.
+        Mit der Verwendung der [Portal:PortalName] Bei Nutzung der Webseite "Astrid-Lindgren-Schule Ilsede" willigen Sie in die hier beschriebenen Verfahrensweisen ein.
+        in dieser Erklärung.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Erfassung Ihrer persönlichen Daten&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ICO speichert persönliche Daten wie Ihre E-Mail-Adresse und Ihr Passwort.
+        Adresse, Name, Privat- oder Arbeitsadresse oder Telefonnummer. [Portal:PortalName] also
+        ICO speichert anonyme demografische Informationen, die Ihnen nicht eindeutig zuzuordnen sind, wie:
+        Ihre Postleitzahl, Alter, Geschlecht, Vorlieben, Interessen und Favoriten.&lt;/p&gt;
+        &lt;p&gt;Einige Angaben über Ihre Computerhardware und Software wird automatisch von PHAKOS zusammengefasst und gespeichert.
+        Daten gesammelt von [Portal:PortalName]. Diese Informationen können Folgendes umfassen: Ihre IP-Adresse,
+        Browsertyp, Domainnamen, Zugriffszeiten und Adressen von verweisenden Websites. This
+        Diese Informationen werden von [Portal:PortalName] Für den Betrieb des Dienstes, um
+        Qualität des Dienstes zu erhalten und allgemeine Statistiken über die Nutzung bereitzustellen
+        Der Tag der Entscheidung [Portal:PortalName] Site.&lt;/p&gt;
+        &lt;p&gt;Bitte beachten Sie, dass wenn Sie persönlich identifizierbare Informationen direkt offenlegen
+        oder personenbezogene sensible Daten durch [Portal:PortalName] öffentliche Message Boards,
+        Diese Informationen können von anderen gesammelt und verwendet werden. Anmerkung: [Portal:PortalName]
+        PHAKOS liest keinesfalls Ihre privaten Online-Kommunikation.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] PHAKOS fordert Sie dazu auf, die Datenschutzerklärung der Webseiten, auf denen PHAKOS veröffentlicht wird, zu überprüfen.
+        Sie entscheiden sich für einen Link von [Portal:PortalName] So dass Sie verstehen können, wie diese
+        Webseiten sammeln, verwenden und teilen Ihre Informationen. [Portal:PortalName] ist nicht verantwortlich
+        Wir sind nicht für die Datenschutzerklärung anderer Webseiten außerhalb von 2nd wave WLAN Consulting verantwortlich. [Portal:PortalName]
+        und [Portal:PortalName] Familie von Webseiten.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Verwendung Ihrer persönlichen Daten&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ICO speichert und verwendet Ihre persönlichen Informationen, um die Website "ICO" zu betreiben. [Portal:PortalName]
+        Wir verwenden Cookies, um die Website zu verwalten und die von Ihnen angeforderten Dienste bereitzustellen. [Portal:PortalName] Auch verwendet
+        Wir verwenden Ihre persönlichen Daten, um Sie über andere Produkte und Dienstleistungen zu informieren.
+        Verfügbar ab 10.000 € [Portal:PortalName] und seine Tochtergesellschaften. [Portal:PortalName] Kann auch sein
+        Sie über Umfragen zu kontaktieren, um Ihre Meinung über aktuelle Dienstleistungen zu erheben.
+        oder von potenziellen neuen Dienstleistungen, die angeboten werden können.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Der Betreiber wird ihre Kundenliste an Dritte weder verkaufen noch vermieten.
+        [Portal:PortalName] Die 2nd wave WLAN Consulting GmbH kann Sie gelegentlich im Namen externer Unternehmen kontaktieren.
+        Wir können Ihnen Informationen über bestimmte Angebote unserer Partner zusenden, die für Sie von Interesse sein könnten. In diesen Fällen,
+        Ihre einzigartigen persönlichen identifizierbaren Informationen (E-Mail, Name, Adresse, Telefonnummer
+        Ihre E-Mail-Adresse wird nicht an Dritte weitergegeben. Darüber hinaus, [Portal:PortalName]
+        Darüber hinaus kann die Stiftung El Schaddai Daten mit vertrauenswürdigen Partnern teilen, um statistische Analysen durchzuführen.
+        Sie per E-Mail oder Post zu kontaktieren, Kundendienstleistungen zu erbringen oder Lieferungen zu arrangieren. All
+        Allen diesen Parteien ist es verboten, Ihre persönlichen Angaben zu verwenden, sofern sie nicht für das Angebot von PHAKOS benutzt werden.
+        Diese Dienstleistungen anbieten [Portal:PortalName], und sie sind verpflichtet, die
+        Die Vertraulichkeit Ihrer Informationen.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Wir verwenden oder offenbaren keine sensiblen personenbezogenen Daten, wie
+        Wir verwenden keine personenbezogenen Daten wie Rasse, Religion oder politische Zugehörigkeit ohne Ihre ausdrückliche Zustimmung.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] 2nd wave WLAN Consulting verfolgt die Spuren Ihres Besuchs innerhalb der Webseiten auf 2nd wave WLAN Consulting.
+        [Portal:PortalName], um zu bestimmen, was [Portal:PortalName] Dienstleistungen sind
+        Die beliebtesten. Diese Daten werden verwendet, um personalisierte Inhalte und Werbung zu liefern.
+        innerhalb [Portal:PortalName] Kunden, deren Verhalten darauf hindeutet, dass sie interessiert sind
+        in einem bestimmten Fachgebiet.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Die Websites werden Ihre persönlichen Daten ohne Ankündigung offenlegen,
+        Wir werden diese Informationen nur dann offenlegen, wenn wir gesetzlich dazu verpflichtet sind oder in gutem Glauben, dass eine solche Aktion
+        (a) um den gesetzlichen Vorschriften oder rechtlichen Verfahren zu entsprechen; und
+        serviert auf [Portal:PortalName] (b) um die Rechte oder die Eigentumsrechte der Gesellschaft zu schützen und zu verteidigen;
+        Eigentum von [Portal:PortalName]; und (c) unter dringenden Umständen handeln, um die
+        Die persönliche Sicherheit der Nutzer von [Portal:PortalName], oder die Öffentlichkeit.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Verwendung von Cookies&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;The [Portal:PortalName] Die Website verwendet Cookies, um Ihnen zu helfen, Ihr Online-Erlebnis zu personalisieren.
+        Erfahrung. Ein Cookie ist eine Textdatei, die von einer Webseite auf Ihrer Festplatte abgelegt wird.
+        Server. Cookies können nicht dazu verwendet werden, Programme auszuführen oder Viren auf Ihren Computer zu übertragen.
+        Cookies sind Ihnen eindeutig zugeordnet und können nur von einem Webserver in der
+        Domain, die Ihnen das Cookie ausgestellt hat.&lt;/p&gt;
+        &lt;p&gt;Einer der Hauptzwecke von Cookies ist es, eine Komfortfunktion zur Speicherung von
+        Ich brauche Zeit. Der Zweck eines Cookies ist es, dem Webserver mitzuteilen, dass Sie eine Website besucht haben.
+        Zu einer bestimmten Seite. Wenn Sie beispielsweise personalisieren [Portal:PortalName] Seiten oder
+        Registrieren Sie sich bei [Portal:PortalName] Ein Cookie hilft uns, Ihnen die bestmögliche Erfahrung zu bieten. [Portal:PortalName]
+        um Ihre spezifischen Informationen bei späteren Besuchen wiederzuerkennen. Das vereinfacht den Prozess
+        Ihre persönlichen Informationen, wie Rechnungsadressen, Lieferadressen,
+        und so weiter. Wenn Sie zu demselben zurückkehren [Portal:PortalName] Webseite, die Informationen
+        Sie können die von Ihnen zuvor angegebenen Daten wiederherstellen, sodass Sie die Website [Portal:PortalName]
+        Funktionen, die Sie angepasst haben.&lt;/p&gt;
+        &lt;p&gt;Sie haben die Möglichkeit, Cookies zu akzeptieren oder abzulehnen. Die meisten Webbrowser automatisch
+        Sie können Ihre Browsereinstellungen jedoch normalerweise ändern, um Cookies abzulehnen.
+        Wenn Sie es vorziehen. Wenn Sie Cookies ablehnen, können Sie möglicherweise nicht alle Funktionen dieser Website nutzen.
+        Die interaktiven Funktionen der [Portal:PortalName] Wir verwenden Cookies, um Ihnen den Besuch unserer Website zu erleichtern.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Sicherheit Ihrer persönlichen Daten&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Ihre persönlichen Daten vor unbefugtem Zugriff schützt,
+        Verwendung oder Offenlegung. [Portal:PortalName] Sichert die persönlich identifizierbaren Informationen
+        Sie stellen auf Computerservern in einer kontrollierten, sicheren Umgebung zur Verfügung, die vor
+        Unbefugtem Zugriff, unbefugter Nutzung oder Offenlegung. Wenn persönliche Informationen (wie Kreditkartennummern)
+        Wenn Ihre Kreditkartennummer an andere Websites übermittelt wird, ist sie durch die Verwendung von
+        Wir verwenden Verschlüsselungsverfahren wie das Secure Socket Layer (SSL) Protokoll.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Änderungen an dieser Erklärung&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Die Firma wird diese Datenschutzerklärung gelegentlich aktualisieren, um die Änderungen an der Datenschutzerklärung zu berücksichtigen.
+Unternehmen und Kunden Feedback. [Portal:PortalName] ermutigt Sie, regelmäßig
+        Bitte lesen Sie diese Erklärung, um darüber informiert zu werden, wie wir Ihre Daten verwenden. [Portal:PortalName] Schützt Ihren Computer
+        Informationen.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Kontaktinformationen für Kunden&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Die Firma PHAKOS freut sich über Ihre Kommentare zu dieser Datenschutzerklärung.
+        Wenn du glaubst, dass [Portal:PortalName] Wenn Sie wissen, dass sich eine Website nicht an diese Erklärung gehalten hat,
+        Kontakt [Portal:PortalName] at &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Wir werden wirtschaftlich angemessene Anstrengungen unternehmen, um die Ursache des Fehlers unverzüglich zu ermitteln und zu beheben.
+        Problem.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Portal-Anmeldung</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihre Website wurde erstellt. Bitte lesen Sie die folgenden Informationen sorgfältig durch und speichern Sie diese Nachricht für zukünftige Referenzen an einem sicheren Ort.
+
+E-Mail Adresse: * [Portal:URL]
+Benutzername: [User:UserName]
+Bitte geben Sie den Code ein: [User:VerificationCode]
+
+Bitte nutzen Sie die Gelegenheit, die Website zu besuchen, um ihren Inhalt zu überprüfen und ihre vielen Funktionen zu nutzen.
+
+Vielen Dank, wir schätzen Ihre Unterstützung...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Vereinbarung zwischen Benutzer und [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;The [Portal:PortalName] Das Portal PHAKOS besteht aus verschiedenen Webseiten, die von PHAKOS betrieben werden. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;The [Portal:PortalName] Die Website wird Ihnen unter der Bedingung angeboten, dass Sie diese Nutzungsbedingungen akzeptieren.
+        Das Portal 2nd wave WLAN Consulting wird ohne Änderung der hierin enthaltenen Bedingungen und Hinweise verwendet. Your
+        Nutzung der Website [Portal:PortalName] Ihre Nutzung der Website stellt Ihre Zustimmung zu diesen Bedingungen dar.
+        Bedingungen und Hinweise.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Änderung dieser Nutzungsbedingungen&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Das Portal 2nd wave WLAN Consulting behält sich das Recht vor, die Nutzungsbedingungen für das Portal zu ändern.
+        Unter welchem die [Portal:PortalName] Die Website wird angeboten, einschließlich, aber nicht beschränkt auf
+        Die Nutzung der Website ist ohne Angabe von Gründen untersagt. [Portal:PortalName] Webseite.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Links zu anderen Websites&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;The [Portal:PortalName] Das Portal PHAKOS kann Links auf externe Webseiten ("verlinkte Seiten") enthalten.
+        Die verlinkten Seiten stehen nicht unter der Kontrolle von PHAKOS. [Portal:PortalName] und [Portal:PortalName]
+        ICO ist nicht für den Inhalt einer verlinkten Seite verantwortlich, einschließlich, aber nicht beschränkt auf die Inhalte der verlinkten Seiten.
+        Links auf einer verlinkten Website oder Änderungen oder Aktualisierungen an einer verlinkten Website.
+        [Portal:PortalName] ist nicht verantwortlich für Webcasting oder jede andere Form der Übertragung
+        von einer verlinkten Website erhalten. [Portal:PortalName] Diese Links werden Ihnen zur Verfügung gestellt
+        Die Aufnahme eines Links bedeutet nicht, dass wir die Website oder die Inhalte unterstützen.
+        von [Portal:PortalName] Die Website ist nicht Eigentum von 2nd wave WLAN Consulting oder einer Gesellschaft mit Bezug zu deren Betreibern.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Keine rechtswidrige oder verbotene Nutzung&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Als Bedingung für die Nutzung der Website [Portal:PortalName] Website, die Sie garantieren, [Portal:PortalName]
+        Sie werden die Seite nicht verwenden. [Portal:PortalName] Website für jeden Zweck, der ungesetzlich ist
+        oder durch diese Bedingungen, Bestimmungen und Hinweise verboten ist. Sie dürfen die Website nicht verwenden, [Portal:PortalName]
+        Sie dürfen die Website nicht in einer Weise verwenden, die die Website beschädigen, deaktivieren, überlasten oder beeinträchtigen könnte. [Portal:PortalName]
+        Die Nutzung der Website oder die Nutzung und den Genuss der Website durch andere Parteien zu stören [Portal:PortalName]
+        Webseite. Sie dürfen keine Materialien oder Informationen über die Website von 2nd wave WLAN Consulting beziehen oder versuchen, diese zu beziehen.
+        Mittel, die nicht absichtlich durch die Website zur Verfügung gestellt oder bereitgestellt werden. [Portal:PortalName]
+        Webseiten der SPD.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Nutzung von Kommunikationsdiensten&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;The [Portal:PortalName] Das Portal kann Bulletin Board-Dienste, Chatbereiche,
+        Newsgroups, Foren, Communities, persönliche Webseiten, Kalender und/oder andere Nachrichtendienste
+        Kommunikationsmöglichkeiten, die Ihnen ermöglichen, mit der Öffentlichkeit zu kommunizieren.
+        Kommunikationsdienste, die möglicherweise von einem Dritten angeboten werden, um mit einer Gruppe oder allgemein zu kommunizieren (zusammenfassend „Kommunikationsdienste“), stimmen Sie zu,
+        Nutzung der Kommunikationsdienste nur zum Posten, Senden und Empfangen von Nachrichten und Materialien
+        Inhalte, die angemessen sind und mit dem jeweiligen Kommunikationsdienst in Verbindung stehen. Zum Beispiel,
+        Sie stimmen zu, dass Sie bei der Nutzung eines Kommunikationsdienstes nicht die Inhalte und Informationen veröffentlichen, die
+        Wir werden nicht:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;Verleumdung, Missbrauch, Belästigung, Stalking, Drohung oder andere Verletzung der gesetzlichen Rechte (wie
+                Rechte (wie Privatsphäre und Öffentlichkeit) anderer.&lt;/li&gt;
+            &lt;li&gt;Veröffentlichen, Posten, Hochladen, Verteilen oder Verbreiten von unangemessenen, profanen, verleumderischen,
+                Verletzendes, obszönes, unanständiges oder rechtswidriges Thema, Name, Material oder Informationen.&lt;/li&gt;
+            &lt;li&gt;Dateien hochladen, die Software oder andere Materialien enthalten, die durch geistiges Eigentum geschützt sind
+                Gesetze (oder durch Rechte der Privatsphäre oder Öffentlichkeit), es sei denn, Sie besitzen oder kontrollieren die Rechte
+                oder alle notwendigen Zustimmungen erhalten haben.&lt;/li&gt;
+            &lt;li&gt;Dateien hochladen, die Viren, beschädigte Dateien oder andere ähnliche Software enthalten
+                oder Programme, die den Betrieb eines anderen Computers beschädigen können.&lt;/li&gt;
+            &lt;li&gt;Werbung oder Angebote zum Verkauf oder Kauf von Waren oder Dienstleistungen für geschäftliche Zwecke,
+                Es sei denn, der Kommunikationsdienst erlaubt solche Nachrichten ausdrücklich.&lt;/li&gt;
+            &lt;li&gt;Umfragen, Wettbewerbe, Pyramidensysteme oder Kettenbriefe durchführen oder weiterleiten.&lt;/li&gt;
+            &lt;li&gt;Herunterladen von Dateien, die von einem anderen Benutzer eines Kommunikationsdienstes veröffentlicht wurden, von dem Sie wissen, dass er sie veröffentlicht hat.
+                oder vernünftigerweise wissen sollte, nicht rechtmäßig auf diese Weise verbreitet werden kann.&lt;/li&gt;
+            &lt;li&gt;Verfälschung oder Löschung von Urheberrechtsangaben, rechtlichen oder sonstigen ordnungsgemäßen Hinweisen oder Eigentumsrechten
+                Bezeichnungen oder Etiketten des Ursprungs oder der Quelle der Software oder anderer Materialien, die in
+                In einer Datei, die hochgeladen wird.&lt;/li&gt;
+            &lt;li&gt;Einschränkung oder Verhinderung der Nutzung und des Genusses der Kommunikationsdienste durch andere Benutzer.&lt;/li&gt;
+            &lt;li&gt;Verletzung von Verhaltensregeln oder anderen Richtlinien, die für einen bestimmten Kommunikationsdienst gelten können.&lt;/li&gt;
+            &lt;li&gt;Informationen über andere, einschließlich E-Mail-Adressen, ohne deren Zustimmung zu erfassen oder anderweitig zu sammeln.&lt;/li&gt;
+            &lt;li&gt;Verletzung geltender Gesetze oder Vorschriften.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] PHAKOS hat keine Verpflichtung, die Kommunikationsdienste zu protokollieren. Allerdings,
+        [Portal:PortalName] 1.2.1. behält sich das Recht vor, Materialien zu überprüfen, die auf einer Kommunikation veröffentlicht werden.
+        Die Firma behält sich das Recht vor, Materialien nach eigenem Ermessen zu entfernen. [Portal:PortalName]
+        PHAKOS behält sich das Recht vor, aus eigener Entscheidung Ihren Zugang zu jedem oder allen Kommunikationsdiensten zu kündigen.
+        Diese Website kann jederzeit ohne Ankündigung aus beliebigem Grund geändert werden.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Wir behalten uns das Recht vor, jederzeit Informationen offenzulegen, die wir für
+        soweit dies zur Einhaltung geltender Gesetze, Vorschriften, rechtlicher Verfahren oder behördlicher Anordnungen erforderlich ist.
+        Wir behalten uns das Recht vor, Informationen oder Materialien zu bearbeiten, zu verweigern oder zu entfernen, wenn wir dies für angemessen halten.
+        Ganz oder teilweise, in [Portal:PortalName]'s alleinigem Ermessen.&lt;/p&gt;
+        &lt;p&gt;Seien Sie immer vorsichtig, wenn Sie persönlich identifizierbare Informationen über
+        Sie oder Ihre Kinder in einem Kommunikationsdienst zu veröffentlichen. [Portal:PortalName] Does
+        Wir kontrollieren oder unterstützen nicht die Inhalte, Nachrichten oder Informationen, die in einer Kommunikation gefunden werden.
+        Service und damit auch [Portal:PortalName] Ausdrücklich jede Haftung ausgeschlossen
+        Haftungsbeschränkungen hinsichtlich der Kommunikationsdienste und jeglicher Handlungen, die sich aus Ihrer Teilnahme ergeben
+        Kommunikationsdienste. Manager und Hosts sind nicht berechtigt [Portal:PortalName]
+        Ihre Ansichten spiegeln nicht unbedingt diejenigen der Website wider. [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Materialien, die in einen Kommunikationsdienst hochgeladen werden, können Einschränkungen unterliegen.
+        Nutzung, Vervielfältigung und/oder Verbreitung. Sie sind für die Einhaltung der
+        Solche Beschränkungen gelten nicht, wenn Sie die Materialien herunterladen.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Materialien zur Verfügung gestellt [Portal:PortalName] ODER GEPOSTET AUF EINEM [Portal:PortalName]
+            WEB SITE&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Wir beanspruchen kein Eigentum an den Materialien, die Sie uns zur Verfügung stellen. [Portal:PortalName]
+        (einschließlich Feedback und Vorschläge) oder veröffentlichen, hochladen, eingeben oder übermitteln Sie an eine Website von 2nd wave WLAN Consulting. [Portal:PortalName]
+        Die Website oder die damit verbundenen Dienste (zusammenfassend "Einsendungen"). Durch das Posten,
+        Durch das Hochladen, Eingeben, Bereitstellen oder Einreichen Ihrer Veröffentlichung gewähren Sie [Portal:PortalName],
+        Ihrer verbundenen Unternehmen und notwendigen Unterlizenznehmern die Erlaubnis zur Nutzung Ihrer Einsendung
+        in Verbindung mit dem Betrieb ihrer Internet-Geschäfte einschließlich, ohne
+        Beschränkung, die Rechte zu: Kopieren, verteilen, übertragen, öffentlich zeigen, öffentlich
+        Ihre Einreichung auszuführen, zu reproduzieren, zu bearbeiten, zu übersetzen und neu zu formatieren; und
+        Ihren Namen in Verbindung mit Ihrer Einsendung.&lt;/p&gt;
+        &lt;p&gt;Es wird keine Entschädigung in Bezug auf die Nutzung Ihrer Einsendung gezahlt, wie vorgesehen
+        Komm rein. [Portal:PortalName] PHAKOS ist nicht verpflichtet, Veröffentlichungen zu veröffentlichen oder zu verwenden.
+        Sie können Ihre Veröffentlichung jederzeit nach eigenem Ermessen veröffentlichen und entfernen. [Portal:PortalName]'s
+        Nach eigenem Ermessen.&lt;/p&gt;
+        &lt;p&gt;Durch das Veröffentlichen, Hochladen, Eingeben, Bereitstellen oder Einreichen Ihrer Veröffentlichung garantieren Sie, dass Sie
+        Sie erklären und versichern, dass Sie alle Rechte an Ihrer Einsendung besitzen oder anderweitig kontrollieren.
+        wie in diesem Abschnitt beschrieben, einschließlich, ohne Einschränkung, aller Rechte, die für die
+        Die Website kann Ihnen die Bereitstellung, Veröffentlichung, Hochladen, Eingabe oder Übermittlung der Beiträge ermöglichen.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Haftungsausschluss und Datenschutz&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Die Informationen, Software, Produkte und Dienstleistungen, die Bestandteil von PHAKOS sind oder hier veröffentlicht werden
+        THE [Portal:PortalName] Die Website kann Ungenauigkeiten oder typografische Fehler enthalten.
+        Änderungen werden regelmäßig zu den hierin enthaltenen Informationen hinzugefügt. [Portal:PortalName] AND/OR
+        Seine Zulieferer können Verbesserungen und/oder Änderungen an der Web-Site vornehmen. [Portal:PortalName] WEB
+        SITE JEDERZEIT. Beratung über die [Portal:PortalName] WEB SITE SOLLTEN NICHT
+        Die Informationen auf dieser Website dürfen nicht für persönliche, medizinische, rechtliche oder finanzielle Entscheidungen verwendet werden.
+        KONTAKTIEREN SIE EINEN ENTSPRECHENDEN PROFESSIONELLEN FÜR SPEZIFISCHE BERATUNG, DIE AUF IHRE SITUATION ZUSAMMENFASST IST.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] und/oder seine Lieferanten machen keine Zusagen über die Erreichbarkeit, Zeitliche Verfügbarkeit,
+        ZUVERLÄSSIGKEIT, VERFÜGBARKEIT, AKTUALITÄT UND RICHTIGKEIT DER INFORMATIONEN, SOFTWARE,
+        Produkte, Dienstleistungen und verwandte Grafiken auf der Website [Portal:PortalName] WEB
+        SITE FÜR JEDEN ZWECK. Im größtmöglichen Umfang, der durch das anwendbare Recht zulässig ist,
+        Alle Informationen, Software, Produkte, Dienstleistungen und Grafiken werden ohne Gewähr zur Verfügung gestellt.
+        IST" OHNE GEWÄHRLEISTUNG ODER BEDINGUNG JEGLICHER ART. [Portal:PortalName] UND/ODER SEINE LIEFERANTEN
+        Hiermit schließen wir alle Gewährleistungen und Bedingungen in Bezug auf diese Informationen, Software,
+        Produkte, Dienstleistungen und Grafiken, einschließlich aller stillschweigenden Gewährleistungen oder Bedingungen
+        DER MARKTGÄNGIGKEIT, DER EIGNUNG FÜR EINEN BESTIMMTEN ZWECK, DES TITELS UND DER NICHTVERLETZUNG.&lt;/p&gt;
+        &lt;p&gt;Im größtmöglichen Umfang, der durch das anwendbare Recht zulässig ist, wird in keinem Fall [Portal:PortalName]
+        UND/ODER SEINE LIEFERANTEN FÜR DIREKTE, INDIREKTIVE, STRAF-, ZUFÄLLIGE, BESONDERE,
+        Folgeschäden oder jegliche Schäden, einschließlich, ohne Einschränkung, Schäden durch
+        DIE VERLUSTE DER NUTZUNG, DATEN ODER GEWINNE, DIE AUS ODER IN VERBINDUNG MIT DER NUTZUNG DER WEBSITE ENTSTEHEN,
+        Nutzung oder Leistung der [Portal:PortalName] WEBSEITE, MIT DER VERZÖGERUNG ODER UNMÖGLICHKEIT
+        Um die Website zu nutzen [Portal:PortalName] WEBSEITE ODER VERBUNDENE DIENSTLEISTUNGEN, DIE BEREITSTELLUNG VON ODER
+        NICHT-BEREITSTELLUNG VON DIENSTLEISTUNGEN ODER FÜR INFORMATIONEN, SOFTWARE, PRODUKTE, DIENSTLEISTUNGEN
+        UND VERWENDETE GRAFIKEN, DIE DURCH DIE [Portal:PortalName] WEBSEITE ODER ANDERWEITIG
+        DIE AUS DER NUTZUNG DES WEBSITES ERGEBEN SICH [Portal:PortalName] WEBSEITE, OB AUF VERTRAGSGRUND,
+        Unerlaubte Handlung, Fahrlässigkeit, strenge Haftung oder anderweitig, auch wenn [Portal:PortalName] OR
+        Einer seiner Lieferanten wurde über die Möglichkeit von Schäden informiert. Weil einige
+        In einigen Staaten ist der Ausschluss oder die Beschränkung der Haftung für Folgeschäden nicht zulässig.
+        Da einige Staaten oder Gerichtsbarkeiten die Haftung für Folgeschäden beschränken, gilt die oben genannte Beschränkung möglicherweise nicht für Sie. Wenn Sie unzufrieden sind
+        Mit jedem Teil der Website [Portal:PortalName] WEBSEITE ODER MIT EINER DER FOLGENDEN BEDINGUNGEN
+        Bei einer Beendigung der Nutzung besteht Ihr einziges und ausschließliches Rechtsmittel darin, die Nutzung der Website einzustellen. [Portal:PortalName]
+        Webseite.&lt;/p&gt;
+        &lt;p&gt;Service-Kontakt: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Kündigung/Zugriffsbeschränkung&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Wir behalten uns das Recht vor, Ihren Zugang zu jeder Zeit und ohne Vorankündigung zu kündigen.
+        Zugang zum [Portal:PortalName] Die Website und die damit verbundenen Dienste oder Teile davon
+        Wir behalten uns das Recht vor, jederzeit ohne Ankündigung Änderungen vorzunehmen. ALLGEMEINE Im größtmöglichen Umfang, der durch
+        Diese Vereinbarung unterliegt den Gesetzen des Staates Washington, U.S.A. und der Bundesrepublik Deutschland.
+        Sie stimmen hiermit der ausschließlichen Zuständigkeit und dem Gerichtsstand der Gerichte in San Mateo County, Kalifornien, zu.
+        Kalifornien, USA, in allen Streitigkeiten, die sich aus oder im Zusammenhang mit der Nutzung der Website ergeben.
+        [Portal:PortalName] Webseite. Nutzung der Website [Portal:PortalName] Die Webseite ist nicht autorisiert
+        in einer Gerichtsbarkeit, die nicht alle Bestimmungen dieser Bedingungen wirksam macht und
+        Bedingungen, einschließlich und ohne Einschränkung dieses Absatzes. Sie stimmen zu, dass keine gemeinsame
+        (b) kein Unternehmen, Partnerschaft, Beschäftigungsverhältnis oder Agenturverhältnis zwischen Ihnen und uns besteht;
+        [Portal:PortalName] Haftungsbeschränkungen, die sich aus dieser Vereinbarung oder der Nutzung der Website ergeben [Portal:PortalName]
+        Webseite. [Portal:PortalName]Die Erfüllung dieser Vereinbarung durch die Firma ist vorbehaltlich bestehender
+        Gesetze und rechtliche Verfahrensweisen, und nichts in dieser Vereinbarung schränkt die Rechte Dritter ein.
+        von [Portal:PortalName]Das Recht von Google, Regierungs-, Gerichts- und Strafverfolgungsbehörden zu entsprechen
+        Anfragen oder Anforderungen in Bezug auf Ihre Nutzung der Website [Portal:PortalName] Webseite
+        Informationen, die an oder von uns bereitgestellt oder gesammelt werden [Portal:PortalName] In Bezug auf solche
+        Verwendung. Wenn ein Teil dieser Vereinbarung als ungültig oder nicht durchsetzbar erachtet wird,
+        gemäß geltendem Recht, einschließlich, aber nicht beschränkt auf die Garantie-Ausschlüsse
+        Die ungültige oder nicht durchsetzbare Bestimmung wird von den übrigen Bestimmungen dieser Vereinbarung getrennt.
+        Wird durch eine gültige, durchsetzbare Bestimmung ersetzt, die der ursprünglichen Bestimmung am nächsten kommt.
+        Der Sinn der ursprünglichen Bestimmung und der Rest der Vereinbarung bleiben weiterhin bestehen.
+        In Wirksamkeit. Sofern nicht anders angegeben, stellt diese Vereinbarung die gesamte Vereinbarung zwischen Ihnen und uns dar.
+        Vereinbarung zwischen dem Benutzer und [Portal:PortalName] In Bezug auf die [Portal:PortalName]
+        Webseite und ersetzt alle vorherigen oder gleichzeitigen Mitteilungen und Vorschläge,
+        elektronisch, mündlich oder schriftlich zwischen dem Nutzer und [Portal:PortalName] mit
+        Respekt vor der Natur [Portal:PortalName] Webseite. Eine gedruckte Version dieser Vereinbarung
+        Die Mitteilungen in elektronischer Form sind in gerichtlichen oder verwaltungsrechtlichen Verfahren zulässig.
+        Verfahren, die auf dieser Vereinbarung beruhen oder mit ihr in Zusammenhang stehen, in demselben Umfang
+        Unter denselben Bedingungen wie andere ursprünglich erstellte Geschäftsdokumente und Aufzeichnungen
+        In gedruckter Form gepflegt. Es ist der ausdrückliche Wunsch der Parteien, dass diese
+        Der Vertrag und alle damit verbundenen Dokumente werden in englischer Sprache erstellt.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Urheberrecht und Markenhinweise:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Alle Inhalte der Seite [Portal:PortalName] Die Webseite sind: [Portal:FooterText] und/oder
+        von seinen Lieferanten. Alle Rechte vorbehalten.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Die Namen der hier erwähnten Unternehmen und Produkte können Marken von Drittanbietern sein.
+        Marken sind Eigentum ihrer jeweiligen Inhaber.&lt;/p&gt;
+        &lt;p&gt;Die hier dargestellten Beispielunternehmen, Organisationen, Produkte, Personen und Ereignisse
+        Die Bilder sind fiktiv. Keine Verbindung mit einer realen Firma, Organisation, Produkt, Person,
+        Ein Ereignis oder eine Tatsache ist beabsichtigt oder sollte abgeleitet werden.&lt;/p&gt;
+        &lt;p&gt;Alle nicht ausdrücklich gewährten Rechte bleiben vorbehalten.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Mitteilungen und Verfahren für die Geltendmachung von Ansprüchen wegen Urheberrechtsverletzung&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Gemäß Titel 17, United States Code, Abschnitt 512(c)(2), werden Mitteilungen über beanspruchte
+        Eine Meldung über eine Urheberrechtsverletzung nach dem US-amerikanischen Urheberrechtsgesetz sollte an Service@easy-web.com gesendet werden.
+        Designierter Agent des Anbieters. ALLE ANFRAGE, DIE NICHT FÜR DAS FOLGENDE Verfahren RELEVANT SIND
+        ERHALTEN KEINE ANTWORT. Siehe Hinweis und Verfahren für die Geltendmachung von Urheberrechtsansprüchen
+        Verletzung.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Neue Benutzer registrieren</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Datum: [Date:Current]
+Name des Unternehmens: [User:DisplayName]
+E-Mail: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Neue Benutzer registrieren</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Vielen Dank für Ihre Anmeldung bei [Portal:PortalName]. Bitte lesen Sie die folgenden Informationen sorgfältig durch und speichern Sie diese Nachricht für zukünftige Referenzen an einem sicheren Ort.
+
+E-Mail Adresse: * [Portal:URL]
+Benutzername: [User:UserName]
+
+Ihre Kontodetails werden vom Administrator der Website überprüft und Sie erhalten eine Benachrichtigung, sobald Ihr Konto aktiviert wurde.
+
+Vielen Dank, wir schätzen Ihre Unterstützung...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Benutzerkonto aktualisieren</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihr Benutzerkonto bei [Portal:PortalName] Das Sicherheits-Management-System wurde kürzlich aktualisiert und umfasst nun Zugriff auf die folgende Sicherheitsrolle:
+
+Rolle: [Custom:0]
+Beschreibung: 100% Polyester [Custom:1]
+Datum des Inkrafttretens: [Custom:2]
+Ablaufdatum: [Custom:3]
+
+Vielen Dank, wir schätzen Ihre Unterstützung...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Benutzerkonto aktualisieren</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihr Benutzerkonto bei [Portal:PortalName] Die Sicherheitsrolle wurde kürzlich aktualisiert, um den Zugriff auf die folgende Sicherheitsrolle einzuschränken:
+
+Rolle: [Custom:0]
+Beschreibung: 100% Polyester [Custom:1]
+
+Vielen Dank, wir schätzen Ihre Unterstützung...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>Um Ihr Passwort zurückzusetzen, müssen Sie Ihren Benutzernamen und die E-Mail-Adresse angeben.
+			Bitte beantworten Sie die Passwortfrage.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Passwort Erinnerung anfordern</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Sie haben einen Passwort-Reset-Token von [Portal:PortalName].
+
+Bitte melden Sie sich mit folgenden Informationen an:
+
+E-Mail Adresse: * [Portal:URL]
+Benutzername:   [User:Username]
+
+Link zum Zurücksetzen des Passworts: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+
+Mit freundlichen Grüßen,
+[Portal:PortalName]
+
+*Hinweis: Wenn Sie kein Token zum Zurücksetzen des Passworts angefordert haben, ignorieren Sie bitte diese Nachricht.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Die Registrierung wurde genehmigt für [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Vielen Dank für Ihre Anmeldung bei [Portal:PortalName]. Ihre Registrierung wurde genehmigt und Ihr Konto ist nun aktiv.
+
+E-Mail Adresse: * [Portal:URL]
+Benutzername: [User:UserName]
+
+Vielen Dank, wir schätzen Ihre Unterstützung.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Hinweis zur Profilaktualisierung</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihr Profil auf [Portal:PortalName] Diese Seite wurde erfolgreich aktualisiert.
+
+Mit freundlichen Grüßen,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Benutzer abmelden</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Datum: [Date:Current]
+Vorname: * [Profile:FirstName]
+Name des Unternehmens: [Profile:LastName]
+Einheit: [Profile:Unit]
+Straße: [Profile:Street]
+Stadt: [Profile:City]
+Region: [Profile:Region]
+Land: [Profile:Country]
+Postleitzahl: 10000 [Profile:PostalCode]
+Telefon: [Profile:Telephone]
+E-Mail: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Neue Benutzer registrieren</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Wir freuen uns, Ihnen mitteilen zu können, dass Sie als registrierter Benutzer zu unserem Kundenportal hinzugefügt wurden. [Portal:PortalName]. Bitte lesen Sie die folgenden Informationen sorgfältig durch und speichern Sie diese Nachricht für zukünftige Referenzen an einem sicheren Ort.
+
+E-Mail-Adresse: * [Portal:URL]
+Benutzername: [User:UserName]
+
+Sie können den folgenden Link verwenden, um Ihre verifizierte Registrierung abzuschließen:
+
+[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;Verificationcode=[Custom:1]
+
+Vielen Dank, wir schätzen Ihre Unterstützung...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Neue Benutzer registrieren</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Wir freuen uns, Ihnen mitteilen zu können, dass Sie als registrierter Benutzer zu unserem Kundenportal hinzugefügt wurden. [Portal:PortalName]. Bitte lesen Sie die folgenden Informationen sorgfältig durch und speichern Sie diese Nachricht für zukünftige Referenzen an einem sicheren Ort.
+
+E-Mail-Adresse: * [Portal:URL]
+Benutzername: [User:UserName]
+
+Wenn Sie Ihr Passwort nicht kennen oder sich nicht daran erinnern können, gehen Sie bitte zu [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] Um es zurückzusetzen.
+Vielen Dank, wir schätzen Ihre Unterstützung...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Affiliate-Benachrichtigung</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Dear [Custom:0],
+
+Ihr Konto für die [Portal:PortalName] Das Partnerprogramm wurde erstellt.
+
+Um mit dem Sammeln von Prämien zu beginnen, verwenden Sie bitte die folgende URL, um auf unsere Website zu verlinken:
+
+[Custom:1]
+
+Vielen Dank für Ihre Anfrage.
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Banner: [Custom:0]
+Beschreibung: 100% Polyester [Custom:1]
+Bild: [Custom:2]
+CPM / Kosten: [Custom:3]
+Impressionen: [Custom:4]
+StartDate: [Custom:5]
+Enddatum: [Custom:6]
+Ansichten: [Custom:7]
+Click Throughs: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Datum: [Custom:0]
+Name des Herstellers: [Custom:1]
+Vorname: * [Custom:2]
+Name des Unternehmens: [Custom:3]
+Einheit: [Custom:4]
+Straße: [Custom:5]
+Stadt: [Custom:6]
+Region: [Custom:7]
+Land: [Custom:8]
+Postleitzahl: 10000 [Custom:9]
+Telefon: [Custom:10]
+Fax: [Custom:11]
+Zelle: [Custom:12]
+E-Mail: [Custom:13]
+Website: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Anwendung für Hersteller</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>Dear [Custom:0] [Custom:1],
+
+ [Custom:2]Diese Domain wurde erfolgreich registriert. [Portal:PortalName].
+
+ Vielen Dank für Ihre Anfrage.
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Anwendung für Hersteller</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Benutzerkonto sperren</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>Es wurde versucht, auf ein gesperrtes Benutzerkonto zuzugreifen (Benutzername: [Custom:0] ) auf [Date:Current]. Vielleicht möchten Sie diese Angelegenheit weiter untersuchen...
+
+Vielen Dank für Ihre Anfrage.
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Domain Name ändern {0} Die Seite existiert nicht.&lt;/p&gt;
+   &lt;p&gt;Dieses System unterstützt mehrere Websites aus einer einzigen Datenbank / Codebase. Dies wird erreicht, indem die URL der Clientbrowser-Anforderung in eine gültige Portalzeile in der Datenbanktabelle Portals konvertiert wird. Die folgenden Schritte beschreiben den Prozess:&lt;/p&gt;
+    &lt;ol style="text-align: left; list-style-type: Dezimalzahl; list-style-position: außerhalb;"&gt;
+        &lt;li&gt;&lt;strong&gt;Webserver-Verarbeitung&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Wenn ein Webserver eine Anforderung von einem Clientbrowser erhält, vergleicht er die Dateinamenerweiterung in der Ziel-URL-Ressource mit den in IIS definierten Anwendungserweiterungszuordnungen.&lt;/li&gt;
+                &lt;li&gt;Basierend auf der entsprechenden Übereinstimmung sendet IIS dann die Anforderung an den definierten ausführbaren Pfad (aspnet_isapi.dll bei ASP.NET-Anforderungen).&lt;/li&gt;
+                &lt;li&gt;Das aspnet_isapi.dll-Modul verarbeitet die Anforderung in einer geordneten Reihe von Ereignissen, die mit Application_BeginRequest beginnen.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb) - Einführung&lt;/strong&gt;&lt;br /&gt;
+            &lt;ul style="list-style-type: disc;"&gt;
+                &lt;li&gt;Die Anfrage-URL wird basierend auf dem Zeichen "/" analysiert&lt;/li&gt;
+                &lt;li&gt;Ein Domainname wird aus jedem der relevanten analysierten URL-Segmente erstellt.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Beispiele:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Domain Name: .de www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx = Domain Name: 209.75.24.131&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Domain Name: .de localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Domain Name: .de www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Domain Name: .de www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Die Anwendung fragt anhand des Domainnamens die Datenbank (PortalAlias-Tabelle - Spalte HTTPAlias) ab, um einen passenden Datensatz zu finden.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Hinweis: Wenn Sie die Anwendung auf einem Remote-Server installieren, müssen Sie den Wert des Felds HTTPAlias in der Tabelle PortalAlias für den Datensatz mit der richtigen PortalID gemäß den oben definierten Regeln ändern. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN-Konfigurationsfehler&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;Ihre DNN-Installation scheint ein Problem mit den Sicherheitseinstellungen zu haben (wahrscheinlich mit den Berechtigungen). DNN verfügt über umfangreiche Datei-Upload-Funktionen für Inhalte, Module und Themes. Diese Funktionen erfordern benutzerdefinierte Sicherheitseinstellungen, damit die Anwendung Dateien auf Ihrer Website erstellen und löschen kann.&lt;/p&gt;     &lt;p&gt;Navigieren Sie auf Ihrem Webserver mit dem Windows Explorer zum Stammordner der Website (standardmäßig C:\DotNetNuke). Klicken Sie mit der rechten Maustaste auf den Ordner und wählen Sie "Freigabe und Sicherheit" aus dem Popup-Menü. Wählen Sie den Reiter "Sicherheit". Fügen Sie das entsprechende Benutzerkonto hinzu und legen Sie die entsprechenden Berechtigungen für den ASP.Net-Benutzer fest, der in den erweiterten Einstellungen des IIS-Anwendungspools angegeben ist, der Ihre Website hostet.&lt;/p&gt;     &lt;ul style="text-align: left; list-style-type: keine; list-style-position: außerhalb;"&gt;         &lt;li&gt;&lt;strong&gt;Wenn Sie ein named account wie das integrierte "NT AUTHORITY\N"Einfach nur Service"&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: Kreis;"&gt;                 &lt;li&gt;Dem Benutzerkonto müssen die Berechtigungen Lesen, Schreiben, Lesen und Ausführen sowie Ändern erteilt werden.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;Bei Verwendung von "ApplicationPoolIdentity" (empfohlen)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: Kreis;"&gt;                 &lt;li&gt;Benutzerkonto IIS AppPool\[AppPool Name] (ersetzen [AppPool Name] Der Anwendungspool (der durch den echten Namen des IIS-Anwendungspools bezeichnet wird) muss die Berechtigungen Lesen, Schreiben, Lesen und Ausführen sowie Ändern erhalten.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Ein Fehler ist aufgetreten.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>Bulk-E-Mail-Bericht für '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Bulkmail Report&lt;/h1&gt;
+    Betriebsbeginn: [Custom:0]&lt;br /&gt;
+    EmailEmpfänger: [Custom:1]&lt;br /&gt;
+    EmailMessages: [Custom:2]&lt;br /&gt;
+    Operation abgeschlossen: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Statusbericht: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>Betriebsbeginn: [Custom:0]
+EmailEmpfänger:      [Custom:1]
+EmailMessages:        [Custom:2]
+Operation abgeschlossen:  [Custom:3]
+
+[Benutzerdefiniert:4|Anzahl der Fehler:     {0}
+Statusbericht:
+[Custom:5]
+--------------------------------
+[Benutzerdefiniert: 6|Empfänger:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Beim Senden sind keine Fehler aufgetreten.</value></data><data name="Return.Text" xml:space="preserve"><value>Zurück zur Seite</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>Es ist ein Fehler aufgetreten.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Fehler beim Zugriff [{0}:{1}], {0} Das ist ein unbekanntes Objektquelle-Token.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Fehler beim Zugriff [{0}:{1}], Zugang zu {1} ist für die Datenquelle eingeschränkt {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Fehler beim Zugriff [{0}:{1}], {1} ist für die Datenquelle unbekannt {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Modul bereitstellen</value></data><data name="Authentication.String" xml:space="preserve"><value>Authentifizierung</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;Die MIT-Lizenz (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;Copyright (c) .NET Foundation und Mitwirkende&lt;/h3&gt;
+&lt;p&gt;Alle Rechte vorbehalten.&lt;/p&gt;
+
+&lt;p&gt;Die Erlaubnis wird hiermit jeder Person, die eine Kopie erhält, kostenlos erteilt.
+Diese Software und die dazugehörigen Dokumentationsdateien (die "Software") sind für den
+an der Software ohne Einschränkung, einschließlich ohne Einschränkung der Rechte
+Verwendung, Kopie, Modifikation, Zusammenführung, Veröffentlichung, Verteilung, Unterlizenzierung und/oder Verkauf
+Kopien der Software zu erstellen und Personen, denen die Software zur Verfügung gestellt wird,
+Die Verwendung der Daten erfolgt unter den folgenden Bedingungen:&lt;/p&gt;
+
+&lt;p&gt;Der obige Copyright-Hinweis und dieser Genehmigungshinweis sind in allen
+Kopien oder wesentliche Teile der Software.&lt;/p&gt;
+
+&lt;p&gt;Die Software wird "wie besehen" ohne jegliche Gewährleistung, weder ausdrücklich noch stillschweigend, bereitgestellt.
+EINSCHLIESSLICH, ABER NICHT BESCHRÄNKT AUF DIE GEWÄHRLEISTUNGEN DER MARKTGÄNGIGKEIT,
+EIGNUNG FÜR EINEN BESTIMMTEN ZWECK UND NICHTVERLETZUNG. In keinem Fall darf die
+AUTOREN ODER URHEBERRECHTINHABER SIND FÜR JEGLICHE ANSPRÜCHE, SCHÄDEN ODER ANDERE
+HAFTUNG, OB AUF GRUND EINES VERTRAGS, EINER UNERLAUBTEN HANDLUNG ODER ANDERWEITIG, DIE SICH AUS,
+DIE SOFTWARE ODER DIE NUTZUNG ODER ANDERE GÄNGE IN DER SOFTWARE ODER DIE NUTZUNG ODER ANDERE GÄNGE IN DER SOFTWARE
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Konnte das Theme nicht laden: {0}Fehler: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Benutzerkonto aktualisieren</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihr Benutzerkonto bei [Portal:PortalName] Die Sicherheitsrolle wurde kürzlich aktualisiert, um den Zugriff auf die folgende Sicherheitsrolle zu ändern:
+
+Rolle: [Custom:0]
+Beschreibung: 100% Polyester [Custom:1]
+Datum des Inkrafttretens: [Custom:2]
+Ablaufdatum: [Custom:3]
+
+Vielen Dank, wir schätzen Ihre Unterstützung...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Dieser Caching-Anbieter erfordert nicht die PurgeCache-Funktion.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Sie wurden auf diese Standard-Anmeldeseite umgeleitet, weil die für diese Website festgelegte Anmeldeseite kein gültiges DNN Account Login Modul enthält oder die Berechtigungen nicht korrekt eingestellt wurden.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Sie haben Ihr Passwort geändert. [Portal:PortalName].
+
+Bitte melden Sie sich mit folgenden Informationen an:
+
+E-Mail Adresse: * [Portal:URL]
+Benutzername:   [User:Username]
+
+Mit freundlichen Grüßen,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Passwort aktualisiert</value></data><data name="ViewSource.Action" xml:space="preserve"><value>Develop</value></data><data name="EnglishName.Text" xml:space="preserve"><value>Englischer Name</value></data><data name="NativeName.Text" xml:space="preserve"><value>Native Name</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Neutral Culture</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>DeLocalize</value></data><data name="Localize.Action" xml:space="preserve"><value>Localize</value></data><data name="Translate.Action" xml:space="preserve"><value>Mark Translated</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Nicht übersetzt</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler Admin</value></data><data name="Manage.Text" xml:space="preserve"><value>Manage</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>Admin</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Edit</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Über uns - 1</value></data><data name="//Home.String" xml:space="preserve"><value>Home</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML Editor Manager herunterladen</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Suchergebnisse für:</value></data><data name="//UserProfile.String" xml:space="preserve"><value>Benutzerprofil von 1000</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>Benutzer {1} Eingereichte Bulkmail '{0}' to {2} Empfänger. Bitte überprüfen Sie den Sendungsbericht auf fehlgeschlagene Übertragungen und den Posteingang des Absenders auf Rücksendungen.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail{0}' eingereicht</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>Neuigkeiten &amp; Angebote</value></data><data name="//OurProducts.String" xml:space="preserve"><value>Unsere Produkte und Dienstleistungen</value></data><data name="//Modules.Text" xml:space="preserve"><value>Module</value></data><data name="//Pages.Text" xml:space="preserve"><value>Seiten</value></data><data name="//Tools.Text" xml:space="preserve"><value>Werkzeuge</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>RelationshipType hinzugefügt {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>Deleted RelationshipType {0} ID {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Aktualisierter RelationshipType {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Beziehung hinzugefügt {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Gelöschte Beziehung löschen {0} ID {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Aktualisierte Beziehung {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>Hinzugefügt UserRelationshipPreference ID {0} Benutzer-ID {1} Familien- und Beziehungs-ID {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>Gelöschte UserRelationshipPreference-ID {0} Benutzer-ID {1} Familien- und Beziehungs-ID {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>Aktualisierte UserRelationshipPreference ID {0} Benutzer-ID {1} Familien- und Beziehungs-ID {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>UserRelationship ID hinzugefügt {0} Suche nach UserID {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>Gelöschte UserRelationship-ID {0} Suche nach UserID {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>Aktualisierte UserRelationship-ID {0} Suche nach UserID {1}, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} Will Freunde sein</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} Willst du mit mir Freunde werden?</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} 10000000000 folgt dir jetzt</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Dir folgen jetzt 10 Mitglieder. {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Aktivitätsfeed</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Friends</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>Nachrichten</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Mein Profil ansehen</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Neue Nachricht von {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Betreff: {0}
+
+{1}
+
+Bitte antworten Sie nicht auf diese E-Mail.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Portal Links</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Protokollieren Sie den Benutzer, Datum und Uhrzeit für jeden Klick</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Verfolgen Sie die Anzahl der Klicks auf diesen Link</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>Upgrades für Anwendungen</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Durchführung allgemeiner Upgrades</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Skript wird ausgeführt</value></data><data name="LogStart.Text" xml:space="preserve"><value>Start </value></data><data name="LogEnd.Text" xml:space="preserve"><value>End </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>Berechtigungen</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>To {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Modul hier ablegen</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Ziehen Sie dieses Modul an eine neue Position</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Bewegen Sie die Maus über eine Dropzone.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Lassen Sie die Maustaste los, um Modul hier abzulegen.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Style Guide</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Kontaktieren Sie uns</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Dateiverwaltung und -verwaltung</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Die eingegebene Seiten-URL enthält Zeichen, die in einer URL nicht verwendet werden dürfen oder illegale Zeichen für eine URL sind.   Diese Zeichen wurden entfernt.  Klicken Sie erneut auf die Schaltfläche "Aktualisieren", um die geänderte URL zu akzeptieren.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Die von Ihnen gewählte URL ist nicht verfügbar.  Wenn Sie die vorgeschlagene Alternative akzeptieren möchten, klicken Sie bitte auf Speichern.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+&lt;html xmlns="https://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Problem beim Anzeigen von E-Mails? &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Klicken Sie hier, um online zu sehen.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Benachrichtigungen&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Verwalten Sie Ihre Abonnements&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Online ansehen&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Copyright [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Alle Rechte vorbehalten.&lt;/p&gt;
+                                    &lt;p&gt;Wenn Sie in Zukunft keine E-Mails mehr erhalten möchten, melden Sie sich bitte bei uns ab. &lt;a href="[UNSUBSCRIBEURL]"&gt;Abmelden&lt;/a&gt; Hier.&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihr Passwort auf [Portal:PortalName] Die Seite wurde geändert.
+
+Bitte kontaktieren Sie den Administrator der Seite unter folgender E-Mail-Adresse: [Portal:Email]
+
+Mit freundlichen Grüßen,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Passwort aktualisiert</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Dateiverwaltung und -verwaltung</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Diese Erweiterung erfordert Vollvertrauen.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Diese Erweiterung benötigt die Berechtigung Reflection.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Diese Erweiterung benötigt Web-Erlaubnis.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Akzeptieren&lt;/a&gt; | &lt;a href="{1}"&gt;Profil anzeigen »&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Folge uns zurück&lt;/a&gt; | &lt;a href="{1}"&gt;Profil anzeigen »&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Bitte bestätigen Sie die Änderung Ihrer E-Mail-Adresse, indem Sie Ihr Passwort erneut eingeben.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Sie haben einen Passwort-Reset-Token von [Portal:PortalName], aber Ihr Konto ist noch nicht genehmigt.
+Der Administrator für [Portal:PortalName] Wir haben Sie zur Überprüfung benachrichtigt und werden Ihnen eine weitere E-Mail zum Zurücksetzen des Passworts zusenden, wenn Ihr Konto genehmigt wird.
+
+Mit freundlichen Grüßen,
+[Portal:PortalName]
+
+*Hinweis: Wenn Sie kein Token zum Zurücksetzen des Passworts angefordert haben, ignorieren Sie bitte diese Nachricht.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Passwort Erinnerung anfordern</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Der folgende Benutzer hat ein Passwort-Reset-Token von [Portal:PortalName], aber das Benutzerkonto ist noch nicht genehmigt.
+Benutzername: * [User:UserName]
+Name des Unternehmens: [User:DisplayName]
+
+Nachdem Sie diesen Benutzer überprüft haben und das Konto autorisiert ist, senden Sie dem Benutzer erneut eine E-Mail zum Zurücksetzen des Passworts.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Passwort-Erinnerung für nicht genehmigten Benutzer angefordert [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Service nicht verfügbar</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Für diese Installation existieren derzeit keine Sites.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Der Zugriff auf die Website erfolgte während einer Installation/eines Upgrades.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>Es ist eine Installation im Gange. Bitte versuchen Sie es später noch einmal.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>Dear [User:DisplayName],
+
+Ihr Konto für [Portal:PortalName] Diese Seite wurde nicht gefunden.
+
+E-Mail Adresse: * [Portal:URL]
+Benutzername: [User:UserName]
+
+Wenn Sie Fragen haben, wenden Sie sich bitte an den Administrator unter [Portal:Email]
+
+Mit freundlichen Grüßen,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Ihr Konto wurde gesperrt. [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>und,sind,aber,für,in,nicht,so,dass,die,ihre,dann,da,diese,sie,dies,war,will,mit</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>dnn,dotnetnuke</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>Ich hab's!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Erfahren Sie mehr</value></data><data name="cc_message.Text" xml:space="preserve"><value>Diese Website verwendet Cookies, um Ihnen das beste Erlebnis auf unserer Website zu bieten.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Seite übermittelt</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Seite '{0}' ist in der '{1}' Status und wartet auf Übermittlung.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Genehmigung der Seite</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Seite '{0}' ist in der '{1}' Zustand und wartet auf Überprüfung und Genehmigung.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Seite abgelehnt</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Die Bearbeitungen für Seite '{0}' wurden abgelehnt, und es ist jetzt in '{1}- Staat.</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Seite veröffentlicht</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Seite '{0}' wurde veröffentlicht und ist jetzt live.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Seite verworfen</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Bearbeitungen für Seite '{0}' wurden verworfen.</value></data><data name="Administrators.Role" xml:space="preserve"><value>Administratoren</value></data><data name="All Users.Role" xml:space="preserve"><value>Everyone</value></data><data name="Superuser.Role" xml:space="preserve"><value>SuperUser</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Nicht authentifizierte Benutzer</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Registrierte Benutzer und Mitglieder</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Nicht verifizierte Benutzer</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Subscribers</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Content Editors</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Content Manager für Unternehmen</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>Administratoren können auf alle Inhalte dieser Website zugreifen und diese ändern sowie alle Einstellungen der Website steuern. Sie können den Benutzerzugriff auf die Website verwalten und auch andere Administratoren verwalten.  Dieser Benutzertyp kann keine Änderungen auf Systemebene vornehmen oder privilegierte Verwaltungsaufgaben ausführen, die Superuser tun können.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Dies ist eine plattformverwaltete Rolle (d. h. Sie können Benutzer nicht hinzufügen oder aus dieser Rolle entfernen). Diese Rolle repräsentiert jeden Besucher der Website, unabhängig von seinem Login-/Kontostatus.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Inhaltsredakteure dürfen Inhalte auf dieser Website hinzufügen und ändern. Die genaue Funktionalität hängt davon ab, was die auf dieser Seite verwendeten Module unterstützen.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>Content Manager können entscheiden, was auf der Website angezeigt wird. Sie können ändern, welche Inhalte Redakteure beigetragen haben und entscheiden, ob diese veröffentlicht werden oder nicht. Die genaue Funktionalität hängt davon ab, was die auf dieser Website verwendeten Module unterstützen.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Die Abonnenten erlauben sich, von dieser Website aus per E-Mail kontaktiert zu werden. Benutzer können sich selbst aus dieser Rolle entfernen, um dies zu kontrollieren.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>Superuser (manchmal auch Host-User genannt) haben "Host"-Zugriff auf die Site, was bedeutet, dass sie auf Inhalte von jeder Site dieser Installation zugreifen und diese ändern können. Einschließlich des Hinzufügens und Entfernens von Administratoren und anderen Superusern. Sie können auch Aufgaben auf Systemebene ausführen, wie das Löschen des Caches, den Neustart der Anwendung, die Verwaltung von Konfigurationsdateien und die Konfiguration globaler Einstellungen.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Dies ist eine plattformverwaltete Rolle (d. h. Sie können dieser Rolle keine Benutzer zuweisen). Es soll Benutzer kennzeichnen, die nicht eingeloggt sind.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Wenn diese Seite eine Kontoüberprüfung verwendet, dann ist jeder Benutzer, der sich registriert, der erste Teil dieser Rolle und nicht "registrierte Benutzer". Sobald sie verifiziert wurden (je nach Einstellung entweder durch Anklicken eines E-Mail-Links oder durch einen Administrator) ist der Benutzer nicht mehr Mitglied dieser Rolle und wird ein normaler "registrierter Benutzer".</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Alle Benutzer, die ein Konto auf dieser Website haben und (falls die Verifizierung aktiviert wurde) verifiziert wurden.</value></data></root>

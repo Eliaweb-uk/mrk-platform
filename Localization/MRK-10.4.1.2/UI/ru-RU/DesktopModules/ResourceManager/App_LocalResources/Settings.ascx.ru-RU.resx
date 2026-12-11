@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Параметры ResourceManager</value></data><data name="lblHomeFolder.Help" xml:space="preserve"><value>Выберите корневую папку для модуля</value></data><data name="lblHomeFolder.Text" xml:space="preserve"><value>Домашняя папка</value></data><data name="lblMode.Help" xml:space="preserve"><value>режим, в котором должен работать модуль, нормальный, групповой или пользовательский (групповой режим связывает экземпляр модуля с папкой группы, пользовательский режим связывает экземпляр модуля с папкой пользователя)</value></data><data name="lblMode.Text" xml:space="preserve"><value>Мод</value></data></root>

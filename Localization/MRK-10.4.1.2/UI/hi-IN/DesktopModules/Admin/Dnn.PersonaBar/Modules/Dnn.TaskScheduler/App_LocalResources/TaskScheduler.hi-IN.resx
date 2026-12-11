@@ -1,0 +1,334 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ContentOptions.Action" xml:space="preserve"><value>शेड्यूल स्थिति देखें</value></data><data name="ScheduleHistory.Action" xml:space="preserve"><value>शेड्यूल इतिहास देखें</value></data><data name="plType.Text" xml:space="preserve"><value>पूर्ण वर्ग नाम तथा एसेम्बली</value></data><data name="plEnabled.Text" xml:space="preserve"><value>शेड्यूल सक्षम करें</value></data><data name="plTimeLapse.Text" xml:space="preserve"><value>आवृत्ति</value></data><data name="plTimeLapse.Help" xml:space="preserve"><value>यह निर्धारित करने के लिए कि इस कार्य को कितनी बार चलाया जाएगा, समय अवधि सेट करें.</value></data><data name="Minutes.Text" xml:space="preserve"><value>मिनट्स</value></data><data name="Days.Text" xml:space="preserve"><value>दिन</value></data><data name="Hours.Text" xml:space="preserve"><value>घंटे</value></data><data name="Weeks.Text" xml:space="preserve"><value>सप्ताह</value></data><data name="Months.Text" xml:space="preserve"><value>माह</value></data><data name="Years.Text" xml:space="preserve"><value>वर्ष</value></data><data name="plRetryTimeLapse.Text" xml:space="preserve"><value>समय अंतराल फिर से कोशिश करें</value></data><data name="plRetryTimeLapse.Help" xml:space="preserve"><value>असफलता के बाद इस कार्य को फिर से चलाने के लिए समय अवधि सेट करें.</value></data><data name="plRetainHistoryNum.Text" xml:space="preserve"><value>शेड्यूल इतिहास बनाए रखें</value></data><data name="plRetainHistoryNum.Help" xml:space="preserve"><value>शेड्यूल इतिहास में रखने के लिए वस्तुओं की संख्या चुनें.</value></data><data name="plAttachToEvent.Text" xml:space="preserve"><value>घटना पर चलाएँ</value></data><data name="plAttachToEvent.Help" xml:space="preserve"><value>जब वेब अनुप्रयोग प्रारंभ हो तो इस घटना को चलाने के लिए "अनुप्रयोग प्रारंभ" चुनें. ध्यान दें कि कुछ होस्टों पर APPLICATION_END पर चलने वाली घटनाएं विश्वसनीय रूप से नहीं चल सकती हैं।</value></data><data name="None.Text" xml:space="preserve"><value>कोई नहीं</value></data><data name="All.Text" xml:space="preserve"><value>सभी</value></data><data name="APPLICATION_START.Text" xml:space="preserve"><value>APPLICATION_START</value></data><data name="plCatchUpEnabled.Text" xml:space="preserve"><value>कार्यों को पकड़ें</value></data><data name="plCatchUpEnabled.Help" xml:space="preserve"><value>इस घटना को प्रत्येक आवृत्ति के लिए एक बार चलाने के लिए इस बक्से को चेक करें जो किसी सर्वर बंद होने के दौरान मिटा दिया गया.</value></data><data name="plObjectDependencies.Text" xml:space="preserve"><value>ऑब्जेक्ट डिपेंडेंसीज़</value></data><data name="plObjectDependencies.Help" xml:space="preserve"><value>तालिका या अन्य वस्तुएँ भरें जिन पर यह घटना निर्भर है.  उदाहरण के लिए "उपयोक्ता, उपयोक्ताऑनलाइन"</value></data><data name="UpdateSuccess.Text" xml:space="preserve"><value>आपके परिवर्तन सहेजे गए.</value></data><data name="DeleteSuccess.Text" xml:space="preserve"><value>शेड्यूल वस्तु को मिटाया गया है.</value></data><data name="DeleteError.Text" xml:space="preserve"><value>शेड्यूल वस्तु को मिटा नहीं सका. कृपया बाद में कोशिश करें.</value></data><data name="ControlTitle_edit.Text" xml:space="preserve"><value>कार्य संपादित करें</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;समय सारणी के बारे में&lt;/h1&gt;&lt;p&gt;निर्दिष्ट अंतराल पर चलाने के लिए कार्यों को समय सारणी में रखता है.&lt;/p&gt;</value></data><data name="plType.Help" xml:space="preserve"><value>यह नाम एक प्राचीन नाम है जिसका अर्थ है 'अनुभव का स्थान'।  उदाहरण के लिए, "DotNetNuke.Entities.Users.PurgeUsersOnline, DOTNETNUKE"</value></data><data name="plServers.Text" xml:space="preserve"><value>सर्वर नामः</value></data><data name="plServers.Help" xml:space="preserve"><value>एकल सर्वर द्वारा समय- सारणीबद्ध कार्यों को फ़िल्टर करें या सभी कार्यों को देखने के लिए सभी चुनें.</value></data><data name="Seconds.Text" xml:space="preserve"><value>सेकण्ड</value></data><data name="plEnabled.Help" xml:space="preserve"><value>इस कार्य के लिए शेड्यूलिंग सक्षम करने के लिए इस बक्से को चेक करें.</value></data><data name="plFriendlyName.Help" xml:space="preserve"><value>शेड्यूल किए गए कार्य के लिए एक नाम भरें.</value></data><data name="plFriendlyName.Text" xml:space="preserve"><value>मित्रवत नाम</value></data><data name="cmdRun.Text" xml:space="preserve"><value>अभी चलाएँ</value></data><data name="cmdDelete.Text" xml:space="preserve"><value>मिटाएँ (D)</value></data><data name="RunNow.Text" xml:space="preserve"><value>वस्तु को तत्काल क्रियान्वयन के लिए शेड्यूल में जोड़ा गया. @ info: whatsthis</value></data><data name="TypeRequired.Text" xml:space="preserve"><value>शेड्यूल वस्तु की क़िस्म आवश्यक है.</value></data><data name="TimeLapseValidator.ErrorMessage" xml:space="preserve"><value>इसका आवृत्ति सीमा 1 से 999999 तक है।</value></data><data name="TimeLapseRequired.ErrorMessage" xml:space="preserve"><value>आपको आवृत्ति मूल्य 1 से 999999 के बीच सेट करना होगा.</value></data><data name="RetryTimeLapseValidator.ErrorMessage" xml:space="preserve"><value>इसका क्षेत्रफल १,९९,९९९ वर्ग किमी है।</value></data><data name="plScheduleStartDate.Text" xml:space="preserve"><value>प्रारंभ तिथि/समय अनुसूचित करें</value></data><data name="plScheduleStartDate.Help" xml:space="preserve"><value>शेड्यूल किए कार्य के लिए प्रारंभ तिथि/ समय भरें.  नोट: यदि सर्वर नियोजित समय पर नीचे है या अन्य कार्य पहले से ही चल रहे हैं, तो जब सर्वर ऑनलाइन वापस आएगा तब कार्य चलाया जाएगा.</value></data><data name="InvalidFrequencyAndRetry.Text" xml:space="preserve"><value>आवृत्ति तथा फिर कोशिश के लिए मान अवैध हैं क्योंकि फिर कोशिश अंतराल आवृत्ति अंतराल से अधिक है.</value></data><data name="AddContent.Action" xml:space="preserve"><value>समय सारणी में वस्तु जोड़ें</value></data><data name="Type.Header" xml:space="preserve"><value>प्रकार</value></data><data name="Enabled.Header" xml:space="preserve"><value>ENABLED</value></data><data name="Enabled.Label" xml:space="preserve"><value>सक्षम</value></data><data name="Frequency.Header" xml:space="preserve"><value>FREQUENCY</value></data><data name="RetryTimeLapse.Header" xml:space="preserve"><value>फिर से कोशिश समय समाप्त</value></data><data name="NextStart.Header" xml:space="preserve"><value>अगला प्रारंभ</value></data><data name="NextStart.Label" xml:space="preserve"><value>अगला प्रारंभ</value></data><data name="lnkHistory.Text" xml:space="preserve"><value>इतिहास</value></data><data name="TimeLapsePrefix.Text" xml:space="preserve"><value>हर</value></data><data name="Minute.Text" xml:space="preserve"><value>मिनट</value></data><data name="Hour.Text" xml:space="preserve"><value>घंटे</value></data><data name="Day.Text" xml:space="preserve"><value>दिन</value></data><data name="n/a.Text" xml:space="preserve"><value>उपलब्ध नहीं</value></data><data name="ControlTitle_.Text" xml:space="preserve"><value>समय सारणी</value></data><data name="Name.Header" xml:space="preserve"><value>कार्य नाम</value></data><data name="History.Text" xml:space="preserve"><value>इतिहास देखें</value></data><data name="Status.Text" xml:space="preserve"><value>स्थिति देखें</value></data><data name="ViewLog.Header" xml:space="preserve"><value>लॉग</value></data><data name="plSchedulerMode.Text" xml:space="preserve"><value>शेड्यूलर मोड:</value></data><data name="plSchedulerMode.Help" xml:space="preserve"><value>टाइमर विधि कार्यकारी प्रक्रिया के जीवित होने के दौरान समयबद्ध कार्यों को निष्पादित करने के लिए एक अलग थ्रेड बनाए रखती है। इसके अलावा, अनुरोध विधि कार्यों को तब निष्पादित करती है जब HTTP अनुरोध किए जाते हैं।  आप अक्षम चुनकर शेड्यूलर को भी अक्षम कर सकते हैं.</value></data><data name="Disabled.Text" xml:space="preserve"><value>अक्षम</value></data><data name="TimerMethod.Text" xml:space="preserve"><value>टाइमर विधि</value></data><data name="RequestMethod.Text" xml:space="preserve"><value>निवेदन विधि</value></data><data name="Settings.Text" xml:space="preserve"><value>विन्यास (S)</value></data><data name="plScheduleAppStartDelay.Text" xml:space="preserve"><value>शेड्यूल देरी:</value></data><data name="plScheduleAppStartDelay.Help" xml:space="preserve"><value>मिनटों की संख्या जो तंत्र को प्रतीक्षा करनी चाहिए जब यह फिर से प्रारंभ करने के बाद किसी भी समयबद्ध कार्य को चलाए. डिफ़ॉल्ट 1 मिनट है.</value></data><data name="ScheduleAppStartDelayValidation.Text" xml:space="preserve"><value>मूल्य मिनटों में होना चाहिए.</value></data><data name="Started.Header" xml:space="preserve"><value>प्रारंभ किया गया</value></data><data name="Ended.Header" xml:space="preserve"><value>समाप्त</value></data><data name="Duration.Header" xml:space="preserve"><value>अवधि (सेकण्ड)</value></data><data name="Succeeded.Header" xml:space="preserve"><value>सफल</value></data><data name="Start/End/Next Start.Header" xml:space="preserve"><value>प्रारंभ/अंत/अगला प्रारंभ</value></data><data name="Notes.Header" xml:space="preserve"><value>नोट्स</value></data><data name="ControlTitle_history.Text" xml:space="preserve"><value>कार्य इतिहास</value></data><data name="Description.Header" xml:space="preserve"><value>वर्णन</value></data><data name="Start.Header" xml:space="preserve"><value>प्रारंभ/अंत/अगला</value></data><data name="Server.Header" xml:space="preserve"><value>सर्वर पर चलाया गया</value></data><data name="lblStatusLabel.Text" xml:space="preserve"><value>स्थितिः</value></data><data name="lblMaxThreadsLabel.Text" xml:space="preserve"><value>अधिकतम थ्रेडः</value></data><data name="lblActiveThreadsLabel.Text" xml:space="preserve"><value>सक्रिय थ्रेड:</value></data><data name="lblFreeThreadsLabel.Text" xml:space="preserve"><value>मुक्त थ्रेड:</value></data><data name="lblCommand.Text" xml:space="preserve"><value>कमांडः</value></data><data name="lblProcessing.Text" xml:space="preserve"><value>वस्तुएँ प्रोसेसिंग</value></data><data name="ScheduleID.Header" xml:space="preserve"><value>ID: </value></data><data name="ObjectDependencies.Header" xml:space="preserve"><value>ऑब्जेक्ट डिपेंडेंसीज़: </value></data><data name="TriggeredBy.Header" xml:space="preserve"><value>द्वारा ट्रिगर: </value></data><data name="Thread.Header" xml:space="preserve"><value>थ्रेड: </value></data><data name="Servers.Header" xml:space="preserve"><value>सर्वर: </value></data><data name="lblQueue.Text" xml:space="preserve"><value>क़तार में वस्तुएँ</value></data><data name="Overdue.Header" xml:space="preserve"><value>देर हो चुकी (सेकण्ड): </value></data><data name="TimeRemaining.Header" xml:space="preserve"><value>बाकी समयः </value></data><data name="NoTasks.Text" xml:space="preserve"><value>कतार में कोई कार्य नहीं है</value></data><data name="NoTasksMessage.Text" xml:space="preserve"><value>जब भी आपके पास कतार में या प्रक्रिया में कार्य हों, वे यहाँ दिखाई देंगे.</value></data><data name="DisabledMessage.Text" xml:space="preserve"><value>शेड्यूलर वर्तमान में अक्षम है.</value></data><data name="ManuallyStopped.Text" xml:space="preserve"><value>शेड्यूलर स्थिति पृष्ठ से हस्तचालित रोक दिया गया</value></data><data name="cmdStart.Text" xml:space="preserve"><value>प्रारंभ</value></data><data name="cmdStop.Text" xml:space="preserve"><value>बन्द करें</value></data><data name="cmdSave.Text" xml:space="preserve"><value>सहेजें</value></data><data name="ControlTitle_status.Text" xml:space="preserve"><value>अनुसूचित स्थिति</value></data><data name="Stop.Header" xml:space="preserve"><value>बन्द करें</value></data><data name="TabTaskQueue.Text" xml:space="preserve"><value>कार्य क़तार</value></data><data name="TabScheduler.Text" xml:space="preserve"><value>SCHEDULER</value></data><data name="TabHistory.Text" xml:space="preserve"><value>HISTORY</value></data><data name="TabHistoryTitle.Text" xml:space="preserve"><value>शेड्यूल इतिहास</value></data><data name="HistoryModalTitle.Text" xml:space="preserve"><value>कार्य इतिहास: </value></data><data name="Cancel.Text" xml:space="preserve"><value>रद्द करें</value></data><data name="Update.Text" xml:space="preserve"><value>अद्यतन</value></data><data name="NOT_SET.Text" xml:space="preserve"><value>सेट नहीं</value></data><data name="WAITING_FOR_OPEN_THREAD.Text" xml:space="preserve"><value>खोले गए थ्रेड के लिए प्रतीक्षारत</value></data><data name="RUNNING_EVENT_SCHEDULE.Text" xml:space="preserve"><value>घटना समय सारणी</value></data><data name="RUNNING_TIMER_SCHEDULE.Text" xml:space="preserve"><value>चल रहा है टाइमर शेड्यूल</value></data><data name="RUNNING_REQUEST_SCHEDULE.Text" xml:space="preserve"><value>चल रहा निवेदन शेड्यूल</value></data><data name="WAITING_FOR_REQUEST.Text" xml:space="preserve"><value>निवेदन के लिए इंतजार कर रहा है</value></data><data name="SHUTTING_DOWN.Text" xml:space="preserve"><value>बंद कर रहा है</value></data><data name="STOPPED.Text" xml:space="preserve"><value>STOPPED</value></data><data name="SchedulerUpdateSuccess.Text" xml:space="preserve"><value>शेड्यूलर विन्यास सफलतापूर्वक अद्यतन किया गया.</value></data><data name="SchedulerUpdateError.Text" xml:space="preserve"><value>शेड्यूल विन्यास अद्यतन नहीं कर सका. कृपया बाद में कोशिश करें.</value></data><data name="SchedulerStartSuccess.Text" xml:space="preserve"><value>शेड्यूलर सफलतापूर्वक प्रारंभ हुआ.</value></data><data name="SchedulerStartError.Text" xml:space="preserve"><value>शेड्यूलर प्रारंभ नहीं कर सका. कृपया बाद में कोशिश करें.</value></data><data name="SchedulerStopSuccess.Text" xml:space="preserve"><value>शेड्यूलर सफलतापूर्वक रोका गया.</value></data><data name="SchedulerStopError.Text" xml:space="preserve"><value>शेड्यूलर रोक नहीं सका. कृपया बाद में कोशिश करें.</value></data><data name="StartSchedule.Text" xml:space="preserve"><value>शेड्यूल प्रारंभ करें</value></data><data name="StopSchedule.Text" xml:space="preserve"><value>शेड्यूल रोकें</value></data><data name="RecommendServers.Text" xml:space="preserve"><value>असफलताओं से बचने के लिए, यह अत्यधिक अनुशंसित है कि इस शेड्यूलर को निम्न वेब सर्वर पर चलाने के लिए सेटअप किया जाए:&lt;br/&gt;&lt;br/&gt;{0}&lt;br/&gt;&lt;br/&gt;जैसे भी हो जारी रखें?</value></data><data name="lblStartDelay.Text" xml:space="preserve"><value>शेड्यूल प्रारंभ देरी (मिनट):</value></data><data name="processing.Text" xml:space="preserve"><value>प्रोसेस कर रहा है...</value></data><data name="RunNowError.Text" xml:space="preserve"><value>इस वस्तु को शेड्यूल में जोड़ नहीं सका. कृपया बाद में कोशिश करें.</value></data><data name="DescriptionColumn.Text" xml:space="preserve"><value>DESCRIPTION</value></data><data name="RanOnServerColumn.Text" xml:space="preserve"><value>सर्वर पर चलाया गया</value></data><data name="DurationColumn.Text" xml:space="preserve"><value>अवधि (सेकण्ड)</value></data><data name="SucceededColumn.Text" xml:space="preserve"><value>SUCCEEDED</value></data><data name="StartEndColumn.Text" xml:space="preserve"><value>START/END</value></data><data name="nav_TaskScheduler.Text" xml:space="preserve"><value>शेड्यूलर</value></data><data name="ScheduleItemUpdateSuccess.Text" xml:space="preserve"><value>शेड्यूल वस्तु सफलतापूर्वक अद्यतन किया गया.</value></data><data name="ScheduleItemUpdateError.Text" xml:space="preserve"><value>शेड्यूल वस्तु अद्यतन नहीं कर सका. कृपया बाद में कोशिश करें.</value></data><data name="ScheduleItemCreateSuccess.Text" xml:space="preserve"><value>शेड्यूल वस्तु सफलतापूर्वक बनाया गया.</value></data><data name="ScheduleItemCreateError.Text" xml:space="preserve"><value>शेड्यूल वस्तु बना नहीं सका. कृपया बाद में कोशिश करें.</value></data><data name="ScheduleItemDeletedWarning.Text" xml:space="preserve"><value>क्या आप वाकई इस शेड्यूल वस्तु को मिटाना चाहते हैं?</value></data><data name="Yes.Text" xml:space="preserve"><value>हाँ</value></data><data name="No.Text" xml:space="preserve"><value>नहीं</value></data><data name="SettingsRestoreWarning.Text" xml:space="preserve"><value>क्या आप वाक़ई अपने परिवर्तनों को रद्द करना चाहते हैं?</value></data><data name="ServerTime.Text" xml:space="preserve"><value>सर्वर समय:</value></data><data name="cmdAddTask.Text" xml:space="preserve"><value>कार्य जोड़ें</value></data><data name="pageSizeOption.Text" xml:space="preserve"><value>{0} परिणाम प्रति पृष्ठ</value></data><data name="pagerSummary.Text" xml:space="preserve"><value>दिखा रहा है {0}-{1} के {2} परिणाम</value></data><data name="Servers.Text" xml:space="preserve"><value>सर्वर</value></data><data name="LessThanMinute.Text" xml:space="preserve"><value>एक मिनट से कम</value></data><data name="MinuteSingular.Text" xml:space="preserve"><value>मिनट</value></data><data name="MinutePlural.Text" xml:space="preserve"><value>मिनट</value></data><data name="HourSingular.Text" xml:space="preserve"><value>घंटे</value></data><data name="HourPlural.Text" xml:space="preserve"><value>घंटे</value></data><data name="DaySingular.Text" xml:space="preserve"><value>दिन</value></data><data name="DayPlural.Text" xml:space="preserve"><value>दिन</value></data><data name="Prompt_FetchTaskFailed.Text" xml:space="preserve"><value>कार्य विवरण प्राप्त करने में असफल. अधिक विवरण के लिए कृपया घटना लॉग देखें.</value></data><data name="Prompt_FlagCantBeEmpty.Text" xml:space="preserve"><value>जब निर्दिष्ट किया गया हो, --{0} फ्लैग खाली नहीं हो सकता.\n</value></data><data name="Prompt_FlagMustBeNumber.Text" xml:space="preserve"><value>जब निर्दिष्ट किया गया हो, --{0} फ्लैग संख्या होना चाहिए.\n</value></data><data name="Prompt_FlagMustBeTrueFalse.Text" xml:space="preserve"><value>जब निर्दिष्ट किया गया हो, --{0} फ्लैग सही या गलत होना चाहिए.\n</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>यह -{0} फ्लैग आवश्यक है.\n</value></data><data name="Prompt_ScheduleFlagRequired.Text" xml:space="preserve"><value>आपको -- के उपयोग से शेड्यूल की गई वस्तु का आईडी निर्दिष्ट करना होगा{0} फ्लैग या संख्या को प्रथम तर्क के रूप में पारित करके.\n</value></data><data name="Prompt_TaskAlreadyDisabled.Text" xml:space="preserve"><value>कार्य पहले से ही अक्षम है.</value></data><data name="Prompt_TaskAlreadyEnabled.Text" xml:space="preserve"><value>कार्य पहले से ही सक्षम है.</value></data><data name="Prompt_TaskNotFound.Text" xml:space="preserve"><value>कोई कार्य नहीं मिला {0}.</value></data><data name="Prompt_TaskFound.Text" xml:space="preserve"><value>कार्य {0} पाया गया है.</value></data><data name="Prompt_TasksFound.Text" xml:space="preserve"><value>{0} कार्य मिला.</value></data><data name="Prompt_TaskUpdated.Text" xml:space="preserve"><value>कार्य सफलतापूर्वक अद्यतन किया गया.</value></data><data name="Prompt_TaskUpdateFailed.Text" xml:space="preserve"><value>कार्य अद्यतन करने में असफल.</value></data><data name="Prompt_GetTask_Description.Text" xml:space="preserve"><value>उल्लेखित शेड्यूलर कार्य के लिए विवरण प्राप्त करता है. इनके नामों को 'अनुक्रम' या 'अनुक्रमण' के रूप में लिखा जाता है। इनका कार्य द्रव्यमान के रूप में होता है।</value></data><data name="Prompt_GetTask_FlagId.Text" xml:space="preserve"><value>वस्तु के लिए शेड्यूल आईडी जिसे आप प्राप्त करना चाहते हैं. यदि आप कमांड नाम के बाद आईडी को पहले मान के रूप में पास करते हैं, तो आपको स्पष्ट रूप से उपयोग करने की आवश्यकता नहीं है &lt;span class="mono"&gt;--id&lt;/span&gt; फ्लैग नाम.</value></data><data name="Prompt_GetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;कार्य प्राप्त करें&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    get-task 11
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    get-task --id 11
+  &lt;/code&gt;
+
+  &lt;h4&gt;परिणाम&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;शेड्यूल आईडी&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;11&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;मित्रवतName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;संदेश भेजें&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;डाउनलोड&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;डॉटनेट न्यूक. सेवाएँ. सामाजिक. संदेश. शेड्यूलर. कोरमेसेजिंग शेड्यूलर, डॉटनेट न्यूक&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;अगला प्रारंभ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 49.53&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;सक्षम&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;कैचअप&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;बनाया गया&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;प्रारंभ तिथि&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_ListTasks_Description.Text" xml:space="preserve"><value>निर्दिष्ट मानदंड के आधार पर शेड्यूल्ड कार्यों की सूची प्राप्त करता है. इनके नामों को 'अनुक्रम' या 'अनुक्रमण' के रूप में लिखा जाता है। इनका कार्य द्रव्यमान के रूप में होता है।</value></data><data name="Prompt_ListTasks_FlagEnabled.Text" xml:space="preserve"><value>जब निर्दिष्ट किया जाता है, प्रॉम्प्ट कार्यों को लौटाएगा जो सक्षम (यदि यह फ्लैग सही पर सेट है) या अक्षम (यदि यह गलत पर सेट है). यदि यह फ्लैग निर्दिष्ट नहीं है, प्रोम्प्ट कार्यों को लौटाएगा चाहे उनकी स्थिति सक्षम हो.</value></data><data name="Prompt_ListTasks_FlagName.Text" xml:space="preserve"><value>जब निर्दिष्ट किया जाए, प्रोम्प्ट कार्यों को लौटाएगा जिनका मित्रवत नाम एक्सप्रेशन से मेल खाता है. यह तारा के द्वारा वाइल्डकार्ड मेल मिलान को समर्थन देता है ( &lt;span class="mono"&gt;*&lt;/span&gt; ) शून्य (0) या अधिक अक्षरों का प्रतिनिधित्व करने के लिए.</value></data><data name="Prompt_ListTasks_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;सभी कार्य सूचीबद्ध करें&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks
+  &lt;/code&gt;
+
+  &lt;h4&gt;परिणाम&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;शेड्यूल आईडी&lt;/th&gt;
+      &lt;th&gt;मित्रवतName&lt;/th&gt;
+      &lt;th&gt;अगला प्रारंभ&lt;/th&gt;
+      &lt;th&gt;सक्षम&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;संदेश भेजें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 49.53&lt;/td&gt;
+      &lt;td&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td&gt;कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td&gt;क्लाएंट डिपेंडेंसी फ़ाइलें साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td&gt;लॉग बफर साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08:08:07.4342281-07:00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;मॉड्यूल कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 50.533&lt;/td&gt;
+      &lt;td&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;...&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;10 कार्य मिले&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;सभी सक्षम कार्यों की सूची दें&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true
+  &lt;/code&gt;
+
+  &lt;h4&gt;परिणाम&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;शेड्यूल आईडी&lt;/th&gt;
+      &lt;th&gt;मित्रवतName&lt;/th&gt;
+      &lt;th&gt;अगला प्रारंभ&lt;/th&gt;
+      &lt;th&gt;सक्षम&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;11&lt;/td&gt;
+      &lt;td&gt;संदेश भेजें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 49.53&lt;/td&gt;
+      &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td&gt;मॉड्यूल कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T08: 19: 50.533&lt;/td&gt;
+      &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td&gt;शेड्यूल इतिहास साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;6&lt;/td&gt;
+      &lt;td&gt;खोजें: साइट क्रॉलर&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 09: 09.94&lt;/td&gt;
+      &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;4 कार्य मिले&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;सभी कार्यों की सूची जिसमें नाम इस से प्रारंभ होता है &amp;quot;साफ करें&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;परिणाम&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;शेड्यूल आईडी&lt;/th&gt;
+      &lt;th&gt;मित्रवतName&lt;/th&gt;
+      &lt;th&gt;अगला प्रारंभ&lt;/th&gt;
+      &lt;th&gt;सक्षम&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;9&lt;/td&gt;
+      &lt;td class="bg-info"&gt;कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;12&lt;/td&gt;
+      &lt;td class="bg-info"&gt;क्लाएंट डिपेंडेंसी फ़ाइलें साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;4&lt;/td&gt;
+      &lt;td class="bg-info"&gt;लॉग बफर साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;मॉड्यूल कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 17: 20.48&lt;/td&gt;
+      &lt;td&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;13&lt;/td&gt;
+      &lt;td class="bg-info"&gt;आउटपुट कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;शेड्यूल इतिहास साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;1&lt;/td&gt;
+      &lt;td class="bg-info"&gt;उपयोक्ताओं को ऑनलाइन साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;7 कार्य मिले&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;
+
+  &lt;h4&gt;सभी सक्रिय कार्यों की सूची जिसमें नाम इस से प्रारंभ होता है &amp;quot;साफ करें&amp;quot;&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    list-tasks purge* --enabled true
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks true --name purge*
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    list-tasks --enabled true --name purge*
+  &lt;/code&gt;
+
+  &lt;h4&gt;परिणाम&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;शेड्यूल आईडी&lt;/th&gt;
+      &lt;th&gt;मित्रवतName&lt;/th&gt;
+      &lt;th&gt;अगला प्रारंभ&lt;/th&gt;
+      &lt;th&gt;सक्षम&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;10&lt;/td&gt;
+      &lt;td class="bg-info"&gt;मॉड्यूल कैश साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 17: 20.48&lt;/td&gt;
+      &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;3&lt;/td&gt;
+      &lt;td class="bg-info"&gt;शेड्यूल इतिहास साफ करें&lt;/td&gt;
+      &lt;td&gt;2017-01-03T08:08:10.45&lt;/td&gt;
+      &lt;td class="bg-info"&gt;सही&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="4"&gt;2 कार्य मिले&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;/tbody&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SetTask_Description.Text" xml:space="preserve"><value>उल्लेखित कार्य पर गुण सेट करें या अद्यतन करें.</value></data><data name="Prompt_SetTask_FlagEnabled.Text" xml:space="preserve"><value>जब सही हो, निर्दिष्ट कार्य सक्षम किया जाएगा. जब गलत हो तो निर्दिष्ट कार्य अक्षम किया जाएगा.</value></data><data name="Prompt_SetTask_FlagId.Text" xml:space="preserve"><value>कार्य का शेड्यूल आईडी जिसे आप अद्यतन करना चाहते हैं. आप स्पष्ट रूप से टाइप करने से बच सकते हैं &lt;span class="mono"&gt;--id&lt;/span&gt; सिर्फ शेड्यूल आईडी को प्रथम तर्क के रूप में पारित करके फ्लैग.</value></data><data name="Prompt_SetTask_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;अक्षम करें &amp;quot;शेड्यूल इतिहास साफ करें&amp;quot; कार्य&lt;/h4&gt;
+  &lt;code class="block"&gt;
+    set-task 3 --enabled false
+  &lt;/code&gt;
+  OR
+  &lt;code class="block"&gt;
+    set-task --id 3 --enabled false
+  &lt;/code&gt;
+
+  &lt;h4&gt;परिणाम&lt;/h4&gt;
+  &lt;table class="command-result-tbl"&gt;
+    &lt;tr&gt;
+      &lt;td&gt;शेड्यूल आईडी&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;3&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;मित्रवतName&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;शेड्यूल इतिहास साफ करें&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;डाउनलोड&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;गूगल.कॉम - गूगल.कॉम - गूगल.कॉम - गूगल.कॉम&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;अगला प्रारंभ&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 08: 55.2867143-07: 00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;सक्षम&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;कैचअप&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;गलत&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;बनाया गया&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;0001-01-01T00:00:00&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td&gt;प्रारंभ तिथि&lt;/td&gt;
+      &lt;td&gt;:&lt;/td&gt;
+      &lt;td&gt;2017-01-02T09: 47: 31.79&lt;/td&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+      &lt;td colspan="3"&gt;
+        1 कार्य अद्यतन किया गया
+      &lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/table&gt;</value></data><data name="Prompt_SchedulerCategory.Text" xml:space="preserve"><value>शेड्यूलर कमांड</value></data></root>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plFolder.Text" xml:space="preserve"><value>Cartella</value></data><data name="plFolder.Help" xml:space="preserve"><value>Selezionare la cartella in cui esportare il file.</value></data><data name="plFile.Text" xml:space="preserve"><value>File</value></data><data name="plFile.Help" xml:space="preserve"><value>Immettere un nome per il file di esportazione.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Esportazione</value></data><data name="ControlTitle_exportmodule.Text" xml:space="preserve"><value>Modulo di esportazione</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Modulo di esportazione&lt;/h1&gt;&lt;p&gt;Gli amministratori possono esportare contenuti per il modulo specificato.&lt;/p&gt;</value></data><data name="NoContent.Text" xml:space="preserve"><value>Il modulo specificato non ha alcun contenuto.</value></data><data name="ExportNotSupported.Text" xml:space="preserve"><value>Il modulo specificato non supporta l'esportazione di contenuti.</value></data><data name="Error.Text" xml:space="preserve"><value>Si è verificato un errore durante l'esportazione.</value></data><data name="Validation.Text" xml:space="preserve"><value>È necessario specificare una cartella e un file da esportare.</value></data><data name="Root.Text" xml:space="preserve"><value>Radice</value></data></root>

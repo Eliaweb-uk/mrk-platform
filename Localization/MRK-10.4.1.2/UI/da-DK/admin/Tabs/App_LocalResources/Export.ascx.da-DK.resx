@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Mappe:</value></data><data name="plFolder.Help" xml:space="preserve"><value>Vælg den eksportmappe, hvor skabelonen vil blive gemt.</value></data><data name="plFile.Text" xml:space="preserve"><value>Skabelonnavn:</value></data><data name="plFile.Help" xml:space="preserve"><value>Angiv et navn til sideskabelonen.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Eksport</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>Eksportér side</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Eksportér side&lt;/h1&gt;&lt;p&gt;Administratorer kan eksportere indhold til den angivne side.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Der opstod en fejl under eksporten.</value></data><data name="Validation.Text" xml:space="preserve"><value>Du skal angive en mappe og et skabelonnavn til eksport.</value></data><data name="Root.Text" xml:space="preserve"><value>Rod</value></data><data name="plDescription.Help" xml:space="preserve"><value>Indtast en beskrivelse af denne skabelon.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Beskrivelse:</value></data><data name="plContent.Help" xml:space="preserve"><value>Markér dette felt for at inkludere modulindholdet.</value></data><data name="plContent.Text" xml:space="preserve"><value>Medtag indhold:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Sideskabelonen er blevet oprettet for at &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>Du skal angive en beskrivelse af skabelonen.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>Du skal angive et filnavn til skabelonen.</value></data></root>

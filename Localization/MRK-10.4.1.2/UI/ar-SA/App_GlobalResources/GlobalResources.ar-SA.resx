@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>اتحاد</value></data><data name="ExportModule.Action" xml:space="preserve"><value>محتوى الصادرات</value></data><data name="ImportModule.Action" xml:space="preserve"><value>استيراد المحتوى</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>المساعدة على الإنترنت</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>المساعدة</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>الإعدادات</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>تحذف</value></data><data name="PrintModule.Action" xml:space="preserve"><value>الطباعة</value></data><data name="ClearCache.Action" xml:space="preserve"><value>تجديد</value></data><data name="MoveTop.Action" xml:space="preserve"><value>أعلى</value></data><data name="MoveUp.Action" xml:space="preserve"><value>إلى الأعلى</value></data><data name="MoveDown.Action" xml:space="preserve"><value>إلى الأسفل</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>أسفل</value></data><data name="MovePane.Action" xml:space="preserve"><value>إلى</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>تحرك</value></data><data name="//Admin.String" xml:space="preserve"><value>الإدارية</value></data><data name="//Host.String" xml:space="preserve"><value>المضيف</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>العلامة</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>زر صغير</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>زر</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>قطاع</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>ناطحة سحاب</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>النص</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>النص</value></data><data name="View.Permission" xml:space="preserve"><value>نموذج العرض</value></data><data name="Edit.Permission" xml:space="preserve"><value>نموذج تحرير</value></data><data name="View Tab.Permission" xml:space="preserve"><value>عرض الصفحة</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>صفحة تحرير</value></data><data name="View Folder.Permission" xml:space="preserve"><value>فتح الملفات في المجلد</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>كتابة إلى المجلد</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>تصفح الملفات في المجلد</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] اختبار تشكيل SMTP من [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] ملتزمة بحماية خصوصيتك وتطوير التكنولوجيا
+        الذي يعطيك تجربة أقوى وأمان على الإنترنت. بيان الخصوصية هذا
+        تنطبق على [Portal:PortalName] وينظم جمع البيانات واستخدامها.
+        باستخدام [Portal:PortalName] وباستخدام موقعنا، فإنك توافق على ممارسات البيانات الموصوفة في
+        في هذا البيان.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;جمع المعلومات الشخصية&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] يجمع معلومات محددة الشخصية، مثل بريدك الإلكتروني
+        العنوان، واﻻسم، وعنوان المنزل أو العمل أو رقم الهاتف. [Portal:PortalName] أيضا
+        يجمع معلومات ديموغرافية مجهولة، التي ليست فريدة من نوعها لك، مثل
+        رمزك البريدي، عمرك، جنسك، تفضيلاتك، اهتماماتك وأشياءك المفضلة&lt;/p&gt;
+        &lt;p&gt;كما توجد معلومات عن معدات وبرامج حاسوبك يتم جمعها تلقائيا من خلال موقعنا.
+        المبلغ المجمع [Portal:PortalName]. يمكن أن تشمل هذه المعلومات: عنوان بروتوكول الإنترنت الخاص بك،
+        نوع المتصفح، أسماء النطاقات، زمن الوصول وعناوين المواقع الشبكية المرجعية. هذا
+        المعلومات التي تستخدمها [Portal:PortalName] تشغيل الخدمة، إلى
+        :: الحفاظ على جودة الخدمة، وتقديم إحصاءات عامة بشأن الاستخدام
+        اللجنة اﻻستشارية لشؤون اﻹدارة والميزانية [Portal:PortalName] الموقع.&lt;/p&gt;
+        &lt;p&gt;يرجى مراعاة أنه إذا كشف عن معلومات شخصية محددة مباشرة
+        أو الحساسة شخصيا من خلال [Portal:PortalName] لوحات الرسائل العامة،
+        ويمكن أن تجمع هذه المعلومات ويستخدمها آخرون. ملاحظة: [Portal:PortalName]
+        لا تقرأ أي من اتصالاتك الخاصة على الإنترنت.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] تشجعكم على مراجعة بيانات الخصوصية الخاصة بالمواقع الشبكية التي تقوم بنقلها إلى موقعنا.
+        لقد اخترت الربط من [Portal:PortalName] لكي تستطيعوا فهم كيف أن هؤلاء
+        تقوم المواقع الشبكية بجمع واستخدام وتقاسم معلوماتك. [Portal:PortalName] ليس مسؤولا
+        بيانات الخصوصية أو غير ذلك من المحتويات على مواقع شبكية خارج موقعنا [Portal:PortalName]
+        و [Portal:PortalName] مجموعة المواقع على الشبكة العالمية.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;استخدام المعلومات الشخصية&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] نحن نجمع ونستخدم معلوماتك الشخصية لتشغيل موقعنا. [Portal:PortalName]
+        يسمح لك الموقع باستخدام ملفات تعريف الارتباط لتقديم الخدمات التي طلبتها. [Portal:PortalName] يستخدم أيضا
+        معلوماتك الشخصية المحددة لإبلاغك بالمنتجات أو الخدمات الأخرى
+        متاحة من [Portal:PortalName] )و( اﻷمم المتحدة. [Portal:PortalName] قد يشمل أيضا
+        الاتصال بك من خلال استطلاعات الرأي لإجراء بحوث حول رأيك في الخدمات الحالية
+        أو الخدمات الجديدة المحتملة التي قد تقدم.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] لا يبيع موقع توكلنا أو يؤجر أو يأجر قوائم عملائه إلى أطراف ثالثة.
+        [Portal:PortalName] قد نقوم، من حين لآخر، بالاتصال بك نيابة عن أعمال خارجية
+        - لتلقي معلومات من شركاءنا بشأن عرض معين قد يكون مثيراً لاهتمامك. وفي هذه الحالات،
+        معلوماتك الفريدة المحددة للهوية الشخصية (البريد الإلكتروني، الاسم، العنوان، رقم الهاتف)
+        )رقم( ﻻ ينقل إلى الطرف الثالث. وبالإضافة إلى ذلك، [Portal:PortalName]
+        قد تتقاسم شركة يونيفرسال البيانات مع شركاء موثوق بهم لمساعدتنا في إجراء التحليل الإحصائي،
+        أنت البريد الإلكتروني أو البريد البريدي، وتقديم دعم العملاء، أو ترتيب التسليم. جميع
+        ويحظر على هذه الأطراف الثالثة استخدام معلوماتك الشخصية إلا في الحالات التالية:
+        تقديم هذه الخدمات إلى [Portal:PortalName])١( انظر الوثيقة A/52/10.
+        سرية معلوماتك.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] لا يستخدم أو يكشف عن المعلومات الشخصية الحساسة، مثل
+        كعرق، أو دين، أو انتماءات سياسية، دون موافقتك الصريحة.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] :: يرصد المواقع الشبكية والصفحات التي يزورها عملاؤنا داخل الموقع
+        [Portal:PortalName])١( انظر الفقرة ٢٢ أعﻻه. [Portal:PortalName] الخدمات
+        الأكثر شعبية تستخدم هذه البيانات لتقديم محتوى وإعلانات مخصصة
+        داخل [Portal:PortalName] إلى العملاء الذين يشير سلوكهم إلى أنهم مهتمون
+        في مجال موضوعي معين.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] المواقع على شبكة الإنترنت سوف تكشف عن معلوماتك الشخصية، دون إشعار،
+        ولا يجوز لنا أن نقوم بذلك إلا إذا كان القانون يقتضي ذلك أو في حالة الاعتقاد بحسن نية بأن هذا الإجراء
+        (أ) الامتثال لمراسيم القانون أو الامتثال للإجراءات القانونية؛
+        يوم الخدمة [Portal:PortalName] (ب) حماية حقوق أو ملكية الغير والدفاع عنها؛
+        ممتلكات [Portal:PortalName](ج) التصرف في ظروف ملحة لحماية
+        باء - [Portal:PortalName]أو الجمهور.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;استخدام ملفات تعريف الارتباط&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;اللجنة [Portal:PortalName] يستخدم موقع "الكوكيز" لمساعدةك على جعل تجربتك على الإنترنت خاصة
+        الخبرة. &amp;quot; ملفات تعريف الارتباط &amp;quot; هي ملف نصي يوضع على قرصك الصلب بواسطة صفحة شبكية
+        الخادم. لا يمكن استخدام ملفات تعريف الارتباط لتشغيل برامج أو إيصال فيروسات إلى حاسوبك.
+        وتُخصَّص ملفات تعريف الارتباط لك بشكل فريد، ولا يمكن قراءتها إلا من قبل خادم شبكة ويب في جهازك.
+        النطاق الذي أصدر لك ملفات تعريف الارتباط.&lt;/p&gt;
+        &lt;p&gt;ومن الأغراض الرئيسية للملفات الكوكيز توفير وظيفة سهلة لحفظ المعلومات التي يقوم المستخدمون بتسجيلها.
+        وقتك. الغرض من الكوكيز هو إبلاغ خادم الشبكة بأنك قد رجعت إلى موقعنا.
+        إلى صفحة محددة. على سبيل المثال، إذا كنت تخصيص [Portal:PortalName] الصفحات، أو
+        تسجيل مع [Portal:PortalName] موقع أو خدمات، تساعد ملفات تعريف الارتباط [Portal:PortalName]
+        لذكر معلوماتكم المحددة بشأن الزيارات اللاحقة. وهذا يبسط العملية
+        تسجيل معلوماتك الشخصية، مثل عناوين الفواتير، وعناوين الشحن،
+        وهكذا دواليك. عندما تعود إلى نفسك [Portal:PortalName] الموقع على شبكة اﻹنترنت، المعلومات
+        يمكن استرجاع المعلومات التي قدمتها سابقا، لذا يمكنك بسهولة استخدام [Portal:PortalName]
+        الصفات التي قمت بتكييفها&lt;/p&gt;
+        &lt;p&gt;لديك القدرة على قبول أو رفض ملفات تعريف الارتباط. معظم متصفحات الشبكة تلقائياً
+        لا تقبل ملفات تعريف الارتباط، ولكن يمكنك عادة تعديل إعدادات متصفحك لرفض ملفات تعريف الارتباط
+        إذا كنت تفضلين إذا اخترت رفض ملفات تعريف الارتباط، قد لا تتمكن من تجربة كاملة
+        )ب( الجوانب التفاعلية للوثيقة [Portal:PortalName] خدمات أو مواقع شبكة الإنترنت التي تزورها.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;أمن المعلومات الشخصية&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] حماية معلوماتك الشخصية من الوصول غير المأذون به،
+        استخدامها أو إفشائها. [Portal:PortalName] :: حماية المعلومات الشخصية المحددة الهوية
+        توفرها على خواديم حاسوبية في بيئة آمنة ومراقبة، محمية من
+        الوصول غير المأذون به أو الاستخدام أو الكشف. عندما تكون المعلومات الشخصية (مثل بيانات الائتمان)
+        وإذا ما نقلت بياناتك الشخصية (رقم البطاقة) إلى مواقع أخرى على الشبكة، فإنها محمية باستخدام
+        )ب( استخدام طرق التشفير، مثل بروتوكول طبقة الوصلات المأمونة.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;التغييرات في هذا البيان&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] سوف نقوم من حين لآخر بتحديث هذا البيان الخاص بالخصوصية ليعكس
+الشركة وردود فعل العملاء. [Portal:PortalName] تشجعكم على أن تقوموا بصورة دورية
+        استعراض هذا البيان لمعرفة كيفية [Portal:PortalName] هو يحميك
+        المعلومات.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;معلومات الاتصال&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] يرحب موقع خدمة العملاء بتعليقاتكم بشأن هذا البيان الخاص بالخصوصية.
+        إذا كنت تعتقد أن [Portal:PortalName] لم تنضم إلى هذا البيان، يرجى
+        الاتصال [Portal:PortalName] عند &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        وسنستخدم الجهود المعقولة تجاريا لتحديد ومعالجة الأخطاء على الفور.
+        مشكلة&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] التسجيل في البوابة</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+موقعك على الانترنت قد تم إنشاؤه. يرجى قراءة المعلومات التالية بعناية والتأكد من حفظ هذه الرسالة في مكان آمن للرجوع إليها في المستقبل.
+
+عنوان الموقع الشبكي: [Portal:URL]
+اسم المستخدم: [User:UserName]
+رمز التحقق: [User:VerificationCode]
+
+ويرجى اغتنام الفرصة لزيارة الموقع الشبكي لاستعراض محتوياته والاستفادة من سماته العديدة.
+
+شكراً لكم، نحن نقدر دعمكم...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;اتفاق بين المستخدم والمتعهد [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;اللجنة [Portal:PortalName] يتكون الموقع الشبكي من صفحات شبكية مختلفة تديرها [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;اللجنة [Portal:PortalName] الموقع الشبكي متاح لكم بشرط قبولكم
+        دون تعديل الأحكام والشروط والإشعارات الواردة في هذا النص. ..كلا
+        استخدام الموارد [Portal:PortalName] يشكل الموقع موافقتك على جميع هذه الشروط،
+        الشروط والإشعارات.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;تعديل شروط الاستخدام هذه&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] يحتفظ موقعنا بالحق في تغيير الأحكام والشروط والإشعارات في أي وقت.
+        التي تقرر بموجبها [Portal:PortalName] الموقع الشبكي متاح، بما في ذلك ولكن ليس على سبيل الحصر
+        باء - الرسوم المرتبطة باستخدام المرافق [Portal:PortalName] موقع على شبكة الإنترنت.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;روابط إلى مواقع أطراف ثالثة&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;اللجنة [Portal:PortalName] قد يحتوي موقعنا على روابط إلى مواقع أخرى ("المواقع المرتبطة").
+        المواقع المرتبطة ليست تحت سيطرة شركة فيرجن للاستثمارات العقارية. [Portal:PortalName] و [Portal:PortalName]
+        لا تتحمل شركة فيرجن للاستثمار مسؤولية عن محتويات أي موقع مرتبط، بما في ذلك دون تقييد
+        أي رابط يرد في موقع مرتبط، أو أي تغييرات أو تحديثات للموقع المرتبط.
+        [Portal:PortalName] مسؤولة عن البث الشبكي أو أي شكل آخر من أشكال الإرسال
+        الواردة من أي موقع مرتبط. [Portal:PortalName] يقدم هذه الروابط لكم
+        لا يشكل إدراج أي رابط مادي بين الموقعين على الاتفاقية وبين الشركة أو أي طرف ثالث موافقة من جانب الشركة على ذلك.
+        بـاء - [Portal:PortalName] أو أي ارتباط بمشغليه.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;عدم الاستخدام غير المشروع أو المحظور&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;كشرط لاستخدامك للموقع [Portal:PortalName] الموقع، أنت توافق على [Portal:PortalName]
+        أنك لن تستخدم [Portal:PortalName] الموقع الشبكي لأي غرض غير قانوني
+        أو محظورة بموجب هذه الأحكام والشروط والإشعارات. لا يمكنك استخدام [Portal:PortalName]
+        (ج) استخدام الموقع بأي طريقة قد تؤدي إلى إتلافه أو تعطيله أو تحميله بعبء زائد أو إضعافه؛ [Portal:PortalName]
+        (ب) استخدام الموقع أو التدخل في استخدام أي طرف آخر والتمتع به؛ [Portal:PortalName]
+        موقع على شبكة الإنترنت. لا يجوز لك الحصول أو محاولة الحصول على أي مواد أو معلومات من خلال الموقع.
+        )أ( أي وسيلة لم تتح أو تنص عليها عمدا من خﻻل [Portal:PortalName]
+        المواقع الشبكية.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;استخدام خدمات الاتصالات&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;اللجنة [Portal:PortalName] قد يحتوي الموقع على خدمات لوحة الإعلانات، مناطق الدردشة،
+        مجموعات الأخبار، والمنتديات، والمجتمعات المحلية، والصفحات الشخصية على شبكة الإنترنت، والتقويمات، و/أو الرسائل الأخرى
+        أو مرافق الاتصالات المصممة لتمكينك من التواصل مع الجمهور
+        بشكل فردي أو مع مجموعة (بشكل جماعي، "خدمات الاتصال"), توافق على
+        (د) استخدام خدمات الاتصالات فقط لنشر الرسائل والمواد وإرسالها وتلقيها؛
+        (ب) التي تكون مناسبة ومتصلة بخدمة الاتصالات المعنية. وعلى سبيل المثال،
+        وتوافق على أنه عند استخدام خدمات الاتصال، فإنك لا تقوم بأي فعل أو إهمال يشكل انتهاكاً لأي من هذه الشروط.
+        لن:&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;التشهير، أو الإساءة، أو المضايقة، أو الملاحقة، أو التهديد، أو انتهاك الحقوق القانونية (مثل
+                )مثل حقوق الخصوصية والعلنية( ل&lt;0xEF&gt;&lt;0xBB&gt;&lt;0xB5&gt;خرين.&lt;/li&gt;
+            &lt;li&gt;نشر أو نشر أو تحميل أو توزيع أو نشر أي غير لائق، أو دنس، أو تشهير،
+                موضوع أو اسم أو مادة أو معلومات مخالفة للقانون أو فاحشة أو غير لائقة أو غير قانونية.&lt;/li&gt;
+            &lt;li&gt;تحميل ملفات تحتوي على برمجيات أو مواد أخرى محمية بالملكية الفكرية
+                قوانين (أو بموجب حقوق الخصوصية أو الدعاية) ما لم تمتلك أو تسيطر على الحقوق
+                أو تلقت جميع الموافقات اللازمة.&lt;/li&gt;
+            &lt;li&gt;تحميل ملفات تحتوي على فيروسات أو ملفات معطوبة أو أي برنامج آخر مماثل
+                أو برامج قد تضر بتشغيل حاسوب شخص آخر.&lt;/li&gt;
+            &lt;li&gt;:: الإعلان عن أي سلع أو خدمات لأي غرض تجاري أو عرض بيعها أو شراؤها،
+                ما لم تسمح خدمة الاتصالات هذه تحديدا بمثل هذه الرسائل.&lt;/li&gt;
+            &lt;li&gt;إجراء أو إرسال استقصاءات، أو مسابقات، أو مخططات هرمية أو رسائل متسلسلة.&lt;/li&gt;
+            &lt;li&gt;تنزيل أي ملف ينشره مستخدم آخر لخدمة الاتصالات تعرفه،
+                أو ينبغي أن يعرفها على نحو معقول، لا يمكن توزيعها بصورة قانونية بهذه الطريقة.&lt;/li&gt;
+            &lt;li&gt;تزوير أو حذف أي إشارات إلى المؤلف، أو الإشعارات القانونية أو غيرها من الإشعارات المناسبة أو حقوق الملكية
+                أو علامات تدل على منشأ أو مصدر البرمجيات أو المواد الأخرى المتضمنة في البرامجيات
+                في ملف يتم تحميله.&lt;/li&gt;
+            &lt;li&gt;تقييد أو منع أي مستخدم آخر من استخدام خدمات الاتصال والتمتع بها.&lt;/li&gt;
+            &lt;li&gt;انتهاك أي مدونة قواعد سلوك أو مبادئ توجيهية أخرى قد تكون سارية لأي خدمة اتصال معينة.&lt;/li&gt;
+            &lt;li&gt;جمع أو جمع المعلومات عن الآخرين، بما في ذلك عناوين البريد الإلكتروني، دون موافقتهم.&lt;/li&gt;
+            &lt;li&gt;انتهاك أي قوانين أو لوائح سارية.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] ليس لدى شركة يونيفرسال أي التزام برصد خدمات الاتصال. غير أن
+        [Portal:PortalName] ويحتفظ الفريق العامل بالحق في استعراض المواد المرسلة إلى
+        خدمة وإزالة أي مواد في تقديرها الخاص. [Portal:PortalName]
+        يحتفظ موقع خدمة العملاء بالحق في إنهاء وصولك إلى أي أو جميع خدمات الاتصالات.
+        في أي وقت دون إخطار لأي سبب من الأسباب.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] ويحتفظ بالحق في جميع الأوقات في الكشف عن أي معلومات
+        حسب الاقتضاء للوفاء بأي قانون أو لائحة أو عملية قانونية أو طلب حكومي
+        10-2 يجوز للموقع أن يطلب، أو أن يعدل، أو يرفض نشر أو إزالة أي معلومات أو مواد، في أي وقت.
+        أو جزئياً، في جمهورية [Portal:PortalName]حسب تقديره&lt;/p&gt;
+        &lt;p&gt;2-2-1 توخي الحذر دائماً عند إعطاء أي معلومات شخصية عن
+        لا تنشر معلومات شخصية عنك أو عن أطفالك في أي خدمة اتصال. [Portal:PortalName] يفعل
+        لا تتحكم في المحتوى أو الرسائل أو المعلومات الواردة في أي رسالة ولا تؤيدها
+        الخدمة وبالتالي [Portal:PortalName] تنفي تحديدا أي مسؤولية
+        10-2-1-1- مسؤوليتك تجاه خدمات الاتصال وأي إجراءات ناجمة عن مشاركتك فيها
+        في أي خدمة اتصال. المديرون والمضيفون غير مأذون لهم [Portal:PortalName]
+        ﻻ تعكس آراءهم بالضرورة آراء اﻷمانة العامة لﻷمم المتحدة أو [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;المواد التي تحمل إلى خدمة الاتصالات قد تخضع لقيود النشر
+        على الاستخدام والاستنساخ و/أو النشر. أنت مسؤول عن الالتزام
+        هذه القيود إذا قمت بتنزيل المواد.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;المواد المقدمة إلى [Portal:PortalName] أو المعينين في أي من المنظمات [Portal:PortalName]
+            الموقع الشبكي&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] لا يطالب بملكية المواد التي تقدمها لنا [Portal:PortalName]
+        أو نشرها أو تحميلها أو إدخالها أو تقديمها إلى أي موقع من مواقعنا. [Portal:PortalName]
+        الموقع أو الخدمات المرتبطة به (مجتمعة "المواد المقدمة"). غير أنه بنشرها،
+        تحميل أو إدخال أو تقديم أو تقديم تقريرك أنت تمنح [Portal:PortalName],
+        إذن من شركاتها المنتسبة والمرخَّص لهم من الباطن اللازم لاستخدام تقديمك
+        فيما يتعلق بتشغيل أعمالهم التجارية على شبكة الإنترنت، بما في ذلك، دون حصر،
+        )ب( الحقوق في: النسخ والتوزيع والبث والعرض العام واﻻستعمال العام
+        أداء واستنساخ وتحرير وترجمة وإعادة صياغة ما تقدمه من معلومات؛
+        اسمك فيما يتعلق بطلبك.&lt;/p&gt;
+        &lt;p&gt;لن يدفع أي تعويض فيما يتعلق باستخدام بياناتك، على النحو المنصوص عليه
+        هيا، إدخل [Portal:PortalName] لا يوجد أي التزام بنشر أو استخدام أي مادة مقدمة
+        يمكن أن تقدم ويجوز إزالة أي مادة في أي وقت في [Portal:PortalName]1 - الإدارة
+        حسب تقديره.&lt;/p&gt;
+        &lt;p&gt;من خلال النشر أو تحميل أو إدخال أو تقديم أو تقديم تقريرك، فإنك تضمن
+        وتمثل أنك تمتلك أو تتحكم بجميع الحقوق في تقديمك
+        كما هو موصوف في هذا القسم، بما في ذلك، دون تقييد، جميع الحقوق الضرورية
+        لكي تقدموا أو تنشروا أو تحملوا أو تدخلوا أو تقدموا التقارير.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;إعفاء من المسؤولية&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;المعلومات والبرمجيات والمنتجات والخدمات المتضمنة في أو المتاحة من خلال الموقع
+        THE [Portal:PortalName] قد يتضمن الموقع الشبكي أخطاء أو أخطاء طباعية.
+        وتضاف التغييرات دورياً إلى المعلومات الواردة هنا. [Portal:PortalName] AND/OR
+        قد يقوم موردوه بإجراء تحسينات و/أو تغييرات في الموقع [Portal:PortalName] WEB
+        الموقع في أي وقت. المشورة الواردة عن طريق [Portal:PortalName] الموقع الشبكي
+        لا يمكن الاعتماد عليها لاتخاذ قرارات شخصية أو طبية أو قانونية أو مالية، وينبغي أن تقوم بذلك دون الرجوع إلى أي مصدر آخر.
+        استشارة مهني مناسب للحصول على مشورة محددة مصممة خصيصا لموقفك.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] و/أو مورديه أي بيانات عن المﻻءمة، أو القابلية للتطبيق،
+        موثوقية المعلومات والبرمجيات والبرامجيات وغيرها من المواد التي يقدمها
+        المنتجات والخدمات والرسوم البيانية ذات الصلة الواردة في الموقع [Portal:PortalName] WEB
+        الموقع لأي غرض. إلى أقصى حد يسمح به القانون الواجب التطبيق، جميع هذه اﻷضرار
+        المعلومات والبرمجيات والمنتجات والخدمات وما يتصل بها من رسومات توفر "كما هي"
+        " بدون ضمان أو شرط من أي نوع [Portal:PortalName] و/أو مورديه
+        تنفي بموجب هذا جميع الضمانات والشروط المتعلقة بهذه المعلومات والبرمجيات
+        المنتجات والخدمات والرسوم البيانية ذات الصلة، بما في ذلك جميع الضمانات أو الشروط الضمنية
+        ضمانات القابلية للتسويق، والصلاحية لغرض معين، والملكية وعدم التعدي.&lt;/p&gt;
+        &lt;p&gt;إلى أقصى حد يسمح به القانون المنطبق، لا يجوز بأي حال من الأحوال [Portal:PortalName]
+        مسؤولية أي خسارة مباشرة أو غير مباشرة أو عقابية أو عرضية أو خاصة أو
+        أو أي أضرار أخرى، بما في ذلك، دون تقييد، الأضرار الناجمة عن
+        أو البيانات أو الأرباح، الناشئة عن الإجراءات المتخذة في إطار المادة 10 من الاتفاقية أو المتصلة بها بأي شكل من الأشكال
+        أو أداء الخدمة [Portal:PortalName] أو التأخر في توفيرها أو عدم القدرة على توفيرها
+        استخدام الموارد [Portal:PortalName] أو الخدمات ذات الصلة، أو توفير أو استخدام
+        عدم تقديم الخدمات، أو عن أي معلومات، برمجيات، منتجات، خدمات
+        والرسوم البيانية ذات الصلة التي تم الحصول عليها من خﻻل [Portal:PortalName] الموقع الشبكي أو غيره
+        الناشئة عن استخدام اﻷسلحة الكيميائية [Portal:PortalName] على الشبكة العالمية، سواء كان ذلك على أساس تعاقدي أو غير تعاقدي
+        أو الإهمال أو المسؤولية المشددة أو غير ذلك، حتى وإن [Portal:PortalName] OR
+        )ب( أن أيا من مورديها قد أخطر باحتمال حدوث أضرار. لأن بعض
+        لا تسمح بعض الولايات القضائية باستبعاد أو تحديد المسؤولية عن الأضرار التبعية أو الإضافية.
+        في بعض الولايات القضائية، قد لا ينطبق هذا القيد علىك. إذا كنت غير راضٍ
+        أي جزء من أراضيها [Portal:PortalName] الموقع، أو مع أي من هذه الشروط
+        إذا كنت لا توافق على شروط الاستخدام هذه، فإن علاجك الوحيد هو التوقف عن استخدام الموقع. [Portal:PortalName]
+        موقع على شبكة الإنترنت.&lt;/p&gt;
+        &lt;p&gt;اتصال: [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;الإنهاء/تقييد الوصول&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] يحتفظ بالحق، في تقديره الخاص، لإنهاء حسابك.
+        الوصول إلى السوق [Portal:PortalName] الموقع الشبكي والخدمات ذات الصلة أو أي جزء منها
+        في أي وقت، دون إخطار. إلى أقصى حد يسمح به القانون
+        يخضع هذا الاتفاق لقوانين ولاية واشنطن، الولايات المتحدة الأمريكية، وقوانين ولاية كاليفورنيا، الولايات المتحدة الأمريكية.
+        أنت بذلك توافق على الولاية القضائية الحصرية والمكان للمحاكم في مقاطعة سان ماتيو،
+        في جميع المنازعات الناشئة عن استخدام الموقع أو المتصلة به، بما في ذلك المنازعات التي تنشأ عن
+        [Portal:PortalName] موقع على شبكة الإنترنت. استخدام الموارد [Portal:PortalName] الموقع غير مأذون به
+        في أي ولاية قضائية لا تضع موضع التنفيذ جميع أحكام هذه الشروط؛
+        بما في ذلك هذه الفقرة دون تقييد. أنت توافق على أنه لا يوجد
+        علاقة مشروع، شراكة، العمل، أو الوكالة قائمة بينك وبيننا.
+        [Portal:PortalName] أو نتيجة لهذا الاتفاق أو استخدام الموقع. [Portal:PortalName]
+        موقع على شبكة الإنترنت. [Portal:PortalName]إن أداء هذا الاتفاق من جانب &amp;quot; يونيفرسال &amp;quot; يخضع للشروط القائمة
+        وليس في هذا الاتفاق ما يخل بأي من حقوقك أو التزاماتك بموجب هذه الاتفاقية.
+        من [Portal:PortalName]حق الفرد في الامتثال للقوانين الحكومية وقوانين المحاكم والقوانين المتعلقة بإنفاذ القانون
+        استخدامك للخدمات [Portal:PortalName] الموقع الشبكي
+        أو المعلومات المقدمة إلى اللجنة أو التي تجمعها [Portal:PortalName] فيما يتعلق بهذه العمليات
+        استخدام. إذا تقرر أن أي جزء من هذا الاتفاق غير صحيح أو غير قابل للإنفاذ
+        وفقا للقانون الساري بما في ذلك، ولكن ليس على سبيل الحصر، إعفاءات الضمان
+        وتحديد المسؤولية المبين أعلاه، عندئذ يكون الحكم غير الصحيح أو غير القابل للإنفاذ
+        )أ( يعتبر أنه قد استبدل بحكم صحيح وقابل لﻹنفاذ يطابق على أوثق وجه أحكام هذه المادة؛
+        1- يستمر العمل بالحكم الأصلي وبباقي أحكام الاتفاق، ما لم يقرر القاضي خلاف ذلك.
+        )١( انظر الفقرة ٤٢. ما لم يحدد خلاف ذلك في هذا الاتفاق، يشكل هذا الاتفاق كامل
+        بين المستعمل والمستخدم [Portal:PortalName] فيما يتعلق بالشعبة [Portal:PortalName]
+        على الموقع الشبكي، ويستعيض عن جميع الرسائل والمقترحات السابقة أو المعاصرة،
+        بين المستعمل والمستعمل، سواء كان ذلك إلكترونياً أو شفوياً أو كتابياً [Portal:PortalName] مع
+        فيما يتعلق بالفقرة 1 من المادة 2 [Portal:PortalName] موقع على شبكة الإنترنت. نسخة مطبوعة من هذا الاتفاق
+        )أ( أن تكون اﻷدلة التي تثبت صحة أي إشعار يقدم في شكل الكتروني مقبولة في اﻹجراءات القضائية أو اﻹدارية؛
+        )ب( اﻻجراءات القائمة على هذا اﻻتفاق أو المتصلة به بنفس القدر الذي يكون موضوعه
+        )ب( اﻻستخدام في نفس الظروف التي تستخدم فيها الوثائق والسجﻻت التجارية اﻷخرى التي أنشئت أصﻻ
+        ويحتفظ بها في شكل مطبوع. وتعرب اﻷطراف عن رغبتها الصريحة في أن يجري هذا اﻻتفاق في إطار
+        وينبغي أن يوضع هذا الاتفاق وجميع الوثائق ذات الصلة باللغة الإنكليزية.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;إشعارات حقوق التأليف والنشر والعلامات التجارية:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;جميع محتويات الوثيقة [Portal:PortalName] الموقع الشبكي: [Portal:FooterText] و/أو
+        ومورديها. جميع الحقوق محفوظة.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;أسماء الشركات والمنتجات الفعلية المذكورة هنا قد تكون علامات تجارية
+        لصاحبها.&lt;/p&gt;
+        &lt;p&gt;أمثلة الشركات والمنظمات والمنتجات والأشخاص والأحداث الموضحة هنا
+        هي خيالية. لا علاقة لها بأي شركة حقيقية، أو منظمة، أو منتج، أو شخص،
+        أو الحدث المقصود أو الذي ينبغي استنتاجه.&lt;/p&gt;
+        &lt;p&gt;ويحتفظ بأي حقوق غير ممنوحة صراحة في هذا الاتفاق.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;الإخطارات وإجراءات تقديم المطالبات بانتهاك حقوق التأليف والنشر&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;عملاً بالباب 17 من مدونة الولايات المتحدة، المادة 512(ج)(2)، تبلغ اللجنة
+        ينبغي إرسال الإخطارات المتعلقة بانتهاك حقوق التأليف والنشر بموجب قانون الولايات المتحدة لحقوق التأليف والنشر إلى
+        الوكيل المعين للمقدم. جميع التحقيقات غير المتصلة بالإجراء التالي
+        لن تتلقى أي رد. انظر الإخطار والإجراءات المتعلقة بتقديم مطالبات بحقوق التأليف والنشر
+        انتهاك.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تسجيل مستخدم جديد</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>التاريخ: [Date:Current]
+الاسم الظاهر: [User:DisplayName]
+البريد الإلكتروني: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تسجيل مستخدم جديد</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+شكراً لكم على التسجيل [Portal:PortalName]. يرجى قراءة المعلومات التالية بعناية والتأكد من حفظ هذه الرسالة في مكان آمن للرجوع إليها في المستقبل.
+
+عنوان الموقع الشبكي: [Portal:URL]
+اسم المستخدم: [User:UserName]
+
+وسيقوم مدير الموقع باستعراض تفاصيل حسابك، وستتلقى إخطارا عند تفعيل حسابك.
+
+شكراً لكم، نحن نقدر دعمكم...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تحديث حساب المستخدم</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+حسابك على [Portal:PortalName] تم تحديثه مؤخرا ليشمل الوصول إلى الدور الأمني التالي:
+
+الدور: [Custom:0]
+الوصف: [Custom:1]
+تاريخ بدء النفاذ: [Custom:2]
+تاريخ انتهاء الصلاحية: [Custom:3]
+
+شكراً لكم، نحن نقدر دعمكم...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تحديث حساب المستخدم</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+حسابك على [Portal:PortalName] تم تحديثه مؤخرا لتقييد الوصول إلى الدور الأمني التالي:
+
+الدور: [Custom:0]
+الوصف: [Custom:1]
+
+شكراً لكم، نحن نقدر دعمكم...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>لكي تسترجع كلمة المرور الخاصة بك، ستحتاج إلى تقديم اسم المستخدم، والبريد الإلكتروني.
+			الإجابة على سؤال كلمة السر.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تذكير بكلمة السر</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+أنت طلبت رمز إرجاع كلمة السر من [Portal:PortalName].
+
+يرجى الدخول باستخدام المعلومات التالية:
+
+عنوان الموقع الشبكي: [Portal:URL]
+اسم المستخدم:   [User:Username]
+
+كلمة المرور: [Portal:PASSWORDREMINDERURL]?ctl=كلمة المرورإعادة&amp;resetToken=[Membership:PasswordResetToken]
+
+بكل احترام،
+[Portal:PortalName]
+
+*ملاحظة: إذا لم تطلبوا رمزاً لإعادة تعيين كلمة السر، يرجى تجاهل هذه الرسالة.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>تمت الموافقة على تسجيل [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+شكراً لكم على التسجيل [Portal:PortalName]. تم إقرار تسجيلك، وحسابك نشط الآن.
+
+عنوان الموقع الشبكي: [Portal:URL]
+اسم المستخدم: [User:UserName]
+
+شكراً لكم، ونحن نقدر دعمكم.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] إشعار بتحديث الصورة</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+ملفك الشخصي على [Portal:PortalName] تم تحديثه بنجاح.
+
+بكل احترام،
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] إلغاء تسجيل المستخدم</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>التاريخ: [Date:Current]
+الاسم الأول: [Profile:FirstName]
+الاسم الأخير: [Profile:LastName]
+الوحدة: [Profile:Unit]
+الشارع: [Profile:Street]
+المدينة: [Profile:City]
+المنطقة: [Profile:Region]
+البلد: [Profile:Country]
+الرمز البريدي: [Profile:PostalCode]
+الهاتف: [Profile:Telephone]
+البريد الإلكتروني: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تسجيل مستخدم جديد</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+يسرنا أن نبلغكم بأنكم قد أضيفتم كمستخدم مسجل إلى قائمة المراقبين الدائمين. [Portal:PortalName]. يرجى قراءة المعلومات التالية بعناية والتأكد من حفظ هذه الرسالة في مكان آمن للرجوع إليها في المستقبل.
+
+عنوان الموقع الشبكي للبوابة: [Portal:URL]
+اسم المستخدم: [User:UserName]
+
+ويمكنك استخدام الرابط التالي لاستكمال تسجيلك المتحقق منه:
+
+[Portal:FULLURL]1 - المادة 2[Custom:0]رمز التحقق[Custom:1]
+
+شكراً لكم، نحن نقدر دعمكم...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تسجيل مستخدم جديد</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+يسرنا أن نبلغكم بأنكم قد أضيفتم كمستخدم مسجل إلى قائمة المراقبين الدائمين. [Portal:PortalName]. يرجى قراءة المعلومات التالية بعناية والتأكد من حفظ هذه الرسالة في مكان آمن للرجوع إليها في المستقبل.
+
+عنوان الموقع الشبكي للبوابة: [Portal:URL]
+اسم المستخدم: [User:UserName]
+
+إذا لم تعرف كلمة السر أو لا تستطيع تذكرها، يرجى الذهاب إلى [Portal:FULLURL]1 - المادة 2[Membership:PasswordResetToken] لإعادة تشغيله
+شكراً لكم، نحن نقدر دعمكم...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] إخطار الطرف المنتسب</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>عزيزتي [Custom:0],
+
+حسابك للحساب [Portal:PortalName] تم إنشاء برنامج المشاركة.
+
+وللبدء في الحصول على المكافآت، يرجى استخدام العنوان التالي للربط بموقعنا:
+
+[Custom:1]
+
+شكراً لك
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>العلامة: [Custom:0]
+الوصف: [Custom:1]
+الصورة: [Custom:2]
+تكلفة الفرد/التكلفة: [Custom:3]
+الانطباعات: [Custom:4]
+تاريخ البدء: [Custom:5]
+تاريخ الانتهاء: [Custom:6]
+الآراء: [Custom:7]
+النقرات: [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>التاريخ: [Custom:0]
+اسم البائع: [Custom:1]
+الاسم الأول: [Custom:2]
+الاسم الأخير: [Custom:3]
+الوحدة: [Custom:4]
+الشارع: [Custom:5]
+المدينة: [Custom:6]
+المنطقة: [Custom:7]
+البلد: [Custom:8]
+الرمز البريدي: [Custom:9]
+الهاتف: [Custom:10]
+الفاكس: [Custom:11]
+الخلية: [Custom:12]
+البريد الإلكتروني: [Custom:13]
+الموقع الشبكي: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] طلب البائع</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>عزيزتي [Custom:0] [Custom:1],
+
+ [Custom:2])١( تم تسجيله بنجاح في [Portal:PortalName].
+
+ شكراً لك
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] طلب البائع</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تنبيه إغلاق حساب المستخدم</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>لقد جرت محاولة للوصول إلى حساب مستخدم مغلق (اسم المستخدم: [Custom:0] )أ( على [Date:Current]. ربما ترغب في التحقيق في هذه المسألة أكثر
+
+شكراً لك
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;اسم النطاق {0} لا يوجد في قاعدة البيانات&lt;/p&gt;
+   &lt;p&gt;ويدعم هذا النظام مواقع متعددة على شبكة الإنترنت من قاعدة بيانات/قواعد شفرة واحدة. ويتم ذلك بتحويل عنوان URL لطلب المتصفح العميل إلى سطر بوابة صحيح في جدول قاعدة بيانات البوابات. وتصف الخطوات التالية العملية:&lt;/p&gt;
+    1 - الإجراءات المتخذة list-style-type: عشري؛ list-style-position: خارج؛"&gt;
+        &lt;li&gt;&lt;strong&gt;تجهيز خواديم الشبكة&lt;/strong&gt;&lt;br /&gt;
+            1 - المادة 2list-style-type: القرص؛"&gt;
+                &lt;li&gt;عندما يتلقى خادم الويب طلباً من متصفح زبون، فإنه يقارن امتداد اسم الملف على مورد URL المستهدف مع رسم امتداد التطبيق المحدد في IIS.&lt;/li&gt;
+                &lt;li&gt;واستنادا إلى التوافق المقابل، يرسل IIS الطلب إلى مسار التنفيذ المحدد (aspnet_isapi.dll في حالة طلبات ASP.NET).&lt;/li&gt;
+                &lt;li&gt;ويقوم محرك aspnet_isapi.dll بمعالجة الطلب في سلسلة مرتبة من الأحداث تبدأ بـ Application_BeginRequest.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb)&lt;/strong&gt;&lt;br /&gt;
+            1 - المادة 2list-style-type: القرص؛"&gt;
+                &lt;li&gt;العنوان URL الطلب يتم تحليلها على أساس "/" رمز&lt;/li&gt;
+                &lt;li&gt;ويُبنى اسم النطاق باستخدام كل جزء من أجزاء URL المحللة ذات الصلة.&lt;br /&gt;
+                    &lt;br /&gt;
+                    ومن الأمثلة على ذلك ما يلي:&lt;br /&gt;
+
+                    العنوان الشبكي: https://www.domain.com/default.aspx اسم النطاق: www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx اسم النطاق:&lt;br /&gt;
+                    العنوان الشبكي: https://localhost/DotNetNuke/default.aspx اسم النطاق: localhost/DotNetNuke&lt;br /&gt;
+                    العنوان الشبكي: https://www.domain.com/virtualdirectory/default.aspx اسم النطاق: www.domain.com/virtualdirectory&lt;br /&gt;
+                    العنوان الشبكي: https://www.domain.com/directory/default.aspx اسم النطاق: www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;وباستخدام اسم المجال، يستفسر التطبيق من قاعدة البيانات (جدول PortalAlias - عمود HTTPAlias) لتحديد موقع سجل مطابق.&lt;br /&gt;
+                    &lt;br /&gt;
+                    ملاحظة: إذا كنت تقوم بتركيب التطبيق على خادم بعيدا، يجب عليك تعديل قيمة حقل HTTPAlias في جدول PortalAlias للسجل مع PortalID الصحيح، وفقا للقواعد المحددة أعلاه. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;خطأ في تشكيل DNN&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;يبدو أن تركيب DNN الخاص بك لديه مشكلة في إعدادات الأمن (الإذن على الأرجح). لدى DNN قدرات واسعة النطاق لتحميل الملفات للمحتوى، والوحدات، والمواضيع. تتطلب هذه المميزات إعدادات أمنية مخصصة حتى يتمكن التطبيق من إنشاء وإزالة الملفات في موقعك الشبكي.&lt;/p&gt;     &lt;p&gt;في خادم الويب الخاص بك، تصفح إلى المجلد الجذري للموقع (C:\DotNetNuke تلقائيا) باستخدام مستكشف ويندوز. انقر بزر الماوس الأيمن على المجلد وانتخب "المشاركة والأمن" من القائمة المنبثقة. انقر على علامة التبويب "الأمن". أضف حساب المستخدم المناسب وحدد الإذن المناسب لمستخدم ASP.Net، المحدد في الإعداد المتقدم لمجموعة تطبيقات IIS التي تستضيف موقعك الشبكي.&lt;/p&gt;     )أ( اﻻتفاقية list-style-type: لا شيء؛ list-style-position: خارج؛"&gt;         &lt;li&gt;&lt;strong&gt;إذا كنت تستخدم حسابا مسما مثل "NT AUTHORITY"\Nخدمة العمل الإلكترونية&lt;/strong&gt;&lt;br/&gt;             1 - المادة 2list-style-type: دائرة؛"&gt;                 &lt;li&gt;يجب أن يمنح حساب المستخدم قراءة، الكتابة، قراءة وتنفيذ، وتعديل الإذن.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;إذا استخدمت "ApplicationPoolIdentity" (موصى به)&lt;/strong&gt;&lt;br/&gt;             1 - المادة 2list-style-type: دائرة؛"&gt;                 &lt;li&gt;حساب المستعمل[AppPool Name] )يحل محل [AppPool Name] يجب أن يمنح خيار (بالإسم الحقيقي لمجموعة تطبيق IIS) الإذن بالقراءة والكتابة والقراءة والتنفيذ والتعديل.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>حدث خطأ.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>تقرير البريد الإلكتروني الجماعي لـ '{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;تقرير البريد الجماعي&lt;/h1&gt;
+    بدأت العمليات في: [Custom:0]&lt;br /&gt;
+    المتلقون بالبريد الإلكتروني: [Custom:1]&lt;br /&gt;
+    رسائل البريد الإلكتروني: [Custom:2]&lt;br /&gt;
+    العملية المنجزة: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    تقرير الحالة: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>بدأت العمليات في: [Custom:0]
+المتلقون بالبريد الإلكتروني:      [Custom:1]
+رسائل البريد الإلكتروني:        [Custom:2]
+العملية المنجزة:  [Custom:3]
+
+عدد الأخطاء:     {0}
+]تقرير الحالة:
+[Custom:5]
+--------------------------------
+[العرف: 6| المتلقون:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>لم تحدث أية أخطاء أثناء الإرسال.</value></data><data name="Return.Text" xml:space="preserve"><value>العودة إلى الموقع</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>حدث خطأ غير معالج.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>خطأ في الوصول [{0}:{1}], {0} هو رمز مصدر كائن مجهول.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>خطأ في الوصول [{0}:{1}])الحصول على {1} قيد لمصدر البيانات {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>خطأ في الوصول [{0}:{1}], {1} غير معروف بالنسبة لمصدر البيانات {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>وحدة نشر</value></data><data name="Authentication.String" xml:space="preserve"><value>التوثيق</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;رخصة معهد ماساتشوستس للتكنولوجيا (MIT)&lt;/h2&gt;
+
+&lt;h3&gt;حقوق الطبع (ج) مؤسسة .NET والمساهمون&lt;/h3&gt;
+&lt;p&gt;حقوق النشر محفوظة&lt;/p&gt;
+
+&lt;p&gt;ويمنح الإذن بموجب هذا، دون مقابل، لأي شخص يحصل على نسخة من
+من هذه البرامجيات وملفات الوثائق المرتبطة بها ( &amp;quot; البرنامجيات &amp;quot; )، للتعامل مع
+في البرنامج دون قيود، بما في ذلك على سبيل المثال لا الحصر الحقوق
+استخدامها، ونسخها، وتعديلها، ودمجها، ونشرها، وتوزيعها، والترخيص من الباطن بها، و/أو بيعها
+نسخ من البرنامج، والسماح للأشخاص الذين تتاح لهم البرامجية بالحصول على نسخ منها.
+)أ( أن يقدم الطلب إلى المحكمة، رهنا بالشروط التالية:&lt;/p&gt;
+
+&lt;p&gt;ويجب أن يتضمن كل من الوثائق المذكورة أعلاه إشعار حقوق التأليف والنشر وإشعار الإذن هذا.
+نسخ أو أجزاء كبيرة من البرنامج الحاسوبي.&lt;/p&gt;
+
+&lt;p&gt;تُقدَّم البرامجيات &amp;quot; كما هي &amp;quot; ، دون أي ضمان من أي نوع، صريح أو ضمني،
+الضمنية، بما في ذلك على سبيل المثال لا الحصر ضمانات القابلية للتسويق،
+الصلاحية لغرض معين وعدم الانتهاك. ﻻ يجوز بأي حال من اﻷحوال
+أو أصحاب حقوق التأليف والنشر مسؤولين عن أي مطالبة أو أضرار أو خسائر أخرى
+المسؤولية، سواء في دعوى تعاقدية أو في دعوى تتعلق بفعل غير مشروع أو غير ذلك،
+أو فيما يتعلق بالبرمجيات أو الاستخدام أو المعاملات الأخرى في الموقع أو من خلاله
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>لم يكن بالإمكان تحميل الموضوع: {0}الخطأ: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تحديث حساب المستخدم</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+حسابك على [Portal:PortalName] تم تحديثه مؤخرا لتعديل الوصول إلى الدور الأمني التالي:
+
+الدور: [Custom:0]
+الوصف: [Custom:1]
+تاريخ بدء النفاذ: [Custom:2]
+تاريخ انتهاء الصلاحية: [Custom:3]
+
+شكراً لكم، نحن نقدر دعمكم...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>لا يتطلب هذا مقدم الخزن المؤقت خاصية PurgeCache.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>تم إرسالك إلى صفحة الدخول الافتراضية هذه لأن صفحة الدخول المحددة لهذا الموقع لا تحتوي على وحدة تسجيل دخول حساب DNN صحيحة، أو أن الإذن لم يتم تحديده بشكل صحيح.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+لقد غيرت كلمة المرور الخاصة بك [Portal:PortalName].
+
+يرجى الدخول باستخدام المعلومات التالية:
+
+عنوان الموقع الشبكي: [Portal:URL]
+اسم المستخدم:   [User:Username]
+
+بكل احترام،
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] كلمة السر مستكملة</value></data><data name="ViewSource.Action" xml:space="preserve"><value>تطوير</value></data><data name="EnglishName.Text" xml:space="preserve"><value>الاسم باللغة الإنكليزية</value></data><data name="NativeName.Text" xml:space="preserve"><value>الاسم الأصلي</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>ثقافة محايدة</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>إزالة التوطين</value></data><data name="Localize.Action" xml:space="preserve"><value>حدد موقع</value></data><data name="Translate.Action" xml:space="preserve"><value>ترجمة</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>علامة غير مترجمة</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>مدير البحث</value></data><data name="Manage.Text" xml:space="preserve"><value>إدارة</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>الإدارية</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>تحرير</value></data><data name="//AboutUs.String" xml:space="preserve"><value>عننا</value></data><data name="//Home.String" xml:space="preserve"><value>البيت</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>مدير محرر HTML</value></data><data name="//SearchResults.String" xml:space="preserve"><value>نتائج البحث</value></data><data name="//UserProfile.String" xml:space="preserve"><value>ملف المستخدم</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>المستعمل {1} البريد الجماعي المقدم{0}1 - الإدارة {2} المستفيدين. يرجى مراجعة تقرير الإرسال للاطلاع على حالات الإرسال الفاشلة وصندوق البريد الوارد للمرسلين للاطلاع على الرسائل العائدة.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>البريد الجماعي{0}قدمت</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>الأخبار والإعلانات</value></data><data name="//OurProducts.String" xml:space="preserve"><value>منتجاتنا</value></data><data name="//Modules.Text" xml:space="preserve"><value>الوحدات</value></data><data name="//Pages.Text" xml:space="preserve"><value>الصفحات</value></data><data name="//Tools.Text" xml:space="preserve"><value>الأدوات</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>أضيف RelationshipType {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>نوع العلاقة المحذوف {0} : ID {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>نوع العلاقة المستكمل {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>العلاقة المضافة {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>العلاقة المحذوفة {0} : ID {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>العلاقة المستكملة {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>أضيف UserRelationshipPreference ID {0} لتحديد هوية المستخدم {1} وتحديد هوية العلاقة {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>محذوف UserRelationshipPreference ID {0} لتحديد هوية المستخدم {1} وتحديد هوية العلاقة {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>تحديث هوية UserRelationshipPreference {0} لتحديد هوية المستخدم {1} وتحديد هوية العلاقة {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>أضيف تعريف علاقة المستخدم {0} رمز المستخدم {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>محذوف {0} رمز المستخدم {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>تحديث هوية علاقة المستخدم {0} رمز المستخدم {1}, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} يريد أن يكون صديقاً</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} يريد أن يكون صديقاً لك</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} يتبعك الآن</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>أنت الآن متابعة من قبل {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>تغذية الأنشطة</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>الأصدقاء</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>الرسائل</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>ملف شخصي</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>رسالة جديدة من {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>الموضوع: {0}
+
+{1}
+
+يرجى عدم الرد على هذا البريد الإلكتروني.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>وصلات البوابة</value></data><data name="LogClicks.Text" xml:space="preserve"><value>تسجيل اسم المستخدم وتاريخ ووقت كل نقرة</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>تتبع عدد المرات التي يتم فيها النقر على هذا الرابط</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>رفع مستوى التطبيقات</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>تنفيذ التحسينات العامة</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>تنفيذ النص</value></data><data name="LogStart.Text" xml:space="preserve"><value>البدء </value></data><data name="LogEnd.Text" xml:space="preserve"><value>نهاية </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>الإذن</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>إلى {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>إسقاط الوحدة هنا</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>اسحب هذا النموذج إلى موقع جديد</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>حرك الفأرة فوق منطقة الإسقاط.</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>إطلق زر الفأرة لإسقاط الوحدة هنا.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>دليل الأسلوب</value></data><data name="//ContactUs.String" xml:space="preserve"><value>اتصل بنا</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>إدارة الملفات</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>يحتوي عنوان الصفحة المدخل على حروف لا يمكن استخدامها في عنوان URL أو هي حروف غير قانونية لعنوان URL.   وقد أزيلت هذه الحروف.  انقر على زر "تحديث" مرة أخرى لقبول العنوان الشبكي المعدّل.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>لا يوجد عنوان URL متاح.  وإذا أردت قبول البديل المقترح، يرجى النقر على زر &amp;quot; حفظ &amp;quot; .</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+1 - المادة 2www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;هل لديك مشكلة في مشاهدة البريد الإلكتروني؟ &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;انقر هنا للاطلاع على الوثيقة على الإنترنت.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;الإخطارات&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; إدارة الاشتراكات&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; مشاهدة على الإنترنت&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;حقوق التأليف والنشر [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; جميع الحقوق محفوظة.&lt;/p&gt;
+                                    &lt;p&gt;وإذا كنت لا ترغب في تلقي رسائل البريد الإلكتروني مستقبلا، يرجى الاتصال بـ: &lt;a href="[UNSUBSCRIBEURL]"&gt;إلغاء الاشتراك&lt;/a&gt; هنا&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+كلمة المرور الخاصة بك [Portal:PortalName] تغيرت.
+
+يرجى الاتصال بمدير الموقع على العنوان الإلكتروني التالي: [Portal:Email]
+
+بكل احترام،
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] كلمة السر مستكملة</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>إدارة الملفات</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>هذا التوسيع يتطلب الثقة الكاملة.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>هذا التوسيع يتطلب تصريح Reflection.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>هذا التوسيع يتطلب إذن شبكة الويب.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;مقبولة&lt;/a&gt; | &lt;a href="{1}"&gt;عرض الصورة&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;تتبع&lt;/a&gt; | &lt;a href="{1}"&gt;عرض الصورة&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>يرجى التحقق من تغيير عنوان البريد الإلكتروني الخاص بكم بإعادة إدخال كلمة السر الخاصة بكم.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+أنت طلبت رمز إرجاع كلمة السر من [Portal:PortalName], لكن حسابك في انتظار الموافقة
+مدير البرنامج [Portal:PortalName] تم إخطارنا بالمراجعة وسنصدر رسالة أخرى لإرجاع كلمة السر إذا تمت الموافقة على حسابك.
+
+بكل احترام،
+[Portal:PortalName]
+
+*ملاحظة: إذا لم تطلبوا رمزاً لإعادة تعيين كلمة السر، يرجى تجاهل هذه الرسالة.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] تذكير بكلمة السر</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+طلب المستخدم التالي رمز إرجاع كلمة السر من [Portal:PortalName]، ولكن حساب المستخدم قيد الانتظار لموافقة.
+اسم المستخدم: [User:UserName]
+الاسم الظاهر: [User:DisplayName]
+
+بعد مراجعة هذا المستخدم، إذا كان الحساب مأذوناً به، أرسل إلى المستخدم رسالة إلكترونية لإعادة تعيين كلمة السر.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] طلب تذكير بكلمة السر للمستعمل غير المعتمد [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 الخدمة غير متاحة</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>ولا توجد حاليا مواقع لهذا المرفق.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>وقد تم الوصول إلى الموقع أثناء عملية تركيب/تحسين كانت جارية.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>ويجري حاليا تركيب أحد هذه الأجهزة. يرجى محاولة مرة أخرى لاحقا.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>عزيزتي [User:DisplayName],
+
+حسابك [Portal:PortalName] لم يكن مأذونا به
+
+عنوان الموقع الشبكي: [Portal:URL]
+اسم المستخدم: [User:UserName]
+
+إذا كان لديك أي أسئلة، لا تتردد في الاتصال بالمدير على [Portal:Email]
+
+بكل احترام،
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>حسابك غير مأذون به [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>و, هم, ولكن, ل, في, ليس, مثل, أن, لهم, ثم, هناك, هؤلاء, وهم, هذا, كان, سيكون, مع</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>أنا أعرف، أنا أعرف</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>لقد حصلت عليه</value></data><data name="cc_link.Text" xml:space="preserve"><value>اعرف أكثر</value></data><data name="cc_message.Text" xml:space="preserve"><value>يستخدم هذا الموقع الكوكيز لضمان أن تحصل على أفضل تجربة على موقعنا.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>الصفحة المقدمة</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>الصفحة{0}' هو في '{1}حالة وتنتظر أن يتم تقديمها.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>الموافقة الصفحة</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>الصفحة{0}' هو في '{1}&amp;quot; حالة وينتظر استعراضه والموافقة عليه.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>الصفحة المرفوضة</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>تحرير الصفحة{0}" تم رفضها، و هي الآن في "{1}-الدولة</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>الصفحة المنشورة</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>الصفحة{0}تم نشره و هو الآن على قيد الحياة.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>الصفحة</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>تحرير الصفحة{0}تم التخلص منها</value></data><data name="Administrators.Role" xml:space="preserve"><value>المديرين</value></data><data name="All Users.Role" xml:space="preserve"><value>الجميع</value></data><data name="Superuser.Role" xml:space="preserve"><value>المستعملون الرئيسيون</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>المستعملون غير الموثَّقين</value></data><data name="Registered Users.Role" xml:space="preserve"><value>المستعملون المسجلون</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>المستخدمون غير المتحقق منهم</value></data><data name="Subscribers.Role" xml:space="preserve"><value>المشتركون</value></data><data name="Content Editors.Role" xml:space="preserve"><value>محررو المحتوى</value></data><data name="Content Managers.Role" xml:space="preserve"><value>مديرو المحتوى</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>ويمكن للمديرين الوصول إلى جميع محتويات هذا الموقع وتغييرها والتحكم في جميع إعدادات الموقع. ويمكنهم إدارة وصول المستخدمين إلى الموقع وإدارة المديرين الآخرين أيضاً.  ولا يستطيع هذا النوع من المستخدمين إجراء تغييرات على مستوى النظام أو أداء مهام إدارية مميزة يمكن للمستخدمين الرئيسيين القيام بها.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>هذا دور يدار من خلال المنصة (أي لا يمكنك إضافة أو حذف المستخدمين من هذا الدور). ويمثل هذا الدور أي زائر للموقع بغض النظر عن وضعه فيما يتعلق بالدخول/الحساب.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>ويسمح لمحرري المحتوى بإضافة وتغيير المحتوى في هذا الموقع. وتعتمد الوظيفة الدقيقة على ما تدعمه النماذج المستخدمة في هذا الموقع.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>ويمكن لمديري المحتوى أن يقرروا ما يعرض على الموقع الشبكي. ويمكنهم تغيير ما أسهم به محررو المحتوى وتقرير ما إذا كان سينشر أم لا. وتعتمد الوظائف الوظيفية بالضبط على ما تدعمه النماذج المستخدمة في هذا الموقع.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>ويسمح المشتركون أنفسهم بالاتصال بهم عن طريق البريد الإلكتروني من هذا الموقع الشبكي. ويمكن للمستخدمين إزالة أنفسهم من هذا الدور حتى يمكنهم التحكم في ذلك.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>المستعملون الممتازون (المشار إليهم أحيانا باسم مستخدمي المضيف) لديهم "مضيف" الوصول إلى الموقع، مما يعني أنهم يمكنهم الوصول وتغيير أي محتوى من أي موقع من مواقع هذا التركيب. بما في ذلك إضافة وإزالة المديرين وغيرهم من المستعملين الرئيسيين. ويمكنهم أيضاً أداء مهام على مستوى النظام مثل إزالة التخزين المؤقت، وإعادة تشغيل التطبيق، وإدارة ملفات التشكيل، وتشكيل الإعدادات العالمية.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>هذا هو دور منصة تدار (أي لا يمكنك تعيين المستخدمين لهذا الدور). ويقصد به أن يشير إلى المستخدمين الذين لم يسجلوا في الموقع.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>إذا كان هذا الموقع يستخدم التحقق من الحساب، ثم أي مستخدم يسجل هو الجزء الأول من هذا الدور وليس "المستخدمين المسجلين". بمجرد التحقق من ذلك (اعتمادا على الإعداد إما بالنقر على رابط بريد إلكتروني أو من قبل مدير) فإن المستخدم لم يعد عضوا في هذا الدور ويصبح "مستخدم مسجل" عادي.</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>جميع المستخدمين الذين لديهم حساب على هذا الموقع (في حالة أن التحقق قد تم تنشيطه) تم التحقق منهم.</value></data></root>

@@ -1,0 +1,510 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ErrorPages.Text" xml:space="preserve"><value>تاسو بايد لږ تر لږه يو مخ وټاکئ چې بهر شي.</value></data><data name="nav_Pages.Text" xml:space="preserve"><value>مخونه</value></data><data name="SiteDetails_Pages.Text" xml:space="preserve"><value>مخونه</value></data><data name="Description.Label" xml:space="preserve"><value>سپړاوی</value></data><data name="HomeDirectory.Label" xml:space="preserve"><value>کور پوښۍ</value></data><data name="Title.Label" xml:space="preserve"><value>سرليک</value></data><data name="Delete.Text" xml:space="preserve"><value>ړنګول</value></data><data name="Edit.Text" xml:space="preserve"><value>سمول</value></data><data name="Settings.Text" xml:space="preserve"><value>امستنې</value></data><data name="View.Text" xml:space="preserve"><value>ليد</value></data><data name="Hidden.Text" xml:space="preserve"><value>مخ په غورنۍ کې پټ دی</value></data><data name="Cancel.Text" xml:space="preserve"><value>بندول</value></data><data name="Continue.Text" xml:space="preserve"><value>دوام ورکول</value></data><data name="OnlyAddedSomeMissingLanguagesWarning.Text" xml:space="preserve"><value>. د موندلې ژبې زياتول بشپړ شول يوازې هغه ژبې چې د مورني مخ سره تړاو لري زياتې شوې.</value></data><data name="UpdateLocalizationWarning.Text" xml:space="preserve"><value>د ځایي کولو اوسمهالول کېدای شي چې د رغبېلګو په شمېر پورې اړه ولري څو دقیقې وخت ونيسي. .لورينه وکړﺉ تر دې چې بهير بشپړ شي تمه وکړﺉ</value></data><data name="UpdateLocalizationSuccess.Text" xml:space="preserve"><value>بشپړ شو!</value></data><data name="DragPageTooltip.Text" xml:space="preserve"><value>ځای ته مخ ځغلول</value></data><data name="DragInvalid.Text" xml:space="preserve"><value>.تاسو مخ د ځان په توګه نه شي ځغلولی</value></data><data name="DeletePageConfirm.Text" xml:space="preserve"><value>&lt;p&gt;.لورينه وکړﺉ چې تاسو دا مخ ړنګول غواړﺉ ؟&lt;/p&gt;</value></data><data name="Pending.Text" xml:space="preserve"><value>.لورينه وکړﺉ مطلوب ځای ته مخ وغورځوﺉ</value></data><data name="Search.Text" xml:space="preserve"><value>پلټون</value></data><data name="page_name_tooltip" xml:space="preserve"><value>مخ نوم</value></data><data name="page_title_tooltip" xml:space="preserve"><value>مخ سرليک</value></data><data name="AnErrorOccurred.Text" xml:space="preserve"><value>.يوه تېروتنه رامنځته شوه</value></data><data name="DeleteModuleConfirm.Text" xml:space="preserve"><value>تاسو ډاډه ياست چې رغبېلګه ړنګول غواړﺉ ؟ "[MODULETITLE]د دې مخ نه</value></data><data name="SitemapPriority.Text" xml:space="preserve"><value>د سایټ نقشې لومړیتوب</value></data><data name="SitemapPriority_tooltip.Text" xml:space="preserve"><value>.د اړتيا وړ اولویت وليکﺉ (د ۰ او ۱. ۰ تر منځ) دا مرسته کوي چې وپیژني چې څنګه دا مخ په ګوګل کې د نورو صفحو په اړه ستاسو په سایټ کې درجه بندي کیږي (0.5 د تل لپاره دی).</value></data><data name="PageHeaderTags.Text" xml:space="preserve"><value>د مخ سرۍ نښانونه</value></data><data name="PageHeaderTags_tooltip.Text" xml:space="preserve"><value>هر نښان وليکئ (د بېلګې په توګه META نښانې) چې بايد په د HTML د "HEAD" نښانې د دې مخ لپاره د وړاندې شي.</value></data><data name="PageHeaderTags_AddTag.Text" xml:space="preserve"><value>نښۍ زياتول</value></data><data name="PageHeaderTags_Name.Text" xml:space="preserve"><value>نوم</value></data><data name="PageHeaderTags_NameRequired.Text" xml:space="preserve"><value>نوم اړين دی</value></data><data name="PageHeaderTags_NameDuplicate.Text" xml:space="preserve"><value>نوم د مخکې نه شتون لري</value></data><data name="PageHeaderTags_NameTooLong.Text" xml:space="preserve"><value>نوم بايد ٣٠ لوښه وي يا لږ</value></data><data name="PageHeaderTags_Content.Text" xml:space="preserve"><value>منځپانګې</value></data><data name="PageHeaderTags_ContentRequired.Text" xml:space="preserve"><value>منځپانګې اړينه ده</value></data><data name="PageHeaderTags_DeleteConfirm.Text" xml:space="preserve"><value>تاسو په ډاډمنه توګه دا نښکه ړنګول غواړﺉ ؟</value></data><data name="PageHeaderTags_Delete.Text" xml:space="preserve"><value>ړنګول</value></data><data name="AddUrl.Text" xml:space="preserve"><value>زياتول URL</value></data><data name="UrlsForThisPage.Text" xml:space="preserve"><value>د دې مخ URLونه</value></data><data name="Url.Text" xml:space="preserve"><value>URL</value></data><data name="UrlType.Text" xml:space="preserve"><value>ډول URL</value></data><data name="GeneratedBy.Text" xml:space="preserve"><value>جوړ شوی په</value></data><data name="None.Text" xml:space="preserve"><value>هېڅ</value></data><data name="Include.Text" xml:space="preserve"><value>شاملول</value></data><data name="Exclude.Text" xml:space="preserve"><value>وستل</value></data><data name="Security.Text" xml:space="preserve"><value>خونديتوب</value></data><data name="SecureConnection.Text" xml:space="preserve"><value>خوندي نښلېدنه</value></data><data name="SecureConnection_tooltip.Text" xml:space="preserve"><value>.وټاکﺉ چې که دا مخ د خوندي نښلېدنې (SSL) د کارولو لپاره اړول شي . دا غوراوی به يوازې په هغه صورت کې توانول شي چې پازوال د سایټ امستنې کې SSL توانولی وي</value></data><data name="AllowIndexing.Text" xml:space="preserve"><value>لړيالونه پرېښل</value></data><data name="AllowIndexing_tooltip.Text" xml:space="preserve"><value>. دا امستنې کنترولوي چې که کوم مخ د پلټون کرول کونکو لخوا لړيال شي دا د robots ميټا نښان د INDEX / NOINDEX ارزښتونه کاروي.</value></data><data name="CacheSettings.Text" xml:space="preserve"><value>د پټيالي امستنې</value></data><data name="OutputCacheProvider.Text" xml:space="preserve"><value>وتۍ پټيالي برابروونکی</value></data><data name="OutputCacheProvider_tooltip.Text" xml:space="preserve"><value>د دې مخ لپاره د کارولو لپاره چمتو کوونکی وټاکﺉ.</value></data><data name="CacheDuration.Text" xml:space="preserve"><value>پټيالي مهال (سېکېنډونه)</value></data><data name="CacheDuration_tooltip.Text" xml:space="preserve"><value>د مخ پټ ساتلو لپاره د وخت اوږدوالی (په سېکېنډونو کې) وليکﺉ. .دا بايد يو تام شمېر وي</value></data><data name="IncludeExcludeParams.Text" xml:space="preserve"><value>په تلواله توګه شاملول / Params لرې کول</value></data><data name="IncludeExcludeParams_tooltip.Text" xml:space="preserve"><value>که چېرې د شاملولو تنظیم، ټول querystring پارامتر ارزښت بدلونونه به په محصول مخکښ يو نوی توکی پایله. که چېرې د EXCLUDE ته ټاکل شوی، querystring پارامېټرونه به نه وي کارول شوي چې د مخ پټ بدلون.</value></data><data name="IncludeParamsInCacheValidation.Text" xml:space="preserve"><value>د پټيالي سمون کې پارامېټرونه شاملول</value></data><data name="IncludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>د querystring پارامتر نومونو (د کمې سره جلا) چې په د cached مخونو د بدلونونو کې شامل وي يو لیست. دا ترتیب یوازې د اعتبار وړ ده کله چې تلواله پورته دی ټاکل شوی چې له مخ variations مخ مخ ته querystring پارامترونه ويست.</value></data><data name="ExcludeParamsInCacheValidation.Text" xml:space="preserve"><value>د پټيالي سمون کې پارامېټرونه ويستول</value></data><data name="ExcludeParamsInCacheValidation_tooltip.Text" xml:space="preserve"><value>د querystring پارامتر نومونو (د کمانونو سره جلا) چې د مخونو د cached د بدلونونو څخه بيل شي يو لړ. دا ترتیب یوازې د اعتبار وړ ده کله چې تلواله پورته دی ټاکل شوی چې د شامل querystring پارامترونه له cached مخ بدلونونه.</value></data><data name="VaryByLimit.Text" xml:space="preserve"><value>د حد سره توپير</value></data><data name="VaryByLimit_tooltip.Text" xml:space="preserve"><value>د دې مخ لپاره د پټېدو لپاره د بدلونونو ټولوجګه شمېره وليکﺉ. دا بايد يو تام شمېر وي. (د يادونې وړ ده، دا ځانګړنه د خدمتونو د بریدونو د احتمالي نه منلو مخنيوی کوي.)</value></data><data name="ModulesOnThisPage.Text" xml:space="preserve"><value>په دې مخ کې رغبېلګې</value></data><data name="NoModules.Text" xml:space="preserve"><value>.دا مخ کوم رغبېلګې نه لري</value></data><data name="Advanced.Text" xml:space="preserve"><value>ژور</value></data><data name="Appearance.Text" xml:space="preserve"><value>:بڼه_</value></data><data name="CopyAppearanceToDescendantPages.Text" xml:space="preserve"><value>مخونو ته د مخونو لړ لمېسل</value></data><data name="CopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>مخونو ته پرېښلې لمېسل</value></data><data name="Layout.Text" xml:space="preserve"><value>هډوانه</value></data><data name="PageContainer.Text" xml:space="preserve"><value>مخ لرونکی</value></data><data name="PageStyleSheet.Text" xml:space="preserve"><value>مخ ډولپاڼه</value></data><data name="PageTheme.Text" xml:space="preserve"><value>مخ کوڼه</value></data><data name="PageThemeTooltip.Text" xml:space="preserve"><value>ټاکل شوې کونده به په دې مخ کې وکارول شي.</value></data><data name="PageLayoutTooltip.Text" xml:space="preserve"><value>ټاکل شوې هډوانه به په دې مخ کې وکارول شي.</value></data><data name="PageContainerTooltip.Text" xml:space="preserve"><value>ټاکل شوی سرتش به په دې مخ کې ټولو رغبېلګو ته وکارول شي.</value></data><data name="PreviewThemeLayoutAndContainer.Text" xml:space="preserve"><value>کوندې هډوانه او کانټينر مخليد</value></data><data name="NotEmptyNameError.Text" xml:space="preserve"><value>دا ډګر اړين دی</value></data><data name="AddPage.Text" xml:space="preserve"><value>مخ زياتول</value></data><data name="PageSettings.Text" xml:space="preserve"><value>مخ امستنې</value></data><data name="AddMultiplePages.Text" xml:space="preserve"><value>ګڼ مخونه زياتول</value></data><data name="AdvancedFilters.Text" xml:space="preserve"><value>ژور چاڼونه</value></data><data name="Clear.Text" xml:space="preserve"><value>پاکول</value></data><data name="Apply.Text" xml:space="preserve"><value>:کارول_</value></data><data name="NameTooltip.Text" xml:space="preserve"><value>. دا د مخ نوم دی . هغه ليکنه چې تاسو يې وليکﺉ په غورنۍ غونډال کې به ښودل شي</value></data><data name="DisplayInMenu.Text" xml:space="preserve"><value>په غورنۍ کې ښودل</value></data><data name="DisplayInMenuTooltip.Text" xml:space="preserve"><value>تاسو د انتخاب په اړه لري که نه په اصلي ليدنې غورنۍ کې د مخ شاملول. که چېرې يو مخ په غورنۍ کې نه وي، تاسو لا هم کولای شئ چې د دې مخ URL پر بنسټ سره تړلی.</value></data><data name="Name.Text" xml:space="preserve"><value>نوم</value></data><data name="EnableScheduling.Text" xml:space="preserve"><value>مهالوېش توانول</value></data><data name="EnableSchedulingTooltip.Text" xml:space="preserve"><value>.د دې مخ لپاره مهالوېش توانول</value></data><data name="StartDate.Text" xml:space="preserve"><value>پېل نېټه</value></data><data name="EndDate.Text" xml:space="preserve"><value>پای نېټه</value></data><data name="TitleTooltip.Text" xml:space="preserve"><value>.د مخ لپاره سرليک وليکﺉ .سرليک به د لټووني کړکۍ په سرليک کې ښودل کيږي د SEO لپاره دا سپارښتنه کیږي چې د 50 - 60 کرکټرونو کارولو لپاره</value></data><data name="Keywords.Text" xml:space="preserve"><value>ويېپانګه</value></data><data name="Tags.Text" xml:space="preserve"><value>نښونه</value></data><data name="ExistingPage.Text" xml:space="preserve"><value>اوسنی مخ</value></data><data name="ExistingPageTooltip.Text" xml:space="preserve"><value>په خپل سایټ د يوه موجوده مخ ته بيا لارښود.</value></data><data name="ExternalUrl.Text" xml:space="preserve"><value>URL</value></data><data name="ExternalUrlTooltip.Text" xml:space="preserve"><value>. يو مطلق يا نسبي URL ته بيالېښل</value></data><data name="PermanentRedirect.Text" xml:space="preserve"><value>تلواله بيااړونه</value></data><data name="PermanentRedirectTooltip.Text" xml:space="preserve"><value>که چېرې غواړﺉ چې پېرن خبر کړﺉ چې دا مخ د تل لپاره خوځول شوی دی، دا بکس وټاکﺉ. دا به SearchEngines ته اجازه ورکړي چې د دوی URLs بدل کړي ترڅو په مستقیم ډول سرچینې سره تړاو ولري. .که چېرې تړنه ډول هېڅ وي نو دا پرېښودل کيږي</value></data><data name="OpenLinkInNewWindow.Text" xml:space="preserve"><value>تړنه په نوې کړکۍ کې پرانيستل</value></data><data name="OpenLinkInNewWindowTooltip.Text" xml:space="preserve"><value>تړنه په نوې لټووني کړکۍ کې پرانيستل</value></data><data name="Save.Text" xml:space="preserve"><value>ساتل</value></data><data name="Details.Text" xml:space="preserve"><value>خبرتياوې</value></data><data name="Permissions.Text" xml:space="preserve"><value>پرېښلې</value></data><data name="Modules.Text" xml:space="preserve"><value>رغبېلګې</value></data><data name="SEO.Text" xml:space="preserve"><value>S.E.O.</value></data><data name="More.Text" xml:space="preserve"><value>نور</value></data><data name="Created.Text" xml:space="preserve"><value>جوړ شوی</value></data><data name="CreatedValue.Text" xml:space="preserve"><value>[CREATEDDATE] په [CREATEDUSER]</value></data><data name="PageParent.Text" xml:space="preserve"><value>مخ پلرين</value></data><data name="Status.Text" xml:space="preserve"><value>انکړ</value></data><data name="PageType.Text" xml:space="preserve"><value>مخ ډول</value></data><data name="PageId.Text" xml:space="preserve"><value>مخ پېژند</value></data><data name="Standard.Text" xml:space="preserve"><value>تلواله</value></data><data name="Existing.Text" xml:space="preserve"><value>اوسنی</value></data><data name="File.Text" xml:space="preserve"><value>دوتنه</value></data><data name="PageStyleSheetTooltip.Text" xml:space="preserve"><value>. يو ډولپاڼه چې يوازې د دې مخ لپاره به لېښل کيږي دوتنه بايد په کور پوښۍ کې وي يا د اوسني وېبپاڼې په يوه فرعي پوښۍ کې وي.</value></data><data name="SetPageContainer.Text" xml:space="preserve"><value>مخ زېرمتون ټاکل</value></data><data name="SetPageLayout.Text" xml:space="preserve"><value>مخ هډوانه</value></data><data name="SetPageTheme.Text" xml:space="preserve"><value>مخ کوټه ټاکل</value></data><data name="BackToPages.Text" xml:space="preserve"><value>مخ ته بېرته ورتلل</value></data><data name="ChangesNotSaved.Text" xml:space="preserve"><value>بدلونونه نه دي ساتل شوي</value></data><data name="Pages_Seo_GeneratedByAutomatic.Text" xml:space="preserve"><value>خپلکارې</value></data><data name="CopyAppearanceToDescendantPagesSuccess.Text" xml:space="preserve"><value>د پاڼو مخونو ته په برياليتوب سره ليدانی لمېسل شو</value></data><data name="CopyPermissionsToDescendantPagesSuccess.Text" xml:space="preserve"><value>پرېښلې په برياليتوب سره د لمېسې مخونو ته لمېسل شوې</value></data><data name="DeletePageModuleSuccess.Text" xml:space="preserve"><value>رغبېلګه "% 1"[MODULETITLE]په برياليتوب سره ړنګ شو</value></data><data name="BulkPageSettings.Text" xml:space="preserve"><value>د مخ امستنې</value></data><data name="BulkPagesToAdd.Text" xml:space="preserve"><value>د زياتولو لپاره ګڼ مخونه</value></data><data name="AddPages.Text" xml:space="preserve"><value>مخونه زياتول</value></data><data name="ValidatePages.Text" xml:space="preserve"><value>مخونه سمول</value></data><data name="NoContainers.Text" xml:space="preserve"><value>دا کونده کومه زېرمتون نه لري</value></data><data name="NoLayouts.Text" xml:space="preserve"><value>دا کونده هېڅ هډوانه نه لري</value></data><data name="NoThemes.Text" xml:space="preserve"><value>ستاسو سایټ کومې کړکۍ نه لري</value></data><data name="NoThemeSelectedForContainers.Text" xml:space="preserve"><value>لورينه وکړﺉ د سرتشې لېښلو لپاره يوه کونده وټاکﺉ</value></data><data name="NoThemeSelectedForLayouts.Text" xml:space="preserve"><value>لورينه وکړﺉ د هډوانې لېښلو لپاره يوه کونده وټاکﺉ</value></data><data name="PleaseSelectLayoutContainer.Text" xml:space="preserve"><value>.لورينه وکړﺉ، تاسو بايد د دې چار د ترسره کولو لپاره يوه هډوانه او يو سري وټاکئ</value></data><data name="CancelWithoutSaving.Text" xml:space="preserve"><value>تاسو په ډاډمنه توګه بندول غواړﺉ ؟ بدلونونه شوي دي او له منځه به لاړل. تاسو غواړﺉ چې پرمخ لاړ شئ؟ </value></data><data name="PathDuplicateWithAlias.Text" xml:space="preserve"><value>د مخکې نه يو مخ شته چې ورته نوم لري، {0} په همدې يونلور URL کې {1}.</value></data><data name="PathDuplicateWithPage.Text" xml:space="preserve"><value>د مخکې نه يو مخ شته چې ورته يونلور لري URL {0}.</value></data><data name="TabExists.Text" xml:space="preserve"><value>د مخ نوم چې تاسو غوره کړي دي دمخه د بل مخ لپاره په ورته کچه د مخ hierarchy کارول کيږي.</value></data><data name="TabRecycled.Text" xml:space="preserve"><value>.خځلنۍ کې د دې نوم سره مخ شتون لري  د دې مخ د بيارغولو لپاره د خځلنۍ کارول.</value></data><data name="BulkPagesLabel.Text" xml:space="preserve"><value>په هره ليکه کې يو مخ، د "&gt;" سره پېل شوی چې د کچونو جوړولو لپاره</value></data><data name="BulkPageResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_CREATED] د [PAGES_TOTAL] مخونه جوړ شول.</value></data><data name="System.Text" xml:space="preserve"><value>غونډال</value></data><data name="EmptyTabName.Text" xml:space="preserve"><value>ټوپ نوم تش دی</value></data><data name="InvalidTabName.Text" xml:space="preserve"><value>{0} د يوه ناسم مخ سرليک دی.</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>د مخ URL داخل لوښه لري چې نه شي په يو URL کارول يا دي د يو URL لپاره غير قانوني لوښه.   .دا لوښه ړنګول شوه  د بدلون URL منلو لپاره بيا د اوسمهال تڼۍ کېکاږﺉ.</value></data><data name="CustomUrlPortalAlias.Error" xml:space="preserve"><value>. لورينه وکړﺉ د دې دوديز URL لپاره يو سم ځاي نوم وټاکﺉ</value></data><data name="DuplicateUrl.Error" xml:space="preserve"><value>.د URL د يو اوسني URL دوه ګوني دي</value></data><data name="InvalidRequest.Error" xml:space="preserve"><value>غوښتنه ناسم ده</value></data><data name="Pages_Seo_QueryString.Help" xml:space="preserve"><value>د يو اختياري Querystring ته د Redirect URL سره د يو لار او کوم مطابق Querystring پارامترونو په يو URL کې برابر شي اضافه. د Querystring د URL د برخې د لومړي په ښي خوا ته ده؟ په URL کې. د بیلګې په توګه example.com / url-to-redirect؟ id = 123</value></data><data name="Pages_Seo_QueryString.Text" xml:space="preserve"><value>پوښتنې مزی</value></data><data name="Pages_Seo_SelectedAliasUsage.Help" xml:space="preserve"><value>.که چېرې ټاکل شوی سایټ د لومړني سایټ له نوم سره توپیر ولري، د کارونې غوراوی وټاکﺉ</value></data><data name="Pages_Seo_SelectedAliasUsage.Text" xml:space="preserve"><value>ټاکل شوی ځاي نوم کارول</value></data><data name="Pages_Seo_SelectedAliasUsageOptionPageAndChildPages.Text" xml:space="preserve"><value>مخ او ماشوم مخونه</value></data><data name="Pages_Seo_SelectedAliasUsageOptionSameAsParent.Text" xml:space="preserve"><value>د پلرين مخ سره ورته</value></data><data name="Pages_Seo_SelectedAliasUsageOptionThisPageOnly.Text" xml:space="preserve"><value>يوازې دا مخ</value></data><data name="Pages_Seo_SiteAlias.Help" xml:space="preserve"><value>د دې مخ لپاره نومبڼه وټاکﺉ چې يو ځانګړی نومبڼه وکارول شي.</value></data><data name="Pages_Seo_SiteAlias.Text" xml:space="preserve"><value>د پاڼې بل نوم</value></data><data name="Pages_Seo_UrlPath.Help" xml:space="preserve"><value>.د يونلور لپاره URL وټاکﺉ نه ننوئ http: // يا د پاڼې نوم بدلول.</value></data><data name="Pages_Seo_UrlPath.Text" xml:space="preserve"><value>يونلور URL</value></data><data name="Pages_Seo_UrlType.Help" xml:space="preserve"><value>ټاکل 'چارنده' يا 'بدل'. فعال معنی د URL به د مخ لپاره د URL په توګه کارول شي، او به د 200 د HTTP حالت کوډ بیرته. 'Redirect' معنی چې د داخل شوي URL به د اوسني مخ لپاره د فعال URL ته بیرته راستون شي.</value></data><data name="Pages_Seo_UrlType.Text" xml:space="preserve"><value>ډول URL</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>.لېږل شوی URL شتون نه لري  که چېرې تاسو غواړﺉ چې وړانديز شوی بديل ومنئ، لورينه وکړﺉ ساتل کېکاږﺉ.</value></data><data name="Pages_Seo_DeleteWarningMessage.Text" xml:space="preserve"><value>تاسو په ډاډمنه توګه دا URL ړنګول غواړﺉ ؟</value></data><data name="NoneSpecified.Text" xml:space="preserve"><value>: هېڅ نه </value></data><data name="CannotCopyPermissionsToDescendantPages.Text" xml:space="preserve"><value>تاسو د لمېسې مخونو پرېښلې لمېسل لپاره پرېښلې نه لرئ</value></data><data name="SaveAsTemplate.Text" xml:space="preserve"><value>لکه ... ساتل_</value></data><data name="BackToPageSettings.Text" xml:space="preserve"><value>مخ امستنې ته بېرته ورتلل</value></data><data name="DuplicatePage.Text" xml:space="preserve"><value>مخ لمېسل</value></data><data name="BranchParent.Text" xml:space="preserve"><value>:د څانګې پلرين</value></data><data name="ModuleSettings.Text" xml:space="preserve"><value>د رغبېلګې امستنې</value></data><data name="TopPage.Text" xml:space="preserve"><value>مخ سر</value></data><data name="Folder.Text" xml:space="preserve"><value>پوښۍ</value></data><data name="TemplateName.Text" xml:space="preserve"><value>د پاڼې نوم</value></data><data name="IncludeContent.Text" xml:space="preserve"><value>منځپانګې شاملول</value></data><data name="FolderTooltip.Text" xml:space="preserve"><value>. هغه بهرونې پوښۍ وټاکﺉ چې دلته به دوتنه ساتل کيږي</value></data><data name="TemplateNameTooltip.Text" xml:space="preserve"><value>د مخ ټوپ لپاره نوم وليکﺉ.</value></data><data name="TemplateDescriptionTooltip.Text" xml:space="preserve"><value>د دې توکپټې سپړاوی وليکﺉ.</value></data><data name="IncludeContentTooltip.Text" xml:space="preserve"><value>د رغبېلګې منځپانګې شاملولو لپاره دا بکس وټاکﺉ.</value></data><data name="SearchFolders.Text" xml:space="preserve"><value>پوښۍ پلټون</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>د مخ ټوټه جوړه شوې ده {0}</value></data><data name="MakeNeutral.ErrorMessage" xml:space="preserve"><value>مخ نه شي د يو بې طرفه کلتور ته بدل شي، ځکه چې هلته د ماشوم مخونه دي.</value></data><data name="Detached.Text" xml:space="preserve"><value>بېل شوی {0}</value></data><data name="ModuleDeleted.Text" xml:space="preserve"><value>.دا رغبېلګه ړنګول شوې ده، او په خځلنۍ کې شتون لري</value></data><data name="ModuleInfo.Text" xml:space="preserve"><value>: بېلګه {0}&lt;br/&gt;: رغبېلګې سرليک {1}&lt;br/&gt;:پېژندنه {2}</value></data><data name="ModuleInfoForNonAdmins.Text" xml:space="preserve"><value>. تاسو د دې رغبېلګې د سرليک سمولو لپاره کافي پرېښلې نه لرې</value></data><data name="NotTranslated.Text" xml:space="preserve"><value>نه دی ژباړل شوی {0}</value></data><data name="Reference.Text" xml:space="preserve"><value>:مرجع {0}</value></data><data name="ReferenceDefault.Text" xml:space="preserve"><value>تلواله ژبه {0}</value></data><data name="Translated.Text" xml:space="preserve"><value>ژباړل شوی {0}</value></data><data name="Default.Text" xml:space="preserve"><value>[Default Language]</value></data><data name="NotActive.Text" xml:space="preserve"><value>[Language is not Active]</value></data><data name="TranslationMessageConfirmMessage.Error" xml:space="preserve"><value>. د ژباړونکو په خبرولو کې کومه تېروتنه رامنځته شوه</value></data><data name="TranslationMessageConfirmMessage.Text" xml:space="preserve"><value>. ژباړونکي په برياليتوب سره خبر کړل شول</value></data><data name="NewContentMessage.Body" xml:space="preserve"><value>د ژباړې لپاره چمتو نوی منځپانګې لري&lt;br/&gt;مخونه &lt;a href='{1}'&gt;{0}&lt;/a&gt;&lt;br/&gt;{2}</value></data><data name="NewContentMessage.Subject" xml:space="preserve"><value>د ژباړې لپاره نوی منځپانګې چمتو</value></data><data name="MakePagesTranslatable.Text" xml:space="preserve"><value>ژباړل شوی مخ جوړول</value></data><data name="MakePageNeutral.Text" xml:space="preserve"><value>مخ بې طرفه کول</value></data><data name="Site.Text" xml:space="preserve"><value>پاڼه</value></data><data name="BadTemplate.Text" xml:space="preserve"><value>.د مخ ټوټه سم لاسوند نه دی xml د  .لورينه وکړﺉ بل توکپټ وټاکﺉ او بيا هڅه وکړﺉ</value></data><data name="AddMissingLanguages.Text" xml:space="preserve"><value>موندلې ژبې زياتول</value></data><data name="NotifyTranslators.Text" xml:space="preserve"><value>ژباړونکي خبرول</value></data><data name="UpdateLocalization.Text" xml:space="preserve"><value>ځایيزونه اوسمهالول</value></data><data name="NeutralPageText.Text" xml:space="preserve"><value>دا د "Language Neutral" مخ دی، چې پدې معنی ده چې مخ به په هرې ژبې کې د سایټ لیدل کیږي. ژبه بې طرفه مخونه نه شي ژباړل کېدی.</value></data><data name="NeutralPageClickButton.Text" xml:space="preserve"><value>د دې لپاره چې د يو ژباړل کېدونکی مخ بدلولو، دلته د تڼۍ باندې کېکاږﺉ.</value></data><data name="SharedModule.Text" xml:space="preserve"><value>: سم</value></data><data name="IsNotSharedModule.Text" xml:space="preserve"><value>:ناسمه</value></data><data name="NotifyModalHeader.Text" xml:space="preserve"><value>ژباړونکو ته خبرتيا لېږل</value></data><data name="NotifyModalPlaceholder.Text" xml:space="preserve"><value>د ژباړونکو ته د لېږلو لپاره استوزه وليکﺉ</value></data><data name="CopyModule.Text" xml:space="preserve"><value>رغبېلګه لمېسل</value></data><data name="TranslatedCheckbox.Text" xml:space="preserve"><value>ژباړل شوی</value></data><data name="PublishedCheckbox.Text" xml:space="preserve"><value>خپور شوی</value></data><data name="MakeNeutralWarning.Text" xml:space="preserve"><value>دا به د مخ ټول ژباړل شوي نسخه ړنګول. يوازې د مخ تلواله کلتور نسخه به پاتې شي. تاسو په ډاډمنه توګه دا کار کول غواړﺉ ؟</value></data><data name="PageUpdatedMessage.Text" xml:space="preserve"><value>مخ په برياليتوب اوسمهال شو</value></data><data name="PageDeletedMessage.Text" xml:space="preserve"><value>مخ په بریالیتوب سره ړنګ شو</value></data><data name="DisableLink.Text" xml:space="preserve"><value>مخ ناتوانول</value></data><data name="DisableLink_tooltip.Text" xml:space="preserve"><value>که چېرې مخ ناتوانول شوی وي، نو په کوم لټون غورنۍ کې يې کېکاږل نه شي کېدی. .دا غوراوی د ماشوم غورنۍ توکو لپاره د ځای ساتونکيو برابرولو لپاره کارول کيږي</value></data><data name="Description.Text" xml:space="preserve"><value>سپړاوی</value></data><data name="Title.Text" xml:space="preserve"><value>سرليک</value></data><data name="AddRole.Text" xml:space="preserve"><value>زياتول</value></data><data name="AddRolePlaceHolder.Text" xml:space="preserve"><value>د رول زياتولو لپاره ليکنه پېل کړئ</value></data><data name="AddUser.Text" xml:space="preserve"><value>زياتول</value></data><data name="AddUserPlaceHolder.Text" xml:space="preserve"><value>د کارن زياتولو لپاره ليکنه پېل کړئ</value></data><data name="AllGroups.Text" xml:space="preserve"><value>[All Roles]</value></data><data name="EditTab.Text" xml:space="preserve"><value>سمول</value></data><data name="EmptyRole.Text" xml:space="preserve"><value>د پرېښلو د ټاکلو لپاره رول زياتول</value></data><data name="EmptyUser.Text" xml:space="preserve"><value>د پرېښلو د ټاکلو لپاره کارن زياتول</value></data><data name="FilterByGroup.Text" xml:space="preserve"><value>: په ډله چاڼ</value></data><data name="GlobalGroups.Text" xml:space="preserve"><value>[Global Roles]</value></data><data name="PermissionsByRole.Text" xml:space="preserve"><value>پرېښلې په رول</value></data><data name="PermissionsByUser.Text" xml:space="preserve"><value>پرېښلې د کارن په توګه</value></data><data name="Role.Text" xml:space="preserve"><value>رول</value></data><data name="Status_Hidden.Text" xml:space="preserve"><value>پټ</value></data><data name="Status_Visible.Text" xml:space="preserve"><value>ليدل شوی</value></data><data name="Status_Disabled.Text" xml:space="preserve"><value>ناتوانول شوی</value></data><data name="User.Text" xml:space="preserve"><value>کارن</value></data><data name="SiteDefault.Text" xml:space="preserve"><value>تلواله پاڼه</value></data><data name="ClearPageCache.Text" xml:space="preserve"><value>پټيالي پاکول - دا مخ</value></data><data name="lblCachedItemCount.Text" xml:space="preserve"><value>اوسنی پټياد شمېر: {0} د دې مخ لپاره بدلونونه</value></data><data name="cacheDuration.ErrorMessage" xml:space="preserve"><value>.د پټيالي مودې بايد يو تام شمېر وي</value></data><data name="cacheMaxVaryByCount.ErrorMessage" xml:space="preserve"><value>د محدوديت سره توپير بايد يو تام شمېر وي.</value></data><data name="addTagsPlaceholder.Text" xml:space="preserve"><value>نښکې زياتول</value></data><data name="On.Text" xml:space="preserve"><value>پر</value></data><data name="Off.Text" xml:space="preserve"><value>بې کار</value></data><data name="ParentPage.Text" xml:space="preserve"><value>پلرين مخ</value></data><data name="MethodPermissionDenied.Text" xml:space="preserve"><value>کارن ته د دې لارې ته لاسرسی نه دی ورکړل شوی.</value></data><data name="Prompt_PageNotFound.Text" xml:space="preserve"><value>.مخ ونه موندل شو</value></data><data name="Prompt_PageFound.Text" xml:space="preserve"><value>. مخ وموندل شو</value></data><data name="Prompt_InvalidPageId.Text" xml:space="preserve"><value>تاسو بايد د مخ پېژند لپاره يو سم شمېر وټاکئ</value></data><data name="Prompt_NoPageId.Text" xml:space="preserve"><value>کوم سم مخ پېژند نه دی ټاکل شوی</value></data><data name="Prompt_ParameterRequired.Text" xml:space="preserve"><value>يا Page ID يا د مخ نوم سره د بيرغ --نوم بايد مشخص شي.</value></data><data name="Prompt_IfSpecifiedMustHaveValue.Text" xml:space="preserve"><value>که چېرې تاسو د --{0} بيرغ، دا بايد د سم يا غلط ټاکلې شي.</value></data><data name="Prompt_ParentIdNotNumeric.Text" xml:space="preserve"><value>-- کله چې ټاکل کيږي{0}, تاسو بايد يو سمه عددي مخ (Tab) ID برابرول</value></data><data name="Prompt_NoPages.Text" xml:space="preserve"><value>. هېڅ مخونه ونه موندل شول</value></data><data name="Prompt_InvalidParentId.Text" xml:space="preserve"><value>-- د{0} د بيرغ ارزښت بايد يو سمه مخ (Tab) ID وي؛.</value></data><data name="PageNotFound.Text" xml:space="preserve"><value>.مخ شتون نه لري</value></data><data name="Prompt_PageCreated.Text" xml:space="preserve"><value>مخ جوړ شو</value></data><data name="Prompt_PageCreateFailed.Text" xml:space="preserve"><value>نوی مخ نه شي جوړولی</value></data><data name="Prompt_FlagRequired.Text" xml:space="preserve"><value>--{0} اړين دی.</value></data><data name="Prompt_TrueFalseRequired.Text" xml:space="preserve"><value>تاسو بايد د لپاره سم يا غلط تېر شئ --{0} جنډه</value></data><data name="Prompt_UnableToFindSpecified.Text" xml:space="preserve"><value>د -- لپاره ټاکل شوی مخ نه شي موندلی{0} '{1}'.</value></data><data name="Prompt_FlagMatch.Text" xml:space="preserve"><value>-- د{0} د جنډې ارزښت د هغه مخ سره يو نه شي چې تاسو يې اوسمهالولو هڅه کوئ</value></data><data name="Prompt_NothingToUpdate.Text" xml:space="preserve"><value>اوسمهالولو لپاره څه نشته! د اوسمهالولو لپاره څه وواياست لکه --{0} --{1} --{2} --{3}. نور</value></data><data name="Prompt_DeletePage_Description.Text" xml:space="preserve"><value>د پورټل دننه يو مخ ړنګوي او دا د رالېږلو د رغښت بکس. د اضافي خوندیتوب لپاره، دا طریقه به د ماشومانو سره د مخونو، کوربه پاڼو یا مخونو په //Admin لار کې د ړنګولو اجازه ورنکړي.</value></data><data name="Prompt_DeletePage_FlagId.Text" xml:space="preserve"><value>.د مخ پېژند چې ړنګول شي په څرګنده ټاکي د جنډې نوم کارول اړين نه دي. تاسو کولای شي په ساده توګه د ID ارزښت د لومړي استدلال برابر کړي. اړين که &lt;span class="mono"&gt;:پېرېنټونه --&lt;/span&gt; . نه دی ټاکل شوی</value></data><data name="Prompt_DeletePage_FlagName.Text" xml:space="preserve"><value>د ړنګولو لپاره د مخ نوم (نه سرليک)</value></data><data name="Prompt_DeletePage_FlagParentId.Text" xml:space="preserve"><value>د مخ په hierarchy کې د مخ د مور د مخ / ټوپ ID. .که چېرې --نوم د ړنګولو پېرامېټر په توګه ټاکل شوی وي او مخ په ولۍ کې نه وي نو اړين دی</value></data><data name="Prompt_DeletePage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;مخ ړنګول د مخ پېژند&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      delete-page 999
+    &lt;/code&gt;
+
+    &lt;h4&gt;مخ په نوم ړنګول&lt;/h4&gt;
+    &lt;p&gt;یادونه: په دې وخت کې، Prompt به تاسو ته اجازه نه ورکوي چې د هرې پاڼې چې ماشومان لري ړنګول&lt;/p&gt;
+    &lt;code class="block"&gt;
+      delete-page --name "test" --parentid 999
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_GetPage_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;په ټاکل شوي مخ کې خبرتياوې وړاندې کوي.&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;مخونه ټوپونه&lt;/strong&gt;: د تاريخي دلايل، DNN
+        په داخلي توګه د مخونو ته اشاره کوي لکه &amp;quot;ټوپونه&amp;quot;. نو، کله چې تاسو د يو حواله وګورئ &lt;em&gt;ټوپ&lt;/em&gt;
+        يا &lt;em&gt;مخ&lt;/em&gt;. په یاد ولرئ چې دوی مساوي دي. ارزښتونه له پرومټ به په عمومي توګه
+        د DNN د داخلي نومونو کنوانسیونونه (له دې امله &lt;em&gt;ټوپ&lt;/em&gt;)، که څه هم د پرومټ د خپل نحو به معمولا د کلمې کارول &lt;em&gt;مخ&lt;/em&gt; د &lt;em&gt;ټوپ&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_GetPage_FlagId.Text" xml:space="preserve"><value>د مخ پېژند چې راوستل شي په څرګنده توګه ټاکي. د جنډې کارول اړين نه دي. تاسو کولای شي په ساده توګه د ID ارزښت د لومړي استدلال برابر کړي.</value></data><data name="Prompt_GetPage_FlagName.Text" xml:space="preserve"><value>.د مخ نوم (نه سرليک)</value></data><data name="Prompt_GetPage_FlagParentId.Text" xml:space="preserve"><value>د مخ په hierarchy کې د مخ د مور د مخ / ټوپ ID. .هغه مهال اړين دی چې --نوم د پېرامېټر په توګه ټاکل شوی وي او مخ په ريښه کې نه وي</value></data><data name="Prompt_GetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;د مخ په مخ (Tab) پېژند اخلي&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            get-page &lt;em&gt;pageId&lt;/em&gt;
+        &lt;/code&gt;
+
+        &lt;h4&gt;مخ په مخ نوم اخستل&lt;/h4&gt;
+        &lt;p&gt;
+            یادونه: تاسو نشئ کولای د کوربه مخونو په دې طریقه په کارولو سره ترلاسه لکه څنګه چې دا یوازې په يوه دروازه دننه مخونه ترلاسه. کوربه پاڼې په تخنیکي ډول د پورټل څخه بهر ژوند کوي. تاسو کولای شي، په هرصورت، د دوی د مخ ID (TabID په DNN ژبه) په کارولو سره ترلاسه کړي.
+        &lt;/p&gt;
+        &lt;code class="block"&gt;get-page --name Home&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;ټوپ پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;345&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;کور&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;سرليک&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;زما ویب پاڼه کور&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;پلرين پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;لښتيال&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کوندې&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;[G]تلواله.ascx&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;يونلور&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;کور&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;غورنۍ کې شاملول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سم&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ويېپانګه&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;د DNN، KnowBetter، پرومټ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;سپړاوی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;...جنومي، جنومي په سيمه کې&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;مخ د مخ نوم او مور سره ترلاسه کول&lt;/h4&gt;
+
+        &lt;code class="block"&gt;get-page --name "Page 1a" --parentid 71&lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;&lt;td&gt;ټوپ پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;72&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;نوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;مخ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;سرليک&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;مخ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;پلرين پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;71&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;لښتيال&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;کوندې&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;يونلور&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;مخ&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;غورنۍ کې شاملول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سم&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;ويېپانګه&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+            &lt;tr&gt;&lt;td&gt;سپړاوی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;مخ 1 زما مور دی. مخ 1a&lt;/td&gt;&lt;/tr&gt;
+        &lt;/table&gt;
+    &lt;/div&gt;</value></data><data name="Prompt_Goto_Description.Text" xml:space="preserve"><value>په پورټل DNN کې ټاکل شوي مخ ته لټول</value></data><data name="Prompt_Goto_FlagId.Text" xml:space="preserve"><value>د مخ چې تاسو غواړﺉ چې ورتلل د مخ (تڼۍ) پېژند وټاکئ. د څرګند کارونه &lt;span class="mono"&gt;پېژند --&lt;/span&gt; .جلۍ اړينه نه ده په ساده توګه د مخ ID د بولۍ نوم وروسته د لومړي استدلال په توګه تېر شي</value></data><data name="Prompt_Goto_FlagName.Text" xml:space="preserve"><value>.د مخ نوم (نه سرليک)</value></data><data name="Prompt_Goto_FlagParentId.Text" xml:space="preserve"><value>د مخ په hierarchy کې د مخ د مور د مخ / ټوپ ID. .که چېرې --نوم د ګوتو پېرمټر په توګه او مخ په ولۍ کې نه وي ټاکل شوی نو يوازې اړين دی</value></data><data name="Prompt_Goto_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;په سایټ کې د یوې مخ ته لاړشئ&lt;/h4&gt;
+    &lt;p&gt;دا بولۍ سره د مخ پېژند د 74 يو مخ ته لټوونی ته لارښود&lt;/p&gt;
+    &lt;code class="block"&gt;
+      goto 74
+    &lt;/code&gt;
+  &lt;/div&gt;</value></data><data name="Prompt_ListPages_Description.Text" xml:space="preserve"><value>&lt;p class="lead"&gt;د مخونو لړ په ټاکل شويو معيارونو باندې بنسټيز اخلي&lt;/p&gt;
+    &lt;blockquote&gt;
+        &lt;strong&gt;مخونه ټوپونه&lt;/strong&gt;: د تاريخي دلايل، DNN
+        په داخلي توګه د مخونو ته اشاره کوي لکه &amp;quot;ټوپونه&amp;quot;. نو، کله چې تاسو د يو حواله وګورئ &lt;em&gt;ټوپ&lt;/em&gt;
+        يا &lt;em&gt;مخ&lt;/em&gt;. په یاد ولرئ چې دوی مساوي دي. ارزښتونه له پرومټ به په عمومي توګه
+        د DNN د داخلي نومونو کنوانسیونونه (له دې امله &lt;em&gt;ټوپ&lt;/em&gt;)، که څه هم د پرومټ د خپل نحو به معمولا د کلمې کارول &lt;em&gt;مخ&lt;/em&gt; د &lt;em&gt;ټوپ&lt;/em&gt;.
+    &lt;/blockquote&gt;</value></data><data name="Prompt_ListPages_FlagDeleted.Text" xml:space="preserve"><value>که &lt;span class="mono"&gt;سم&lt;/span&gt;, يوازې مخونه چې ړنګ شوي دي (د مثال په توګه په DNN د رالېږلو Bin) به بېرته. که &lt;span class="mono"&gt;ناسم&lt;/span&gt; نو بيا يوازې مخونه چې نه دي ړنګ شوي به بېرته. که چېرې د بيرغ ټاکل شوی خو نه لري کوم ارزښت، نو &lt;span class="mono"&gt;سم&lt;/span&gt; . اټکل شوی دی .که چېرې جنډه نه وي ټاکل شوې، ړنګول شوي او نه ړنګېدلي مخونه به بېرته لېږل کيږي</value></data><data name="Prompt_ListPages_FlagName.Text" xml:space="preserve"><value>يوازې هغه مخونه اخستل چې نوم يې د څرګندونې سره برابر وي. د ستورې ويډيکارډ کارول کیدای شي (&lt;span class="mono"&gt;*&lt;/span&gt;) د 0 يا زياتو کرښو سره برابر.</value></data><data name="Prompt_ListPages_FlagParentId.Text" xml:space="preserve"><value>.د مورني مخ مخ پېژند (ټوپ پېژند) چې د ماشوم مخونه مو غواړي چې را واخستل شي که چېرې لومړی استدلال يو سمه مخ پېژند وي، تاسو نه غواړﺉ چې په څرګنده توګه د --parentid بيرغ وکاروئ</value></data><data name="Prompt_ListPages_FlagPath.Text" xml:space="preserve"><value>. يوازې هغه مخونه اخيستل چې يونلور يې څرګندون سره برابر وي د ستورې ويډيکارډ کارول کیدای شي (&lt;span class="mono"&gt;*&lt;/span&gt;) د 0 يا زياتو کرښو سره برابر.</value></data><data name="Prompt_ListPages_FlagSkin.Text" xml:space="preserve"><value>. يوازې هغه مخونه اخيستل چې د بيان سره سمون لري د ستورې ويډيکارډ کارول کیدای شي (&lt;span class="mono"&gt;*&lt;/span&gt;) د 0 يا زياتو کرښو سره برابر.</value></data><data name="Prompt_ListPages_FlagTitle.Text" xml:space="preserve"><value>يوازې هغه مخونه راوستل چې سرليک يې څرګندون سره برابر وي. د ستورې ويډيکارډ کارول کیدای شي (&lt;span class="mono"&gt;*&lt;/span&gt;) د 0 يا زياتو کرښو سره برابر.</value></data><data name="Prompt_ListPages_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;په اوسني پورټل کې ټول مخونه لړ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ټوپ پېژند&lt;/th&gt;
+                    &lt;th&gt;نوم&lt;/th&gt;
+                    &lt;th&gt;سرليک&lt;/th&gt;
+                    &lt;th&gt;پلرين پېژند&lt;/th&gt;
+                    &lt;th&gt;کوندې&lt;/th&gt;
+                    &lt;th&gt;يونلور&lt;/th&gt;
+                    &lt;th&gt;غورنۍ کې شاملول&lt;/th&gt;
+                    &lt;th&gt;ړنګول شوی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;41&lt;/td&gt;
+                    &lt;td&gt;کور&lt;/td&gt;
+                    &lt;td&gt;کور ۳&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;[G]تلواله.ascx&lt;/td&gt;
+                    &lt;td&gt;کور&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;مخ ١&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;مخ&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;42&lt;/td&gt;
+                    &lt;td&gt;د چارندتيا نغوت&lt;/td&gt;
+                    &lt;td&gt;د چارندتيا نغوت&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;/د کړنلار رغتوک&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;33 مخونه موندل شوي&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;د پلرين مخ ماشوم مخونه لړ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages 43
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --parentid 43
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ټوپ پېژند&lt;/th&gt;
+                    &lt;th&gt;نوم&lt;/th&gt;
+                    &lt;th&gt;سرليک&lt;/th&gt;
+                    &lt;th class="bg-info"&gt;پلرين پېژند&lt;/th&gt;
+                    &lt;th&gt;کوندې&lt;/th&gt;
+                    &lt;th&gt;يونلور&lt;/th&gt;
+                    &lt;th&gt;غورنۍ کې شاملول&lt;/th&gt;
+                    &lt;th&gt;ړنګول شوی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;49&lt;/td&gt;
+                    &lt;td&gt;د سایټ امستنې&lt;/td&gt;
+                    &lt;td&gt;د سایټ امستنې&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;د سایټ امستنې&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;50&lt;/td&gt;
+                    &lt;td&gt;غځول&lt;/td&gt;
+                    &lt;td&gt;غځول&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;//دوتنه_&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;51&lt;/td&gt;
+                    &lt;td&gt;خونديتوب رولونه&lt;/td&gt;
+                    &lt;td&gt;خونديتوب رولونه&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;د ساتنې رولونه&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;...&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;18 مخونه موندل شوي&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;په خځلنۍ کې ټول مخونه لړ&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --deleted
+        &lt;/code&gt;
+        OR
+        &lt;code class="block"&gt;
+            list-pages --deleted true
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ټوپ پېژند&lt;/th&gt;
+                    &lt;th&gt;نوم&lt;/th&gt;
+                    &lt;th&gt;سرليک&lt;/th&gt;
+                    &lt;th&gt;پلرين پېژند&lt;/th&gt;
+                    &lt;th&gt;کوندې&lt;/th&gt;
+                    &lt;th&gt;يونلور&lt;/th&gt;
+                    &lt;th&gt;غورنۍ کې شاملول&lt;/th&gt;
+                    &lt;th&gt;ړنګول شوی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;71&lt;/td&gt;
+                    &lt;td&gt;مخ ١&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;-1&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;مخ&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td class="bg-info"&gt;سم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;1 مخ وموندل شو&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;ټول لړ &amp;quot;سمبالښت&amp;quot; د پازوال غورنۍ مخونه&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            list-pages --path //Admin//*Management*
+        &lt;/code&gt;
+        &lt;table class="command-result-tbl"&gt;
+            &lt;thead&gt;
+                &lt;tr&gt;
+                    &lt;th&gt;ټوپ پېژند&lt;/th&gt;
+                    &lt;th&gt;نوم&lt;/th&gt;
+                    &lt;th&gt;سرليک&lt;/th&gt;
+                    &lt;th&gt;پلرين پېژند&lt;/th&gt;
+                    &lt;th&gt;کوندې&lt;/th&gt;
+                    &lt;th&gt;يونلور&lt;/th&gt;
+                    &lt;th&gt;غورنۍ کې شاملول&lt;/th&gt;
+                    &lt;th&gt;ړنګول شوی&lt;/th&gt;
+                &lt;/tr&gt;
+            &lt;/thead&gt;
+            &lt;tbody&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;53&lt;/td&gt;
+                    &lt;td&gt;دوتنه سمبالګر&lt;/td&gt;
+                    &lt;td&gt;دوتنه سمبالګر&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;پازوال&lt;/span&gt;دوتنه&lt;span class="bg-info"&gt;سمبالښت&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;55&lt;/td&gt;
+                    &lt;td&gt;د سایټ بيا لارښوونې سمبالښت&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;پازوال&lt;/span&gt;سایټ&lt;span class="bg-info"&gt;سمبالښت&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;56&lt;/td&gt;
+                    &lt;td&gt;د وزلې مخکوت سمبالښت&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;43&lt;/td&gt;
+                    &lt;td&gt;&lt;/td&gt;
+                    &lt;td&gt;&lt;span class="bg-info"&gt;پازوال&lt;/span&gt;وزله مخليد&lt;span class="bg-info"&gt;سمبالښت&lt;/span&gt;&lt;/td&gt;
+                    &lt;td&gt;سم&lt;/td&gt;
+                    &lt;td&gt;ناسم&lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td colspan="7"&gt;3 مخونه وموندل شول&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/tbody&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_ListRoles_FlagMax.Text" xml:space="preserve"><value>د مخ لپاره د مخ کچ. ډېری دی 500.</value></data><data name="Prompt_ListRoles_FlagPage.Text" xml:space="preserve"><value>.د مخ شمېره چې ليکنې وښيي</value></data><data name="Prompt_ListRoles_FlagVisible.Text" xml:space="preserve"><value>که &lt;span class="mono"&gt;سم&lt;/span&gt;, يوازې مخونه چې په د لټون غورنۍ ښکاري به بېرته. که &lt;span class="mono"&gt;ناسم&lt;/span&gt; نو بيا يوازې مخونه چې پټ به بېرته. که چېرې د بيرغ ټاکل شوی خو نه لري کوم ارزښت، نو &lt;span class="mono"&gt;سم&lt;/span&gt; . اټکل شوی دی .که چېرې جنډه نه وي ټاکل شوې، دواړه ښکاري او پټ مخونه به بېرته لېږل کيږي</value></data><data name="Prompt_NewPage_Description.Text" xml:space="preserve"><value>په پورټل کې نوی مخ جوړوي</value></data><data name="Prompt_NewPage_FlagDescription.Text" xml:space="preserve"><value>د مخ لپاره د کارولو سپړاوی</value></data><data name="Prompt_NewPage_FlagKeywords.Text" xml:space="preserve"><value>د مخ لپاره د کارولو ويېپانګه</value></data><data name="Prompt_NewPage_FlagName.Text" xml:space="preserve"><value>.د مخ لپاره د کارولو نوم د &lt;code&gt;--name&lt;/code&gt; ګلابي نه بايد په څرګنده توګه اعلان شي که لومړی استدلال دی د string او نه د ګلابي.</value></data><data name="Prompt_NewPage_FlagParentId.Text" xml:space="preserve"><value>که تاسو غواړئ چې دا د يو مخ ماشوم وي، د دې مخ د ID په توګه مشخص &lt;span class="mono"&gt;:پېرېنټونه --&lt;/span&gt;</value></data><data name="Prompt_NewPage_FlagTitle.Text" xml:space="preserve"><value>د مخ لپاره د کارولو لپاره ښودلو سرليک</value></data><data name="Prompt_NewPage_FlagUrl.Text" xml:space="preserve"><value>.د مخ لپاره د کارولو لپاره يو دوديز URL که نه، د &lt;span class="mono"&gt;نوم --&lt;/span&gt; د URL د جوړولو پر مهال د DNN لخوا کارول کيږي</value></data><data name="Prompt_NewPage_FlagVisible.Text" xml:space="preserve"><value>که سم وي، مخ به د سایټ په لټول غورنۍ کې ښکاره شي</value></data><data name="Prompt_NewPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+    &lt;h4&gt;نوی مخ جوړول (د لږترلږه ژباړنې)&lt;/h4&gt;
+    &lt;h5&gt;په ښکاره ډول کارول &lt;span class="mono"&gt;نوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page "My New Page"
+    &lt;/code&gt;
+    &lt;h5&gt;څرګند کارول &lt;span class="mono"&gt;نوم --&lt;/span&gt; جنډه&lt;/h5&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My New Page"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ټوپ پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;نوی مخ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;سرليک&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;پلرين پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;-1&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لښتيال&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کوندې&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;يونلور&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;//زه نوی مخ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;غورنۍ کې شاملول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ويېپانګه&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;سپړاوی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+    &lt;h4&gt;د زياتو غوراويو سره يو ماشوم مخ جوړول&lt;/h4&gt;
+    &lt;code class="block"&gt;
+      new-page --name "My Sub Page" --parentid 78 --title "This is the sub page title" --keywords "sample, sub-page, prompt, KnowBetter"
+    &lt;/code&gt;
+
+    &lt;table class="command-result-tbl"&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ټوپ پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;79&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;نوم&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;زما فرعي مخ&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;سرليک&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;دا د فرېنټ پاڼې سرليک دی&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;پلرين پېژند&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;78&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;لښتيال&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;صفر&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;کوندې&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;يونلور&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;دوتنه&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;غورنۍ کې شاملول&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;سم&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;URL&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;ويېپانګه&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;نمونه، فرعي مخ، پرله پسې، KnowBetter&lt;/td&gt;
+      &lt;/tr&gt;
+      &lt;tr&gt;
+        &lt;td&gt;سپړاوی&lt;/td&gt;&lt;td&gt;:&lt;/td&gt;&lt;td&gt;&lt;/td&gt;
+      &lt;/tr&gt;
+    &lt;/table&gt;
+
+  &lt;/div&gt;</value></data><data name="Prompt_SetPage_Description.Text" xml:space="preserve"><value>د ټاکل شوي مخ ځانتياوې ټاکي يا اوسمهالوي</value></data><data name="Prompt_SetPage_FlagDescription.Text" xml:space="preserve"><value>د مخ لپاره د کارولو سپړاوی</value></data><data name="Prompt_SetPage_FlagId.Text" xml:space="preserve"><value>.د هغه مخ پېژند چې تاسو يې اوسمهالول غواړﺉ</value></data><data name="Prompt_SetPage_FlagKeywords.Text" xml:space="preserve"><value>د مخ لپاره د کارولو ويېپانګه</value></data><data name="Prompt_SetPage_FlagName.Text" xml:space="preserve"><value>د مخ لپاره د کارولو نوم</value></data><data name="Prompt_SetPage_FlagParentId.Text" xml:space="preserve"><value>که تاسو غواړئ چې دا د يو مخ ماشوم وي، د دې مخ د ID په توګه مشخص &lt;span class="mono"&gt;:پېرېنټونه --&lt;/span&gt;</value></data><data name="Prompt_SetPage_FlagTitle.Text" xml:space="preserve"><value>د مخ لپاره د کارولو لپاره ښودلو سرليک</value></data><data name="Prompt_SetPage_FlagUrl.Text" xml:space="preserve"><value>.د مخ لپاره د کارولو لپاره يو دوديز URL که نه، د &lt;span class="mono"&gt;نوم --&lt;/span&gt; د URL د جوړولو پر مهال د DNN لخوا کارول کيږي</value></data><data name="Prompt_SetPage_FlagVisible.Text" xml:space="preserve"><value>که سم وي، مخ به د سایټ په لټول غورنۍ کې ښکاره شي</value></data><data name="Prompt_SetPage_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
+        &lt;h4&gt;د مخ ځانتياوې اوسمهالول&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page 78 --title "My New Page Title" --name Page78
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ټوپ پېژند&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;78&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;نوم&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;مخ۲۵&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;سرليک&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;د نوې مخ سرليک&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;پلرين پېژند&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;-1&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;لښتيال&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفر&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;کوندې&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;يونلور&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;//زه نوی مخ&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;غورنۍ کې شاملول&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;سم&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ويېپانګه&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;سپړاوی&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+        &lt;h4&gt;د مخ پلرين بدلول&lt;/h4&gt;
+        &lt;code class="block"&gt;
+            set-page --id 72 --parentid 79
+        &lt;/code&gt;
+
+        &lt;table class="command-result-tbl"&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ټوپ پېژند&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;72&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;نوم&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;مخ۲&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;سرليک&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;مخ ۲&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;پلرين پېژند&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;79&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;لښتيال&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;صفر&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;کوندې&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;يونلور&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td class="bg-info"&gt;مخ&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;غورنۍ کې شاملول&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;سم&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;URL&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;ويېپانګه&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;نمونه، فرعي مخ، پرله پسې، KnowBetter&lt;/td&gt;
+            &lt;/tr&gt;
+            &lt;tr&gt;
+                &lt;td&gt;سپړاوی&lt;/td&gt;
+                &lt;td&gt;:&lt;/td&gt;
+                &lt;td&gt;&lt;/td&gt;
+            &lt;/tr&gt;
+        &lt;/table&gt;
+
+    &lt;/div&gt;</value></data><data name="Prompt_PagesCategory.Text" xml:space="preserve"><value>مخ بولۍ</value></data><data name="NoPermissionAddPage.Text" xml:space="preserve"><value>.تاسو د مخ زياتولو پرېښلې نه لرې</value></data><data name="NoPermissionEditPage.Text" xml:space="preserve"><value>تاسو د دې مخ د سمولو پرېښلې نه لرئ</value></data><data name="NoPermissionCopyPage.Text" xml:space="preserve"><value>.تاسو د دې مخ لمېسل پرېښلې نه لرې</value></data><data name="NoPermissionManagePage.Text" xml:space="preserve"><value>تاسو د مخ سمبالولو پرېښلې نه لرئ</value></data><data name="NoPermissionViewPage.Text" xml:space="preserve"><value>تاسو د مخ د ليدلو پرېښلې نه لرئ</value></data><data name="NoPermissionDeletePage.Text" xml:space="preserve"><value>.تاسو د مخ ړنګولو پرېښلې نه لرې</value></data><data name="CannotDeleteSpecialPage.Text" xml:space="preserve"><value>تاسو ځانګړی مخ نه شي ړنګولی.</value></data><data name="ModuleCopyType.New" xml:space="preserve"><value>نوی</value></data><data name="ModuleCopyType.Copy" xml:space="preserve"><value>لمېسل_</value></data><data name="ModuleCopyType.Reference" xml:space="preserve"><value>:مرجع</value></data><data name="FilterByModifiedDateText.Text" xml:space="preserve"><value>د بدلون نېټه چوکاټ په</value></data><data name="FilterbyPageTypeText.Text" xml:space="preserve"><value>د مخ ډول په</value></data><data name="FilterbyPublishStatusText.Text" xml:space="preserve"><value>د خپرولو انکړ</value></data><data name="lblDraft.Text" xml:space="preserve"><value>دوتنه</value></data><data name="lblGeneralFilters.Text" xml:space="preserve"><value>ټولګړي چاڼونه</value></data><data name="lblNone.Text" xml:space="preserve"><value>هېڅ</value></data><data name="lblPagesFound.Text" xml:space="preserve"><value>.مخونه موندل شول</value></data><data name="lblPublished.Text" xml:space="preserve"><value>خپور شوی</value></data><data name="lblTagFilters.Text" xml:space="preserve"><value>نښان چاڼونه</value></data><data name="lblCollapseAll.Text" xml:space="preserve"><value>ټول لنډول</value></data><data name="lblExpandAll.Text" xml:space="preserve"><value>ټول غځول</value></data><data name="NoPageSelected.Text" xml:space="preserve"><value>. اوس کوم مخ نه دی ټاکل شوی</value></data><data name="PageCreatedMessage.Text" xml:space="preserve"><value>مخ په برياليتوب سره جوړ شو</value></data><data name="lblDateRange.Text" xml:space="preserve"><value>نېټه سيمه</value></data><data name="lblFromDate.Text" xml:space="preserve"><value>د نېټې نه</value></data><data name="lblPageFound.Text" xml:space="preserve"><value>مخ موندل شو</value></data><data name="lblPublishDate.Text" xml:space="preserve"><value>خپرېدو نېټه</value></data><data name="lblPublishStatus.Text" xml:space="preserve"><value>د خپرولو انکړ</value></data><data name="lblAll.Text" xml:space="preserve"><value>ټول</value></data><data name="lblFile.Text" xml:space="preserve"><value>دوتنه</value></data><data name="lblNormal.Text" xml:space="preserve"><value>تلواله</value></data><data name="lblUrl.Text" xml:space="preserve"><value>URL</value></data><data name="lblModifiedDate.Text" xml:space="preserve"><value>د بدلون نېټه</value></data><data name="NoPageFound.Text" xml:space="preserve"><value>. کوم مخ ونه موندل شو</value></data><data name="PagesSearchHeader.Text" xml:space="preserve"><value>د مخ پلټون پایلې</value></data><data name="TagsInstructions.Text" xml:space="preserve"><value>د چاڼ لپاره ليکنه پېل کړئ</value></data><data name="ModifiedDateRange.Text" xml:space="preserve"><value>د بدلون نېټه سيمه</value></data><data name="BrowseAction.Text" xml:space="preserve"><value>:د چاپولو لپاره {save|[ENTER]} د ساتلو لپاره، يا {cancel|[ESC]} بندول</value></data><data name="BrowseButton.Text" xml:space="preserve"><value>دوتنه غونډال لټول</value></data><data name="DefaultImageTitle.Text" xml:space="preserve"><value>انځور</value></data><data name="DragDefault.Text" xml:space="preserve"><value>دوتنه ځغلول او غوراوی ټاکل</value></data><data name="DragOver.Text" xml:space="preserve"><value>دوتنه ځغلول او غورځول</value></data><data name="LinkButton.Text" xml:space="preserve"><value>تړنه وليکﺉ URL</value></data><data name="LinkInputAction.Text" xml:space="preserve"><value>:د چاپولو لپاره {save|[ENTER]} د ساتلو لپاره، يا {cancel|[ESC]} بندول</value></data><data name="LinkInputPlaceholder.Text" xml:space="preserve"><value>http://example.com/imagename.jpg</value></data><data name="LinkInputTitle.Text" xml:space="preserve"><value>تړنه URL</value></data><data name="NotSpecified.Text" xml:space="preserve"><value>&lt;None Specified&gt;</value></data><data name="SearchFilesPlaceHolder.Text" xml:space="preserve"><value>...دوتنې پلټون</value></data><data name="SearchFoldersPlaceHolder.Text" xml:space="preserve"><value>...پوښۍ پلټون</value></data><data name="UploadButton.Text" xml:space="preserve"><value>دوتنه لېښل</value></data><data name="UploadComplete.Text" xml:space="preserve"><value>رالېښنه بشپړه شوه</value></data><data name="UploadDefault.Text" xml:space="preserve"><value>myImage.jpg</value></data><data name="UploadFailed.Text" xml:space="preserve"><value>رالېښنه پاتې راغله</value></data><data name="Uploading.Text" xml:space="preserve"><value>...لېښل کيږي</value></data><data name="WrongFormat.Text" xml:space="preserve"><value>ناسم بڼه</value></data><data name="ExternalRedirectionUrlRequired.Text" xml:space="preserve"><value>.يو بشپړ يا نسبي URL اړين دی</value></data><data name="NoPermissionViewRedirectPage.Text" xml:space="preserve"><value>.تاسو د بيالېښنې مخ د ليدلو پرېښلې نه لرې</value></data><data name="TabToRedirectIsRequired.Text" xml:space="preserve"><value>.د اړولو مخ اړين دی</value></data><data name="ValidFileIsRequired.Text" xml:space="preserve"><value>. سمه دوتنه اړينه ده</value></data><data name="BulkPageValidateResponseTotalMessage.Text" xml:space="preserve"><value>[PAGES_TOTAL] مخونه د اعتبار ورکړل شو.</value></data><data name="EditContent.Text" xml:space="preserve"><value>منځپانګې سمول</value></data><data name="DeleteTranslationConfirm.Text" xml:space="preserve"><value>تاسو د تل لپاره &lt;b&gt;ړنګول&lt;/b&gt; د '&lt;b&gt;{0}&lt;/b&gt;د دې مخ ژباړه. تاسو په ډاډمنه توګه پرمخبيول غواړﺉ ؟</value></data><data name="IconFile.Help" xml:space="preserve"><value>مخ انځورن يو انځور دی چې د هر مخ لپاره د تاسو د کوندې يا غورنۍ غونډال لخوا کارول کېدی شي</value></data><data name="IconFile.Text" xml:space="preserve"><value>کوچنی انځورن</value></data><data name="IconFileLarge.Help" xml:space="preserve"><value>مخ انځورن يو انځور دی چې د هر مخ لپاره د تاسو د کوندې يا غورنۍ غونډال لخوا کارول کېدی شي</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>لوی انځورن</value></data><data name="ClickToLocalizeModule_tooltip.Text" xml:space="preserve"><value>د دې رغبېلګې لپاره د ځاييزونې توانولو لپاره کېکاږﺉ</value></data><data name="ClickToDeLocalizeModule_tooltip.Text" xml:space="preserve"><value>د دې رغبېلګې لپاره د ځاييزونې ناتوانولو لپاره کېکاږﺉ</value></data><data name="CheckToTranslateModule_tooltip.Text" xml:space="preserve"><value>رغبېلګې لکه ژباړل شوې وټاکﺉ</value></data><data name="UnCheckTranslatedModule_tooltip.Text" xml:space="preserve"><value>د ژباړې لپاره د رغبېلګې لکه د پاتې راغلو په توګه نښانولو لپاره بېټاکل</value></data><data name="CheckToTranslateAllModules_tooltip.Text" xml:space="preserve"><value>د ټولو رغبېلګو لکه ژباړل شويو نښانولو لپاره ټاکل</value></data><data name="UnCheckAllTranslatedModules_tooltip.Text" xml:space="preserve"><value>د ټولو رغبېلګو لکه پاتې ژباړې نښانولو لپاره بېکارول</value></data><data name="ClickToLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>د ټولو رغبېلګو ځاييزولو لپاره کېکاږﺉ</value></data><data name="ClickToDeLocalizeAllModules_tooltip.Text" xml:space="preserve"><value>د ټولو رغبېلګو لپاره د ځاييزونې ناتوانولو لپاره کېکاږﺉ</value></data><data name="CheckToTransalePage_tooltip.Text" xml:space="preserve"><value>د دې مخ د ژباړې په توګه نښولو لپاره ټاکل</value></data><data name="UnCheckTransaledPage_tooltip.Text" xml:space="preserve"><value>د دې مخ د دې ژبې لپاره د لنډمهاله ژباړې په توګه نښودلو لپاره بېټاکئ</value></data><data name="CheckToPublishPage_tooltip.Text" xml:space="preserve"><value>د دې مخ د خپرولو لپاره چې د دې ژبې لپاره وي ټاکل</value></data><data name="UnCheckPublishedPage_tooltip.Text" xml:space="preserve"><value>د دې مخ د خپرولو لپاره د دې ژبې د پاتې کېدو په توګه نښانولو لپاره بېکاره کړئ</value></data><data name="LocalizedSharedModule_tooltip.Text" xml:space="preserve"><value>دا يو ځايييز شوی ونډول شوی رغتوک دی</value></data><data name="NoParentTabName.Text" xml:space="preserve"><value>هېڅ پلرين مخ نه دی ورکړل شوی</value></data><data name="FilterByPublishDateText.Text" xml:space="preserve"><value>چاپ نېټه</value></data><data name="FilterbyWorkflowText.Text" xml:space="preserve"><value>د کاربندۍ په اساس چاڼ</value></data><data name="WorkflowTitle.Text" xml:space="preserve"><value>کار خوځښت</value></data><data name="WorkflowSettings.Text" xml:space="preserve"><value>د کاربڼې امستنې</value></data><data name="EnabledVersioning" xml:space="preserve"><value>نسخه ساتل توانول</value></data><data name="EnabledVersioning_tooltip" xml:space="preserve"><value>کله چې فعال شي، DNN به د سمون پر مهال د خپرې شوې مخ نوی نسخه جوړه کړي او په تاريخ کې به څو پخوانۍ نسخې ساتي.</value></data><data name="WorkflowEnabled" xml:space="preserve"><value>منځپانګې کاربندونه توانول</value></data><data name="WorkflowEnabled_tooltip" xml:space="preserve"><value>کله چې توانول شي، DNN به د مخ د بدلونونو د خپرولو په بهير کې د ټاکل شويو منځپانګې د کار د جریان د پلي.</value></data><data name="PermissionViewTab.Text" xml:space="preserve"><value>ليد</value></data><data name="PermissionViewTabDescription.Text" xml:space="preserve"><value>.د مخ ليدل پرېښل</value></data><data name="PermissionAdd.Text" xml:space="preserve"><value>زياتول</value></data><data name="PermissionAddDescription.Text" xml:space="preserve"><value>. د ماشوم مخونو زياتول پرېښل</value></data><data name="PermissionContent.Text" xml:space="preserve"><value>منځپانګې</value></data><data name="PermissionContentDescription.Text" xml:space="preserve"><value>د مخ منځپانګې سمول پرېښل</value></data><data name="PermissionCopy.Text" xml:space="preserve"><value>لمېسل_</value></data><data name="PermissionCopyDescription.Text" xml:space="preserve"><value>.د مخ لمېسل پرېښل</value></data><data name="PermissionDelete.Text" xml:space="preserve"><value>ړنګول</value></data><data name="PermissionDeleteDescription.Text" xml:space="preserve"><value>.د مخ ړنګول پرېښل</value></data><data name="PermissionExport.Text" xml:space="preserve"><value>بهرول</value></data><data name="PermissionExportDescription.Text" xml:space="preserve"><value>.د مخ بهرول پرېښل</value></data><data name="PermissionImport.Text" xml:space="preserve"><value>دننول</value></data><data name="PermissionImportDescription.Text" xml:space="preserve"><value>.د مخ دننول پرېښل</value></data><data name="PermissionManage.Text" xml:space="preserve"><value>سمبالول</value></data><data name="PermissionManageDescription.Text" xml:space="preserve"><value>.د پرېښلو نه پرته د مخ امستنې سمبالولو ته اجازه ورکوي</value></data><data name="PermissionNavigate.Text" xml:space="preserve"><value>لټول</value></data><data name="PermissionNavigateDescription.Text" xml:space="preserve"><value>.په لټون غورنۍ کې مخ ليدل ته اجازه ورکوي</value></data><data name="PermissionEditTab.Text" xml:space="preserve"><value>سمول</value></data><data name="PermissionEditTabDescription.Text" xml:space="preserve"><value>د بشپړ کنټرول په شمول د ماډلونو او د بدلولو پرېښودو اضافه کول اجازه ورکوي.</value></data></root>

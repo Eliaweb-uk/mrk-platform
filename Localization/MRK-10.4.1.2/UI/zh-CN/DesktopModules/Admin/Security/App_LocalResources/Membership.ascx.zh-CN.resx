@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Approved.Text" xml:space="preserve"><value>核准：</value></data><data name="Approved.Help" xml:space="preserve"><value>指示此用户是否已获得站点授权。</value></data><data name="CreatedDate.Text" xml:space="preserve"><value>创建日期:</value></data><data name="CreatedDate.Help" xml:space="preserve"><value>创建用户帐户的日期。</value></data><data name="LastActivityDate.Text" xml:space="preserve"><value>上次活动日期:</value></data><data name="LastActivityDate.Help" xml:space="preserve"><value>该用户在网站上最后一次活动的日期。</value></data><data name="LastLoginDate.Text" xml:space="preserve"><value>登录日期:</value></data><data name="LastLoginDate.Help" xml:space="preserve"><value>该用户最后一次登录网站的日期。</value></data><data name="LastPasswordChangeDate.Text" xml:space="preserve"><value>上次更改密码:</value></data><data name="LastPasswordChangeDate.Help" xml:space="preserve"><value>此用户最后更改密码的日期。</value></data><data name="LastLockoutDate.Text" xml:space="preserve"><value>上次锁定日期:</value></data><data name="LastLockoutDate.Help" xml:space="preserve"><value>该用户最后一次因重复登录失败而被锁定出站点的日期。</value></data><data name="LockedOut.Text" xml:space="preserve"><value>锁定:</value></data><data name="LockedOut.Help" xml:space="preserve"><value>指示用户是否因重复登录失败而被锁出站点。</value></data><data name="cmdAuthorize.Text" xml:space="preserve"><value>授权用户</value></data><data name="cmdUnAuthorize.Text" xml:space="preserve"><value>取消授权用户</value></data><data name="cmdUnLock.Text" xml:space="preserve"><value>解锁帐户</value></data><data name="UpdatePassword.Text" xml:space="preserve"><value>密码: 请输入密码</value></data><data name="UpdatePassword.Help" xml:space="preserve"><value>指示是否强制此用户更新其密码。</value></data><data name="IsDeleted.Text" xml:space="preserve"><value>删除：</value></data><data name="IsDeleted.Help" xml:space="preserve"><value>指示此用户是否已删除。</value></data><data name="cmdPassword.Text" xml:space="preserve"><value>强制密码更改</value></data><data name="Never.Text" xml:space="preserve"><value>永远不会</value></data><data name="OptionUnavailable.Text" xml:space="preserve"><value>重置密码 选项目前不可用。</value></data><data name="DemoteFromSuperUser.Text" xml:space="preserve"><value>成为普通用户</value></data><data name="PromoteToSuperUser.Text" xml:space="preserve"><value>超级用户</value></data><data name="UserFolder.Help" xml:space="preserve"><value>存储此用户文件的文件夹。</value></data><data name="UserFolder.Text" xml:space="preserve"><value>用户文件夹:</value></data></root>

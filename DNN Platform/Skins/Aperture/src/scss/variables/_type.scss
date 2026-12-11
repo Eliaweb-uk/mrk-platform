@@ -8,7 +8,7 @@ $lineheight: 1.5;
 $base-line-height: calc($var-base-font-size * 1.5);
 $defaultlineheight: calc($var-base-font-size * 1.5);
 
-$ubuntu: 'Ubuntu', Helvetica, sans-serif;
+$default-font-family: var(--dnn-font-family, system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif);
 
 // Font function
 @function font($font-name) {

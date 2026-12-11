@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plReplaceTokens.Text" xml:space="preserve"><value>Tokens vervangen:</value></data><data name="plReplaceTokens.Help" xml:space="preserve"><value>Inschakelen &lt;strong&gt;Verbeterde vervanging&lt;/strong&gt; Om tokens te vervangen zoals "[object:property|format]" voor objecten Tab, Module, PortalSettings of User met de juiste omgevingswaarden.&lt;br /&gt;
+        Opmerking: inline bewerken en module caching worden uitgeschakeld, als Token vervanging wordt gebruikt.</value></data><data name="cmdWorkflow.Text" xml:space="preserve"><value>Workflows beheren</value></data><data name="plWorkflow.Text" xml:space="preserve"><value>Werkstroom</value></data><data name="plWorkflow.Help" xml:space="preserve"><value>Een workflow voor het publiceren van inhoud selecteren</value></data><data name="chkReplace.Text" xml:space="preserve"><value>Bestaande instellingen vervangen?</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>Help bij instellingen</value></data><data name="ControlTitle_settings.Text" xml:space="preserve"><value>HTML Module Instellingen</value></data><data name="Module.Text" xml:space="preserve"><value>Module</value></data><data name="Page.Text" xml:space="preserve"><value>Pagina</value></data><data name="plApplyTo.Help" xml:space="preserve"><value>Selecteer het object waarop deze werkstroom van toepassing is.</value></data><data name="plApplyTo.Text" xml:space="preserve"><value>Werkstroom toepassen op:</value></data><data name="Site.Text" xml:space="preserve"><value>Site</value></data><data name="plDecorate.Help" xml:space="preserve"><value>Of de HTML-besturingselementen in de inhoud worden versierd om dezelfde weergave in de hele site te behouden.</value></data><data name="plDecorate.Text" xml:space="preserve"><value>Gebruik vormdecoratie:</value></data><data name="plSearchDescLength.Help" xml:space="preserve"><value>Definieer de maximale lengte van de beschrijving die wordt gebruikt in het zoeken naar kern.</value></data><data name="plSearchDescLength.Text" xml:space="preserve"><value>Max lengte van de beschrijving in zoekopdracht:</value></data><data name="valSearchDescLength.ErrorMessage" xml:space="preserve"><value>U moet een aantal van de maximale beschrijvingslengte invoeren.</value></data></root>

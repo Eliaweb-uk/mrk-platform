@@ -263,5 +263,28 @@ public class LocalUpgradeService : ILocalUpgradeService
                 this.Files.Add(installFile);
             }
         }
+
+        protected override bool InstallFile(InstallFile file)
+        {
+            // The package registry stores three parts. A maintenance revision can still
+            // be newer on disk even when the registry reports the same version.
+            var path = Path.Combine(this.PhysicalBasePath, "bin", file.Name);
+            var previous = file.InstallerInfo.RepairInstall;
+            try
+            {
+                if (File.Exists(path) && Version.TryParse(System.Diagnostics.FileVersionInfo.GetVersionInfo(path).FileVersion, out var installed)
+                    && file.Version.Major == installed.Major && file.Version.Minor == installed.Minor
+                    && file.Version.Build == installed.Build && file.Version.Revision > installed.Revision)
+                {
+                    file.InstallerInfo.RepairInstall = true;
+                }
+
+                return base.InstallFile(file);
+            }
+            finally
+            {
+                file.InstallerInfo.RepairInstall = previous;
+            }
+        }
     }
 }

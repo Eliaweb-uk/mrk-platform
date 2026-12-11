@@ -1,0 +1,49 @@
+@import "~@dnnsoftware/dnn-react-common/styles/index";
+.extension-install-logs {
+    >h6 {
+        margin-bottom: 10px;
+        text-transform: uppercase;
+        display: inline-block;
+    }
+    > p {
+        margin-bottom: 25px;
+    }
+    .install-error-tooltip{
+        display: inline-block;
+        margin-left: 10px;
+        position: relative;
+        top: 5px;
+    }
+    .package-installation-report {
+        padding: 25px;
+        p {
+            word-wrap: break-word;
+        }
+        p.failure, p.error {
+            color: @alizarinCrimson;
+            font-weight: bold;
+        }
+        p.startjob, p.endjob {
+            color: #000;
+            font-weight: bold;
+        }
+    }
+}
+
+
+// START Persian-DnnSoftware
+.rtl .extension-install-logs {
+  .install-error-tooltip {
+    margin-left: unset;
+    margin-right: 10px;
+  }
+
+  // این قسمت به صورت دستی اضافه شده به جی اس
+    .dnn-scrollbars {
+        div{
+            margin-right: unset!important;
+            margin-left: -15px!important;
+        }
+    }
+}
+// END Persian-DnnSoftware

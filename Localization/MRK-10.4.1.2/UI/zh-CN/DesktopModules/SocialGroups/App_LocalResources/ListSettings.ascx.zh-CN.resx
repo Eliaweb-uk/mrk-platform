@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>组模块设置</value></data><data name="DefaultRoleGroup.Help" xml:space="preserve"><value>选择包含要显示的角色的角色组。</value></data><data name="DefaultRoleGroup.Text" xml:space="preserve"><value>默认角色组</value></data><data name="GroupCreatePage.Help" xml:space="preserve"><value>选择用户将创建新组的页面。</value></data><data name="GroupListEnableSearch.Help" xml:space="preserve"><value>选中此复选框可允许用户过滤组。</value></data><data name="GroupListEnableSearch.Text" xml:space="preserve"><value>启用群组搜索</value></data><data name="GroupListPageSize.Help" xml:space="preserve"><value>输入每页显示的组数。</value></data><data name="GroupListPageSize.Text" xml:space="preserve"><value>页面大小:</value></data><data name="GroupListSortDirField.Help" xml:space="preserve"><value>选择组列表的排序方向。</value></data><data name="GroupListSortDirField.Text" xml:space="preserve"><value>排序方向</value></data><data name="GroupListSortField.Help" xml:space="preserve"><value>选择将用于对组列表进行排序的字段。</value></data><data name="GroupListSortField.Text" xml:space="preserve"><value>列表排序</value></data><data name="GroupListTemplateText.Help" xml:space="preserve"><value>您可以修改默认模板以自定义组列表显示。  常见的令牌是: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="GroupListTemplateText.Text" xml:space="preserve"><value>群组列表模板</value></data><data name="GroupListUserGroups.Help" xml:space="preserve"><value>选中此复选框,以仅显示当前用户所属的组。</value></data><data name="GroupListUserGroups.Text" xml:space="preserve"><value>仅显示用户的组</value></data><data name="GroupModeration.Help" xml:space="preserve"><value>如果新的用户组需要经过论坛管理员批准,请勾选此框。</value></data><data name="GroupModeration.Text" xml:space="preserve"><value>群组创建需要批准</value></data><data name="GroupViewPage.Help" xml:space="preserve"><value>选择用户将访问以查看特定组的页面。</value></data><data name="GroupViewTemplateText.Help" xml:space="preserve"><value>您可以修改默认模板以自定义组列表显示。  常见的令牌是: &lt;br /&gt;
+[groupitem:GroupName]&lt;br /&gt;
+[groupitem:GroupDescription]&lt;br /&gt;
+[groupitem:PhotoURL]&lt;br /&gt;
+[groupviewurl]&lt;br /&gt;</value></data><data name="PageSizeValidation.Text" xml:space="preserve"><value>指定的页面大小无效。 (1-9999)</value></data><data name="ViewMode.Help" xml:space="preserve"><value>选择模块应显示的模式。</value></data><data name="ViewMode.Text" xml:space="preserve"><value>模块视图模式</value></data></root>

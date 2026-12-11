@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>Kansio:</value></data><data name="plFolder.Help" xml:space="preserve"><value>Valitse vientikansio, johon malli tallentuu.</value></data><data name="plFile.Text" xml:space="preserve"><value>Mallin nimi:</value></data><data name="plFile.Help" xml:space="preserve"><value>Kirjoita sivumallin nimi.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Vienti</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>Vie sivu</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Vie sivu&lt;/h1&gt;&lt;p&gt;Järjestelmänvalvojat voivat viedä määritetyn sivun sisällön.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Viennin aikana tapahtui virhe.</value></data><data name="Validation.Text" xml:space="preserve"><value>Sinun on määritettävä kansio ja mallin nimi vientiä varten.</value></data><data name="Root.Text" xml:space="preserve"><value>Juuri</value></data><data name="plDescription.Help" xml:space="preserve"><value>Kirjoita mallin kuvaus.</value></data><data name="plDescription.Text" xml:space="preserve"><value>Kuvaus:</value></data><data name="plContent.Help" xml:space="preserve"><value>Valitse tämä valintaruutu, jos haluat sisällyttää moduulin sisällön.</value></data><data name="plContent.Text" xml:space="preserve"><value>Sisällytä sisältö:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>Sivumalline on luotu &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>Sinun on annettava mallin kuvaus.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>Mallille on annettava tiedostonimi.</value></data></root>

@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AddContent.Action" xml:space="preserve"><value>Modifier le contenu</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;Le module Texte/HTML rend le texte brut, le texte enrichi ou HTML. Cinq vues d'édition différentes sont disponibles: &lt;/p&gt;
+    &lt;ol&gt;
+        &lt;li&gt;&lt;strong&gt;Zone de texte de base / Texte&lt;/strong&gt;: Rendu de texte de base et des balises HTML.  Le texte entré sur une nouvelle ligne est rendu comme un saut de ligne. Le style de texte est le style Normal, tel que défini dans votre feuille de style.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Boîte de texte basique / HTML&lt;/strong&gt;: Affiche le texte de base au format HTML.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Zone de texte basique / Raw&lt;/strong&gt;: Affiche le texte de base au format HTML. Le texte entré sur une nouvelle ligne n'est pas rendu comme un saut de ligne.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Éditeur de texte enrichi / HTML&lt;/strong&gt;: Permet de coller du code HTML provenant d'autres sources.&lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;Éditeur de texte enrichi / Conception&lt;/strong&gt;: Un traitement de texte complet ou WYSIWYG (What You See is What You Get) éditeur avec des fonctionnalités telles que les hyperliens, liens e-mail, galerie d'images File Manager, puces, vérification orthographique et plus.&lt;/li&gt;
+    &lt;/ol&gt;
+&lt;p&gt;En outre, le module prend également en charge la gestion des versions et du flux de travail.  Dans Community Edition, deux modes de flux de travail sont disponibles - Publication directe et Content Staging.&lt;/p&gt;</value></data><data name="AddContent.Text" xml:space="preserve"><value>Cliquez ici pour entrer votre contenu</value></data><data name="AddContentFromToolBar.Text" xml:space="preserve"><value>Sélectionnez "Modifier le contenu" dans le menu d'action Modifier (icône de crayon).</value></data><data name="AddContentFromActionMenu.Text" xml:space="preserve"><value>Vous devez être en mode Édition pour entrer du contenu, puis vous pouvez utiliser le menu Actions du module ou les boutons d'action du module pour gérer le contenu</value></data><data name="Workflow.Action" xml:space="preserve"><value>Workflow</value></data><data name="MyWork.Action" xml:space="preserve"><value>Mon travail en ligne</value></data><data name="Bold.ToolTip" xml:space="preserve"><value>Gras</value></data><data name="Indent.ToolTip" xml:space="preserve"><value>Indent</value></data><data name="Italic.ToolTip" xml:space="preserve"><value>Italique</value></data><data name="Outdent.ToolTip" xml:space="preserve"><value>Outdent</value></data><data name="Underline.ToolTip" xml:space="preserve"><value>Souligner</value></data><data name="Cancel.ToolTip" xml:space="preserve"><value>Annuler</value></data><data name="CreateLink.ToolTip" xml:space="preserve"><value>Créer un lien</value></data><data name="Edit.ToolTip" xml:space="preserve"><value>Modifier</value></data><data name="JustifyCenter.ToolTip" xml:space="preserve"><value>Justify Center</value></data><data name="JustifyLeft.ToolTip" xml:space="preserve"><value>Justifier à gauche</value></data><data name="JustifyRight.ToolTip" xml:space="preserve"><value>Justify Right</value></data><data name="OrderedList.ToolTip" xml:space="preserve"><value>Liste ordonnée</value></data><data name="Save.ToolTip" xml:space="preserve"><value>Save</value></data><data name="UnorderedList.ToolTip" xml:space="preserve"><value>Liste non ordonnée</value></data></root>

@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>Configurações do Journal</value></data><data name="AllowFiles.Text" xml:space="preserve"><value>Ativar anexos de arquivos</value></data><data name="DefaultPageSize.Text" xml:space="preserve"><value>Tamanho da página padrão</value></data><data name="AllowPhotos.Text" xml:space="preserve"><value>Ativar anexos de fotos</value></data><data name="AllowFiles.Help" xml:space="preserve"><value>Marque esta caixa para permitir que os usuários anexe arquivos às postagens do diário.</value></data><data name="AllowPhotos.Help" xml:space="preserve"><value>Marque esta caixa para permitir que os usuários anexe fotos às postagens do diário.</value></data><data name="DefaultPageSize.Help" xml:space="preserve"><value>Selecione o número de entradas de diário exibidas por página.</value></data><data name="MaxMessageLength.Help" xml:space="preserve"><value>Selecione o número máximo de caracteres por entrada de diário.</value></data><data name="MaxMessageLength.Text" xml:space="preserve"><value>Caracteres máximos por mensagem</value></data><data name="JournalFilters.Help" xml:space="preserve"><value>Selecione o tipo de itens a serem exibidos no diário.</value></data><data name="JournalFilters.Text" xml:space="preserve"><value>Tipos de jornal</value></data><data name="EnableEditor.Help" xml:space="preserve"><value>Use esta opção para habilitar ou desabilitar a entrada direta de diário usando o editor de diário.</value></data><data name="EnableEditor.Text" xml:space="preserve"><value>Ativar o Editor de Diário</value></data><data name="MessageLength_Unlimited.Text" xml:space="preserve"><value>Ilimitado</value></data><data name="AllowResize.Help" xml:space="preserve"><value>Marque esta caixa para redimensionar fotos que tenham pelo menos uma dimensão maior do que 400px.</value></data><data name="AllowResize.Text" xml:space="preserve"><value>Redimensionar as fotos</value></data></root>

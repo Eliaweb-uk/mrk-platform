@@ -1,0 +1,579 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="AutoResizeHeight.Help" xml:space="preserve">
+    <value>مقدار ویژگی تغییر اندازه خودکارارتفاع نشان می دهد که آیا RadEditor ارتفاع خود را برای مطابقت با ارتفاع محتوا تغییر اندازه می دهد یا خیر.
+
+این ویژگی مشابه ویژگی Overflow عنصر DIV است که توسط عناصر IFRAME پشتیبانی نمی شود.
+
+هنگامی که ویژگی تغییر اندازه خودکارارتفاع روی صحیح تنظیم می شود، اندازه ناحیه محتوای ویرایشگر مطابق با ارتفاع محتوا تغییر می کند و هیچ نوار پیمایشی ظاهر نمی شود.</value>
+  </data>
+  <data name="AutoResizeHeight.Text" xml:space="preserve">
+    <value>تغییر اندازه خودکارارتفاع :</value>
+  </data>
+  <data name="BorderWidth.Help" xml:space="preserve">
+    <value>حاشیه را بر حسب پیکسل در اطراف کنترل تنظیم می کند</value>
+  </data>
+  <data name="BorderWidth.Text" xml:space="preserve">
+    <value>عرض حاشیه:</value>
+  </data>
+  <data name="btnEditToolsFile.Text" xml:space="preserve">
+    <value>پیکربندی نوار ابزار ویرایشگر</value>
+  </data>
+  <data name="btnEnable.Text" xml:space="preserve">
+    <value>تغییر</value>
+  </data>
+  <data name="btnUpdateConfig.Text" xml:space="preserve">
+    <value>به روز رسانی پیکربندی</value>
+  </data>
+  <data name="Client Script Settings.Title" xml:space="preserve">
+    <value>تنظیمات اسکریپت سمت کاربر</value>
+  </data>
+  <data name="cmdCopy.Text" xml:space="preserve">
+    <value>کپی</value>
+  </data>
+  <data name="cmdCreate.Text" xml:space="preserve">
+    <value>ایجاد</value>
+  </data>
+  <data name="Common Settings.Title" xml:space="preserve">
+    <value>تنظیمات مشترک</value>
+  </data>
+  <data name="ContentAreaMode.Help" xml:space="preserve">
+    <value>بین ویرایش در یک سند جداگانه در یک Iframe (پیش‌فرض)، یا درون خطی در Div در صفحه فعلی، یکی را انتخاب کنید.</value>
+  </data>
+  <data name="ContentAreaMode.Text" xml:space="preserve">
+    <value>حالت منطقه محتوا</value>
+  </data>
+  <data name="ContentFilters.Help" xml:space="preserve">
+    <value>فیلترها در RadEditor برای ASP.NET AJAX قطعه کد کوچکی هستند که به ترتیب برای پردازش محتوای ویرایشگر، زمانی که حالت (html / طراحی / پیش‌نمایش) تغییر می‌کند یا زمانی که صفحه ارسال می‌شود، فراخوانی می‌شوند. هر فیلتر در اینجا توضیح داده شده است: &lt;a href="http://www.telerik.com/help/aspnet-ajax/contentfilters.html" target="_blank"&gt;Telerik Online Help&lt;/a&gt;</value>
+  </data>
+  <data name="ContentFilters.Text" xml:space="preserve">
+    <value>فیلترهای محتوا:</value>
+  </data>
+  <data name="ControlTitle_.Text" xml:space="preserve">
+    <value>مدیریت ویرایشگر Html</value>
+  </data>
+  <data name="ControlTitle_.Text1" xml:space="preserve">
+    <value>مدیر ویرایشگر HTML</value>
+  </data>
+  <data name="CssFile.Help" xml:space="preserve">
+    <value>فایل css برای استفاده توسط ویرایشگر در حالت wysiwyg. این فایل باید در دایرکتوری تم یا دایرکتوری وب سایت باشد. مسیر تنظیم شده در اینجا نسبت به والد آن است (به عنوان مثال /editor.css یک فایل در ریشه تم شما است)</value>
+  </data>
+  <data name="CssFile.Text" xml:space="preserve">
+    <value>فایل CSS:</value>
+  </data>
+  <data name="Developer Settings.Title" xml:space="preserve">
+    <value>تنظیمات برنامه نویس</value>
+  </data>
+  <data name="Document Manager Settings.Title" xml:space="preserve">
+    <value>تنظیمات مدیریت اسناد</value>
+  </data>
+  <data name="DocumentsFilters.Help" xml:space="preserve">
+    <value>یک فهرست با نقطه ویرگول از پسوندهای ممکن برای استفاده در مدیریت اسناد. افزونه ها باید در فهرست تنظیمات میزبان افزونه های مجاز نیز باشند. از چهارچوب زیر استفاده کنید: *.extensionname</value>
+  </data>
+  <data name="DocumentsFilters.Text" xml:space="preserve">
+    <value>فیلترها:</value>
+  </data>
+  <data name="DocumentsPath.Help" xml:space="preserve">
+    <value>پوشه ای که مدیر اسناد هنگام دانلود گفتگو با آن شروع می شود</value>
+  </data>
+  <data name="DocumentsPath.Text" xml:space="preserve">
+    <value>مسیر:</value>
+  </data>
+  <data name="EditConfigTab.Text" xml:space="preserve">
+    <value>پیکربندی ویرایشگر</value>
+  </data>
+  <data name="EditModes.Help" xml:space="preserve">
+    <value>RadEditor سه حالت ویرایش مختلف طراحی، Html و پیش نمایش را ارائه می دهد:
+
+&lt;ul&gt;&lt;li&gt;طراحی: در حالت طراحی می‌توانید با استفاده از دکمه‌های نوار ابزار RadEditor، بازشوها و دیالوگ‌ها، محتوا را ویرایش و قالب‌بندی کنید. &lt;/li&gt;&lt;li&gt;Html: حالت HTML دسترسی مستقیم به HTML محتوا را فراهم می کند. این حالت اغلب توسط کاربران پیشرفته استفاده می‌شود.&lt;/li&gt;&lt;li&gt;پیش‌نمایش: نشان می‌دهد که محتوا قبل از به‌روزرسانی صفحه چگونه خواهد بود.&lt;/li&gt;&lt;/ul&gt;</value>
+  </data>
+  <data name="EditModes.Text" xml:space="preserve">
+    <value>حالت های ویرایش:</value>
+  </data>
+  <data name="EnableResize.Help" xml:space="preserve">
+    <value>مقداری را دریافت یا تنظیم می‌کند که نشان می‌دهد آیا کاربران می‌توانند اندازه کنترل RadEditor روی کلاینت را تغییر دهند یا خیر.</value>
+  </data>
+  <data name="EnableResize.Text" xml:space="preserve">
+    <value>فعال کردن تغییر اندازه:</value>
+  </data>
+  <data name="FileBrowserContentProviderTypeName.Help" xml:space="preserve">
+    <value>ارائه‌دهنده محتوا کلاسی است که نحوه مدیریت فایل‌ها و پوشه‌های موجود در گفتگوهای مدیر فایل را مدیریت می‌کند. اگر ارائه‌دهنده محتوای دیگری دارید، این تنظیم را لغو کنید.</value>
+  </data>
+  <data name="FileBrowserContentProviderTypeName.Text" xml:space="preserve">
+    <value>ارائه دهنده مرورگر فایل:</value>
+  </data>
+  <data name="Flash Manager Settings.Title" xml:space="preserve">
+    <value>تنظیمات فلش منیجر</value>
+  </data>
+  <data name="FlashFilters.Help" xml:space="preserve">
+    <value>یک فهرست با نقطه ویرگول از پسوندهای ممکن برای استفاده در فلش منیجر جدا شده است. افزونه ها باید در فهرست تنظیمات میزبان افزونه های مجاز نیز باشند. از چهارچوب زیر استفاده کنید: *.extensionname</value>
+  </data>
+  <data name="FlashFilters.Text" xml:space="preserve">
+    <value>فیلترها:</value>
+  </data>
+  <data name="FlashPath.Help" xml:space="preserve">
+    <value>پوشه ای که فلش منیجر هنگام بارگذاری دیالوگ با آن شروع می شود</value>
+  </data>
+  <data name="FlashPath.Text" xml:space="preserve">
+    <value>مسیر:</value>
+  </data>
+  <data name="Height.Help" xml:space="preserve">
+    <value>ارتفاع کلی کنترل ویرایشگر</value>
+  </data>
+  <data name="Height.Text" xml:space="preserve">
+    <value>ارتفاع:</value>
+  </data>
+  <data name="HTMLEditorPageDescription.Text" xml:space="preserve">
+    <value>گزینه های پیکربندی را برای ارائه دهنده ویرایشگر HTML ارائه می دهد.</value>
+  </data>
+  <data name="HTMLEditorPageName.Text" xml:space="preserve">
+    <value>مدیر ویرایشگر HTML</value>
+  </data>
+  <data name="Image Manager Settings.Title" xml:space="preserve">
+    <value>تنظیمات مدیریت تصویر</value>
+  </data>
+  <data name="ImagesFilters.Help" xml:space="preserve">
+    <value>یک فهرست با نقطه ویرگول از پسوندهای ممکن برای استفاده در مدیریت تصویر. افزونه ها باید در فهرست تنظیمات میزبان افزونه های مجاز نیز باشند. از چهارچوب زیر استفاده کنید: *.extensionname</value>
+  </data>
+  <data name="ImagesFilters.Text" xml:space="preserve">
+    <value>فیلترها:</value>
+  </data>
+  <data name="ImagesPath.Help" xml:space="preserve">
+    <value>پوشه ای که مدیر تصویر هنگام دانلود دیالوگ با آن شروع می کند</value>
+  </data>
+  <data name="ImagesPath.Text" xml:space="preserve">
+    <value>مسیر:</value>
+  </data>
+  <data name="Language.Help" xml:space="preserve">
+    <value>اگر تنظیم شود، زبان زمینه وب سایت را لغو می کند. زبان محلی فعلی به طور پیش فرض استفاده می شود، بنابراین در بیشتر موارد باید آن را خالی بگذارید</value>
+  </data>
+  <data name="Language.Text" xml:space="preserve">
+    <value>زبان:</value>
+  </data>
+  <data name="lblChangeProvider.Help" xml:space="preserve">
+    <value>انتخاب ارائه‌دهنده دیگری از فهرست کشویی، و سپس کلیک کردن روی «تغییر»، ارائه‌دهنده ویرایشگر HTML را برای کل نصب تغییر می‌دهد.</value>
+  </data>
+  <data name="lblChangeProvider.Text" xml:space="preserve">
+    <value>تغییر ارائه دهنده</value>
+  </data>
+  <data name="lblCurrentProvider.Help" xml:space="preserve">
+    <value>این ارائه دهنده ویرایشگر HTML است که در حال حاضر برای این نصب تنظیم شده است.</value>
+  </data>
+  <data name="lblCurrentProvider.Text" xml:space="preserve">
+    <value>ارائه دهنده فعلی</value>
+  </data>
+  <data name="lblEditorConfig.Text" xml:space="preserve">
+    <value>پیکربندی ویرایشگر</value>
+  </data>
+  <data name="lblEditorType.Text" xml:space="preserve">
+    <value>ارائه دهنده فعلی در این نصب DotNetNuke &lt;b&gt;{0}&lt;/b&gt; است</value>
+  </data>
+  <data name="lblMode.Help" xml:space="preserve">
+    <value>نقشی که می خواهید این پیکربندی ویرایشگر را با آن مرتبط کنید.</value>
+  </data>
+  <data name="lblMode.Text" xml:space="preserve">
+    <value>اتصال به نقش</value>
+  </data>
+  <data name="lblNotAuthorized.Text" xml:space="preserve">
+    <value>شما مجاز به استفاده از این ماژول نیستید.</value>
+  </data>
+  <data name="lblNote.Text" xml:space="preserve">
+    <value>هدف این ماژول ثبت و پیکربندی Rad Editor Provider است. این به کاربران میزبان کمک می کند تا ارائه دهنده HTML را در web.config تنظیم کرده و پیکربندی آن را حفظ کنند.</value>
+  </data>
+  <data name="lblOnlyHost.Text" xml:space="preserve">
+    <value>فقط کاربران میزبان مجاز به استفاده از این ماژول هستند.</value>
+  </data>
+  <data name="lblPortal.Help" xml:space="preserve">
+    <value>اگر علامت زده شود، وب سایت فعلی با این پیکربندی ویرایشگر مرتبط می شود.</value>
+  </data>
+  <data name="lblPortal.Text" xml:space="preserve">
+    <value>اتصال به وب سایت</value>
+  </data>
+  <data name="lblSelectedProvider.Text" xml:space="preserve">
+    <value>ارائه دهنده فعلی</value>
+  </data>
+  <data name="lblTabs.Help" xml:space="preserve">
+    <value>انتخاب یک صفحه از نمای درختی، این پیکربندی ویرایشگر را با صفحه انتخاب شده مرتبط می کند.</value>
+  </data>
+  <data name="lblTabs.Text" xml:space="preserve">
+    <value>اتصال به صفحه</value>
+  </data>
+  <data name="LinksType.Help" xml:space="preserve">
+    <value>"Use Page Name": یک پیوند به یک صفحه وب سایت به این صورت ساخته می شود: default.aspx?TabName=Home;&lt;br /&gt;"Use Page Id": پیوند به صفحه وب سایت به این صورت ساخته می شود: default.aspx؟ TabId=100;&lt;br /&gt;"Normal": پیوندی به صفحه وب سایت به عنوان یک پیوند عادی ساخته می شود.</value>
+  </data>
+  <data name="LinksType.Text" xml:space="preserve">
+    <value>نوع پیوندهای صفحه:</value>
+  </data>
+  <data name="LinksType_Normal.Text" xml:space="preserve">
+    <value>معمولی</value>
+  </data>
+  <data name="LinksType_UseTabId.Text" xml:space="preserve">
+    <value>از شناسه صفحه در URL استفاده کنید</value>
+  </data>
+  <data name="LinksType_UseTabName.Text" xml:space="preserve">
+    <value>از نام صفحه در URL استفاده کنید</value>
+  </data>
+  <data name="LinksUseRelativeUrls.Help" xml:space="preserve">
+    <value>اگر روی false تنظیم شود، پیوندها مطلق ایجاد می شوند</value>
+  </data>
+  <data name="LinksUseRelativeUrls.Text" xml:space="preserve">
+    <value>فعال کردن پیوندهای URL نسبی:</value>
+  </data>
+  <data name="MaxDocumentSize.Help" xml:space="preserve">
+    <value>حداکثر اندازه بارگذاری سند بر حسب بایت</value>
+  </data>
+  <data name="MaxDocumentSize.Text" xml:space="preserve">
+    <value>حداکثر اندازه فایل:</value>
+  </data>
+  <data name="MaxFlashSize.Help" xml:space="preserve">
+    <value>حداکثر اندازه بارگذاری فلش بر حسب بایت</value>
+  </data>
+  <data name="MaxFlashSize.Text" xml:space="preserve">
+    <value>حداکثر اندازه فایل:</value>
+  </data>
+  <data name="MaxImageSize.Help" xml:space="preserve">
+    <value>حداکثر اندازه بارگذاری تصویر بر حسب بایت</value>
+  </data>
+  <data name="MaxImageSize.Text" xml:space="preserve">
+    <value>حداکثر اندازه فایل:</value>
+  </data>
+  <data name="MaxMediaSize.Help" xml:space="preserve">
+    <value>حداکثر اندازه بارگذاری فیلم بر حسب بایت</value>
+  </data>
+  <data name="MaxMediaSize.Text" xml:space="preserve">
+    <value>حداکثر اندازه فایل:</value>
+  </data>
+  <data name="MaxSilverlightSize.Help" xml:space="preserve">
+    <value>حداکثر اندازه بارگذاری silverlight بر حسب بایت</value>
+  </data>
+  <data name="MaxSilverlightSize.Text" xml:space="preserve">
+    <value>حداکثر اندازه فایل:</value>
+  </data>
+  <data name="MaxTemplateSize.Help" xml:space="preserve">
+    <value>حداکثر اندازه بارگذاری الگو بر حسب بایت</value>
+  </data>
+  <data name="MaxTemplateSize.Text" xml:space="preserve">
+    <value>حداکثر اندازه فایل:</value>
+  </data>
+  <data name="Media Manager Settings.Title" xml:space="preserve">
+    <value>تنظیمات مدیر رسانه</value>
+  </data>
+  <data name="MediaFilters.Help" xml:space="preserve">
+    <value>فهرستی با نقطه ویرگول جدا شده از پسوندهای ممکن برای استفاده در مدیر رسانه. افزونه ها باید در فهرست تنظیمات میزبان افزونه های مجاز نیز باشند. از چهارچوب زیر استفاده کنید: *.extensionname</value>
+  </data>
+  <data name="MediaFilters.Text" xml:space="preserve">
+    <value>فیلتر ها:</value>
+  </data>
+  <data name="MediaPath.Help" xml:space="preserve">
+    <value>پوشه ای که مدیر رسانه هنگام دانلود دیالوگ با آن شروع می شود</value>
+  </data>
+  <data name="MediaPath.Text" xml:space="preserve">
+    <value>مسیر:</value>
+  </data>
+  <data name="NewLineBr.Help" xml:space="preserve">
+    <value>خاصیت NewLineBr مشخص می‌کند که آیا ویرایشگر باید هنگام فشردن کلید Enter یک خط جدید (&lt;BR&gt; تگ) یا یک پاراگراف جدید (&lt;P&gt; تگ) وارد کند. مقدار پیش‌فرض true است (&lt;BR&gt; تگ) تا رفتار مشابه پردازشگرهای متن دسکتاپ را منعطف کند. در این حالت می‌توانید با فشردن Ctrl+M یا دکمه پاراگراف جدید، تگ‌های پاراگراف را وارد کنید.
+
+اگر خاصیت NewLineBr را بر روی false تنظیم کنید، با هر بار فشردن کلید Enter یک تگ پاراگراف وارد می‌شود. در این حالت، فشردن Shift+Enter یک تگ &lt;BR&gt; وارد خواهد کرد.
+
+کار با لیست‌های شماره‌دار/نشانه‌دار در Telerik RadEditor
+لیست‌ها نوعی پاراگراف هستند و همانند تگ‌های پاراگراف، ویژگی‌های مشابهی می‌پذیرند. این به این معنی است که هر زمان که یک لیست را در HTML خود وارد کنید، یک پاراگراف جدید وارد می‌کنید. از نسخه v5.05 Telerik RadEditor، مکانیزم NewLineBr بهبود یافته است. با این حال، این باعث می‌شود که به طور مثال شروع لیست‌های نشانه‌دار/شماره‌دار با خط خالی غیرممکن باشد. &lt;a href="http://www.telerik.com/help/aspnet-ajax/usingthenewlinebrproperty.html" target="_blank"&gt;برای اطلاعات بیشتر به راهنمای آنلاین مراجعه کنید&lt;/a&gt;
+</value>
+  </data>
+  <data name="NewLineBr.Text" xml:space="preserve">
+    <value>رندر خطوط جدید به عنوان شکست:</value>
+  </data>
+  <data name="NotCurrentProvider.Text" xml:space="preserve">
+    <value>RadEditorProvider اکنون ارائه دهنده پیش فرض ویرایشگر html نیست، هیچ تغییری برای ارائه دهنده ویرایشگر فعلی اعمال نخواهد شد. اگر می‌خواهید پیکربندی را اعمال کنید، لطفاً ارائه‌دهنده پیش‌فرض را به «DotNetNuke.RadEditorProvider» در فهرست کشویی سمت چپ به‌روزرسانی کنید.</value>
+  </data>
+  <data name="OnClientCommandExecuting.Help" xml:space="preserve">
+    <value>نام تابعی را تنظیم کنید تا زمانی که ویرایشگر رویداد OnExecute را روی کلاینت اجرا می کند (دقیقا قبل از اجرای دستور اجرا می شود) فراخوانی شود. تابع را می توان در فایل js تعریف شده در تنظیمات ScriptToLoad قرار داد. اگر می‌خواهید برای مثال پشتیبانی از شکلک اضافه کنید، این رویداد مفید است. (برای اطلاعات بیشتر &lt;a href="http://radeditor.codeplex.com/Thread/View.aspx?ThreadId=231612" target="_blank"&gt;این پست انجمن&lt;/a&gt; را بخوانید)</value>
+  </data>
+  <data name="OnClientCommandExecuting.Text" xml:space="preserve">
+    <value>اجرای دستور:</value>
+  </data>
+  <data name="OnClientPasteHtml.Help" xml:space="preserve">
+    <value>زمانی که ویرایشگر رویداد OnPaste را اجرا می کند، نام تابعی را تنظیم کنید (هر بار که چیزی در کد html ناحیه ویرایش html ویرایشگرها قرار می گیرد). تابع را می توان در فایل js تعریف شده در تنظیمات ScriptToLoad قرار داد.
+
+&lt;a href="http://radeditor.codeplex.com/wikipage?title=OnClientPasteExample" target="_blank"&gt;برای مثال دقیق به این مثال مراجعه کنید&lt;/a&gt;</value>
+  </data>
+  <data name="OnClientPasteHtml.Text" xml:space="preserve">
+    <value>چسباندن HTML:</value>
+  </data>
+  <data name="PortalRoot.Text" xml:space="preserve">
+    <value>[PortalRoot]</value>
+  </data>
+  <data name="ScriptToLoad.Help" xml:space="preserve">
+    <value>If set the provider will load the javascript file specified here. This must be a relative path to the current theme directory.
+
+&lt;a href="http://radeditor.codeplex.com/wikipage?title=OnClientPasteExample" target="_blank"&gt;See this example for a detailed example&lt;/a&gt;</value>
+  </data>
+  <data name="ScriptToLoad.Text" xml:space="preserve">
+    <value>اسکریپت برای دانلود:</value>
+  </data>
+  <data name="ShowPortalLinks.Help" xml:space="preserve">
+    <value>اگر روی true تنظیم شود، یک فهرست کشویی در نوار ابزار ظاهر می شود که درختی از صفحات وب سایت را ارائه می دهد. وقتی این ویژگی فعال است، می‌توانید یک بلوک متنی را علامت‌گذاری کنید و صفحه‌ای را از آن درخت انتخاب کنید تا ویرایشگر متن را به صفحه خاصی پیوند دهد.
+
+شما باید ابزار CustomLinks را در تنظیمات نوار ابزار خود تنظیم کنید تا بتوانید این کار را انجام دهید!</value>
+  </data>
+  <data name="ShowPortalLinks.Text" xml:space="preserve">
+    <value>نمایش پیوند های وب سایت:</value>
+  </data>
+  <data name="Silverlight Manager Settings.Title" xml:space="preserve">
+    <value>تنظیمات مدیر Silverlight</value>
+  </data>
+  <data name="SilverlightFilters.Help" xml:space="preserve">
+    <value>فهرستی با نقطه ویرگول از افزونه‌های ممکن برای استفاده در مدیر silverlight جدا شده است. افزونه ها باید در فهرست تنظیمات میزبان افزونه های مجاز نیز باشند. از چهارچوب زیر استفاده کنید: *.extensionname</value>
+  </data>
+  <data name="SilverlightFilters.Text" xml:space="preserve">
+    <value>فیلترها:</value>
+  </data>
+  <data name="SilverlightPath.Help" xml:space="preserve">
+    <value>پوشه ای که مدیر silverlight هنگام دانلود دیالوگ با آن شروع می شود</value>
+  </data>
+  <data name="SilverlightPath.Text" xml:space="preserve">
+    <value>مسیر:</value>
+  </data>
+  <data name="Skin.Help" xml:space="preserve">
+    <value>موضوع مورد استفاده توسط کنترل ویرایشگر</value>
+  </data>
+  <data name="Skin.Text" xml:space="preserve">
+    <value>قالب:</value>
+  </data>
+  <data name="SpellAllowAddCustom.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellAllowAddCustom.Text" xml:space="preserve">
+    <value>مجاز کردن املای سفارشی:</value>
+  </data>
+  <data name="SpellCheckProvider.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellCheckProvider.Text" xml:space="preserve">
+    <value>نام ارائه دهنده املا:</value>
+  </data>
+  <data name="SpellCustomDictionarySourceTypeName.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellCustomDictionarySourceTypeName.Text" xml:space="preserve">
+    <value>نام دیکشنری املای سفارشی:</value>
+  </data>
+  <data name="SpellCustomDictionarySuffix.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellCustomDictionarySuffix.Text" xml:space="preserve">
+    <value>پسوند دیکشنری املای سفارشی:</value>
+  </data>
+  <data name="SpellDictionaryLanguage.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellDictionaryLanguage.Text" xml:space="preserve">
+    <value>زبان دیکشنری املا:</value>
+  </data>
+  <data name="SpellDictionaryPath.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellDictionaryPath.Text" xml:space="preserve">
+    <value>مسیر دیکشنری املا:</value>
+  </data>
+  <data name="SpellEditDistance.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellEditDistance.Text" xml:space="preserve">
+    <value>فاصله ویرایش املا:</value>
+  </data>
+  <data name="SpellFragmentIgnoreOptions.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellFragmentIgnoreOptions.Text" xml:space="preserve">
+    <value>گزینه های نادیده گرفتن بخش املا:</value>
+  </data>
+  <data name="SpellWordIgnoreOptions.Help" xml:space="preserve">
+    <value>گزینه های غلط گیر املا به ندرت مستند می شوند، متاسفانه. به طور کلی شما باید این فیلدها را خالی بگذارید مگر اینکه بدانید دارید چه کار می کنید. &lt;a href="http://www.telerik.com/products/aspnet-ajax/spell.aspx" target="_blank"&gt;در وب‌سایت Telerik درباره گزینه‌های بررسی املا بیشتر بیاموزید&lt;/a&gt;</value>
+  </data>
+  <data name="SpellWordIgnoreOptions.Text" xml:space="preserve">
+    <value>گزینه های نادیده گرفتن املای کلمه:</value>
+  </data>
+  <data name="StripFormattingOptions.Help" xml:space="preserve">
+    <value>توسعه دهندگان می توانند قالب بندی محتوا را با استفاده از ویژگی گزینه های قالب بندی نواری اعمال کنند. در نتیجه، حذف قالب برای تمام محتوایی که کاربران سعی در چسباندن آن دارند اعمال خواهد شد. تنظیمات گزینه های قالب بندی نواری ویرایشگر می تواند هر یک یا ترکیبی از مقادیر زیر را داشته باشد:
+&lt;ul&gt;
+&lt;li&gt;هیچکدام: محتوای کلیپ بورد را همانطور که هست جایگذاری می کند. &lt;/li&gt;
+&lt;li&gt;NoneSupressCleanMessage: چیزی را روی خمیر پاک نمی کند و سوالی نمی پرسد. &lt;/li&gt;
+&lt;li&gt;MSWord: برچسب‌های مخصوص کلمه را روی Paste حذف می‌کند و فونت‌ها و اندازه‌های متن را حفظ می‌کند. &lt;/li&gt;
+&lt;li&gt;MSWordNoFonts: برچسب‌های مخصوص کلمه را روی Paste حذف می‌کند و فقط اندازه‌های متن را حفظ می‌کند. &lt;/li&gt;
+&lt;li&gt;MSWordRemoveAll: برچسب مخصوص کلمه را بر روی Paste حذف می کند و فونت ها و اندازه متن را حذف می کند. &lt;/li&gt;
+&lt;li&gt;Css: قالب‌های CSS را روی Paste حذف می‌کند. &lt;/li&gt;
+&lt;li&gt;Font: برچسب‌های فونت را روی چسباندن نوار می‌کند. &lt;/li&gt;
+&lt;li&gt;Span: تگ های Span را روی چسباندن نوار می کند. &lt;/li&gt;
+&lt;li&gt;همه: همه قالب‌بندی‌های HTML را حذف می‌کند و متن ساده را جای‌گذاری می‌کند. &lt;/li&gt;
+&lt;li&gt;AllExceptNewLines: همه برچسب ها به جز "br" و خطوط جدید (\n) روی چسباندن را پاک می کند.&lt;/li&gt;&lt;/ul&gt;</value>
+  </data>
+  <data name="StripFormattingOptions.Text" xml:space="preserve">
+    <value>گزینه های قالب بندی نواری:</value>
+  </data>
+  <data name="Template Manager Settings.Title" xml:space="preserve">
+    <value>تنظیمات مدیر قالب</value>
+  </data>
+  <data name="TemplateFilters.Help" xml:space="preserve">
+    <value>یک فهرست با نقطه ویرگول جدا شده از پسوندهای ممکن برای استفاده در مدیر قالب. افزونه ها باید در فهرست تنظیمات میزبان افزونه های مجاز نیز باشند. از چهارچوب زیر استفاده کنید: *.extensionname</value>
+  </data>
+  <data name="TemplateFilters.Text" xml:space="preserve">
+    <value>فیلترها:</value>
+  </data>
+  <data name="TemplatePath.Help" xml:space="preserve">
+    <value>پوشه ای که مدیر قالب هنگام دانلود گفتگو با آن شروع می کند</value>
+  </data>
+  <data name="TemplatePath.Text" xml:space="preserve">
+    <value>مسیر:</value>
+  </data>
+  <data name="Toolbar Settings.Title" xml:space="preserve">
+    <value>تنظیمات نوار ابزار</value>
+  </data>
+  <data name="ToolbarConfigTab.Text" xml:space="preserve">
+    <value>پیکربندی نوار ابزار</value>
+  </data>
+  <data name="ToolbarMode.Help" xml:space="preserve">
+    <value>RadEditor برای ASP.NET AJAX یک ویژگی به نام حالت نوار ابزار را معرفی می کند که رفتار نوار ابزار را مشخص می کند. در اینجا گزینه های مختلف برای تنظیم ToolbarMode وجود دارد:&lt;ul&gt;&lt;li&gt;پیش فرض - نوار ابزار ثابت است و در ناحیه محتوا قرار دارد.
+&lt;/li&gt;&lt;li&gt;PageTop - در این حالت، هنگامی که یک ویرایشگر خاص تمرکز می کند نوار ابزار آن در بالای صفحه ظاهر می شود.
+&lt;/li&gt;&lt;li&gt;ShowOnFocus - در اینجا نوار ابزار درست بالای ویرایشگر ظاهر می شود که فوکوس شود.
+&lt;/li&gt;&lt;li&gt; شناور - نوار ابزار در یک پنجره ظاهر می شود و به کاربر اجازه می دهد آن را روی صفحه منتقل کند.
+&lt;/li&gt;&lt;/ul&gt;</value>
+  </data>
+  <data name="ToolbarMode.Text" xml:space="preserve">
+    <value>حالت:</value>
+  </data>
+  <data name="ToolsWidth.Help" xml:space="preserve">
+    <value>عرض نوار ابزار ویرایشگر را تنظیم می کند، این تنها زمانی باید استفاده شود که حالت نوار ابزار روی هر چیزی غیر از پیش فرض تنظیم شده باشد!</value>
+  </data>
+  <data name="ToolsWidth.Text" xml:space="preserve">
+    <value>عرض:</value>
+  </data>
+  <data name="UserFolder.Text" xml:space="preserve">
+    <value>[UserFolder]</value>
+  </data>
+  <data name="Width.Help" xml:space="preserve">
+    <value>عرض کلی کنترل ویرایشگر.</value>
+  </data>
+  <data name="Width.Text" xml:space="preserve">
+    <value>عرض:</value>
+  </data>
+  <data name="CannotManageHTMLEditorProviders.Text" xml:space="preserve">
+    <value>شما نمی توانید ارائه دهندگان ویرایشگر HTML را مدیریت کنید</value>
+  </data>
+</root>

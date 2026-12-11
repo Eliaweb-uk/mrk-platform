@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;P&gt;El módulo Texto/HTML procesa texto plano, texto enriquecido o HTML. Hay cinco vistas de edición diferentes disponibles: &lt;/P&gt;
+&lt;OL&gt;
+&lt;LI&gt;&lt;STRONG&gt;Cuadro de texto básico / Texto&lt;/STRONG&gt;: Renderiza texto básico y etiquetas HTML.  El texto introducido en una nueva línea se representa como un salto de línea. El estilo de texto es el estilo Normal, tal como se establece en la hoja de estilos. 
+&lt;LI&gt;&lt;STRONG&gt;Cuadro de texto básico / HTML&lt;/STRONG&gt;: Muestra el texto básico en formato HTML.
+&lt;LI&gt;&lt;STRONG&gt;Cuadro de texto básico / Raw&lt;/STRONG&gt;: Muestra el texto básico en formato HTML. El texto introducido en una nueva línea no se representa como un salto de línea.
+&lt;LI&gt;&lt;STRONG&gt;Editor de texto enriquecido / HTML&lt;/STRONG&gt;: Permite pegar HTML de otras fuentes.
+&lt;LI&gt;&lt;STRONG&gt;Editor de texto enriquecido / Diseño&lt;/STRONG&gt;: Un procesador de textos completo o editor WYSIWYG (Lo que ves es lo que obtienes) con funcionalidades como hipervínculos, enlaces de correo electrónico, galería de imágenes del Administrador de archivos, viñetas, corrección ortográfica y más.</value></data><data name="ControlTitle_mywork.Text" xml:space="preserve"><value>Mi trabajo en línea</value></data><data name="lblMessage.Text" xml:space="preserve"><value>El siguiente contenido requiere revisión antes de que pueda ser publicado:</value></data><data name="lblNoRecords.Text" xml:space="preserve"><value>No tiene contenido HTML asociado a su cuenta. </value></data><data name="Page.Header" xml:space="preserve"><value>Página 1</value></data></root>

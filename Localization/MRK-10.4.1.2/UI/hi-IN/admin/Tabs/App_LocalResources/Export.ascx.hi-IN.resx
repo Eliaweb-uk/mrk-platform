@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="plFolder.Text" xml:space="preserve"><value>फ़ोल्डर:</value></data><data name="plFolder.Help" xml:space="preserve"><value>निर्यात फ़ोल्डर चुनें जहाँ टैम्प्लेट सहेजा जाएगा.</value></data><data name="plFile.Text" xml:space="preserve"><value>टैम्प्लेट नाम:</value></data><data name="plFile.Help" xml:space="preserve"><value>पृष्ठ टैम्प्लेट के लिए नाम भरें.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>निर्यात</value></data><data name="ControlTitle_exporttab.Text" xml:space="preserve"><value>पृष्ठ निर्यात करें</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;पृष्ठ निर्यात करें&lt;/h1&gt;&lt;p&gt;प्रशासक निर्दिष्ट पृष्ठ के लिए सामग्री निर्यात कर सकते हैं.&lt;/p&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>निर्यात के दौरान एक त्रुटि हुई.</value></data><data name="Validation.Text" xml:space="preserve"><value>निर्यात के लिए आपको फ़ोल्डर तथा टैम्प्लेट नाम निर्दिष्ट करना होगा.</value></data><data name="Root.Text" xml:space="preserve"><value>रूट</value></data><data name="plDescription.Help" xml:space="preserve"><value>इस टैम्प्लेट का वर्णन भरें.</value></data><data name="plDescription.Text" xml:space="preserve"><value>वर्णनः</value></data><data name="plContent.Help" xml:space="preserve"><value>मॉड्यूल सामग्री शामिल करने के लिए इस बक्से को चेक करें.</value></data><data name="plContent.Text" xml:space="preserve"><value>विषयवस्तु शामिल करें:</value></data><data name="ExportedMessage.Text" xml:space="preserve"><value>पृष्ठ टैम्प्लेट को बनाने के लिए बनाया गया है &lt;b&gt;{0}&lt;/b&gt;</value></data><data name="valDescription.ErrorMessage" xml:space="preserve"><value>टैम्प्लेट का वर्णन देने के लिए आपको आवश्यक है.</value></data><data name="valFileName.ErrorMessage" xml:space="preserve"><value>टैम्प्लेट के लिए आपको एक फ़ाइल नाम देना होगा.</value></data></root>

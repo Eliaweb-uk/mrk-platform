@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -146,11 +146,7 @@
     <value>Aggiornamento Estensioni</value>
   </data>
   <data name="IntroDetail.Text" xml:space="preserve">
-    <value>&lt;p&gt;Benvenuti alla Pagina di Aggiornamento DotNetNuke.&lt;/p&gt;
-
-&lt;p&gt;Il primo passo è quello di scegliere la lingua che si desidera utilizzare per l'aggiornamento.&lt;/p&gt;
-
-</value>
+    <value>&lt;a class="videoLink" href="https://eliaweb.co.uk" target="_blank" rel="noopener"&gt;Visita Eliaweb&lt;/a&gt;</value>
   </data>
   <data name="InvalidCredentials.Text" xml:space="preserve">
     <value>Nome Utente e Password non riconosciuti.</value>
@@ -183,13 +179,13 @@
     <value>Minuti</value>
   </data>
   <data name="Title.Text" xml:space="preserve">
-    <value>Aggiornamento</value>
+    <value>Aggiorna MRK Platform (DNN)</value>
   </data>
   <data name="Upgrade.Text" xml:space="preserve">
-    <value>Aggiornamento</value>
+    <value>Aggiorna MRK Platform (DNN)</value>
   </data>
   <data name="UpgradeDone.Text" xml:space="preserve">
-    <value>Aggiornamento Completato</value>
+    <value>MRK Platform (DNN) è stato installato correttamente.</value>
   </data>
   <data name="UpgradingDatabase.Text" xml:space="preserve">
     <value>Aggiornamento  Database</value>
@@ -207,6 +203,12 @@
     <value>Vedi Sito Web</value>
   </data>
   <data name="VisitWebsite.Text" xml:space="preserve">
-    <value>Visita Sito Web</value>
+    <value>Visita il sito</value>
+  </data>
+  <data name="BrandTagline.Text" xml:space="preserve">
+    <value>Built on DNN and developed by Eliaweb</value>
+  </data>
+  <data name="WizardLanguagePrompt.Text" xml:space="preserve">
+    <value>Con quale lingua vuoi iniziare?</value>
   </data>
 </root>

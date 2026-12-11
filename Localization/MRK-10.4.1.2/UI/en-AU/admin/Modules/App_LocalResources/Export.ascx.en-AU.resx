@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="ResMimeType">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="Version">
+        <value>1.0.0.0</value>
+    </resheader>
+    <resheader name="Reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="Writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=1.0.3300.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <data name="plFolder.Text" xml:space="preserve"><value>Folder</value></data><data name="plFolder.Help" xml:space="preserve"><value>Select the folder to export the file to.</value></data><data name="plFile.Text" xml:space="preserve"><value>File</value></data><data name="plFile.Help" xml:space="preserve"><value>Enter a name for the export file.</value></data><data name="cmdExport.Text" xml:space="preserve"><value>Export</value></data><data name="ControlTitle_exportmodule.Text" xml:space="preserve"><value>Export Module</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;h1&gt;Export Module&lt;/h1&gt;&lt;p&gt;Administrators can export content for the specified module.&lt;/p&gt;</value></data><data name="NoContent.Text" xml:space="preserve"><value>The module specified does not have any content.</value></data><data name="ExportNotSupported.Text" xml:space="preserve"><value>The module specified does not support the exporting of content.</value></data><data name="Error.Text" xml:space="preserve"><value>An error occurred during the export.</value></data><data name="Validation.Text" xml:space="preserve"><value>You must specify a folder and file for export.</value></data><data name="Root.Text" xml:space="preserve"><value>Root</value></data></root>

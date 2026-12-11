@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="cmdRegister.Text" xml:space="preserve"><value>Реєстр</value></data><data name="RegisterWarning.Text" xml:space="preserve"><value> &lt;em&gt;(&lt;strong&gt;Зауваження:&lt;/strong&gt; - Реєстрація може тривати декілька секунд.  Після натискання кнопки Реєструвати, зачекайте, доки система не відповість на вашу заявку.)&lt;/em&gt;</value></data><data name="ControlTitle_register.Text" xml:space="preserve"><value>Реєстр</value></data><data name="captchaLabel.Help" xml:space="preserve"><value>Введіть код безпеки.</value></data><data name="captchaLabel.Text" xml:space="preserve"><value>Код безпеки:</value></data><data name="NoEmail.Text" xml:space="preserve"><value>Постачальник розпізнавання, який використовувався для реєстрації, не надав адресу електронної пошти.  Будь ласка, введіть коректну адресу електронної пошти і натисніть кнопку Реєструвати, щоб завершити реєстрацію.</value></data></root>

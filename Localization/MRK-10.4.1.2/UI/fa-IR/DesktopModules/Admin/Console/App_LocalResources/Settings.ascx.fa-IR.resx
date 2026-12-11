@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="ControlTitle_settings.Text" xml:space="preserve"><value>تنظیمات کنسول</value></data><data name="ModuleHelp.Text" xml:space="preserve"><value>&lt;p&gt;ماژول کنسول صفحات فرزند را به صورت آیکون و لینک، یا دسته‌ها برای کمک به ناوبری نمایش می‌دهد. ماژول کنسول ۴ حالت نمایشی مختلف دارد:
+&lt;ul&gt;
+    &lt;li&gt;آیکون‌های کوچک با جزئیات به عنوان ابزارک (آیکون‌های کوچک، نمای ساده)&lt;/li&gt;
+    &lt;li&gt;آیکون‌های بزرگ با جزئیات به عنوان ابزارک (آیکون‌های بزرگ، نمای ساده)&lt;/li&gt;
+    &lt;li&gt;لیست آیکون‌های کوچک با جزئیات (آیکون‌های کوچک، نمای جزئیات)&lt;/li&gt;
+    &lt;li&gt;لیست آیکون‌های بزرگ با جزئیات (آیکون‌های بزرگ، نمای جزئیات)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/p&gt;
+&lt;h3&gt;تنظیمات صفحه که ماژول کنسول به آن وابسته است:&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;نام صفحه&lt;/td&gt;&lt;td&gt;نام صفحه به عنوان عنوان لینک نمایش داده می‌شود.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;توضیحات صفحه&lt;/td&gt;&lt;td&gt;توضیحات صفحه به عنوان ابزارک یا جزئیات نمایش داده می‌شود.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;غیرفعال&lt;/td&gt;&lt;td&gt;عنوان دسته‌بندی‌ها نمایش داده می‌شوند اگر گزینه 'غیرفعال' انتخاب شده باشد. صفحات فرزند صفحه غیرفعال تحت عنوان آن نمایش داده می‌شوند.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;فایل آیکون&lt;/td&gt;&lt;td&gt;این آیکون در نماهای آیکون کوچک استفاده می‌شود.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;فایل آیکون بزرگ&lt;/td&gt;&lt;td&gt;این آیکون در نماهای آیکون بزرگ استفاده می‌شود.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;نکته: تنظیمات 'گنجاندن در منو' صفحات را از منو پنهان می‌کند ولی از کنسول پنهان نمی‌کند.&lt;/i&gt;
+&lt;br /&gt;&lt;br /&gt;
+&lt;h3&gt;تنظیمات ماژول کنسول&lt;/h3&gt;
+&lt;table cellpadding="4" border="1" style="border:solid 1px #dcdcdc;border-collapse:collapse;"&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;نمایش فرزندهای&lt;/td&gt;&lt;td&gt;انتخاب یک صفحه، تمام صفحات فرزند آن صفحه را نمایش می‌دهد. این فیلد را خالی بگذارید تا تمام صفحات فرزند صفحه جاری نمایش داده شوند.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;اندازه پیش‌فرض آیکون&lt;/td&gt;&lt;td&gt;اندازه آیکون را تعیین می‌کند.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;اجازه تغییر اندازه آیکون&lt;/td&gt;&lt;td&gt;اجازه به کاربر برای تغییر اندازه آیکون‌ها.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;نمای پیش‌فرض&lt;/td&gt;&lt;td&gt;نمای پیش‌فرض را تعیین می‌کند. نمای ساده آیکون‌ها را با توضیحات صفحه به عنوان ابزارک نمایش می‌دهد. نمای جزئیات یک لیست با توضیحات برای هر آیتم نمایش می‌دهد.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;اجازه تغییر نمای&lt;/td&gt;&lt;td&gt;اجازه به کاربر برای تغییر بین نمای جزئیات و نمای ساده.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;نمایش ابزارک&lt;/td&gt;&lt;td&gt;نمایش یک ابزارک با توضیحات جزئی هنگام قرار گرفتن نشانگر روی آیکون‌ها در نمای ساده.&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td nowrap="nowrap"&gt;عرض&lt;/td&gt;&lt;td&gt;این فیلد را خالی بگذارید تا آیکون‌ها به صورت افقی گسترش یابند یا یک مقدار پیکسل وارد کنید تا عرض کنسول محدود شود. به عنوان مثال، این مقدار را روی ۴۰۰ تنظیم کنید تا دو ستون از آیکون‌ها نمایش داده شوند.&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+&lt;i&gt;نکته: شما می‌توانید از تغییرات طرح صفحه توسط کاربران جلوگیری کنید با غیرفعال کردن گزینه‌های 'اجازه تغییر اندازه آیکون' و 'اجازه تغییر نما'.&lt;/i&gt;
+</value></data><data name="AllowResize.Help" xml:space="preserve"><value>مجوز برای تغییر سایز آیکون ها</value></data><data name="AllowResize.Text" xml:space="preserve"><value>امکان تغییر اندازه آیکون</value></data><data name="AllowViewChange.Help" xml:space="preserve"><value>مجوز تغییر حالت نمایش از نمایش ساده به نمایش جزییات.</value></data><data name="AllowViewChange.Text" xml:space="preserve"><value>اجازه تغییر نمایش</value></data><data name="DefaultSize.Help" xml:space="preserve"><value>سایز آیکون ها را تعریف نمایید.</value></data><data name="DefaultSize.Text" xml:space="preserve"><value>اندازه پیش‌فرض آیکون</value></data><data name="DefaultView.Help" xml:space="preserve"><value>نوع نمایش پیش فرض را مشخص نمایید. نمایش ساده آیکون ها را به همراه tooltipی از شرح صفحه نمایش می دهد. نمایش جزییات فهرستی را به همراه توضیحات برای هر گزینه نمایش می دهد. </value></data><data name="DefaultView.Text" xml:space="preserve"><value>نمایش پیش‌فرض</value></data><data name="ParentTab.Help" xml:space="preserve"><value>انتخاب یک صفحه باعث نمایش تمام فرزندان آن می شود. برای نمایش فرزندان صفحه جاری این گزینه را خالی بگذارید. </value></data><data name="ParentTab.Text" xml:space="preserve"><value>نمایش فرزندان</value></data><data name="Hide.Text" xml:space="preserve"><value>نمایش ساده</value></data><data name="IconFile.Text" xml:space="preserve"><value>آیکون کوچک (16px)</value></data><data name="IconFileLarge.Text" xml:space="preserve"><value>آیکون بزرگ (32px)</value></data><data name="Show.Text" xml:space="preserve"><value>نمایش جزییات</value></data><data name="ShowTooltip.Help" xml:space="preserve"><value>درزمانی که در نمایش ساده موس بر روی آیکون می رود یک tooltip از توضیحات گزینه نمایش دهد. </value></data><data name="ShowTooltip.Text" xml:space="preserve"><value>نمایش راهنما</value></data><data name="ConsoleWidth.Help" xml:space="preserve"><value>در صورت خالی گذاشتن این گزینه امکان گسترش افقی آیکون موجود می باشد. برای Minimize شدن عرض کنسول مقدار مورد نظر را برای این گزینه قرار دهید، برای نمونه مقدار این گزینه را 400 قرار دهید.</value></data><data name="ConsoleWidth.Text" xml:space="preserve"><value>عرض</value></data><data name="Friends.Text" xml:space="preserve"><value>دوستان</value></data><data name="Group.Text" xml:space="preserve"><value>گروه</value></data><data name="IconNone.Text" xml:space="preserve"><value>بدون آیکن</value></data><data name="IncludeParent.Help" xml:space="preserve"><value>برای گنجاندن صفحه والد در پروفایل این گزینه را انتخاب نمایید.</value></data><data name="IncludeParent.Text" xml:space="preserve"><value>نمایش صفحه والد</value></data><data name="Mode.Help" xml:space="preserve"><value>حالت این ماژول را انتخاب نمایید</value></data><data name="Mode.Text" xml:space="preserve"><value>حالت</value></data><data name="Normal.Text" xml:space="preserve"><value>طبیعی</value></data><data name="Profile.Text" xml:space="preserve"><value>پروفایل</value></data><data name="tabsLabel.Help" xml:space="preserve"><value>می‌توانید نمایان بودن صفحات مستقل را مدیریت نمایید</value></data><data name="tabsLabel.Text" xml:space="preserve"><value>تنظیمات قابلیت نمایش صفحه</value></data><data name="User.Text" xml:space="preserve"><value>کاربر</value></data><data name="IncludeHiddenPages.Help" xml:space="preserve"><value>برای گنجاندن صفحه‌های پنهان در پروفایل این گزینه را انتخاب نمایید.</value></data><data name="IncludeHiddenPages.Text" xml:space="preserve"><value>نمایش صفحه‌های پنهان</value></data><data name="Members.Text" xml:space="preserve"><value>اعضا</value></data><data name="OrderTabsByHierarchy.Help" xml:space="preserve"><value>زمانی که این گزینه به true تنظیم شود، فهرست صفحات بازترتیب خواهد شد تا صفحاتی که دارای صفحات فرزند هستند به انتهای فهرست منتقل شوند. این کار به این دلیل انجام می‌شود که صفحات با همان سطح در همان ناحیه از ماژول کنسول نمایش داده شوند.</value></data><data name="OrderTabsByHierarchy.Text" xml:space="preserve"><value>مرتب‌سازی وراثتی موارد</value></data><data name="Owner.Text" xml:space="preserve"><value>مالک</value></data></root>

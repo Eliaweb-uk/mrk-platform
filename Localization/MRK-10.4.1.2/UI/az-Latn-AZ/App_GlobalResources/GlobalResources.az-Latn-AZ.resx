@@ -1,0 +1,773 @@
+<?xml version='1.0' encoding='utf-8'?>
+<root><resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="MESSAGE_REGISTRATION_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="MESSAGE_LOGIN_INSTRUCTIONS.Text" xml:space="preserve"><value /></data><data name="SyndicateModule.Action" xml:space="preserve"><value>Sindik</value></data><data name="ExportModule.Action" xml:space="preserve"><value>Məzmun ixrac et</value></data><data name="ImportModule.Action" xml:space="preserve"><value>Məzmun idxal et</value></data><data name="OnlineHelp.Action" xml:space="preserve"><value>İnternet köməkliyi</value></data><data name="ModuleHelp.Action" xml:space="preserve"><value>Yardım</value></data><data name="ModuleSettings.Action" xml:space="preserve"><value>Qurğular</value></data><data name="DeleteModule.Action" xml:space="preserve"><value>_Sil</value></data><data name="PrintModule.Action" xml:space="preserve"><value>Çap Et</value></data><data name="ClearCache.Action" xml:space="preserve"><value>Yenilə</value></data><data name="MoveTop.Action" xml:space="preserve"><value>Üst</value></data><data name="MoveUp.Action" xml:space="preserve"><value>Üst</value></data><data name="MoveDown.Action" xml:space="preserve"><value>Aşağı</value></data><data name="MoveBottom.Action" xml:space="preserve"><value>Alt</value></data><data name="MovePane.Action" xml:space="preserve"><value>İki</value></data><data name="MoveRoot.Action" xml:space="preserve"><value>_Götür</value></data><data name="//Admin.String" xml:space="preserve"><value>İdarəçi</value></data><data name="//Host.String" xml:space="preserve"><value>Qonaq</value></data><data name="BannerType.Banner.String" xml:space="preserve"><value>Banner</value></data><data name="BannerType.MicroButton.String" xml:space="preserve"><value>Mikro düymə</value></data><data name="BannerType.Button.String" xml:space="preserve"><value>düymə</value></data><data name="BannerType.Block.String" xml:space="preserve"><value>Blok</value></data><data name="BannerType.Skyscraper.String" xml:space="preserve"><value>Göy qurşağı</value></data><data name="BannerType.Text.String" xml:space="preserve"><value>Mətn</value></data><data name="BannerType.Script.String" xml:space="preserve"><value>Skriptə _Bağla</value></data><data name="View.Permission" xml:space="preserve"><value>Modul</value></data><data name="Edit.Permission" xml:space="preserve"><value>Düzəlt</value></data><data name="View Tab.Permission" xml:space="preserve"><value>Səhifəni Göstər</value></data><data name="Edit Tab.Permission" xml:space="preserve"><value>Səhifəni Düzəlt</value></data><data name="View Folder.Permission" xml:space="preserve"><value>Faylları Qovluqda Aç</value></data><data name="Write to Folder.Permission" xml:space="preserve"><value>Qovluğa Yaz</value></data><data name="Browse Folder.Permission" xml:space="preserve"><value>Qovluqda Fayllar</value></data><data name="EMAIL_SMTP_TEST_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] SMTP Quraşdırma Testi [Portal:PortalName]</value></data><data name="MESSAGE_PORTAL_PRIVACY.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;[Portal:PortalName] Google sizin şəxsi həyatınızı qorumağa və texnologiyanı inkişaf etdirməyə sadiqdir
+        sizə ən güclü və təhlükəsiz onlayn təcrübə verən. Gizlilik Bəyanatı
+        _İşlə [Portal:PortalName] bu səhifədə və məlumat toplanması və istifadəsini idarə edir.
+        Bu əmri istifadə edərək [Portal:PortalName] saytı istifadə etdikdə, siz bu məlumatların istifadəsi ilə razısınız
+        Bu bəyanatda.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Şəxsi Məlumatlarınızı Topla&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] e-poçtunuz kimi şəxsi identifikasiya məlumatlarını toplayır
+        ünvan, ad, ev və ya iş ünvanı və ya telefon nömrəsi. [Portal:PortalName] də
+        sizin üçün unikal olmayan, adsız demoqrafik məlumatlar toplayır, məsələn
+        ZIP kodunuzu, yaşınızı, cinsinizi, üstünlüklərinizi, maraqlarınızı və sevdiklərinizi.&lt;/p&gt;
+        &lt;p&gt;Sizin kompüteriniz haqqında avtomatik olaraq yüklənən hardware və software məlumatları da var
+        toplanmış [Portal:PortalName]. Bu məlumatlar aşağıdakıları ehtiva edə bilər: IP ünvanınız,
+        brauzer növü, domen adları, giriş vaxtı və istinad veb sayt ünvanları. Bu
+        məlumatlar [Portal:PortalName] xidmətin işləməsi üçün,
+        xidmətin keyfiyyətini qorumaq və istifadə ilə bağlı ümumi statistikalar təqdim etmək üçün
+        _İşləmə [Portal:PortalName] sayt&lt;/p&gt;
+        &lt;p&gt;Xahiş edirik unutmayın ki, əgər şəxsi məlumatlarınızı açıqlayarsanız
+        ya da şəxsi həssas məlumatları [Portal:PortalName] ictimai mesaj lövhələri,
+        bu məlumatlar digərləri tərəfindən toplanıb istifadə edilə bilər. Qeyd: [Portal:PortalName]
+        %s sizin şəxsi onlayn əlaqələrinizin heç birini oxumur.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] sizə veb saytların məxfilik bəyanatlarını nəzərdən keçirməyi tövsiyə edir
+        bağlantı seçdiyiniz [Portal:PortalName] Sizin üçün bir nümunə olaraq .
+        Veb saytlar sizin məlumatlarınızı toplayır, istifadə edir və paylaşır. [Portal:PortalName] cavabdeh deyil
+        Bu veb saytın xaricindəki veb saytların məxfilik bildirişləri və ya digər məzmunu üçün məsuliyyət daşımırıq [Portal:PortalName]
+        və [Portal:PortalName] Veb saytların ailəsi.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Şəxsi Məlumat&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] bu sayt sizin şəxsi məlumatlarınızı toplayır və istifadə edir [Portal:PortalName]
+        Veb sayt və istədiyiniz xidmətləri təqdim etmək üçün. [Portal:PortalName] istifadə edir
+        digər məhsul və xidmətlər haqqında məlumat vermək üçün şəxsi identifikasiya məlumatlarınızı
+        mövcuddur [Portal:PortalName] və onun tərəfdaşları . [Portal:PortalName] ola bilər
+        hazırkı xidmətlər haqqında fikirlərinizi öyrənmək üçün sorğu vasitəsilə sizinlə əlaqə saxlasın
+        və ya təklif oluna biləcək potensial yeni xidmətlər haqqında məlumatlar.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] www.
+        [Portal:PortalName] Bu, xarici iş üçün vaxtaşırı sizinlə əlaqə qurmağa imkan verir
+        Biz sizinlə onların arasında ( onları Allaha yaxınlaşdırmaq məqsədilə ) bir-birinizə dost tutduq . Bu hallarda,
+        sizin unikal şəxsi identifikasiya məlumatınız (e-poçt, ad, ünvan, telefon nömrəsi)
+        Bu nömrə üçüncü tərəfə ötürülməyəcəkdir. Əlavə olaraq, [Portal:PortalName]
+        Statistik analizi aparmaq, sizə mesaj göndərmək və ya sizə xidmət göstərmək üçün məlumatları etibarlı tərəfdaşlarla paylaşa bilərik.
+        siz e-poçt və ya poçt göndərirsiniz, müştəri dəstəyi verirsiniz və ya çatdırılmaları təşkil edirsiniz. Hamısı
+        Bu üçüncü tərəflər sizin şəxsi məlumatları istifadə etmək qadağandır istisna olmaqla
+        bu xidmətləri təmin etmək [Portal:PortalName]Onlar ayıb yerlərini ( zinadan ) qoruyub saxlayarlar .
+        məlumatlarınızın gizliliyi.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] bu kimi həssas şəxsi məlumatları istifadə və ya açıqlamır
+        Sizin açıq razılığınız olmadan irq, din və ya siyasi mənsubiyyət kimi məlumatlar paylaşılmayacaq.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] müştərilərimizin bu zaman ərzində ziyarət etdiyi veb sayt və səhifələri izləyir
+        [Portal:PortalName], nə olduğunu müəyyən etmək üçün [Portal:PortalName] xidmətlər
+        ən populyar. Bu məlumatlar özəl məzmun və reklamlar təqdim etmək üçün istifadə olunur
+        daxilində [Portal:PortalName] davranışları onların maraqlandığını göstərən müştərilərə
+        müəyyən mövzu sahəsində.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Veb saytlar sizin şəxsi məlumatlarınızı xəbərdarlıq olmadan açıqlaya bilərlər
+        yalnız qanunla tələb olunursa və ya belə bir hərəkətin
+        Bu məlumatlar yalnız sizin icazənizlə paylaşıla bilər.
+        xidmət edildi [Portal:PortalName] və ya sayt; (b) hüquqları qorumaq və müdafiə etmək
+        _Səs [Portal:PortalName]; və, (c) təcili hallarda hərəkət etmək üçün qorumaq
+        istifadəçilərinin şəxsi təhlükəsizliyi [Portal:PortalName], ya da ictimai.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Kökələr&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Bu [Portal:PortalName] Veb saytı sizin onlayn fəaliyyətinizi şəxsiləşdirmək üçün "kökə"lərdən istifadə edir
+        təcrübə Kökələr veb səhifələri tərəfindən sabit diskinizə qoyulmuş mətn fayllarıdır
+        server Kökələr proqramları işlətmək və ya kompüterinizə viruslar göndərmək üçün istifadə edilə bilməz.
+        Kökələr sizə unikal olaraq təyin edilir və yalnız bu veb server tərəfindən oxuna bilər
+        Kökəsi sizə göndərən domen.&lt;/p&gt;
+        &lt;p&gt;Kökələrin əsas məqsədlərindən biri də istifadəçilərin məlumatlarını saxlamaq üçün rahatlıq xüsusiyyəti təmin etməkdir
+        vaxt. Kökənin məqsədi veb vericiyə sizin geri döndüyünüzü bildirməkdir
+        Xüsusi səhifə Məsələn, əgər siz şəxsiləşdirirsinizsə [Portal:PortalName] səhifələr, ya da
+        qeyd et [Portal:PortalName] sayt ya da xidmətlər, kökə kömək edir [Portal:PortalName]
+        sonrakı ziyarətlərdə sizin xüsusi məlumatlarınızı xatırlamaq üçün. Bu prosesi asanlaşdırır
+        şəxsi məlumatlarınızı qeyd etmək, məsələn, ödəniş ünvanları, göndərmə ünvanları,
+        və s. Siz eyni geri döndükdə [Portal:PortalName] Web site, the information
+        əvvəlcədən verilmiş məlumatlar geri alına bilər, buna görə də asanlıqla bu fayldan istifadə edə bilərsiniz [Portal:PortalName]
+        Özünüzün seçdiyiniz xüsusiyyətlər.&lt;/p&gt;
+        &lt;p&gt;Kökələri qəbul etmək və ya rədd etmək imkanı var. Çoxlu veb brauzerlər avtomatik olaraq
+        kökələri qəbul et, amma adətən browser-inizin qurğularını kökələri rədd etmək üçün dəyişdirə bilərsiniz
+        əgər istəyirsinizsə. Kökələri rədd etsəniz, bəzi funksiyaları tam olaraq istifadə edə bilməyəcəksiniz.
+        interaktiv xüsusiyyətləri [Portal:PortalName] ziyarət etdiyiniz xidmətlər və ya veb saytlar.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Şəxsi Məlumatlarınızın Təhlükəsizliyi&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] şəxsi məlumatlarınızı icazəsiz girişdən qoruyur,
+        istifadə və ya aşkarlama. [Portal:PortalName] şəxsi identifikasiya məlumatlarını qoruyur
+        Sizin nəzarət altında, təhlükəsiz və zərərli proqramlardan qorunan kompüter serverlərində təqdim etdiyiniz
+        icazəsiz giriş, istifadə və ya açıqlama. Şəxsi məlumatlar (kredit kartı kimi)
+        kart nömrəsi) digər veb saytlara ötürüldükdə, bu məlumatlar "%s" istifadəsi ilə qorunur
+        Şifrələmənin bir növü, məsələn, təhlükəsiz soket təbəqəsi (SSL) protokolu.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Bu bildirişdə dəyişikliklər&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] bu Gizlilik Bəyanatını əks etdirmək üçün vaxtaşırı yenilədə bilərik
+şirkət və müştəri rəyləri. [Portal:PortalName] Sizi vaxtaşırı olaraq
+        bu Sənəd necə məlumatlı olmaq üçün nəzərdən keçirin [Portal:PortalName] sizin qorunması
+        Məlumat&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Bağlan&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] bu məxfilik bildirişi ilə bağlı şərhlərinizi qəbul edirik.
+        Əgər inanırsınızsa [Portal:PortalName] Bu bildirişlə razılaşmamısınızsa, xahiş edirik
+        əlaqə [Portal:PortalName] _İşlə &lt;a href="mailto:[Portal:Email]"&gt;[Portal:Email]&lt;/a&gt;.
+        Biz ticarət olaraq münasib cəhdlər sürətli müəyyən etmək və müalicə etmək üçün istifadə edəcəyik
+        problem.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_PORTAL_SIGNUP_SUBJECT.Text" xml:space="preserve"><value>[Host:HostTitle] Portal qeydiyyatı</value></data><data name="EMAIL_PORTAL_SIGNUP_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Veb saytınız yaradıldı. Xahiş edirik aşağıdakı məlumatları diqqətlə oxuyun və bu ismarışı gələcəkdə istifadə etmək üçün təhlükəsiz yerdə saxlayın.
+
+Veb səhifəsi Ünvanı: [Portal:URL]
+İstifadəçi adı: [User:UserName]
+Təsdiqləmə kodu: [User:VerificationCode]
+
+Xahiş edirik ki, veb-saytı ziyarət etmək, onun məzmununu yoxlamaq və bir çox xüsusiyyətlərindən istifadə etmək üçün vaxtınızı sərf edin.
+
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+
+[Host:HostTitle]
+
+</value></data><data name="MESSAGE_PORTAL_TERMS.Text" xml:space="preserve"><value>&lt;div align="left"&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;İstifadəçi və [Portal:PortalName]&lt;/span&gt;&lt;p&gt;
+        &lt;p&gt;Bu [Portal:PortalName] Veb Saytı [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Bu [Portal:PortalName] Veb Saytı qəbul etməniz şərti ilə sizə təklif olunur
+        Bu xidmətin şərtləri və bildirişləri dəyişdirilməmiş olaraq mövcuddur. Sizin
+        _İşləmə [Portal:PortalName] Veb Saytı istifadə etməklə bütün bu şərtlərə razı olursunuz.
+        şərtlər və xəbərdarlıqlar.&lt;p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;İstifadə şərtləri&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] bu şərtləri, şərtləri və xəbərdarlıqları dəyişmək hüququ saxlanılır
+        Bu [Portal:PortalName] Veb Saytı təklif olunur, daxil olmaqla, lakin məhdudlaşdırılmamış
+        istifadə ilə əlaqəli məhdud deyil [Portal:PortalName] Web sayt.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Üçüncü tərəf saytları&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Bu [Portal:PortalName] Veb Saytında digər Veb Saytlarına ("Bağlanmış Saytlar") bağlantılar ola bilər.
+        Bağlanmış Saytlar [Portal:PortalName] və [Portal:PortalName]
+        Bu səhifədə göstərilən hər hansı bir bağlantıya keçid üçün
+        Bağlanmış Saytda olan hər hansı bir bağlantı, ya da Bağlanmış Saytda olan hər hansı dəyişiklik və ya yeniləmə.
+        [Portal:PortalName] webcasting və ya digər nəqliyyat forması üçün məsuliyyət daşımır
+        Bağlanmış Saytdan alınan [Portal:PortalName] bu körpüləri sizə təqdim edir
+        yalnız rahatlıq üçün və hər hansı bir bağlantının daxil edilməsi dəstəklənmək anlamına gəlmir
+        tərəfindən [Portal:PortalName] saytının və ya operatorları ilə hər hansı bir əlaqəsi yoxdur.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Yasadışı və ya qadağan olunmuş istifadə yoxdur&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Bu proqramı istifadə etməyinizin şərti olaraq [Portal:PortalName] Veb Saytı, siz bu haqda razılıq verirsiniz [Portal:PortalName]
+        Sizin üçün Allahdan başqa heç bir tanrı yoxdur . [Portal:PortalName] Veb saytı qanunsuz məqsədlər üçün
+        ya da bu şərtlər, şərtlər və xəbərdarlıqlarla qadağan edilmişdir. Siz bu əmri istifadə edə bilməzsiniz [Portal:PortalName]
+        Veb Saytını zədələyən, yaxud da onu işə salmayan, yükləməyən və ya zəiflədən hər hansı bir şəkildə istifadə etməyin [Portal:PortalName]
+        Veb Saytını ya da digər tərəfin istifadəsinə və əylənməsinə maneə törətmək [Portal:PortalName]
+        Web sayt. Siz bu sayt vasitəsilə heç bir material və ya məlumat əldə edə bilməzsiniz
+        hər hansı bir vasitə ilə məqsədli olaraq mövcud deyil və ya bu [Portal:PortalName]
+        Web saytları.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;İKT XİDMƏTLƏRİ&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Bu [Portal:PortalName] Veb Saytı bildiriş lövhəsi xidmətləri, söhbət sahələri,
+        xəbər qrupları, forumlar, icmalar, şəxsi veb səhifələr, təqvimlər və/və ya digər ismarış
+        və ya ictimai əlaqələr üçün nəzərdə tutulmuş kommunikasiya vasitələri
+        Siz bu xidməti istifadə edərkən,
+        İdarəetmə Xidmətlərini yalnız ismarış və materialları göndərmək, göndərmək və qəbul etmək üçün istifadə et
+        Xüsusi Kommunikasiya Xidməti ilə əlaqəli olan və uyğun olan bütün məlumatlar. Məsələn ,
+        Kommunikasiya Xidmətini istifadə edərkən,
+        _Göstər&lt;/p&gt;
+&lt;ul&gt;
+            &lt;li&gt;Şəffaflıq
+                ( Bu , Allahın əmridir ) .&lt;/li&gt;
+            &lt;li&gt;Yayımla, göndər, yüklə, payla və ya yay
+                qanunu pozan, nalayiq, yaramaz və ya qanunsuz mövzu, ad, material və ya məlumat.&lt;/li&gt;
+            &lt;li&gt;proqram və ya digər intellektual mülkiyyət hüququ ilə qorunan materialları olan faylları yüklə
+                qanunları (və ya gizlilik hüquqları ilə) sizin sahib olduğunuz və ya hüquqları idarə etdiyiniz hallarda
+                Onlara ( bu işə ) icazə verilməmişdir .&lt;/li&gt;
+            &lt;li&gt;Viruslar, zədələnmiş fayllar və ya digər oxşar proqramlar olan faylları yüklə
+                ya da başqasının kompüterinə zərər verə biləcək proqramlar.&lt;/li&gt;
+            &lt;li&gt;Hər hansı bir iş məqsədi ilə mal və ya xidmət satmaq və ya almaq üçün reklam etmək və ya təklif etmək,
+                Kommunikasiya Xidməti bu ismarışlara xüsusi icazə vermədiyi təqdirdə.&lt;/li&gt;
+            &lt;li&gt;Araşdırma, müsabiqə, piramida planı və ya zəncirvari məktublar aparmaq və ya göndərmək.&lt;/li&gt;
+            &lt;li&gt;Kommunikasiya Xidmətinin başqa istifadəçisi tərəfindən göndərilmiş hər hansı bir fayl yüklə
+                ya da bu barədə məlumatlı olmalıdır.&lt;/li&gt;
+            &lt;li&gt;Hər hansı müəlliflik, qanuni və ya digər düzgün xəbərdarlıq və ya mülkiyyət hüququnu saxtalaşdırmaq və ya silmək
+                proqram və ya digər materialların mənşəyi və ya mənbəyinin təsnifatları və etiketləri
+                yüklənən faylda.&lt;/li&gt;
+            &lt;li&gt;Kommunikasiya Xidmətlərini istifadə etmək və zövq almaq üçün digər istifadəçiləri məhdudlaşdırmaq və ya maneə törətmək.&lt;/li&gt;
+            &lt;li&gt;Hər hansı bir Kommunikasiya Xidməti üçün tətbiq oluna biləcək hər hansı davranış qaydası və ya digər göstərişləri pozmaq.&lt;/li&gt;
+            &lt;li&gt;Başqaları haqqında məlumat toplamaq, e-poçt ünvanları daxil olmaqla, onların icazəsi olmadan.&lt;/li&gt;
+            &lt;li&gt;Hər hansı qanun və qaydaları pozmaq.&lt;/li&gt;
+&lt;/ul&gt;
+        &lt;p&gt;[Portal:PortalName] Microsoft Kommunikasiya Xidmətlərini izləmək öhdəliyi götürmür. Lakin,
+        [Portal:PortalName] Kommunikasiya
+        Bu, hər hansı bir materialın öz-özünə əriməsi prosesidir. [Portal:PortalName]
+        .com sizin İctimaiyyətlə əlaqə xidmətlərinin hər hansı birinə və ya hamısına çıxışınızı dayandırmaq hüququnu saxlayır
+        Bu xidməti hər zaman və heç bir səbəb olmadan dayandıra bilərik.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] hər zaman hər hansı bir məlumatı üzə çıxarmaq hüququnu qoruyur
+        hər hansı bir qanun, qayda, hüquqi proses və ya hökumət tələbini ödəmək üçün lazım olduğu kimi
+        istənilən məlumat və ya materialı redaktə etmək, göndərməkdən imtina etmək və ya silmək hüququnu özündə saxlayır.
+        bütün və ya qismən [Portal:PortalName]Təkcə&lt;/p&gt;
+        &lt;p&gt;Hər zaman şəxsi məlumatları verərkən ehtiyatlı olun
+        özünüz və ya uşaqlarınız üçün hər hansı bir Kommunikasiya Xidmətini istifadə etməyin. [Portal:PortalName] edir
+        Bu sayt, Kommunikasiyalarda tapılan məzmun, ismarış və ya məlumatları nəzarət etməz və təsdiqləməz
+        Xidmət və buna görə də, [Portal:PortalName] hər hansı bir məsuliyyəti öz üzərinə götürmür
+        Kommunikasiya Xidmətlərinə və sizin iştirakınızdan irəli gələn hər hansı bir hərəkətə görə
+        Kommunikasiya Xidməti Müdirlər və qovşaqlar icazə verilmir [Portal:PortalName]
+        sözçüləri, və onların fikirləri mütləq o biri əks [Portal:PortalName].&lt;/p&gt;
+        &lt;p&gt;Kommunikasiya Xidmətinə yüklənən materiallar göndərmə məhdudiyyətlərinə tabe ola bilər
+        istifadə, təkrar istehsal və/və ya yayılması. Siz bu qaydalara riayət etməkdən məsulsunuz
+        materialları yüklədiyiniz zaman bu məhdudiyyətləri qəbul edirsiniz.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Təqdim [Portal:PortalName] VƏ YA HƏR HANSI YERƏ POŞT EDİLMİŞ [Portal:PortalName]
+            Veb Saytı&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] sizin təqdim etdiyiniz materialların mülkiyyətini iddia etmir [Portal:PortalName]
+        (əvvəlki və təkliflər daxil olmaqla) ya da hər hansı bir [Portal:PortalName]
+        Veb Saytı və ya onunla əlaqəli xidmətlər (birgə "Təkliflər"). Lakin, göndərməklə,
+        yükləmək, daxil etmək, təmin etmək və ya təqdim etmək [Portal:PortalName],
+        , onun əlaqəli şirkətləri və lazımi sublisensiyaçılara təqdim etdiyiniz materialdan istifadə etmək icazəsi verir
+        öz internet biznesi daxil olmaqla, olmadan
+        məhdudiyyət, hüquqları: kopyala, payla, ötür, ictimai göstər, ictimai
+        təqdim etdiyiniz materialı ifa etmək, təkrarlamaq, redaktə etmək, tərcümə etmək və yenidən formatlamaq; və yayımlamaq
+        Göndərdiyiniz məlumatla əlaqəli adınız.&lt;/p&gt;
+        &lt;p&gt;Göndərdiyiniz materialın istifadəsi ilə bağlı heç bir kompensasiya ödənilməyəcəkdir
+        daxil ol [Portal:PortalName] heç bir təqdimatı yerləşdirmək və ya istifadə etmək öhdəliyi altında deyil
+        Siz hər zaman təqdim edə və ya hər hansı bir təqdimatı aradan qaldıra bilərsiniz [Portal:PortalName]%s
+        yalnız qərar&lt;/p&gt;
+        &lt;p&gt;Göndərdiyinizi yayımlamaq, yükləmək, daxil etmək, təmin etmək və ya təqdim etməklə siz
+        və təqdim etdiyiniz materialın bütün hüquqlarının sizin mülkiyyətinizdə olduğunu və ya başqa bir şəkildə idarə olunduğunuzu təsdiq edirsiniz
+        Bu bölmədə göstərilən bütün hüquqlar daxil olmaqla, məhdudiyyətsiz olaraq
+        Sizin təqdimatları təmin, yayımla, yüklə, daxil et və ya təqdim edə bilməyiniz üçün.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Məsuliyyətsiz&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Bu saytda ya da onun vasitəsilə əldə edilə bilən məlumatlar, proqram təminatları, məhsullar və xidmətlər
+        THE [Portal:PortalName] Web saytında səhvlər və ya tipografik səhvlər ola bilər.
+        Bu dəyişikliklər zamanla informasiya sisteminə daxil edilir. [Portal:PortalName] AND/OR
+        Onun təchizatçıları bu proqramda yaxşılaşdırmalar və/və ya dəyişikliklər edə bilər [Portal:PortalName] WEB
+        Hər zaman ordayam. Xəbərlər [Portal:PortalName] VEB SİTESİ OLUNMASI GÖRÜNÜR
+        Şəxsi, tibbi, hüquqi və ya maliyyə qərarları üçün etibar edilə bilməz və siz
+        Bu, bir çox ekspertlərin fikrincə, rəsmi Bakıya qarşı təxribat xarakterli addımdır.&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] və ya
+        Məlumatın, proqram təminatının,
+        Məhsul, xidmət və əlaqəli qrafika [Portal:PortalName] WEB
+        Hər hansı bir məqsəd üçün sayt. Bu proqramın bütün funksiyaları
+        Bütün məlumatlar, proqram təminatları, məhsullar, xidmətlər və əlaqəli qrafikalar "olduğu kimi" təqdim edilir.
+        "İstək və ya istəksizlik" (ing. [Portal:PortalName] VƏ/VƏ YA ONA TƏŞKİL EDƏNLƏR
+        Bu məlumat, proqram təminatı,
+        ÜRÜNLƏR, XİDMƏTLƏR VƏ BAĞLI QRAFİKLAR, HƏR TƏRƏFLİ GÜVƏNLİK VƏ YA ŞƏRTLƏR İNKAR EDİLƏR
+        Bu proqramlar, xüsusi məqsədlər üçün uyğunluq, mülkiyyət hüququ və qanun pozuntularına yol verməmək kimi şərtlərlə təmin edilir.&lt;/p&gt;
+        &lt;p&gt;Bu proqramın istifadəsi ilə bağlı hər hansı bir öhdəlik [Portal:PortalName]
+        və ya onun təchizatçıları hər hansı bir doğrudan, dolayı, cəza, qəza, xüsusi,
+        Bu,
+        Bu proqramın istifadəsi ilə əlaqədar ya da bu proqramla əlaqəli olaraq yaranan istifadə, məlumat və ya gəlir itkisi üçün
+        İSTEHSALÇI [Portal:PortalName] VEB SİTESİ, GƏRİLİK VƏ YA QƏZƏBƏLƏR
+        İŞLƏDİLƏN [Portal:PortalName] VƏB SİTESİ VƏ YA BAĞLI XİDMƏTLƏR, VƏ YA
+        XİDMƏTLƏRİN VERİLMƏSİ VƏ YA HƏR HANSI MƏLUMAT, SOFTWARE, PRODUKTLAR, XİDMƏTLƏR ÜÇÜN
+        Və əlaqəli qrafika [Portal:PortalName] VEB SİTESİ VƏ YA BAŞQA
+        10.2.3.1. Tətbiq [Portal:PortalName] VƏB SİTESİ, İSTƏ KONTRAKT ÜZRƏ,
+        Əgər [Portal:PortalName] OR
+        Onun hər hansı bir təchizatçısı zərərlərin ola biləcəyi barədə xəbərdar edilmişdir. Bax
+        Bəzi dövlətlər/hüquqi sistemlər nəticəli zərərlər üçün məsuliyyətin istisna edilməsinə və ya məhdudlaşdırılmasına icazə vermir.
+        Ya da qəzalı ziyan, yuxarıda məhdudiyyət sizin üçün tətbiq edilə bilməz. Əgər razı deyilsinizsə
+        Bu , [Portal:PortalName] VEB SİTESİ, VƏ YA BU ŞƏRTLƏRİN HƏR HANSI BİRİ
+        İSTİFADƏ EDİLMƏSİ HALINDA SİZİN TƏK VƏ XÜSUSİ ÇƏKİNTİSİNİZ [Portal:PortalName]
+        Web səhifəsi.&lt;/p&gt;
+        &lt;p&gt;Bağlan [Portal:Email]&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;İTİRİLMƏ/QƏBUL QAYDASI&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;[Portal:PortalName] Sizin
+        _İşləmə [Portal:PortalName] Veb Saytı və əlaqəli xidmətlər və ya hər hansı bir hissəsi
+        Biz onu istədiyimiz zaman və istədiyimiz yerdə , heç bir xəbərdarlıq etmədən məhv edərik . GENERAL
+        qanun, bu razılaşma ABŞ-ın Vaşinqton ştatının və
+        Siz bu ilə San Mateo County məhkəmələrinin məhdud səlahiyyət və yerinə razı olursunuz,
+        Kaliforniya, ABŞ-da bütün mübahisələrdən qaynaqlanan və ya istifadə ilə əlaqəli olan
+        [Portal:PortalName] Web sayt. İstifadəsi [Portal:PortalName] Veb saytı icazəsizdir
+        bu şərtlərin bütün maddələrinə təsir verməyəcək hər hansı bir yurisdiksiyada və
+        Bu paragraf daxil olmaqla şərtlər. Siz heç bir ortaq
+        Sizinlə bizim aramızda venture, partnership, employment, ya da agency relationship mövcuddur
+        [Portal:PortalName] bu razılaşmanın nəticəsi olaraq ya da istifadə [Portal:PortalName]
+        Web sayt. [Portal:PortalName]'s bu razılaşmanın yerinə yetirilməsi mövcud olan
+        qanunları və hüquqi proseslər, və bu razılaşmada olan heç bir şey
+        ya da [Portal:PortalName]'s hüququ rəsmi, məhkəmə və qanuni tələblərə riayət etmək
+        Sizin bu proqramı istifadə etməyinizə aid istəklər və ya tələblər [Portal:PortalName] Veb Saytı
+        ya da məlumatlar [Portal:PortalName] Bu ,
+        istifadə Əgər bu razılaşmanın hər hansı bir hissəsi səhv və ya tətbiq edilə bilməz hesab edilirsə
+        tətbiqi qanunlara uyğun olaraq, lakin məhdudlaşmadan, zəmanət öhdəliklərinin itirilməsi
+        və məsuliyyət məhdudiyyətləri yuxarıda göstərilmişdir, sonra səhv və ya tətbiq edilə bilməz şərt
+        Bu şərtlər və şərtlərin dəyişdirilməsi üçün
+        Əsas şərtlərin məqsədləri və müqavilənin qalan hissəsi davam edəcək
+        effekti Bu sənəddə başqa bir şey göstərilməsə, bu razılaşma bütün
+        İstifadəçi ilə [Portal:PortalName] Əlavə et [Portal:PortalName]
+        Web Sayt və bu bütün əvvəlki və ya eyni zamanda kommunikasiya və təklifləri əvəz edir,
+        İstifadəçi və [Portal:PortalName] ilə
+        _İşlə [Portal:PortalName] Web sayt. Bu razılaşmanın çap edilmiş versiyası
+        Elektron poçt ünvanları və elektron poçt ünvanlarının elektron şəklində verilməsi
+        Bu müqavilə ilə əlaqədar və ya ona əsaslanan proseslər
+        Başqa iş sənədləri və qeydlər kimi eyni şərtlərə uyğun olaraq orijinal olaraq yaradılmışdır
+        ( O , Allah dərgahında ) yazılmışdır . Bu , ( mö ’ minlərin Allaha və axirət gününə iman gətirmələri üçün ) bir dəlildir .
+        müqaviləsi və bütün əlaqəli sənədlər ingilis dilində hazırlanmalıdır.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Müəllif hüquqları və ticarət nişanı bildirişləri:&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Bütün məzmun [Portal:PortalName] Veb saytları: [Portal:FooterText] və/və ya
+        Onun təchizatçıları. Bütün hüquqlar qorunur.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;TRADEMARKS&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;Burada qeyd olunan şirkət və məhsulların adları onların ticarət nişanları ola bilər
+        Özlərinin sahibləri.&lt;/p&gt;
+        &lt;p&gt;Burada göstərilən nümunə şirkətlər, təşkilatlar, məhsullar, insanlar və hadisələr
+        yalançıdırlar. Heç bir real şirkət, təşkilat, məhsul, şəxslə əlaqəsi yoxdur
+        ya da hadisə istənilir və ya nəticə çıxarılmalıdır.&lt;/p&gt;
+        &lt;p&gt;Burada açıq-aşkar verilməyən hər hansı hüquqlar qorunur.&lt;/p&gt;
+        &lt;p&gt;&lt;span class="SubHead"&gt;Müəllif hüququ pozulması ilə bağlı şikayətlərin verilməsi üçün xəbərdarlıqlar və prosedur&lt;/span&gt;&lt;/p&gt;
+        &lt;p&gt;17-ci başlıq, Birləşmiş Ştatlar Kodeksi, Bölmə 512(c)(2), iddia edilən bildirişlər
+        ABŞ müəllif hüququ qanununa görə müəllif hüququ pozuntuları Service
+        Agentin təyinat yeri. Aşağıdakı prosedurla əlaqəli olmayan bütün sorğular
+        Cavab verilməyəcəkdir. Məxfilik iddiaları üçün bildiriş və proseduru gör
+        İnzibati ərazi.&lt;/p&gt;
+    &lt;/div&gt;</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Yeni İstifadəçi Qeyd Et</value></data><data name="EMAIL_USER_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Tarix: [Date:Current]
+Göstərilən Ad: [User:DisplayName]
+E-poçt: [User:Email]
+</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Yeni İstifadəçi Qeyd Et</value></data><data name="EMAIL_USER_REGISTRATION_PRIVATE_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Qeydiyyatdan keçdiyiniz üçün təşəkkür edirik [Portal:PortalName]. Xahiş edirik aşağıdakı məlumatları diqqətlə oxuyun və bu ismarışı gələcəkdə istifadə etmək üçün təhlükəsiz yerdə saxlayın.
+
+Veb səhifəsi Ünvanı: [Portal:URL]
+İstifadəçi adı: [User:UserName]
+
+Hesabınıza aid məlumatlar veb sayt idarəçisi tərəfindən yoxlanacaq və hesab aktivləşdikdə siz xəbərdarlıq alacaqsınız.
+
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_ROLE_ASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] İstifadəçi Hesabını Yenilə</value></data><data name="EMAIL_ROLE_ASSIGNMENT_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Sizin istifadəçi hesabınız [Portal:PortalName] aşağıdakı Təhlükəsizlik Rolu'na çıxışı daxil etmək üçün yeni yeniləndi:
+
+Rolu: [Custom:0]
+İzahat: [Custom:1]
+Gücündən çıxma tarixi: [Custom:2]
+_İstifadə tarixi: [Custom:3]
+
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+[Portal:PortalName]
+</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] İstifadəçi Hesabını Yenilə</value></data><data name="EMAIL_ROLE_UNASSIGNMENT_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Sizin istifadəçi hesabınız [Portal:PortalName] aşağıdakı Təhlükəsizlik Rolu üçün çıxışı məhdudlaşdırmaq üçün yeni yeniləndi:
+
+Rolu: [Custom:0]
+İzahat: [Custom:1]
+
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+[Portal:PortalName]
+</value></data><data name="MESSAGE_RETRIEVEPASSWORD_INSTRUCTIONS.Text" xml:space="preserve"><value>Şifrənizi geri almaq üçün istifadəçi adınızı və şifrənizi daxil etməlisiniz.
+			Şifrənin cavabını ver.
+		</value></data><data name="EMAIL_PASSWORD_REMINDER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Şifrəni Xatırlat</value></data><data name="EMAIL_PASSWORD_REMINDER_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Siz şifrəni yenidən qurma tokenini tələb etmisiniz [Portal:PortalName].
+
+Xahiş edirik aşağıdakı məlumatları istifadə edərək giriş edin:
+
+Veb səhifəsi Ünvanı: [Portal:URL]
+İstifadəçi adı:   [User:Username]
+
+Şifrəni yenidən qurmaq üçün körpünü göstər: [Portal:PASSWORDREMINDERURL]Şifrəni Yenidən Yüklə[Membership:PasswordResetToken]
+
+Səmimi qəlbdən,
+[Portal:PortalName]
+
+*Xəbərdarlıq: Əgər Şifrəni Yenidən Qurma Tokenini istəmisinizsə, xahiş edirik bu İsmarışı rədd edin.
+</value></data><data name="EMAIL_USER_AUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Qeydiyyat üçün təsdiqləndi [Portal:URL]</value></data><data name="EMAIL_USER_AUTHORIZED_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Qeydiyyatdan keçdiyiniz üçün təşəkkür edirik [Portal:PortalName]. Qeydiyyatınız təsdiqləndi və hesabınız indi fəaldır.
+
+Veb səhifəsi Ünvanı: [Portal:URL]
+İstifadəçi adı: [User:UserName]
+
+Sağ olun, dəstəkiniz üçün təşəkkür edirik.
+
+[Portal:PortalName]
+    </value></data><data name="EMAIL_PROFILE_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Profil Yeniləmə Xəbərdarlığı</value></data><data name="EMAIL_PROFILE_UPDATED_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Profilinizi _göstər [Portal:PortalName] %s müvəffəqiyyətlə yükləndi.
+
+Səmimi qəlbdən,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_USER_UNREGISTER_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] İstifadəçi qeydini ləğv et</value></data><data name="EMAIL_USER_UNREGISTER_BODY.Text" xml:space="preserve"><value>Tarix: [Date:Current]
+Ad: [Profile:FirstName]
+Ad: [Profile:LastName]
+Birlik: [Profile:Unit]
+_Sokak: [Profile:Street]
+Şəhər: [Profile:City]
+Bölgə: [Profile:Region]
+Ölkə: [Profile:Country]
+Post kodu: [Profile:PostalCode]
+Telefon: [Profile:Telephone]
+E-poçt: [User:Email]
+		</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Yeni İstifadəçi Qeyd Et</value></data><data name="EMAIL_USER_REGISTRATION_VERIFIED_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Sizin bu səhifəyə qeydiyyatdan keçmiş istifadəçi kimi əlavə olunduğunuzu bildirməkdən məmnunuq [Portal:PortalName]. Xahiş edirik aşağıdakı məlumatları diqqətlə oxuyun və bu ismarışı gələcəkdə istifadə etmək üçün təhlükəsiz yerdə saxlayın.
+
+Veb səhifəsi ünvanı: [Portal:URL]
+İstifadəçi adı: [User:UserName]
+
+Təsdiqlənmiş qeydiyyatınızı tamamlamaq üçün aşağıdakı körpünü istifadə edə bilərsiniz:
+
+[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]_Təsdiqləmə kodu:[Custom:1]
+
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+
+[Portal:PortalName]
+
+    </value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Yeni İstifadəçi Qeyd Et</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Sizin bu səhifəyə qeydiyyatdan keçmiş istifadəçi kimi əlavə olunduğunuzu bildirməkdən məmnunuq [Portal:PortalName]. Xahiş edirik aşağıdakı məlumatları diqqətlə oxuyun və bu ismarışı gələcəkdə istifadə etmək üçün təhlükəsiz yerdə saxlayın.
+
+Veb səhifəsi ünvanı: [Portal:URL]
+İstifadəçi adı: [User:UserName]
+
+Şifrənizi bilmirsinizsə ya da xatırlaya bilmirsinizsə, xahiş edirik bu səhifəyə gedin [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] onu yenidən qurmaq üçün basın.
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Xəbərdarlıq</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Əziz [Custom:0],
+
+Hesabınız [Portal:PortalName] Affiliate Program yaradıldı.
+
+Mükafat qazanmağa başlamaq üçün, xahiş edirik bizim sayta bağlanmaq üçün aşağıdakı URL-ni istifadə edin:
+
+[Custom:1]
+
+Təşəkkürlər,
+[Portal:PortalName]
+
+</value></data><data name="EMAIL_BANNER_NOTIFICATION_BODY.Text" xml:space="preserve"><value>Banner: [Custom:0]
+İzahat: [Custom:1]
+Rəsm [Custom:2]
+CPM/Qiymət: [Custom:3]
+İfadə: [Custom:4]
+Başlanğıc Tarixi: [Custom:5]
+Son Tarix: [Custom:6]
+Görüntülər [Custom:7]
+Bağlan [Custom:8]</value></data><data name="EMAIL_BANNER_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Custom:0]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>Tarix: [Custom:0]
+İstehsalçı Adı: [Custom:1]
+Ad: [Custom:2]
+Ad: [Custom:3]
+Birlik: [Custom:4]
+_Sokak: [Custom:5]
+Şəhər: [Custom:6]
+Bölgə: [Custom:7]
+Ölkə: [Custom:8]
+Post kodu: [Custom:9]
+Telefon: [Custom:10]
+Faks: [Custom:11]
+Hüceyrələr [Custom:12]
+E-poçt: [Custom:13]
+Veb səhifəsi: [Custom:14]</value></data><data name="EMAIL_VENDOR_REGISTRATION_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Proqram</value></data><data name="EMAIL_VENDOR_REGISTRATION_BODY.Text" xml:space="preserve"><value>Əziz [Custom:0] [Custom:1],
+
+ [Custom:2], successfully registered at [Portal:PortalName].
+
+ Təşəkkürlər,
+
+ [Portal:PortalName]</value></data><data name="EMAIL_VENDOR_REGISTRATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Proqram</value></data><data name="EMAIL_USER_LOCKOUT_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] İstifadəçi Hesabının Qovulması</value></data><data name="EMAIL_USER_LOCKOUT_BODY.Text" xml:space="preserve"><value>Qovşaqdan çıxmış istifadəçi hesabına daxil olmaq cəhdi edildi (istifadəci adı: [Custom:0] ) on [Date:Current]. Bu məsələni daha ətraflı araşdırmaq istəyəcəksiniz...
+
+Təşəkkürlər,
+[Portal:PortalName]
+</value></data><data name="404.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;
+   &lt;p style="color:red; font-weight:bold;"&gt;Domen adı {0} Verilənlər bazasında mövcud deyil&lt;/p&gt;
+   &lt;p&gt;Bu sistem tək bir məlumat bazasından / kod bazasından çox sayda veb saytları dəstəkləyir. Bu, müştəri brauzer tələbinin URL-ni Portallar məlumat bazası cədvəlinin düzgün Portal sətirinə çevirməklə həyata keçirilir. Aşağıdakı addımlar prosesi təsvir edir:&lt;/p&gt;
+    _Səkkiz list-style-type: onluq; list-style-position: outside;"&gt;
+        &lt;li&gt;&lt;strong&gt;Veb serveri&lt;/strong&gt;&lt;br /&gt;
+            _Səslist-style-type:disc;"&gt;
+                &lt;li&gt;Veb serveri müştəri brauzeri tərəfindən bir tələb qəbul etdikdə, o, hədəf URL resursunda olan fayl adı genişliyini IIS-də təsvir edilmiş Application Extension Mappings ilə müqayisə edir.&lt;/li&gt;
+                &lt;li&gt;Müvafiq uyğunluğa əsaslanaraq, IIS sonra tələbi təyin edilmiş İcraçı Yoluna (ASP.NET tələblərinin halında aspnet_isapi.dll) göndərir.&lt;/li&gt;
+                &lt;li&gt;Aspnet_isapi.dll motoru Application_BeginRequest ilə başlayan hadisələrin sıralanmış seriyasında tələbi işləyir.&lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+        &lt;li&gt;&lt;strong&gt;HttpModule.URLRewrite OnBeginRequest (UrlRewriteModule.vb)&lt;/strong&gt;&lt;br /&gt;
+            _Səslist-style-type:disc;"&gt;
+                &lt;li&gt;İstifadəçi URL-i "/" xarakterinə əsaslanaraq parçalanmışdır&lt;/li&gt;
+                &lt;li&gt;Bir domen adı hər bir uyğun analiz edilmiş URL segmentindən istifadə edərək qurulur.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Məsələr:&lt;br /&gt;
+
+                    URL: https://www.domain.com/default.aspx Ad www.domain.com&lt;br /&gt;
+                    URL: https://209.75.24.131/default.aspx _Domen adı:&lt;br /&gt;
+                    URL: https://localhost/DotNetNuke/default.aspx Ad localhost/DotNetNuke&lt;br /&gt;
+                    URL: https://www.domain.com/virtualdirectory/default.aspx Ad www.domain.com/virtualdirectory&lt;br /&gt;
+                    URL: https://www.domain.com/directory/default.aspx Ad www.domain.com/directory&lt;br /&gt;
+                    &lt;br /&gt;
+                &lt;/li&gt;
+                &lt;li&gt;Domenin adını istifadə edərək, proqram uyğun bir qeydi tapmaq üçün məlumat bazasından (PortalAlias cədvəli - HTTPAlias sütunundan) sorğu edir.&lt;br /&gt;
+                    &lt;br /&gt;
+                    Qeyd: Əgər proqramı uzaq vericiyə quraşdırırsınızsa, PortalAlias cədvəlinin HTTPAlias sahəsinin dəyərini yuxarıda təsvir olunmuş qaydalara uyğun olaraq düzgün PortalID ilə qeyd üçün dəyişdirməlisiniz. &lt;/li&gt;
+            &lt;/ul&gt;
+        &lt;/li&gt;
+    &lt;/ol&gt;
+&lt;/div&gt;</value></data><data name="500.Error" xml:space="preserve"><value>{0}</value></data><data name="403_3.Error" xml:space="preserve"><value>&lt;div style="height: 100%; width: 90%;"&gt;     &lt;h3&gt;DNN Quraşdırma Xətası&lt;/h3&gt;     &lt;p&gt;{0}&lt;/p&gt;     &lt;p&gt;DNN quruluşunuz təhlükəsizlik qurğuları problemi ilə üzləşir (əsas olaraq icazələrlə bağlı). DNN məzmun, modullar və mövzular üçün geniş fayl yükləmə qabiliyyətinə malikdir. Bu xüsusiyyət proqramın veb saytınızda fayllar yaratmaq və silmək üçün xüsusi təhlükəsizlik qurğularını tələb edir.&lt;/p&gt;     &lt;p&gt;Veb serverinizdə, Windows Explorer istifadə edərək veb saytın kök qovluğuna (öncəki olaraq C:\DotNetNuke) gedin. Qovluğa sağ basın və popup menyudan "Bağlantı və Təhlükəsizlik" seçin. "Təhlükəsizlik" sətirlərini seç. Əlavə istifadəçi hesabını və ASP.Net istifadəçisi üçün lazımi icazələri təyin edin, bu da veb saytınıza ev sahibliyi edən IIS proqram dəstəsinin genişləndirilmiş qurğularında göstərilmişdir.&lt;/p&gt;     _Sorun: list-style-type: heç biri; list-style-position: outside;"&gt;         &lt;li&gt;&lt;strong&gt;Əgər daxili "NT AUTHORITY\N"İnformasiya xidməti"&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: circle;"&gt;                 &lt;li&gt;İstifadəçi Hesabına Oxuma, Yazma, Oxuma və İcra, və Dəyişdirmə icazəsi verilməlidir.&lt;/li&gt;             &lt;/ol&gt;             &lt;br/&gt;         &lt;/li&gt;         &lt;li&gt;&lt;strong&gt;"ApplicationPoolIdentity" istifadə edilsə (təklif olunur)&lt;/strong&gt;&lt;br/&gt;             &lt;ol style="list-style-type: circle;"&gt;                 &lt;li&gt;İstifadəçi Hesabını Göstər[AppPool Name] (əvəz et [AppPool Name] IIS tətbiqetmə dəstəsinin həqiqəti adından) oxumaq, yazmaq, oxu və icra etmək və dəyişdirmək icazəsi verilməlidir.&lt;/li&gt;            &lt;/ol&gt;         &lt;/li&gt;     &lt;/ul&gt;     &lt;p&gt;&lt;img alt="Image showing the security settings for the root folder of the website must be set to Read, Write and Change Control for a named account." src="images/403-3.gif"&gt;&lt;/p&gt; &lt;/div&gt;</value></data><data name="Error.Text" xml:space="preserve"><value>Xəta baş verdi.</value></data><data name="EMAIL_BulkMailConf_Subject.Text" xml:space="preserve"><value>'%s' üçün e-poçt hesabatı{0}'.</value></data><data name="EMAIL_BulkMailConf_Html_Body.Text" xml:space="preserve"><value>&lt;h1&gt;Bulkmail Hesabatı&lt;/h1&gt;
+    İşləmə başladı: [Custom:0]&lt;br /&gt;
+    _Əlavə Et [Custom:1]&lt;br /&gt;
+    İsmarış: [Custom:2]&lt;br /&gt;
+    İşləmə tamamlandı: [Custom:3]&lt;br /&gt;
+    [Custom:4|Number of errors:{0}&lt;br /&gt;]
+    &lt;br /&gt;
+    Vəziyyət Hesabatı: &lt;br /&gt;
+           &lt;pre&gt;[Custom:5]&lt;/pre&gt;
+    [Custom:6|&lt;hr /&gt;&lt;strong&gt;Recipients:&lt;/strong&gt;&lt;br /&gt;{0}]</value></data><data name="EMAIL_BulkMailConf_Text_Body.Text" xml:space="preserve"><value>İşləmə başladı: [Custom:0]
+_Əlavə Et      [Custom:1]
+İsmarış:        [Custom:2]
+İşləmə tamamlandı:  [Custom:3]
+
+Xətaların sayı:     {0}
+Hazırkı vəziyyət:
+[Custom:5]
+--------------------------------
+Alıcılar:
+===========
+{0}]
+    </value></data><data name="NoErrorsSending.Text" xml:space="preserve"><value>Göndərmə zamanı xəta baş vermədi.</value></data><data name="Return.Text" xml:space="preserve"><value>Sayta qayıt</value></data><data name="UnhandledError.Text" xml:space="preserve"><value>İşlənilməyən xəta baş verdi.</value></data><data name="TokenReplaceUnknownObject.Text" xml:space="preserve"><value>Fayl açılarkən xəta oldu [{0}:{1}], {0} namə'lum cismin mənbəyi token'dir.</value></data><data name="TokenReplaceRestrictedProperty.Text" xml:space="preserve"><value>Fayl açılarkən xəta oldu [{0}:{1}], access to {1} məlumat mənbəyi üçün məhdudlaşdırılmışdır {0}.</value></data><data name="TokenReplaceUnknownProperty.Text" xml:space="preserve"><value>Fayl açılarkən xəta oldu [{0}:{1}], {1} məlumat mənbəyi namə'lumdur {0}.</value></data><data name="Can Deploy.Permission" xml:space="preserve"><value>Modulu _Yüklə</value></data><data name="Authentication.String" xml:space="preserve"><value>Tanıtma</value></data><data name="License.Text" xml:space="preserve"><value>&lt;h2&gt;MIT Lisenziya&lt;/h2&gt;
+
+&lt;h3&gt;Hüquq © .NET Foundation və Köməkçiləri&lt;/h3&gt;
+&lt;p&gt;Bütün Haqlar Qorunmuşdur&lt;/p&gt;
+
+&lt;p&gt;Bu icazə, heç bir ödəniş olmadan, hər hansı bir şəxsə nüsxə əldə etmək üçün verilir
+bu proqram və əlaqəli sənəd fayllarının ("Program")
+proqramda məhdudiyyətsiz, hüquqlar daxil olmaqla
+istifadə etmək, kopyalamaq, dəyişdirmək, birləşdirmək, nəşr etmək, paylamaq, lisenziyalaşdırmaq və/və ya satmaq
+proqramın nüsxələrini və proqramın veriləcəyi şəxslərə proqramın
+aşağıdakı şərtlərə uyğun olaraq&lt;/p&gt;
+
+&lt;p&gt;Üstdəki müəllif hüququ bildirişi və bu icazə bildirişi bütün fayllarda yerləşdirilməlidir
+proqramın nüsxələri və ya əhəmiyyətli hissələri.&lt;/p&gt;
+
+&lt;p&gt;SOFTWARE "ONLARA VAR" QƏRARI İLƏ, HƏR HANSI TƏKLİF VƏ YA GÜVƏNÇİLİK OLMADAN VERİLƏR
+İSTİFADƏNİN TƏMINATI, LƏKİN DEYİL, MƏSƏLƏN, TƏQLİDİYYƏTİN TƏMINATI
+Bu, bir növ etik və qeyri-etik davranışdır. ( Allah ) heç bir halda ( müşrikləri )
+Müəlliflər və ya müəllif hüququ sahibləri hər hansı bir iddia, zərər və ya digər şey üçün məsuliyyət daşıya bilməzlər
+MÜQAVİLƏ, DƏYƏRLİ VƏ YA BİR QAYDA ALTINDA OLSUN,
+SOFTWARE-dan və ya onunla əlaqəli, ya da istifadəsi və ya digər əməliyyatlar
+SOFTWARE.&lt;/p&gt;</value></data><data name="SkinLoadError.Text" xml:space="preserve"><value>Göstərilənlər: {0}Xəta: {1}&lt;br/&gt;</value></data><data name="EMAIL_ROLE_UPDATE_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] İstifadəçi Hesabını Yenilə</value></data><data name="EMAIL_ROLE_UPDATE_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Sizin istifadəçi hesabınız [Portal:PortalName] aşağıdakı Təhlükəsizlik Rolu'na çıxışı dəyişdirmək üçün yeni yeniləndi:
+
+Rolu: [Custom:0]
+İzahat: [Custom:1]
+Gücündən çıxma tarixi: [Custom:2]
+_İstifadə tarixi: [Custom:3]
+
+Sağ olun, biz sizin dəstəyinizə minnətdarıq...
+[Portal:PortalName]
+</value></data><data name="PurgeCacheUnsupported.Text" xml:space="preserve"><value>Bu ön yaddaş təminatçısının PurgeCache xüsusiyyəti tələb olunmur.</value></data><data name="NoLoginControl.Text" xml:space="preserve"><value>Bu veb saytı üçün qurulmuş Giriş Səhifəsi düzgün DNN Hesab Giriş modulu ehtiva etmədiyi və ya icazələr düzgün qurulmadığı üçün siz bu ön qurğulu Giriş Səhifəsi'ne yönləndirildiniz.</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Şifrənizi dəyişdirmisiniz [Portal:PortalName].
+
+Xahiş edirik aşağıdakı məlumatları istifadə edərək giriş edin:
+
+Veb səhifəsi Ünvanı: [Portal:URL]
+İstifadəçi adı:   [User:Username]
+
+Səmimi qəlbdən,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UPDATED_OWN_PASSWORD_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Şifrəni dəyişdir</value></data><data name="ViewSource.Action" xml:space="preserve"><value>_Yarat</value></data><data name="EnglishName.Text" xml:space="preserve"><value>İngilis dili</value></data><data name="NativeName.Text" xml:space="preserve"><value>Ad</value></data><data name="NeutralCulture.Text" xml:space="preserve"><value>Nüvə mədəniyyəti</value></data><data name="DeLocalize.Action" xml:space="preserve"><value>DeLocalize</value></data><data name="Localize.Action" xml:space="preserve"><value>Yerləşdir</value></data><data name="Translate.Action" xml:space="preserve"><value>Tərcümə</value></data><data name="UnTranslate.Action" xml:space="preserve"><value>Tərcümə Edilməmiş</value></data><data name="SearchCrawler Admin.String" xml:space="preserve"><value>SearchCrawler Admin</value></data><data name="Manage.Text" xml:space="preserve"><value>İdarə Et</value></data><data name="ModuleGenericActions.Action" xml:space="preserve"><value>İdarəçi</value></data><data name="ModuleSpecificActions.Action" xml:space="preserve"><value>Düzəlt</value></data><data name="//AboutUs.String" xml:space="preserve"><value>Bizim Haqqımızda</value></data><data name="//Home.String" xml:space="preserve"><value>Ev</value></data><data name="//Host//HTMLEditorManager.String" xml:space="preserve"><value>HTML Editor İdarəçisi</value></data><data name="//SearchResults.String" xml:space="preserve"><value>Axtarılanlar</value></data><data name="//UserProfile.String" xml:space="preserve"><value>İstifadəçi Profili</value></data><data name="EMAIL_BulkMailStart_Body.Text" xml:space="preserve"><value>İstifadəçi {1} Göndərilən Bulkmail{0}_Göstər {2} alıcılar. Xahiş edirik, xaoslu ötürümlər üçün göndərmə hesabatını və geri dönüşlər üçün göndərənin daxili qutusunu yoxlayın.</value></data><data name="EMAIL_BulkMailStart_Subject.Text" xml:space="preserve"><value>Bulkmail{0}'submitted</value></data><data name="//NewsPromotions.String" xml:space="preserve"><value>Xəbərlər və Promosiyalar</value></data><data name="//OurProducts.String" xml:space="preserve"><value>Məhsullarımız</value></data><data name="//Modules.Text" xml:space="preserve"><value>Modullar</value></data><data name="//Pages.Text" xml:space="preserve"><value>Səhifələr</value></data><data name="//Tools.Text" xml:space="preserve"><value>Vasitələr</value></data><data name="RelationshipType_Added.Text" xml:space="preserve"><value>Bağlan {0}</value></data><data name="RelationshipType_Deleted.Text" xml:space="preserve"><value>_Sil {0} ID: {1}</value></data><data name="RelationshipType_Updated.Text" xml:space="preserve"><value>Bağlan {0}</value></data><data name="Relationship_Added.Text" xml:space="preserve"><value>Bağlan {0}</value></data><data name="Relationship_Deleted.Text" xml:space="preserve"><value>Bağlan {0} ID: {1}</value></data><data name="Relationship_Updated.Text" xml:space="preserve"><value>Bağlan {0}</value></data><data name="UserRelationshipPreference_Added.Text" xml:space="preserve"><value>UserRelationshipPreference ID {0} İstifadəçi ID-si {1} və əlaqə ID {2}</value></data><data name="UserRelationshipPreference_Deleted.Text" xml:space="preserve"><value>UserRelationshipPreference ID {0} İstifadəçi ID-si {1} və əlaqə ID {2}</value></data><data name="UserRelationshipPreference_Updated.Text" xml:space="preserve"><value>UserRelationshipPreference ID {0} İstifadəçi ID-si {1} və əlaqə ID {2}</value></data><data name="UserRelationship_Added.Text" xml:space="preserve"><value>UserRelationship ID {0} İstifadəçi ID-si {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Deleted.Text" xml:space="preserve"><value>_Sil {0} İstifadəçi ID-si {1}, RelatedUserID {2}</value></data><data name="UserRelationship_Updated.Text" xml:space="preserve"><value>Yeniləmə {0} İstifadəçi ID-si {1}, RelatedUserID {2}</value></data><data name="AddFriendRequestSubject.Text" xml:space="preserve"><value>{0} dost olmaq istəyir</value></data><data name="AddFriendRequestBody.Text" xml:space="preserve"><value>{0} sizinlə dost olmaq istəyir</value></data><data name="AddFollowerRequestSubject.Text" xml:space="preserve"><value>{0} sizə tabedir</value></data><data name="AddFollowerRequestBody.Text" xml:space="preserve"><value>Sənin ardınca ( sənə qarşı küfr edən ) bir camaat gəlib gedəcəkdir ! {0}</value></data><data name="//ActivityFeed.String" xml:space="preserve"><value>Fəaliyyət</value></data><data name="//ActivityFeed//Friends.String" xml:space="preserve"><value>Dostlar</value></data><data name="//ActivityFeed//Messages.String" xml:space="preserve"><value>İsmarış:</value></data><data name="//ActivityFeed//MyProfile.String" xml:space="preserve"><value>Profil</value></data><data name="EMAIL_SUBJECT_FORMAT.Text" xml:space="preserve"><value>Yeni ismarış {0}</value></data><data name="EMAIL_BODY_FORMAT.Text" xml:space="preserve"><value>Mövzu: {0}
+
+{1}
+
+Xahiş edirik bu e-poçta cavab verməyin.</value></data><data name="PortalLinks.Text" xml:space="preserve"><value>Körpələr</value></data><data name="LogClicks.Text" xml:space="preserve"><value>Hər klik üçün istifadəçi, tarix və vaxt qeydini yaz</value></data><data name="TrackClicks.Text" xml:space="preserve"><value>Bu körpünün nə qədər dəfə klikləndiyini izlə</value></data><data name="ApplicationUpgrades.Text" xml:space="preserve"><value>Proqram</value></data><data name="GeneralUpgrades.Text" xml:space="preserve"><value>Ümumi yeniləmələr</value></data><data name="ExecutingScript.Text" xml:space="preserve"><value>Skriptə Başlanğıc</value></data><data name="LogStart.Text" xml:space="preserve"><value>Başla </value></data><data name="LogEnd.Text" xml:space="preserve"><value>Son </value></data><data name="ModulePermissions.Action" xml:space="preserve"><value>_İstifadəçi icazələri</value></data><data name="MoveToPane.Action" xml:space="preserve"><value>İki {0}</value></data><data name="DropModuleTarget.Text" xml:space="preserve"><value>Modulu buraya at</value></data><data name="DragModuleHint.Text" xml:space="preserve"><value>Bu modulu yeni yerə daşı</value></data><data name="DraggingHintText.Text" xml:space="preserve"><value>Sütunun üstünə keç</value></data><data name="DropModuleHint.Text" xml:space="preserve"><value>Modulu bura atmaq üçün sıçrayın düyməsini buraxın.</value></data><data name="//AboutUs//StyleGuide.String" xml:space="preserve"><value>Tərcümə</value></data><data name="//ContactUs.String" xml:space="preserve"><value>Bağlan</value></data><data name="//Admin//FileManagement.String" xml:space="preserve"><value>Fayl İdarəetmə</value></data><data name="CustomUrlPathCleaned.Error" xml:space="preserve"><value>Səhifənin daxil edilmiş Ünvanı URL-də istifadə edilə bilməyən ya da URL-də qanunsuz olan hərflər ehtiva edir.   Bu şəkillər silinmişdir.  Dəyişdirilmiş Ünvan dəstini qəbul etmək üçün 'Yeniləmək' düyməsini yenidən basın.&lt;br&gt;[NOTE: The illegal characters list is the following: &lt;&gt;\?:&amp;=+|%# ]</value></data><data name="UrlPathNotUnique.Error" xml:space="preserve"><value>Göndərilən URL mövcud deyil.  Əgər təklif olunan alternativi qəbul etmək istəyirsinizsə, xahiş edirik Qeyd et düyməsini basın.</value></data><data name="EMAIL_MESSAGING_DISPATCH_BODY.Text" xml:space="preserve"><value>&lt;!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd"&gt;
+http://www.w3.org/1999/xhtml"&gt;
+&lt;head&gt;
+    &lt;meta http-equiv="Content-Type" content="text/html; charset=UTF-8" /&gt;
+    &lt;style type="text/css"&gt;
+            /* Reset Styles */
+        html, body{height:100%;width:100%;}
+        body{
+            margin:0; padding:0;
+            font-family:sans-serif;
+            font-size:0.83em;
+            color:#333;
+        }
+        img{border:0; height:auto; line-height:100%; outline:none; text-decoration:none;}
+        table td{border-collapse:collapse;}
+        p{margin: 0 0 1.6em 0;}
+        a{color:#417CD3;}
+        #backgroundTable{height:100% !important; margin:0; padding:0; width:100% !important;}
+        body{ background-color:#fafafa; }
+
+        #templateContainer{
+            border: 1px solid #eeeeee;
+            box-shadow: 0px 0px 3px 0px #eee;
+        }
+
+            /* Pre Header Styles */
+        .preheaderContent{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+        .headerContent {background-color:#bbb;}
+        .headerContent a{display:block;}
+        .headerContent img{ margin-bottom:0;}
+
+            /* Sub Header Styles */
+        #templateSubHeader{ color:#ffffff; }
+        #templateSubHeader td{ padding:5px 20px; }
+
+            /* Template Footer Styles */
+        .footerContent table td{
+            padding-top:20px;
+            border-top:1px solid #ddd;
+            font-size:0.8em;
+        }
+
+            /* Body Template Footer Styles */
+        #bodyTemplateFooter{
+            padding:15px 0 5px 0;
+            font-size:0.9em;
+            color:#999;
+        }
+    &lt;/style&gt;
+&lt;/head&gt;
+
+&lt;body leftmargin="0" marginwidth="0" topmargin="0" marginheight="0" offset="0"&gt;
+&lt;table cellpadding="0" cellspacing="0" border="0" width="100%" height="100%" id="backgroundTable"&gt;
+    &lt;tr&gt;
+        &lt;td align="center" valign="top"&gt;
+            &lt;!-- // Begin Template Preheader \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="templatePreheader" width="600"&gt;
+                &lt;tr align="right"&gt;
+                    &lt;td valign="top" class="preheaderContent" style="border-top:5px solid #417CD3;"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" &gt;
+                            &lt;tr&gt;
+                                &lt;td align="right"&gt;
+                                    &lt;p&gt;Poçt göndərilmir &lt;a href="[NOTIFICATIONURL]"&gt;&lt;span&gt;Online baxış üçün buraya klikləyin.&lt;/span&gt;&lt;/a&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template Preheader \\ --&gt;
+            &lt;!-- // Begin Template body \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateContainer" style="border:1px solid #eeeeee; " &gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Header \\ --&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="headerContent"&gt;
+                                    &lt;a href="[SITEURL]"&gt;
+                                        &lt;!--&lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" /&gt;--&gt;
+                                        &lt;img src="[LOGOURL]" style="max-width:600px;" id="headerImage campaign-icon" width="200" /&gt;
+                                    &lt;/a&gt;
+
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr &gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;!-- // Begin Template Sub Header \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateSubHeader"&gt;
+                            &lt;tr&gt;
+                                &lt;td class="subHeaderContent" bgcolor="#417CD3" width="66%" align="left"&gt;
+                                    &lt;h2 style="color:#fff; font-weight:100; font-size:24px;"&gt;Xəbərdarlıqlar&lt;/h2&gt;
+                                &lt;/td&gt;&lt;!--close subHeaderContent--&gt;
+                                &lt;td width="33%" bgcolor="#417CD3" align="right"&gt;
+                                    &lt;p style="color:#fff;"&gt;&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Sub Header \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top" bgcolor="#ffffff"&gt;
+                        &lt;!-- // Begin Template Body \\ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" width="600" id="templateBody"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="bodyContent"&gt;
+                                    &lt;!-- // Begin Module: Standard Content \\ --&gt;
+                                    &lt;table border="0" cellpadding="30" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td valign="top"&gt;
+                                                [MESSAGEBODY]
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                    &lt;!-- // End Module: Standard Content \\ --&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Template Body \\ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+                &lt;tr&gt;
+                    &lt;td align="center" valign="top"&gt;
+                        &lt;table border="0" cellpadding="30" cellspacing="0" width="600" id="templateFooter"&gt;
+                            &lt;tr&gt;
+                                &lt;td valign="top" class="footerContent"&gt;
+                                    &lt;table border="0" cellpadding="0" cellspacing="0" width="100%"&gt;
+                                        &lt;tr&gt;
+                                            &lt;td align="center"&gt;
+                                                &lt;a href="[UNSUBSCRIBEURL]" &gt; Üzvlükləri idarə et&lt;/a&gt; &amp;nbsp; |  &amp;nbsp;&lt;a href="[NOTIFICATIONURL]" &gt; Onlayn baxış&lt;/a&gt;
+                                            &lt;/td&gt;
+                                        &lt;/tr&gt;
+                                    &lt;/table&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;&lt;!-- // End Template Body \\ --&gt;
+            &lt;!-- // Begin Template footer \\ --&gt;
+            &lt;table border="0" cellpadding="0" cellspacing="0" id="bodyTemplateFooter" width="600"&gt;
+                &lt;tr&gt;
+                    &lt;td valign="top" class="bodyFooterContent"&gt;
+
+                        &lt;!-- // Begin Module: Standard Preheader \ --&gt;
+                        &lt;table border="0" cellpadding="0" cellspacing="0" align="center" &gt;
+
+                            &lt;tr&gt;
+                                &lt;td align="center"&gt;
+                                    &lt;p&gt;Hüquqlar [YEAR] &lt;a href="[SITEURL]"&gt;[PORTALNAME]&lt;/a&gt; Bütün hüquqlar qorunur.&lt;/p&gt;
+                                    &lt;p&gt;Əgər gələcəkdə e-poçt almağı dayandırmaq istəyirsinizsə, xahiş edirik bu əmri yerinə yetirin: &lt;a href="[UNSUBSCRIBEURL]"&gt;abunə ol&lt;/a&gt; bura&lt;/p&gt;
+                                &lt;/td&gt;
+                            &lt;/tr&gt;
+                        &lt;/table&gt;
+                        &lt;!-- // End Module: Standard Preheader \ --&gt;
+                    &lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;!-- // End Template footer \\ --&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;!-- wrapper table --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</value></data><data name="EMAIL_MESSAGING_DISPATCH_ITEM.Text" xml:space="preserve"><value>&lt;div style="width:100%;"&gt;&lt;h5&gt;[TITLE]&lt;/h5&gt;&lt;table width="600" border="0" cellpadding="0" cellspacing="0" class="contenttable" style="background:#fafafa;"&gt;
+    &lt;tr&gt;
+        &lt;td&gt;
+            &lt;table width="80" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;&lt;a href="[PROFILEURL]"&gt;&lt;img src="[PROFILEPICURL]" /&gt;&lt;/a&gt;&lt;br/&gt;[DISPLAYNAME]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+            &lt;table width="350" border="0" cellspacing="0" cellpadding="8" align="left"&gt;
+                &lt;tr&gt;
+                    &lt;td&gt;[CONTENT][FRIENDREQUESTACTIONS][FOLLOWREQUESTACTIONS]&lt;/td&gt;
+                &lt;/tr&gt;
+            &lt;/table&gt;
+        &lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;&lt;/div&gt;</value></data><data name="EMAIL_PASSWORD_UPDATED_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Şifrənizi daxil edin [Portal:PortalName] dəyişdirildi.
+
+Xahiş edirik sayt idarəçisi ilə aşağıdakı e-poçt ünvanında əlaqə saxlayın - [Portal:Email]
+
+Səmimi qəlbdən,
+[Portal:PortalName]</value></data><data name="EMAIL_PASSWORD_UPDATED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Şifrəni dəyişdir</value></data><data name="//Host//FileManagement.String" xml:space="preserve"><value>Fayl İdarəetmə</value></data><data name="AspNetHostingPermission.Text" xml:space="preserve"><value>Bu uzantı tam etibar tələb edir.</value></data><data name="ReflectionPermission.Text" xml:space="preserve"><value>Bu genişləmə Reflection icazəsi tələb edir.</value></data><data name="WebPermission.Text" xml:space="preserve"><value>Bu genişləmə Web icazəsi tələb edir.</value></data><data name="EMAIL_SOCIAL_FRIENDREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;_Qaytar&lt;/a&gt; | &lt;a href="{1}"&gt;Profili Göstər&lt;/a&gt;&lt;/p&gt;</value></data><data name="EMAIL_SOCIAL_FOLLOWREQUESTACTIONS.Text" xml:space="preserve"><value>&lt;p&gt;&lt;a href="{0}"&gt;Geri&lt;/a&gt; | &lt;a href="{1}"&gt;Profili Göstər&lt;/a&gt;&lt;/p&gt;</value></data><data name="MESSAGE_USERNAME_CHANGED_INSTRUCTIONS.Text" xml:space="preserve"><value>Xahiş edirik e-poçt ünvanınızın dəyişdiyini şifrənizi yenidən daxil edərək yoxlayın.</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Siz şifrəni yenidən qurma tokenini tələb etmisiniz [Portal:PortalName], lakin hesabınız təsdiqlənməyə hazırdır.
+Bu fayl üçün administrator [Portal:PortalName] bu şifrənin yoxlanılması üçün xəbərdarlıq edildi və hesabınız təsdiqlənərsə, şifrəni yenidən qurma e-poçtu göndəriləcək.
+
+Səmimi qəlbdən,
+[Portal:PortalName]
+
+*Xəbərdarlıq: Əgər Şifrəni Yenidən Qurma Tokenini istəmisinizsə, xahiş edirik bu İsmarışı rədd edin.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Şifrəni Xatırlat</value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_BODY.Text" xml:space="preserve"><value>
+Aşağıdakı istifadəçi şifrəni yenidən qurma tokenini tələb etmişdir [Portal:PortalName], lakin istifadəçi hesabı təsdiqlənməyə hazırdır.
+İstifadəçi adı: [User:UserName]
+Göstərilən Ad: [User:DisplayName]
+
+Bu istifadəçini yoxladıqdan sonra, əgər hesab icazəlidirsə, istifadəçiyə şifrəni yenidən qoyma e-poçtunu yenidən göndər.
+    </value></data><data name="EMAIL_PASSWORD_REMINDER_USER_ISNOT_APPROVED_ADMINISTRATOR_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] Təsdiqlənməmiş İstifadəçi üçün Şifrənin Xatırlatması tələb olundu [User:Username]</value></data><data name="503.Error" xml:space="preserve"><value>{0} - 503 Xidmət Yaramaz</value></data><data name="NoSitesForThisInstallation.Error" xml:space="preserve"><value>Bu quruluş üçün hazırda heç bir sayt mövcud deyil.</value></data><data name="SiteAccessedWhileInstallationWasInProgress.Error" xml:space="preserve"><value>Quraşdırma/yeniləmə gedirkən bu saytda çıxış əldə edilmişdir.</value></data><data name="ThereIsAInstallationCurrentlyInProgress.Error" xml:space="preserve"><value>Hazırda quraşdırma gedir. Xahiş edirik sonra yenidən cəhd edin.</value></data><data name="EMAIL_USER_UNAUTHORIZED_BODY.Text" xml:space="preserve"><value>Əziz [User:DisplayName],
+
+Hesabınız [Portal:PortalName] icazə verilməmişdir.
+
+Veb səhifəsi Ünvanı: [Portal:URL]
+İstifadəçi adı: [User:UserName]
+
+Əgər sualınız varsa, administratorla əlaqə saxlayın [Portal:Email]
+
+Səmimi qəlbdən,
+[Portal:PortalName]</value></data><data name="EMAIL_USER_UNAUTHORIZED_SUBJECT.Text" xml:space="preserve"><value>Hesabınız üçün icazə verilməmişdir [Portal:URL]</value></data><data name="DefaultStopwordGroup.Text" xml:space="preserve"><value>və,olsun,lakin,çünki,əlavə,o,növ,ki,onların,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar,onlar</value></data><data name="DefaultSynonymGroup.Text" xml:space="preserve"><value>dnn,dotnetnuke</value></data><data name="cc_dismiss.Text" xml:space="preserve"><value>Anladım!</value></data><data name="cc_link.Text" xml:space="preserve"><value>Daha çox öyrən</value></data><data name="cc_message.Text" xml:space="preserve"><value>Bu vebsayt sizin vebsaytımızda ən yaxşı təcrübəni əldə etməyinizə əmin olmaq üçün kökləri istifadə edir.</value></data><data name="StartWorkflowSubject.Text" xml:space="preserve"><value>Səhifə Göndərildi</value></data><data name="StartWorkflowBody.Text" xml:space="preserve"><value>Səhifələr{0}'dir'{1}'status' və təqdim olunmağı gözləmək.</value></data><data name="CompleteStateSubject.Text" xml:space="preserve"><value>Səhifə Təsdiqi</value></data><data name="CompleteStateBody.Text" xml:space="preserve"><value>Səhifələr{0}'dir'{1}' vəziyyətindədir və təhlil və təsdiqini gözləyir.</value></data><data name="DiscardStateSubject.Text" xml:space="preserve"><value>Səhifə rədd edildi</value></data><data name="DiscardStateBody.Text" xml:space="preserve"><value>Səhifə{0}' yalanlandı və bu gün '{1}'statusu'</value></data><data name="CompleteWorkflowSubject.Text" xml:space="preserve"><value>Səhifə Yayımlandı</value></data><data name="CompleteWorkflowBody.Text" xml:space="preserve"><value>Səhifələr{0}' yayımlanıb və indi canlıdır.</value></data><data name="DiscardWorkflowSubject.Text" xml:space="preserve"><value>Səhifə</value></data><data name="DiscardWorkflowBody.Text" xml:space="preserve"><value>Səhifə{0}' yıxıldı.</value></data><data name="Administrators.Role" xml:space="preserve"><value>İdarəçilər</value></data><data name="All Users.Role" xml:space="preserve"><value>Hamısı</value></data><data name="Superuser.Role" xml:space="preserve"><value>Superİstifadəçilər</value></data><data name="Unauthenticated Users.Role" xml:space="preserve"><value>Tanımadığım İstifadəçilər</value></data><data name="Registered Users.Role" xml:space="preserve"><value>Qeyd edilmiş istifadəçilər</value></data><data name="Unverified Users.Role" xml:space="preserve"><value>Təsdiqlənməmiş İstifadəçilər</value></data><data name="Subscribers.Role" xml:space="preserve"><value>Üzvlər</value></data><data name="Content Editors.Role" xml:space="preserve"><value>Məzmun Editorları</value></data><data name="Content Managers.Role" xml:space="preserve"><value>Məzmun İdarəçisi</value></data><data name="Administrators.RoleDescription" xml:space="preserve"><value>İdarəçilər bu saytın bütün məzmununu dəyişə və idarə edə bilər, həmçinin bütün saytın qurğularını idarə edə bilərlər. Onlar saytda istifadəçi girişini idarə edə bilər və digər administratorları da idarə edə bilər.  Bu istifadəçi növü sistem səviyyəsində dəyişikliklər edə və ya Superuser-lərin edə biləcəyi imtiyazlı idarəetmə işlərini yerinə yetirə bilməz.</value></data><data name="All Users.RoleDescription" xml:space="preserve"><value>Bu, platforma tərəfindən idarə olunan roldur (yəni siz bu rolda istifadəçi əlavə edə və ya silə bilməzsiniz). Bu rol onların giriş/hesab statusundan asılı olmayaraq veb saytına hər hansı bir ziyarətçini təmsil edir.</value></data><data name="Content Editors.RoleDescription" xml:space="preserve"><value>Məzmun redaktorları bu saytda məzmunu əlavə və dəyişdirməyə icazə verirlər. Tam işləmə bu saytın istifadə etdiyi modulların dəstəklədiyi şeylərə bağlıdır.</value></data><data name="Content Managers.RoleDescription" xml:space="preserve"><value>Məzmun menecerləri veb saytda nə göstəriləcəyini qərar verə bilər. Onlar redaktorların hansı məzmunları dəyişdirə və ya bu məzmunun nəşr olunacağına qərar verə bilərlər. Tam funksionallıq bu saytda istifadə edilən modulların dəstəklədiyi şeylərə bağlıdır.</value></data><data name="Subscribers.RoleDescription" xml:space="preserve"><value>Bu saytda elektron poçt ünvanları ilə əlaqə saxlamaq üçün istifadəçilər özləri üçün bir hesab yaradırlar. İstifadəçilər özlərini bu roldan çıxara bilərlər, beləliklə onlar bunu idarə edə bilərlər.</value></data><data name="Superuser.RoleDescription" xml:space="preserve"><value>Super istifadəçilər (bazen host istifadəçiləri adlandırılan) saytda "host" girişinə malikdirlər, bu o deməkdir ki, onlar bu quraşdırmanın hər hansı bir saytından hər hansı bir məzmunu əldə edə və dəyişə bilərlər. Administrator və digər super istifadəçiləri əlavə etmək və silmək də daxildir. Onlar həmçinin cache təmizləmək, tətbiqi yenidən başlatmaq, konfiqurasiya fayllarının idarə edilməsi və qlobal parametrlərin konfiqurasiya kimi sistem səviyyəli vəzifələr yerinə yetirə bilər.</value></data><data name="Unauthenticated Users.RoleDescription" xml:space="preserve"><value>Bu, platforma tərəfindən idarə olunan roldur (yəni siz bu rola istifadəçilər təyin edə bilməzsiniz). Bu, daxil olmayan istifadəçiləri göstərmək üçün nəzərdə tutulmuşdur.</value></data><data name="Unverified Users.RoleDescription" xml:space="preserve"><value>Əgər bu sayt hesab təsdiqini istifadə edirsə, qeydiyyatdan keçən hər bir istifadəçi bu rolun ilk hissəsidir və "rəqəmli istifadəçi" deyil. Onlar təsdiqləndikdən sonra (e-poçt bağlantısına klikləməklə və ya administrator tərəfindən) istifadəçi artıq bu rolun üzvü deyil və adi "məlumat verilmiş istifadəçi" olur.</value></data><data name="Registered Users.RoleDescription" xml:space="preserve"><value>Bu saytda hesabı olan və (təsdiqləmə fəallaşdırılmışsa) təsdiqlənmiş bütün istifadəçilər.</value></data></root>
