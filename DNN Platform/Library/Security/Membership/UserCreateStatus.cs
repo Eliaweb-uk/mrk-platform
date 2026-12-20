@@ -74,5 +74,8 @@ namespace DotNetNuke.Security.Membership
 
         /// <summary>The user's last name was invalid.</summary>
         InvalidLastName = 22,
+
+        /// <summary>The supplied password has appeared in a known data breach (MRK Platform).</summary>
+        PasswordBreached = 23,
     }
 }

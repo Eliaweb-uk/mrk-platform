@@ -164,6 +164,9 @@ namespace DotNetNuke.HttpModules.Analytics
                     }
 
                     script = objEngine.RenderScript(script);
+
+                    // MRK Platform: stock GA4 / GTM snippets load Google's script only after first interaction or consent (PageSpeed, PECR).
+                    script = MrkDeferredTags.Rewrite(script);
                     if (string.IsNullOrEmpty(script))
                     {
                         continue;

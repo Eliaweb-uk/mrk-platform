@@ -308,6 +308,12 @@ namespace DotNetNuke.Entities.Users
                 return false;
             }
 
+            if (m.IsBreachedPassword(newPassword))
+            {
+                errorMessage = GetPasswordBreachedMessage();
+                return false;
+            }
+
             // Although we would hope that the caller has already validated the password,
             // Validate the new Password
             if (ValidatePassword(newPassword))
@@ -854,6 +860,8 @@ namespace DotNetNuke.Entities.Users
                     return Localization.GetString("UserNameExists");
                 case UserCreateStatus.BannedPasswordUsed:
                     return Localization.GetString("BannedPasswordUsed");
+                case UserCreateStatus.PasswordBreached:
+                    return GetPasswordBreachedMessage();
                 case UserCreateStatus.ProviderError:
                 case UserCreateStatus.DuplicateProviderUserKey:
                 case UserCreateStatus.InvalidProviderUserKey:
@@ -1505,6 +1513,14 @@ namespace DotNetNuke.Entities.Users
             security.SignIn(user, createPersistentCookie);
 
             EventManager.Instance.OnUserAuthenticated(new UserEventArgs { User = user });
+        }
+
+        /// <summary>Gets the localized "password appeared in a data breach" message (MRK Platform).</summary>
+        /// <returns>The message text.</returns>
+        public static string GetPasswordBreachedMessage()
+        {
+            string text = Localization.GetString("PasswordBreached");
+            return string.IsNullOrEmpty(text) ? Mrk.Security.Membership.BreachedPasswordChecker.DefaultMessage : text;
         }
 
         /// <summary>Validates a password.</summary>

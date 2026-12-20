@@ -26,6 +26,16 @@ namespace DotNetNuke.Entities.Portals
 
     public class PortalSettingsController : IPortalSettingsController
     {
+        /// <summary>
+        /// MRK Platform default CSP (sent as Report-Only until the site owner switches it on): own site, Stripe,
+        /// Google (reCAPTCHA, Maps, Fonts, Analytics, Tag Manager), video embeds and the Hub marketing tags.
+        /// DNN adds 'self', inline and eval for WebForms on top of this.
+        /// </summary>
+        public const string MrkDefaultCspHeader = "default-src 'self'; script-src 'self' 'unsafe-inline' 'unsafe-eval' https://js.stripe.com https://*.stripe.com https://www.google.com https://www.gstatic.com https://www.recaptcha.net https://www.googletagmanager.com https://*.googletagmanager.com https://www.google-analytics.com https://*.google-analytics.com https://connect.facebook.net https://*.clarity.ms https://bat.bing.com https://snap.licdn.com https://analytics.tiktok.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: blob: https:; media-src 'self' blob: https:; connect-src 'self' https://api.stripe.com https://*.stripe.com https://www.google.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://www.facebook.com https://*.clarity.ms https://bat.bing.com https://px.ads.linkedin.com https://analytics.tiktok.com; frame-src 'self' https://js.stripe.com https://*.stripe.com https://www.google.com https://www.recaptcha.net https://www.youtube.com https://www.youtube-nocookie.com https://player.vimeo.com https://www.aparat.com https://www.googletagmanager.com; frame-ancestors 'self'; object-src 'none'; base-uri 'self'; form-action 'self' https://checkout.stripe.com https://www.paypal.com https://www.sandbox.paypal.com https://pay.gocardless.com https://pay-sandbox.gocardless.com https://www.zarinpal.com https://sandbox.zarinpal.com; report-to mrk-csp;";
+
+        /// <summary>MRK Platform: default Reporting-Endpoints value, the same-origin CSP report endpoint (see <see cref="DotNetNuke.Security.MrkCspReports"/>).</summary>
+        public const string MrkDefaultCspReportingHeader = "mrk-csp=\"/API/MrkCspReport\"";
+
         private readonly IHostSettings hostSettings;
         private readonly IHostSettingsService hostSettingsService;
 
@@ -290,7 +300,8 @@ namespace DotNetNuke.Entities.Portals
             setting = settings.GetValueOrDefault("AllowedExtensionsWhitelist", this.hostSettingsService.GetString("DefaultEndUserExtensionWhitelist"));
             portalSettings.AllowedExtensionsWhitelist = new FileExtensionWhitelist(setting);
 
-            setting = settings.GetValueOrDefault("CspHeaderMode", "OFF");
+            // MRK Platform: CSP starts in Report-Only mode by default (compliance item G10); a site's saved choice wins.
+            setting = settings.GetValueOrDefault("CspHeaderMode", "REPORTONLY");
             switch (setting.ToUpperInvariant())
             {
                 case "ON":
@@ -305,8 +316,8 @@ namespace DotNetNuke.Entities.Portals
             }
 
             portalSettings.CspHeaderFixed = settings.GetValueOrDefault("CspHeaderFixed", false);
-            portalSettings.CspHeader = settings.GetValueOrDefault("CspHeader", "style-src 'unsafe-inline'; object-src 'none'; frame-ancestors 'none';");
-            portalSettings.CspReportingHeader = settings.GetValueOrDefault("CspReportingHeader", string.Empty);
+            portalSettings.CspHeader = settings.GetValueOrDefault("CspHeader", MrkDefaultCspHeader);
+            portalSettings.CspReportingHeader = settings.GetValueOrDefault("CspReportingHeader", MrkDefaultCspReportingHeader);
         }
 
         [SuppressMessage("Microsoft.Performance", "CA1822:MarkMembersAsStatic", Justification = "Breaking change")]

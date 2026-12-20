@@ -66,7 +66,8 @@ namespace Dnn.PersonaBar.Library.Containers
         public static IPersonaBarContainer Instance => instance ??= Globals.DependencyProvider.GetRequiredService<IPersonaBarContainer>();
 
         /// <inheritdoc />
-        public virtual IList<string> RootItems => ["Content", "Manage", "Settings", "Edit",];
+        /// <remarks>MRK Platform: "Mrk.Eliaweb" is the Eliaweb group (Hub, Agent, Store dashboard, Theme settings); it only shows when one of its items is visible.</remarks>
+        public virtual IList<string> RootItems => ["Content", "Manage", "Settings", "Edit", "Mrk.Eliaweb",];
 
         /// <inheritdoc />
         public virtual bool Visible => true;

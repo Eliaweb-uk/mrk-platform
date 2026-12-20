@@ -747,6 +747,13 @@ namespace DotNetNuke.Modules.Admin.Users
                 }
             }
 
+            // MRK Platform: reject passwords that appeared in a known data breach (Have I Been Pwned, k-anonymity, fail-open).
+            if (this.CreateStatus == UserCreateStatus.AddUser &&
+                new MembershipPasswordController(this.listController, this.dataProvider).IsBreachedPassword(this.User.Membership.Password))
+            {
+                this.CreateStatus = UserCreateStatus.PasswordBreached;
+            }
+
             // Validate Profanity
             if (this.PortalSettings.Registration.UseProfanityFilter)
             {

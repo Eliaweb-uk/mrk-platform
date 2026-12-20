@@ -1,4 +1,4 @@
-# MRK Platform (DNN) · 10.4.1.4 · R4
+# MRK Platform (DNN) · 10.4.1.5 · R5
 
 **MRK Platform** is Eliaweb's free adaptation (fork) of the open-source **[DNN Platform 10.4.1](https://github.com/dnnsoftware/Dnn.Platform/releases/tag/v10.4.1)** content management system. It is DNN 10.4.1 with corrective fixes, full right-to-left (RTL) and Persian (Jalali) calendar support, 28 ready-made interface languages, a redesigned installer and safer defaults for new sites.
 
@@ -9,7 +9,7 @@ Built on DNN · Licensed by Eliaweb · Developed by Mohsen Amirifakhr and Mohamm
 | | |
 | --- | --- |
 | Upstream base | DNN Platform `v10.4.1`, commit [`b4e317a`](https://github.com/dnnsoftware/Dnn.Platform/tree/b4e317ad503dac0a6be85bb38ca76a6c42c41df5) |
-| Eliaweb revision | **R4** · file version `10.4.1.4` (released 2026-11-28) |
+| Eliaweb revision | **R5** · file version `10.4.1.5` (released 2026-12-20) |
 | Assembly identity | `10.4.1.0`, unchanged, so every extension built for DNN 10 loads without changes |
 | Platform detection | `Application.Description` = `MRK Platform (DNN)` |
 | Runtime | .NET Framework 4.8, IIS, SQL Server (same requirements as DNN 10.4.1) |
@@ -78,6 +78,16 @@ Our goal is that a business owner can run the whole website and much of the busi
 
 The commit history keeps the untouched upstream source as the first commit, so comparing the first commit with any later one shows every Eliaweb change.
 
+### Security, privacy and admin (R5)
+- **Argon2id passwords.** New `Mrk.Security.Membership` provider (OWASP settings: 19 MiB, 2 passes). Older SHA hashes are upgraded at the next successful sign-in; password history uses Argon2id too. This is one-way: going back to the stock provider means affected users reset their password.
+- **Password policy.** Minimum 8 characters (up to 128, no forced composition rules) and a breached-password check (Have I Been Pwned range API, k-anonymity, fails open). Turn it off with the host setting `MrkBreachedPasswordCheck=False`.
+- **Security headers.** HSTS on HTTPS sites, `Permissions-Policy`, and a default Content Security Policy in report-only mode with a built-in report endpoint (`/API/MrkCspReport`, admin alert at most once an hour per violation, no personal data).
+- **Cookies.** `Secure` and `SameSite=Lax` over HTTPS; anonymous identification cookie off.
+- **Deferred Google tags.** The stock GA4 and GTM connectors now load after the visitor's first interaction or consent, with Consent Mode v2 defaults set to denied.
+- **Persona Bar.** A close/show button for the admin bar on every site (kept per user), and an *Eliaweb* menu group that links to the pages where the Hub, Agent, Store dashboard and theme settings modules are placed.
+
+Full notes: [`Build/Mrk/CHANGES-R5.md`](Build/Mrk/CHANGES-R5.md). Live sites should upgrade with the PanelUpdate package, which also switches `web.config` to the new provider.
+
 ### Corrective fixes
 - **Module Settings error (R4).** Opening *Settings* on any module failed with `CS1061 … ValidateModuleDates`, because the Persian-calendar control and the compiled `DotNetNuke.Website.dll` were out of step. The handler now exists in source (`admin/Modules/Modulesettings.ascx.cs`), validates dates in the invariant culture and checks that the end date follows the start date. A new QA probe compiles the control against the deployed DLL after every install and upgrade.
 - **Language URLs (R3).** The language chosen in the installer becomes the site default and keeps the bare domain (no `/en-gb/`). Extra languages get their own prefix such as `/fa-ir` or `/ar-sa`. No duplicate default-culture alias is created, and `EnableUrlLanguage` / `EnableBrowserLanguage` are read per portal again (default off). Sub-site language editions such as `/fa` keep working.
@@ -115,18 +125,18 @@ MRK Platform ships **28 interface languages**: `en-US` (built in) plus 27 langua
 | Right-to-left | fa-IR, ar-SA, he-IL, ur-PK, ps-AF |
 | Other packs | en-AU, cy-GB, de-DE, es-ES, fr-FR, it-IT, nl-NL, pt-PT, da-DK, sv-SE, nb-NO, fi-FI, ru-RU, uk-UA, tr-TR, az-Latn-AZ, uz-Latn-UZ, hi-IN, zh-CN, ja-JP, ko-KR |
 
-Each pack (`MRK_Language_<culture>_10.4.1.4.zip`) installs from *Settings → Extensions*. Persian is the most complete translation. The other packs cover the installer, the starter templates and the main admin interface; packs outside the tested group are ready to use but have had lighter review.
+Each pack (`MRK_Language_<culture>_10.4.1.5.zip`) installs from *Settings → Extensions*. Persian is the most complete translation. The other packs cover the installer, the starter templates and the main admin interface; packs outside the tested group are ready to use but have had lighter review.
 
 ## Packages (see Releases)
 
 | File | Use |
 | --- | --- |
-| `MRK_Platform_DNN_10.4.1.4_Eliaweb_Install.zip` | New site: extract to an empty IIS application and run the installer against an empty database. |
-| `MRK_Platform_DNN_10.4.1.4_Eliaweb_PanelUpdate.zip` | Recommended upgrade for an existing MRK 10.4.1 site: *Settings → Extensions → Install Extension* as superuser. |
-| `MRK_Platform_DNN_10.4.1.4_Eliaweb_Upgrade.zip` | Classic file upgrade (DNN 10.x or MRK): take the site offline, back up files and database, merge the ZIP into the site root, then open the upgrade wizard. |
-| `MRK_Platform_DNN_10.4.1.4_Eliaweb_CoreUpgrade.zip` | DNN's native *Servers → System Info → Upgrades* format. For R1 sites use PanelUpdate instead. |
-| `MRK_Platform_DNN_10.4.1.4_Eliaweb_ManualHotfix.zip` | Maintenance files to apply by hand if an older installer kept an old DLL. |
-| `MRK_Language_<culture>_10.4.1.4.zip` | One language pack. |
+| `MRK_Platform_DNN_10.4.1.5_Eliaweb_Install.zip` | New site: extract to an empty IIS application and run the installer against an empty database. |
+| `MRK_Platform_DNN_10.4.1.5_Eliaweb_PanelUpdate.zip` | Recommended upgrade for an existing MRK 10.4.1 site: *Settings → Extensions → Install Extension* as superuser. |
+| `MRK_Platform_DNN_10.4.1.5_Eliaweb_Upgrade.zip` | Classic file upgrade (DNN 10.x or MRK): take the site offline, back up files and database, merge the ZIP into the site root, then open the upgrade wizard. |
+| `MRK_Platform_DNN_10.4.1.5_Eliaweb_CoreUpgrade.zip` | DNN's native *Servers → System Info → Upgrades* format. For R1 sites use PanelUpdate instead. |
+| `MRK_Platform_DNN_10.4.1.5_Eliaweb_ManualHotfix.zip` | Maintenance files to apply by hand if an older installer kept an old DLL. |
+| `MRK_Language_<culture>_10.4.1.5.zip` | One language pack. |
 
 Always back up the site and database before upgrading. Step-by-step instructions are in the next section.
 
@@ -136,7 +146,7 @@ Always back up the site and database before upgrading. Step-by-step instructions
 Windows Server or Windows 10/11 with IIS and ASP.NET (.NET Framework 4.8), plus SQL Server (Express and LocalDB work for testing). The requirements are the same as [DNN 10.4.1](https://github.com/dnnsoftware/Dnn.Platform/releases/tag/v10.4.1). A Plesk or IIS host that runs DNN 10 runs MRK Platform.
 
 ### New site
-1. Download `MRK_Platform_DNN_10.4.1.4_Eliaweb_Install.zip` from [Releases](../../releases).
+1. Download `MRK_Platform_DNN_10.4.1.5_Eliaweb_Install.zip` from [Releases](../../releases).
 2. Create an empty IIS website or application (.NET CLR v4, integrated pipeline) and extract the ZIP into its root folder.
 3. Give the application pool identity **Modify** permission on that folder.
 4. Create an empty SQL Server database and a SQL login with `db_owner` on it.
@@ -148,23 +158,23 @@ Windows Server or Windows 10/11 with IIS and ASP.NET (.NET Framework 4.8), plus 
 ### Upgrade an existing MRK Platform site (recommended)
 1. Back up **both** the site files and the database at the same time.
 2. Sign in as superuser and open *Settings → Extensions → Install Extension*.
-3. Upload `MRK_Platform_DNN_10.4.1.4_Eliaweb_PanelUpdate.zip`, check that the package name says MRK Platform R4, read the licence page and finish.
-4. Reload the admin panel. In the host file manager, `bin/DotNetNuke.dll` should show file version `10.4.1.4` (some panel pages show only `10.4.1`).
+3. Upload `MRK_Platform_DNN_10.4.1.5_Eliaweb_PanelUpdate.zip`, check that the package name says MRK Platform R5, read the licence page and finish.
+4. Reload the admin panel. In the host file manager, `bin/DotNetNuke.dll` should show file version `10.4.1.5` (some panel pages show only `10.4.1`).
 
 If you uploaded a CoreUpgrade package earlier through *Servers → System Info → Upgrades* and the core still shows an older revision, install the PanelUpdate package from Extensions as above.
 
 ### Upgrade by file copy (stock DNN 10.x or MRK, with FTP / IIS access)
 1. Back up the site files and database.
 2. Stop the site's application pool, or put an `app_offline.htm` file in the site root.
-3. Extract `MRK_Platform_DNN_10.4.1.4_Eliaweb_Upgrade.zip` into the site root (next to `web.config`), merging folders and replacing files. Your `web.config` and database are not touched.
+3. Extract `MRK_Platform_DNN_10.4.1.5_Eliaweb_Upgrade.zip` into the site root (next to `web.config`), merging folders and replacing files. Your `web.config` and database are not touched.
 4. Start the application pool (or remove `app_offline.htm`) and open `/Install/UpgradeWizard.aspx`. Sign in as superuser if asked and complete the steps.
 5. Open the home page in a private window, sign in, save a page change and check your second language.
 
 ### Manual hotfix
-If a host kept an old DLL after an earlier upgrade (for example the module *Settings* error `CS1061 … ValidateModuleDates`), back up, stop the application pool, extract `MRK_Platform_DNN_10.4.1.4_Eliaweb_ManualHotfix.zip` into the site root, accept the replacements and start the pool again. It does not change `web.config` or page data.
+If a host kept an old DLL after an earlier upgrade (for example the module *Settings* error `CS1061 … ValidateModuleDates`), back up, stop the application pool, extract `MRK_Platform_DNN_10.4.1.5_Eliaweb_ManualHotfix.zip` into the site root, accept the replacements and start the pool again. It does not change `web.config` or page data.
 
 ### Add a language
-Download `MRK_Language_<culture>_10.4.1.4.zip` (or all of them in `MRK_Language_All_10.4.1.4.zip`), install it from *Settings → Extensions → Install Extension*, then enable it in *Site Settings → Languages*. Extra languages answer on their own prefix, for example `https://example.com/fa-ir/`.
+Download `MRK_Language_<culture>_10.4.1.5.zip` (or all of them in `MRK_Language_All_10.4.1.5.zip`), install it from *Settings → Extensions → Install Extension*, then enable it in *Site Settings → Languages*. Extra languages answer on their own prefix, for example `https://example.com/fa-ir/`.
 
 ### After any install or upgrade
 - Open the site in a private window and check the home page, admin sign-in and saving a page.
@@ -183,7 +193,7 @@ A Persian version of this guide is in [`Artifacts-MRK`](<Artifacts-MRK/راهن�
 | `DNN Platform/` | Runtime, installer, Aperture skin and website project (with Eliaweb changes) |
 | `Dnn.AdminExperience/` | Persona Bar and Edit Bar |
 | `Localization/MRK-10.4.1.2/` | Localised interface resources and starter templates for all 27 packs |
-| `Build/Mrk/` | MRK packaging, translation and QA tooling; `upstream.json`, `CHANGES-R3.md`, `CHANGES-R4.md` |
+| `Build/Mrk/` | MRK packaging, translation and QA tooling; `upstream.json`, `CHANGES-R3.md`, `CHANGES-R4.md`, `CHANGES-R5.md` |
 | `Artifacts-MRK/` | QA reports and the operator guide (packages are in Releases, not in git) |
 | `10.4.1/` | The original Persian port workspace of 10.4.1 (R1 era), kept for reference |
 | `README.upstream.md` | The original DNN README |

@@ -306,6 +306,16 @@ namespace DotNetNuke.Modules.Admin.Security
                 }
             }
 
+            // MRK Platform: reject passwords that appeared in a known data breach.
+            if (new MembershipPasswordController(this.ListController, this.dataProvider).IsBreachedPassword(newPassword))
+            {
+                this.resetMessages.Visible = true;
+                var breached = UserController.GetPasswordBreachedMessage();
+                this.LogFailure(breached);
+                this.lblHelp.Text = breached;
+                return;
+            }
+
             if (PortalController.GetPortalSettingAsBoolean(this.portalController, "Registration_UseEmailAsUserName", this.PortalId, false))
             {
                 var testUser = UserController.GetUserByEmail(this.PortalId, username); // one additional call to db to see if an account with that email actually exists

@@ -21,6 +21,8 @@ for code in codes:
     for template in ("Default Website","Blank Website"):
         select.add("Portals/_default/"+template+".template."+code+".resx")
 select.add("Portals/_default/Skins/Aperture/css/skin.min.css")
+# R5: base English text for the breached-password message (PasswordBreached.Text).
+select.add("App_GlobalResources/SharedResources.resx")
 select.add("DesktopModules/Admin/Dnn.PersonaBar/index.html")
 select={n.casefold() for n in select}
 doc=ET.Element("dotnetnuke",{"type":"Package","version":"5.0"})
@@ -39,17 +41,18 @@ resources=ET.SubElement(ET.SubElement(components,"component",{"type":"ResourceFi
 ET.SubElement(ET.SubElement(resources,"resourceFile"),"name").text="MRK.Platform.Resources.zip"
 assemblies=ET.SubElement(ET.SubElement(components,"component",{"type":"Assembly"}),"assemblies")
 # DNN registers package versions for CKEditor and three-part file versions for platform libraries.
-registered={"DotNetNuke":version,"DotNetNuke.Website":version,"Dnn.PersonaBar.Extensions":version,
+registered={"DotNetNuke":version,"DotNetNuke.Web":version,"DotNetNuke.HttpModules":version,"DotNetNuke.Website":version,"Dnn.PersonaBar.Extensions":version,"Dnn.PersonaBar.Library":version,
             "DotNetNuke.WebControls":"10.2.3","DotNetNuke.WebUtility":"4.2.1",
             "DNNConnect.CKEditorProvider":release["platformVersion"],"System.Web.Http":"5.3.61130",
-            "System.Web.Http.WebHost":"5.3.61130","System.Net.Http.Formatting":"6.0.61130"}
+            "System.Web.Http.WebHost":"5.3.61130","System.Net.Http.Formatting":"6.0.61130",
+            "Mrk.Security.Membership":"1.0.0"}
 tmp=output.with_suffix(".tmp")
 with ZipFile(artifacts/(prefix+"Upgrade.zip")) as source, ZipFile(tmp,"w",ZIP_DEFLATED) as package:
     payload=BytesIO()
     with ZipFile(payload,"w",ZIP_DEFLATED) as files:
         for name in source.namelist():
             key=name.casefold()
-            if key in select or (key.startswith("desktopmodules/admin/dnn.personabar") and key.endswith((".css","eliaweb-mark.png"))) or (key.startswith("licenses/") and key.endswith(".txt")):
+            if key in select or (key.startswith("desktopmodules/admin/dnn.personabar") and (key.endswith((".css","eliaweb-mark.png","mrk-eliaweb.svg","/scripts/mrk-pbt.js")) or key.startswith("desktopmodules/admin/dnn.personabar/modules/mrk.eliaweb/"))) or (key.startswith("licenses/") and key.endswith(".txt")):
                 files.writestr(name,source.read(name))
                 select.discard(key)
     if select:raise ValueError("Missing resources: "+str(sorted(select)))
@@ -62,6 +65,19 @@ with ZipFile(artifacts/(prefix+"Upgrade.zip")) as source, ZipFile(tmp,"w",ZIP_DE
         for tag,text in (("name",filename),("path","bin"),("version",v)):
             ET.SubElement(node,tag).text=text
         package.writestr("bin/"+filename,source.read("bin/"+filename))
+    # Switch the site to the Argon2id membership provider after the assemblies are in bin.
+    # Existing SHA hashes keep working and are upgraded at each user's next sign-in.
+    provider="/configuration/system.web/membership/providers/add[@name='AspNetSqlMembershipProvider']"
+    cfg=ET.SubElement(ET.SubElement(components,"component",{"type":"Config"}),"config")
+    ET.SubElement(cfg,"configFile").text="web.config"
+    install=ET.SubElement(cfg,"install")
+    nodes=ET.SubElement(ET.SubElement(install,"configuration"),"nodes")
+    ET.SubElement(nodes,"node",{"path":provider,"action":"updateattribute","name":"type",
+        "value":"Mrk.Security.Membership.Argon2SqlMembershipProvider, Mrk.Security.Membership"})
+    # R5 (PECR): stop the 70-day .ASPXANONYMOUS cookie that was set before consent. Nothing in MRK reads AnonymousID.
+    ET.SubElement(nodes,"node",{"path":"/configuration/system.web/anonymousIdentification","action":"updateattribute","name":"enabled","value":"false"})
+    # Never switch back on uninstall: users already on Argon2id could not sign in with the stock provider.
+    ET.SubElement(ET.SubElement(ET.SubElement(cfg,"uninstall"),"configuration"),"nodes")
     package.writestr("Eliaweb.MRK.Platform.dnn",ET.tostring(doc,encoding="utf-8",xml_declaration=True))
 tmp.replace(output)
 print(output.name,output.stat().st_size)

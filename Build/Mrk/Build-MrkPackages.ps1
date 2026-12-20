@@ -101,6 +101,10 @@ function Update-ResourcesPackage(
     }
 
     Compress-Directory $resourcesStage $resourcesZip
+    if ((Split-Path -Leaf $package) -like 'Dnn.PersonaBar.UI_*') {
+        # MRK: Persona Bar root items include the Eliaweb group (Dnn.PersonaBar.Library PersonaBarContainer).
+        Copy-Item -LiteralPath (Join-Path $Root 'Dnn.AdminExperience\Dnn.PersonaBar.Extensions\bin\Dnn.PersonaBar.Library.dll') -Destination (Join-Path $packageStage 'bin\Dnn.PersonaBar.Library.dll') -Force
+    }
     $replacement = "$package.new"
     Compress-Directory $packageStage $replacement
     Move-Item -LiteralPath $replacement -Destination $package -Force
@@ -130,6 +134,10 @@ function Add-StylesToResourcesPackage(
     }
 
     Compress-Directory $resourcesStage $resourcesZip
+    if ((Split-Path -Leaf $package) -like 'Dnn.PersonaBar.UI_*') {
+        # MRK: Persona Bar root items include the Eliaweb group (Dnn.PersonaBar.Library PersonaBarContainer).
+        Copy-Item -LiteralPath (Join-Path $Root 'Dnn.AdminExperience\Dnn.PersonaBar.Extensions\bin\Dnn.PersonaBar.Library.dll') -Destination (Join-Path $packageStage 'bin\Dnn.PersonaBar.Library.dll') -Force
+    }
     $replacement = "$package.new"
     Compress-Directory $packageStage $replacement
     Move-Item -LiteralPath $replacement -Destination $package -Force
@@ -154,11 +162,18 @@ function Copy-LatestCoreBinaries([string]$stage) {
     if ($stage -eq $upgradeStage) { $deployLocalizations = @('--deploy') }
     & python (Join-Path $PSScriptRoot 'pack_locales.py') --root $Root --stage $stage --locales (Join-Path $localeSource 'UI') --demo (Join-Path $localeSource 'Demo') --exports (Join-Path $artifacts "LanguagePacks-$ver") @deployLocalizations
     if ($LASTEXITCODE) { throw 'Language pack generation failed.' }
-    foreach ($file in @('DotNetNuke.dll','DotNetNuke.Website.dll','DotNetNuke.WebControls.dll','DotNetNuke.WebUtility.dll','System.Web.Http.dll','System.Web.Http.WebHost.dll','System.Net.Http.Formatting.dll')) {
+    foreach ($file in @('DotNetNuke.dll','DotNetNuke.Web.dll','DotNetNuke.HttpModules.dll','DotNetNuke.Website.dll','DotNetNuke.WebControls.dll','DotNetNuke.WebUtility.dll','System.Web.Http.dll','System.Web.Http.WebHost.dll','System.Net.Http.Formatting.dll')) {
         $source = Join-Path $website "bin\$file"
         $target = Join-Path $stage "bin\$file"
         Copy-Item -LiteralPath $source -Destination $target -Force
     }
+    # Argon2id membership provider (MRK R5+). DotNetNuke.dll references it for the password history.
+    $argon = Join-Path $website 'bin\Mrk.Security.Membership.dll'
+    if (-not (Test-Path -LiteralPath $argon)) {
+        $argon = Join-Path $Root 'DNN Platform\Providers\MembershipProviders\Mrk.Security.Membership\bin\Release\net472\Mrk.Security.Membership.dll'
+    }
+    if (-not (Test-Path -LiteralPath $argon)) { throw "Mrk.Security.Membership.dll was not built: $argon" }
+    Copy-Item -LiteralPath $argon -Destination (Join-Path $stage 'bin\Mrk.Security.Membership.dll') -Force
 }
 
 function Copy-PersonaBarAssetsToWebsiteStage(
@@ -206,6 +221,15 @@ try {
     $config.PreserveWhitespace = $true
     $config.Load($configPath)
     $config.SelectSingleNode('/configuration/connectionStrings/add[@name="SiteSqlServer"]').SetAttribute('connectionString','Data Source=;Integrated Security=True')
+    # New sites store passwords as Argon2id (OWASP m=19 MiB, t=2, p=1).
+    $membership = $config.SelectSingleNode('/configuration/system.web/membership/providers/add[@name="AspNetSqlMembershipProvider"]')
+    if ($null -eq $membership) { throw 'The membership provider entry was not found in web.config.' }
+    $membership.SetAttribute('type','Mrk.Security.Membership.Argon2SqlMembershipProvider, Mrk.Security.Membership')
+    # Minimum password length 8 (NIST SP 800-63B / NCSC); the provider also enforces this floor at runtime.
+    if ([int]$membership.GetAttribute('minRequiredPasswordLength') -lt 8) { $membership.SetAttribute('minRequiredPasswordLength','8') }
+    # No persistent anonymous-visitor cookie before consent (PECR); nothing in MRK uses Request.AnonymousID.
+    $anon = $config.SelectSingleNode('/configuration/system.web/anonymousIdentification')
+    if ($null -ne $anon) { $anon.SetAttribute('enabled','false') }
     $machineKey = $config.SelectSingleNode('/configuration/system.web/machineKey')
     $machineKey.SetAttribute('validation','HMACSHA256')
     $machineKey.SetAttribute('decryption','AES')
@@ -239,7 +263,7 @@ try {
     foreach ($doc in 'LICENSE','NOTICE.md') { Copy-Item -LiteralPath (Join-Path $Root $doc) -Destination $installStage -Force }
 
     $personaRoot = Join-Path $Root 'Dnn.AdminExperience\Library\Dnn.PersonaBar.UI\admin\personaBar'
-    $personaFiles = @('index.html', 'css/theme.css', 'css/main.css', 'css/personaBarContainer.css', 'images/eliaweb-mark.png')
+    $personaFiles = @('index.html', 'css/theme.css', 'css/main.css', 'css/personaBarContainer.css', 'images/eliaweb-mark.png', 'images/mrk-eliaweb.svg', 'scripts/mrk-pbt.js', 'Modules/Mrk.Eliaweb/MrkPages.html', 'Modules/Mrk.Eliaweb/scripts/MrkPages.js', 'Modules/Mrk.Eliaweb/css/MrkPages.css')
     Update-ResourcesPackage `
         (Join-Path $installStage 'Install\Module\Dnn.PersonaBar.UI_10.04.01_Install.zip') `
         $personaRoot `
@@ -333,6 +357,7 @@ select {
         Copy-Item -LiteralPath $bundled.FullName -Destination (Join-Path $upgradeStage "Install\Language\$($bundled.Name)") -Force
     }
     Copy-Item -LiteralPath (Join-Path $Root 'Dnn.AdminExperience\Dnn.PersonaBar.Extensions\bin\Dnn.PersonaBar.Extensions.dll') -Destination (Join-Path $upgradeStage 'bin\Dnn.PersonaBar.Extensions.dll') -Force
+    Copy-Item -LiteralPath (Join-Path $Root 'Dnn.AdminExperience\Dnn.PersonaBar.Extensions\bin\Dnn.PersonaBar.Library.dll') -Destination (Join-Path $upgradeStage 'bin\Dnn.PersonaBar.Library.dll') -Force
     $livePartial=Join-Path $upgradeStage 'Portals\_default\Skins\Aperture\partials\_includes.ascx'
     [IO.Directory]::CreateDirectory((Split-Path -Parent $livePartial))|Out-Null
     Copy-Item -LiteralPath $includes -Destination $livePartial -Force

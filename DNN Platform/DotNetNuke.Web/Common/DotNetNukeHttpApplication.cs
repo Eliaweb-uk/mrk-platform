@@ -215,6 +215,13 @@ namespace DotNetNuke.Web.Common.Internal
         private void Application_BeginRequest(object sender, EventArgs e)
         {
             var app = (HttpApplication)sender;
+
+            // MRK Platform: CSP violation reports (same-origin endpoint, answered here before any page work).
+            if (DotNetNuke.Security.MrkCspReports.TryHandle(app))
+            {
+                return;
+            }
+
             var authCookie = app.Request.Cookies[FormsAuthentication.FormsCookieName];
             if (authCookie != null && !IsInstallOrUpgradeRequest(app.Request))
             {
@@ -239,6 +246,39 @@ namespace DotNetNuke.Web.Common.Internal
 
             Initialize.Init(app);
             Initialize.RunSchedule(app.Request);
+        }
+
+        private void Application_PreRequestHandlerExecute(object sender, EventArgs e)
+        {
+            try
+            {
+                if (HttpContext.Current != null)
+                {
+                    DotNetNuke.Security.MrkSecurityHeaders.PrepareSecureCookies(new HttpContextWrapper(HttpContext.Current));
+                }
+            }
+            catch (Exception ex)
+            {
+                // Never fail a request over cookie flags.
+                System.Diagnostics.Trace.TraceWarning("MRK secure cookies check skipped: " + ex.Message);
+            }
+        }
+
+        /// <summary>MRK Platform: Secure + SameSite=Lax on every cookie over HTTPS (compliance item G10).</summary>
+        private void Application_EndRequest(object sender, EventArgs e)
+        {
+            try
+            {
+                if (HttpContext.Current != null)
+                {
+                    DotNetNuke.Security.MrkSecurityHeaders.SecureCookies(new HttpContextWrapper(HttpContext.Current));
+                }
+            }
+            catch (Exception ex)
+            {
+                // Never fail a request over cookie flags (for example when headers were already sent).
+                System.Diagnostics.Trace.TraceWarning("MRK secure cookies skipped: " + ex.Message);
+            }
         }
 
         private void Application_PreSendRequestHeaders(object sender, EventArgs e)

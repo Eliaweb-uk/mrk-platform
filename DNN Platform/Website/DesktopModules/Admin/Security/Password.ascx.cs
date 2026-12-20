@@ -480,6 +480,13 @@ namespace DotNetNuke.Modules.Admin.Users
                     }
                 }
 
+                // MRK Platform: reject passwords that appeared in a known data breach.
+                if (membershipPasswordController.IsBreachedPassword(this.txtNewPassword.Text))
+                {
+                    this.OnPasswordUpdated(new PasswordUpdatedEventArgs(PasswordUpdateStatus.PasswordBreached));
+                    return;
+                }
+
                 // check new password is not in history
                 if (membershipPasswordController.IsPasswordInHistory(this.User.UserID, this.User.PortalID, this.txtNewPassword.Text, false))
                 {

@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- Standalone assembly: works on DNN 9.13 (.NET 4.7.2) and DNN 10 / MRK Platform (.NET 4.8). No third-party dependencies. -->
+  <PropertyGroup>
+    <TargetFramework>net472</TargetFramework>
+    <AssemblyName>Mrk.Security.Membership</AssemblyName>
+    <RootNamespace>Mrk.Security.Membership</RootNamespace>
+    <LangVersion>7.3</LangVersion>
+    <Version>1.0.0</Version>
+    <FileVersion>1.0.0.0</FileVersion>
+    <Company>Eliaweb</Company>
+    <Product>MRK Platform</Product>
+    <Description>Argon2id membership provider for DNN / MRK Platform (Licensed by Eliaweb)</Description>
+    <Copyright>© Eliaweb.co.uk + Mrkiani.com</Copyright>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>$(NoWarn);CS1591</NoWarn>
+    <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.ApplicationServices" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" Condition="'$(OS)' != 'Windows_NT'" />
+  </ItemGroup>
+</Project>

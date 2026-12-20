@@ -367,6 +367,16 @@ namespace DotNetNuke.Framework
             this.clientResourceController.RegisterStylesheet(string.Concat(ctlSkin.SkinPath, "skin.css"), FileOrder.Css.SkinCss, true);
             this.clientResourceController.RegisterStylesheet(ctlSkin.SkinSrc.Replace(".ascx", ".css"), FileOrder.Css.SpecificSkinCss, true);
 
+            // MRK Platform: Persona Bar show/hide button for users who see the bar (before the skin, so its head comes first).
+            try
+            {
+                DotNetNuke.UI.MrkPersonaBarToggle.Register(this, this.PortalSettings);
+            }
+            catch (Exception ex)
+            {
+                Exceptions.LogException(ex);
+            }
+
             // add skin to page
             this.SkinPlaceHolder.Controls.Add(ctlSkin);
 
@@ -439,6 +449,19 @@ namespace DotNetNuke.Framework
             if (!string.IsNullOrEmpty(this.PortalSettings.AddCompatibleHttpHeader) && !this.HeaderIsWritten)
             {
                 this.Page.Response.AddHeader("X-UA-Compatible", this.PortalSettings.AddCompatibleHttpHeader);
+            }
+
+            // MRK Platform: HSTS (only over HTTPS) and a basic Permissions-Policy (compliance item G10).
+            if (!this.HeaderIsWritten)
+            {
+                try
+                {
+                    DotNetNuke.Security.MrkSecurityHeaders.Apply(new HttpContextWrapper(this.Context), this.PortalSettings.PortalId);
+                }
+                catch (Exception ex)
+                {
+                    Exceptions.LogException(ex);
+                }
             }
 
             if ((this.PortalSettings.CspHeaderMode == PortalSettings.CspMode.ReportOnly ||

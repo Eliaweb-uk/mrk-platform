@@ -32,5 +32,8 @@ namespace DotNetNuke.Security.Membership
 
         /// <summary>The supplied password was on the banned password list.</summary>
         BannedPasswordUsed = 8,
+
+        /// <summary>The supplied password has appeared in a known data breach (MRK Platform).</summary>
+        PasswordBreached = 9,
     }
 }

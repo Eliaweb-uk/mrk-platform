@@ -16,11 +16,15 @@ namespace DotNetNuke.Entities.Users.Membership
     using DotNetNuke.Common.Utilities;
     using DotNetNuke.Data;
     using DotNetNuke.Entities.Portals;
+    using DotNetNuke.Instrumentation;
 
     using Microsoft.Extensions.DependencyInjection;
 
+    using Mrk.Security.Membership;
+
     public class MembershipPasswordController(ListController listController, DataProvider dataProvider)
     {
+        private static readonly ILog Logger = LoggerSource.Instance.GetLogger(typeof(MembershipPasswordController));
         private readonly ListController listController = listController ?? Globals.GetCurrentServiceProvider().GetRequiredService<ListController>();
         private readonly DataProvider dataProvider = dataProvider ?? DataProvider.Instance();
 
@@ -98,15 +102,27 @@ namespace DotNetNuke.Entities.Users.Membership
         {
             bool foundMatch = false;
 
-            // use default algorithm (SHA1CryptoServiceProvider )
+            // MRK Platform: new entries are Argon2id (PHC string). Older entries keep DNN's salted SHA-1
+            // until they age out of the history, because the old passwords cannot be re-hashed.
+            var argon2 = new PasswordHasher();
+            List<PasswordHistory> history = this.GetPasswordHistory(userId);
             using (HashAlgorithm ha = HashAlgorithm.Create())
             {
-                List<PasswordHistory> history = this.GetPasswordHistory(userId);
                 foreach (PasswordHistory ph in history)
                 {
+                    if (PasswordHasher.IsArgon2Hash(ph.Password))
+                    {
+                        if (argon2.Verify(password, ph.Password))
+                        {
+                            foundMatch = true;
+                            break;
+                        }
+
+                        continue;
+                    }
+
                     string oldEncodedPassword = ph.Password;
-                    string oldEncodedSalt = ph.PasswordSalt;
-                    byte[] oldSalt = Convert.FromBase64String(oldEncodedSalt);
+                    byte[] oldSalt = Convert.FromBase64String(ph.PasswordSalt);
                     byte[] bytePassword = Encoding.Unicode.GetBytes(password);
                     var inputBuffer = new byte[bytePassword.Length + 16];
                     Buffer.BlockCopy(bytePassword, 0, inputBuffer, 0, bytePassword.Length);
@@ -116,6 +132,7 @@ namespace DotNetNuke.Entities.Users.Membership
                     if (hashedPassword == oldEncodedPassword)
                     {
                         foundMatch = true;
+                        break;
                     }
                 }
             }
@@ -167,28 +184,36 @@ namespace DotNetNuke.Entities.Users.Membership
             return false;
         }
 
-        private static byte[] GetRandomSaltValue()
+        /// <summary>
+        /// MRK Platform: checks a new password against the Have I Been Pwned range API (k-anonymity: only the
+        /// first 5 hex characters of its SHA-1 are sent). Fail-open: when the API is unreachable the password
+        /// is allowed and a warning is logged. Off when host setting MrkBreachedPasswordCheck = False.
+        /// </summary>
+        /// <param name="password">The new password.</param>
+        /// <returns>true when the password appeared in a known data breach.</returns>
+        [SuppressMessage("Microsoft.Performance", "CA1822:MarkMembersAsStatic", Justification = "Instance API like the other checks")]
+        public bool IsBreachedPassword(string password)
         {
-            using var rcsp = new RNGCryptoServiceProvider();
-            var bSalt = new byte[16];
-            rcsp.GetBytes(bSalt);
-            return bSalt;
+            if (string.IsNullOrEmpty(password) || !BreachedPasswordChecker.IsActive)
+            {
+                return false;
+            }
+
+            bool? found = BreachedPasswordChecker.Check(password);
+            if (found == null)
+            {
+                Logger.Warn("Breached-password check skipped (fail-open), Have I Been Pwned not reachable: " + BreachedPasswordChecker.LastError);
+            }
+
+            return found == true;
         }
 
         private void AddPasswordHistory(int userId, string password, int passwordsRetained, int daysRetained)
         {
-            using (HashAlgorithm ha = HashAlgorithm.Create())
-            {
-                byte[] newSalt = GetRandomSaltValue();
-                byte[] bytePassword = Encoding.Unicode.GetBytes(password);
-                var inputBuffer = new byte[bytePassword.Length + 16];
-                Buffer.BlockCopy(bytePassword, 0, inputBuffer, 0, bytePassword.Length);
-                Buffer.BlockCopy(newSalt, 0, inputBuffer, bytePassword.Length, 16);
-                byte[] bhashedPassword = ha.ComputeHash(inputBuffer);
-                string hashedPassword = Convert.ToBase64String(bhashedPassword);
-
-                this.dataProvider.AddPasswordHistory(userId, hashedPassword, Convert.ToBase64String(newSalt), passwordsRetained, daysRetained);
-            }
+            // MRK Platform: Argon2id (OWASP m=19 MiB, t=2, p=1). The salt is inside the PHC string;
+            // the PasswordSalt column (NOT NULL) only records the scheme.
+            string hashedPassword = new PasswordHasher().Hash(password);
+            this.dataProvider.AddPasswordHistory(userId, hashedPassword, "argon2id", passwordsRetained, daysRetained);
         }
     }
 }

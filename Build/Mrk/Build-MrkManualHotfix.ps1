@@ -23,10 +23,10 @@ try {
     try {
         foreach ($entry in $archive.Entries) {
             $name = $entry.FullName.Replace('\','/')
-            if ($name -notmatch '^bin/(DotNetNuke(|\.Website|\.WebUtility|\.WebControls)|System\.Web\.Http(|\.WebHost)|System\.Net\.Http\.Formatting|Dnn\.PersonaBar\.Extensions|DNNConnect\.CKEditorProvider)\.dll$' -and
+            if ($name -notmatch '^bin/(Mrk\.Security\.Membership|DotNetNuke(|\.Web|\.HttpModules|\.Website|\.WebUtility|\.WebControls)|System\.Web\.Http(|\.WebHost)|System\.Net\.Http\.Formatting|Dnn\.PersonaBar\.(?:Extensions|Library)|DNNConnect\.CKEditorProvider)\.dll$' -and
                 $name -notmatch '^Install/(UpgradeWizard\.aspx|MrkWizard\.css|fonts/[\w.-]+\.(?:woff2|txt|config)|App_LocalResources/UpgradeWizard\.aspx(?:\.[\w-]+)?\.resx)$' -and
                 $name -notmatch '^Portals/_default/Default Website\.template(\.[\w-]+\.resx)?$' -and
-                $name -notmatch '^DesktopModules/Admin/Dnn\.PersonaBar/(index\.html|images/eliaweb-mark\.png|(?:css|Modules)/.+\.css)$' -and
+                $name -notmatch '^DesktopModules/Admin/Dnn\.PersonaBar/(index\.html|images/(?:eliaweb-mark\.png|mrk-eliaweb\.svg)|scripts/mrk-pbt\.js|Modules/Mrk\.Eliaweb/.+|(?:css|Modules)/.+\.css)$' -and
                 $name -notmatch '^(favicon\.ico|images/eliaweb-site\.ico|Portals/_default/Skins/Aperture/(partials/_includes\.ascx|css/skin\.min\.css)|LICENSE|NOTICE\.md|Licenses/.+)$') { continue }
             $target=Join-Path $work $name
             [IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null
