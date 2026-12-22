@@ -319,38 +319,89 @@
                 document.body.classList.toggle('rtl', rtl);
                 $('#wizardLanguagePicker').val(locale);
             };
+            //Shows or clears the mismatch message. Continue itself is handled by refreshContinue.
             this.confirmPasswords = function () {
-                if ($('#<%= txtPassword.ClientID %>')[0].value != $('#<%= txtConfirmPassword.ClientID %>')[0].value) {
-                    $('#<%= lblAdminInfoError.ClientID %>').text('<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("PasswordMismatch"))%>');
+                var same = $('#<%= txtPassword.ClientID %>').val() === $('#<%= txtConfirmPassword.ClientID %>').val();
+                $('#<%= lblAdminInfoError.ClientID %>').text(same ? '' : '<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("PasswordMismatch"))%>');
+                if (!same) {
                     $("#continueLink").addClass('dnnDisabledAction');
-                } else {
-                    $('#<%= lblAdminInfoError.ClientID %>').text('');
-                    if (installWizard.validateInput()) {
-                        $("#continueLink").removeClass('dnnDisabledAction');
-                    }
                 }
-                return ($('#<%= txtPassword.ClientID %>')[0].value == $('#<%= txtConfirmPassword.ClientID %>')[0].value);
+                return same;
             };
             this.validatePassword = function () {
-                var validate = false;
-                if ($('#<%= txtConfirmPassword.ClientID %>')[0].value !== '') {
-                    validate = installWizard.confirmPasswords();
-                } else {
-                    validate = ($('#<%= txtPassword.ClientID %>')[0].value !== '');
+                if ($('#<%= txtPassword.ClientID %>').val() !== '' && ($('#<%= txtConfirmPassword.ClientID %>').val() === '' || installWizard.confirmPasswords())) {
+                    installWizard.checkPassword();
                 }
-                if (validate) {
-                    PageMethods.ValidatePassword($('#<%= txtPassword.ClientID %>')[0].value, function(result) {
-                        if (result) {
-                            $('#<%= lblAdminInfoError.ClientID %>').text('');
-                            if (installWizard.validateInput()) {
-                                $("#continueLink").removeClass('dnnDisabledAction');
-                            }
-                        } else {
-                            $('#<%= lblAdminInfoError.ClientID %>').text('<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("InputErrorInvalidPassword"))%>');
-                            $("#continueLink").addClass('dnnDisabledAction');
+                installWizard.refreshContinue();
+            };
+            //Asks the server once per password whether it meets the site's rules.
+            this.passwordCheck = { value: null, valid: false, pending: null };
+            this.checkPassword = function () {
+                var check = installWizard.passwordCheck;
+                var password = $('#<%= txtPassword.ClientID %>').val();
+                if (check.value === password) {
+                    $('#<%= lblAdminInfoError.ClientID %>').text(check.valid ? '' : '<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("InputErrorInvalidPassword"))%>');
+                    return;
+                }
+                if (check.pending === password) {
+                    return;
+                }
+                check.pending = password;
+                PageMethods.ValidatePassword(password, function (result) {
+                    if (check.pending === password) {
+                        check.pending = null;
+                    }
+                    if ($('#<%= txtPassword.ClientID %>').val() !== password) {
+                        return;
+                    }
+                    check.value = password;
+                    check.valid = !!result;
+                    if ($('#<%= txtConfirmPassword.ClientID %>').val() === '' || $('#<%= txtConfirmPassword.ClientID %>').val() === password) {
+                        $('#<%= lblAdminInfoError.ClientID %>').text(check.valid ? '' : '<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("InputErrorInvalidPassword"))%>');
+                    }
+                    installWizard.refreshContinue();
+                }, function () {
+                    if (check.pending === password) {
+                        check.pending = null;
+                    }
+                });
+            };
+            //True when every visible required box has a value. Never shows a message, only hides the ones that no longer apply.
+            this.requiredFilled = function () {
+                var filled = true;
+                $(".dnnRequired").each(function () {
+                    var id = $(this).attr("id");
+                    var $input = $("#" + id.replace("val", "txt"));
+                    var $check = $("#" + id.replace("val", "chk"));
+                    if ($input.length) {
+                        if ($input.val().length > 0) {
+                            $(this).hide();
+                        } else if ($input.is(':visible')) {
+                            filled = false;
                         }
-                    });
+                    } else if ($check.length && !$check.is(':checked')) {
+                        filled = false;
+                    }
+                });
+                return filled;
+            };
+            //Continue is on when the form is complete, whatever order it was filled in.
+            this.submitting = false;
+            this.refreshContinue = function () {
+                if (installWizard.submitting) {
+                    return;
                 }
+                var password = $('#<%= txtPassword.ClientID %>').val();
+                var complete = installWizard.requiredFilled() && password !== '' && password === $('#<%= txtConfirmPassword.ClientID %>').val();
+                var check = installWizard.passwordCheck;
+                $("#continueLink").toggleClass('dnnDisabledAction', !(complete && check.value === password && check.valid));
+                if (complete && check.value !== password) {
+                    installWizard.checkPassword();
+                }
+            };
+            this.submitDone = function () {
+                installWizard.submitting = false;
+                installWizard.refreshContinue();
             };
             this.validateInput = function () {
                 var validated = true;
@@ -415,6 +466,7 @@
                         $('#databaseSetupType').find("input[value='standard']").attr("disabled", "true");
                         $('#databaseSetupType input:radio:checked').trigger('click');
                     }
+                    installWizard.refreshContinue();
                 });
                 PageMethods.ValidatePermissions(function (result) {
                     clearInterval(installWizard.checkPermissionIntervalId);
@@ -690,11 +742,21 @@
                 installWizard.validatePassword();
             });
 
+            //Every other box counts too. The second look is for rows that are still sliding away.
+            $('#installAccountInfo').on('input change', 'input, select', function () {
+                if ($('#<%= txtPassword.ClientID %>').val() === $('#<%= txtConfirmPassword.ClientID %>').val() && $('#<%= lblAdminInfoError.ClientID %>').text() === '<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("PasswordMismatch"))%>') {
+                    $('#<%= lblAdminInfoError.ClientID %>').text('');
+                }
+                installWizard.refreshContinue();
+                setTimeout(installWizard.refreshContinue, 350);
+            });
+
             //Next Step
             $('#<%= continueLink.ClientID %>').click(function () {
                 if (!$("#continueLink").hasClass('dnnDisabledAction')) {
                     $("#continueLink").addClass('dnnDisabledAction');
                     if (installWizard.confirmPasswords()) {
+                        installWizard.submitting = true;
                         installWizard.installInfo = {
                             username: $('#<%= txtUsername.ClientID %>')[0].value,
                             password: $('#<%= txtPassword.ClientID %>')[0].value,
@@ -752,16 +814,20 @@
                                         $('#<%= lblDatabaseInfoMsg.ClientID %>').addClass("promptMessageError");
                                         $('#<%= lblDatabaseInfoMsg.ClientID %>').text('<%= DotNetNuke.Services.Localization.Localization.GetSafeJSString(LocalizeString("DatabaseError"))%>');
                                         $('#<%= lblDatabaseError.ClientID %>').html(valid.Item2);
+                                        installWizard.submitDone();
                                     }
-                                    $("#continueLink").removeClass('dnnDisabledAction');
+                                }, function () {
+                                    clearInterval(installWizard.loadingIntervalId);
+                                    $('#<%= lblDatabaseInfoMsg.ClientID %>').text('');
+                                    installWizard.submitDone();
                                 });
                             } else {
                                 installWizard.validateInput();
                                 $('#<%= lblAccountInfoError.ClientID %>').text(result.Item2);
                                 $('#<%= lblAccountInfoError.ClientID %>').css('display', 'block');
-                                $("#continueLink").removeClass('dnnDisabledAction');
+                                installWizard.submitDone();
                             }
-                        });
+                        }, installWizard.submitDone);
                     }
                 } else {
                     installWizard.validateInput();

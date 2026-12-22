@@ -170,7 +170,20 @@ body #form1 .install .dnnFormItem :is(input[type=text],input[type=password],inpu
 body #form1 .install .dnnFormItem select { appearance:none; -webkit-appearance:none; padding-inline-end:40px; cursor:pointer; }
 body #form1 .install .dnnFormItem :is(input[type=text],input[type=password],input[type=email],select,textarea):hover { border-color:var(--muted); }
 body #form1 .install .dnnFormItem :is(input[type=text],input[type=password],input[type=email],select,textarea):focus { outline:none; border-color:var(--mrk-violet); box-shadow:var(--ring); background-color:var(--surface); }
-body #form1 .install .dnnFormItem input:invalid { background-color:var(--surface); }
+body #form1 .install .dnnFormItem input:is(:valid,:invalid) { background-color:var(--surface); color:var(--ink); }
+/* dnn.PasswordStrength.css paints checked boxes white with !important. Keep its mark, use the theme's surface. */
+body #form1 .install .dnnFormItem input:is(.validate-success,.matched,.validate-fail,.unmatched) { padding-right:42px; background-color:var(--surface) !important; background-position:right 14px center !important; }
+html[dir=rtl] body #form1 .install .dnnFormItem input:is(.validate-success,.matched,.validate-fail,.unmatched) { padding-right:14px; padding-left:42px; background-position:left 14px center !important; }
+body #form1 .install .dnnFormItem input:-webkit-autofill { -webkit-text-fill-color:var(--ink); caret-color:var(--ink); box-shadow:inset 0 0 0 100px var(--surface); }
+/* The password policy opens under its own box instead of covering the username. */
+body #form1 .install .password-strength-container .password-strength-tooltip { position:static; margin:8px 0; padding:12px 16px; border-radius:12px; background:var(--sunken); color:var(--text-2); font-size:13px; }
+body #form1 .install .password-strength-container .password-strength-tooltip::before { display:none; }
+body #form1 .install .password-strength-tooltip .password-strength-tooltip-content { width:auto !important; }
+body #form1 .install .password-strength-tooltip h2 { margin:0; padding:0; color:var(--ink); font-size:13px; line-height:1.5; text-align:start; }
+body #form1 .install .password-strength-tooltip ul { margin:8px 0 0; padding:0; }
+body #form1 .install .password-strength-tooltip li { margin:0; text-align:start; }
+body #form1 .install .confirm-password-tooltip { pointer-events:none; }
+body #form1 .install .dnnFormItem input:-webkit-autofill:focus { box-shadow:inset 0 0 0 100px var(--surface),var(--ring); }
 html[dir=rtl] body #form1 .install #txtWebsiteName { text-align:start; }
 body #form1 .install :is(#txtEmail,#txtDatabaseServerName,#txtDatabaseFilename,#txtDatabaseName,#txtDatabaseUsername) { direction:ltr; text-align:left; }
 html[dir=rtl] body #form1 .install :is(#txtEmail,#txtDatabaseServerName,#txtDatabaseFilename,#txtDatabaseName,#txtDatabaseUsername) { text-align:right; }
