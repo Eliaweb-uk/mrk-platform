@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>Sorğu</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>Prompt-ə xoş gəlmisiniz. Əmrlər siyahısını almaq üçün 'help' yazın</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>Sorğu</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>Prompt-ə xoş gəlmisiniz. Əmrlər siyahısını almaq üçün 'help' yazın</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>_Seçənəklər</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]' tələb olunur.</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>Əmr</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>Əmrlər</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>İzahat</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>Öyrənmə əmrləri</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>Bu Prompt üçün mövcud əmrlərin siyahısıdır.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>Əmrlər</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>Bax</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>Təsvir/Əsas Sintaksis</value>
+  </data>
+</root>

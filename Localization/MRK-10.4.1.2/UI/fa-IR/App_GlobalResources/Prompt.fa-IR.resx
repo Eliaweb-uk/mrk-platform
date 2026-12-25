@@ -34,7 +34,7 @@
    &lt;p&gt;این فهرست کاملی از همه اقدامات نیست، اما بیشتر آنها را پوشش می‌دهد...&lt;/p&gt;
 
    &lt;table class="table"&gt;
-     &lt;سر&gt;
+     &lt;thead&gt;
      &lt;tr&gt;
        &lt;th&gt;عمل&lt;/th&gt;
        &lt;th&gt;توضیح&lt;/th&gt;
@@ -52,7 +52,7 @@
        &lt;td class="mono"&gt;get&lt;/td&gt;
  &lt;td&gt;
         یک شی واحد را بازیابی می کند. اگر دستور به چندین شی منجر شود، فقط اولین شی پیدا شده بازیابی می شود. از آنجایی که این دستور روی یک آیتم عمل می کند، جزء مفرد است نه جمع:&lt;br&gt;
-        &lt;کد&gt;get-page&lt;/code&gt; &lt;کد&gt;get-pages&lt;/code&gt;
+        &lt;code&gt;get-page&lt;/code&gt; &lt;code&gt;get-pages&lt;/code&gt;
       &lt;/td&gt;
     &lt;/tr&gt;
     &lt;tr&gt;
@@ -99,7 +99,7 @@
   &lt;p&gt;نکته ای در مورد مولفه های جمع در مقابل مفرد: هر زمان که دستوری بتواند 1 یا چند مورد را داشته باشد، جزء جمع خواهد بود. به عنوان مثال &lt;code&gt;list-modules&lt;/code&gt;. هنگامی که دستور برای برگرداندن یک شی یا اولین شی طراحی شده است، آنگاه جزء مانند &lt;code&gt;get-module&lt;/code&gt;&lt;/p&gt;
 
   &lt;table class="table"&gt;
-    &lt;سر&gt;
+    &lt;thead&gt;
     &lt;tr&gt;
       &lt;th&gt;کامپوننت&lt;/th&gt;
       &lt;th&gt;توضیح&lt;/th&gt;
@@ -145,7 +145,7 @@
     &lt;em&gt;Prompt&lt;/em&gt; عملکردی شبیه به ترمینال، پوسته Bash، پوسته Windows CMD یا Powershell دارد. شما یک دستور را وارد کرده و &lt;code&gt;ENTER&lt;/code&gt; و کامپیوتر با نتیجه پاسخ می دهد. برای دستورات بسیار ساده مانند &lt;code&gt;help&lt;/code&gt; یا &lt;code&gt;list-modules&lt;/code&gt;، این تنها چیزی است که نیاز دارید. با این حال، برخی از دستورات ممکن است به داده های اضافی نیاز داشته باشند یا ممکن است به شما امکان ارائه گزینه های اضافی را بدهند.
   &lt;/p&gt;
   &lt;p&gt;
-    تعیین یک هدف یا زمینه برای یک دستور: برای دستوراتی که روی یک شی مانند یک کاربر عمل می کنند، یا نیاز به زمینه ای مانند یک صفحه دارند، شما به سادگی آن اطلاعات را بعد از دستور ارائه می کنید. به عنوان مثال، برای پیدا کردن کاربر &lt;em&gt;jsmith&lt;/em&gt; با استفاده از &lt;code&gt;get-user&lt;/code&gt; دستور، شما باید تایپ کنید: &lt;code&gt;get-user jsmith&lt;/code&gt; به دنبال آن &lt;کد&gt;ENTER&lt;/code&gt; کلید ارسال آن اگر پرچم‌ها را مشخص می‌کنید (به پاراگراف بعدی مراجعه کنید)، این پرچم‌ها باید &lt;em&gt;همیشه بعد از&lt;/em&gt; هدف/زمینه فرمان
+    تعیین یک هدف یا زمینه برای یک دستور: برای دستوراتی که روی یک شی مانند یک کاربر عمل می کنند، یا نیاز به زمینه ای مانند یک صفحه دارند، شما به سادگی آن اطلاعات را بعد از دستور ارائه می کنید. به عنوان مثال، برای پیدا کردن کاربر &lt;em&gt;jsmith&lt;/em&gt; با استفاده از &lt;code&gt;get-user&lt;/code&gt; دستور، شما باید تایپ کنید: &lt;code&gt;get-user jsmith&lt;/code&gt; به دنبال آن &lt;code&gt;ENTER&lt;/code&gt; کلید ارسال آن اگر پرچم‌ها را مشخص می‌کنید (به پاراگراف بعدی مراجعه کنید)، این پرچم‌ها باید &lt;em&gt;همیشه بعد از&lt;/em&gt; هدف/زمینه فرمان
   &lt;/p&gt;
   &lt;p&gt;
     تعیین گزینه‌ها برای دستورات: برخی از دستورات به داده‌های بیشتری نیاز دارند یا به شما اجازه می‌دهند اطلاعات پیکربندی اختیاری را مشخص کنید. در &lt;em&gt;Prompt&lt;/em&gt; ما اینها را &amp;quot;پرچم&amp;quot; می نامیم. اینها باید &lt;em&gt;بعد&lt;/em&gt; هر هدف/زمینه مورد نیاز دستور (به پاراگراف بالا مراجعه کنید) و &lt;em&gt;باید&lt;/em&gt; قبل از آن دو خط فاصله یا خط تیره قرار دهید (&lt;code&gt;--&lt;/code&gt;). بین خط تیره ها و نام پرچم نباید فاصله باشد. اگر پرچم نیاز به یک مقدار دارد، آن را بعد از پرچم اضافه می‌کنید.
@@ -153,13 +153,13 @@
   &lt;p&gt;
     به عنوان نمونه ای از استفاده از پرچم ها، &lt;code&gt;get-user&lt;/code&gt; فرمان به طور پیش فرض، نام کاربری کاربری را که می خواهید پیدا کنید، مشخص می کنید. با این حال، می توانید با آدرس ایمیل آنها نیز جستجو کنید. در آن صورت، از &lt;code&gt;--email&lt;/code&gt; پرچم. در اینجا نحوه استفاده از آن آمده است:
   &lt;/p&gt;
-  &lt;کد class="block"&gt;
+  &lt;code class="block"&gt;
     دریافت کاربر -- ایمیل jsmith@sample.com
   &lt;/code&gt;
   &lt;p&gt;
     اگر مقدار یک پرچم بیش از یک کلمه است، آن را در دو گیومه مانند زیر قرار دهید:
   &lt;/p&gt;
-  &lt;کد class="block"&gt;
+  &lt;code class="block"&gt;
     set-page -- عنوان "صفحه من"
   &lt;/code&gt;
 
@@ -230,7 +230,7 @@
         &lt;code class="block"&gt;list-modules --title Configure* --name Site*&lt;/code&gt;
         &lt;h4&gt;بازگشت&lt;/h4&gt;
         &lt;table class="command-result-tbl"&gt;
-            &lt;سر&gt;
+            &lt;thead&gt;
                 &lt;tr&gt;
                     &lt;th&gt;ModuleId&lt;/th&gt;
                     &lt;th&gt;عنوان&lt;/th&gt;
@@ -268,7 +268,7 @@
         &lt;code class="block"&gt;list-modules --deleted&lt;/code&gt;
         &lt;h4&gt;بازگشت&lt;/h4&gt;
         &lt;table class="command-result-tbl"&gt;
-            &lt;سر&gt;
+            &lt;thead&gt;
                 &lt;tr&gt;
                     &lt;th&gt;ModuleId&lt;/th&gt;
                     &lt;th&gt;عنوان&lt;/th&gt;
@@ -312,7 +312,7 @@
         &lt;code class="block"&gt;list-modules --deleted --name *HTML --title *that*&lt;/code&gt;
         &lt;h4&gt;بازگشت&lt;/h4&gt;
         &lt;table class="command-result-tbl"&gt;
-            &lt;سر&gt;
+            &lt;thead&gt;
                 &lt;tr&gt;
                     &lt;th&gt;ModuleId&lt;/th&gt;
                     &lt;th&gt;عنوان&lt;/th&gt;&lt;th&gt;پنجره&lt;/th&gt;
@@ -394,8 +394,8 @@
     &lt;h4&gt;نتایج&lt;/h4&gt;
     &lt;table class="command-result-tbl"&gt;
       &lt;tr&gt;&lt;td&gt;&lt;em&gt;[گزارش رویداد پاک شد]&lt;/em&gt;&lt;/td&gt;&lt;/tr&gt;
-    &lt;/table&gt;</value></data><data name="Prompt_Cls_Description.Text" xml:space="preserve"><value>کنسول Prompt را پاک می‌کند. &lt;کد&gt;cls&lt;/code&gt; یک میانبر برای &lt;a href="#clear-screen" class="dnn-prompt-cmd-insert"&gt;&lt;code&gt;clear-screen&lt;/code&gt;&lt;/a&gt; است</value></data><data name="Prompt_Echo_Description.Text" xml:space="preserve"><value>اولین آرگومان دریافتی را بازتاب می دهد</value></data><data name="Prompt_Exit_Description.Text" xml:space="preserve"><value>از کنسول Prompt خارج می شود.</value></data><data name="Prompt_GetHost_Description.Text" xml:space="preserve"><value>اطلاعات مربوط به نصب DNN را بازیابی می کند</value></data><data name="Prompt_GetHost_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دریافت اطلاعات در مورد نصب فعلی DNN&lt;/h4&gt;
-  &lt;کد class="block"&gt;
+    &lt;/table&gt;</value></data><data name="Prompt_Cls_Description.Text" xml:space="preserve"><value>کنسول Prompt را پاک می‌کند. &lt;code&gt;cls&lt;/code&gt; یک میانبر برای &lt;a href="#clear-screen" class="dnn-prompt-cmd-insert"&gt;&lt;code&gt;clear-screen&lt;/code&gt;&lt;/a&gt; است</value></data><data name="Prompt_Echo_Description.Text" xml:space="preserve"><value>اولین آرگومان دریافتی را بازتاب می دهد</value></data><data name="Prompt_Exit_Description.Text" xml:space="preserve"><value>از کنسول Prompt خارج می شود.</value></data><data name="Prompt_GetHost_Description.Text" xml:space="preserve"><value>اطلاعات مربوط به نصب DNN را بازیابی می کند</value></data><data name="Prompt_GetHost_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دریافت اطلاعات در مورد نصب فعلی DNN&lt;/h4&gt;
+  &lt;code class="block"&gt;
     میزبان
   &lt;/code&gt;
   &lt;h4&gt;نتایج&lt;/h4&gt;
@@ -475,7 +475,7 @@
       &lt;td&gt;1&lt;/td&gt;
     &lt;/tr&gt;
   &lt;/table&gt;</value></data><data name="Prompt_GetPortal_Description.Text" xml:space="preserve"><value>اطلاعات اولیه در مورد پورتال فعلی یا پورتال مشخص شده را بازیابی می کند</value></data><data name="Prompt_GetPortal_FlagId.Text" xml:space="preserve"><value>شناسه پورتال برای دریافت اطلاعات. فقط میزبان می‌تواند اطلاعات پورتال‌هایی غیر از فعلی را دریافت کند.</value></data><data name="Prompt_GetPortal_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دریافت اطلاعات در پورتال فعلی&lt;/h4&gt;
-  &lt;کد class="block"&gt;
+  &lt;code class="block"&gt;
     دریافت پورتال
   &lt;/code&gt;
   &lt;h4&gt;نتایج&lt;/h4&gt;
@@ -541,7 +541,7 @@
       &lt;td&gt;en-US&lt;/td&gt;
     &lt;/tr&gt;
   &lt;/table&gt;</value></data><data name="Prompt_GetSite_Description.Text" xml:space="preserve"><value>اطلاعات اولیه در مورد پورتال فعلی یا پورتال مشخص شده را بازیابی می کند</value></data><data name="Prompt_GetSite_FlagId.Text" xml:space="preserve"><value>شناسه سایت برای دریافت اطلاعات. فقط میزبان می‌تواند اطلاعات پورتال‌هایی غیر از فعلی را دریافت کند.</value></data><data name="Prompt_GetSite_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;دریافت اطلاعات در پورتال فعلی&lt;/h4&gt;
-  &lt;کد class="block"&gt;
+  &lt;code class="block"&gt;
     دریافت پورتال
   &lt;/code&gt;
   &lt;h4&gt;نتایج&lt;/h4&gt;
@@ -606,16 +606,16 @@
       &lt;td&gt;:&lt;/td&gt;
       &lt;td&gt;en-US&lt;/td&gt;
     &lt;/tr&gt;
-  &lt;/table&gt;</value></data><data name="Prompt_ListCommands_Description.Text" xml:space="preserve"><value>همه دستورات را فهرست می‌کند.</value></data><data name="Prompt_ListPortals_Description.Text" xml:space="preserve"><value>لیستی از پورتال‌ها را برای نصب DNN فعلی بازیابی می‌کند</value></data><data name="Prompt_ListSites_Description.Text" xml:space="preserve"><value>لیستی از پورتال‌ها را برای نصب DNN فعلی بازیابی می‌کند</value></data><data name="Prompt_Reload_Description.Text" xml:space="preserve"><value>صفحه فعلی را دوباره بارگیری می‌کند</value></data><data name="Prompt_PagingMessage.Text" xml:space="preserve"><value>صفحه {0} از {1}.</value></data><data name="Prompt_PagingMessageWithLoad.Text" xml:space="preserve"><value>صفحه {0} از {1}. برای بارگیری صفحه بعدی، هر کلیدی را فشار دهید. CTRL + X را برای پایان فشار دهید.</value></data><data name="Help_Default.Text" xml:space="preserve"><value>پیش فرض</value></data><data name="Help_Description.Text" xml:space="preserve"><value>توضیحات</value></data><data name="Help_Flag.Text" xml:space="preserve"><value>پرچم</value></data><data name="Help_Options.Text" xml:space="preserve"><value>گزینه ها</value></data><data name="Help_Required.Text" xml:space="preserve"><value>الزامی</value></data><data name="Help_Type.Text" xml:space="preserve"><value>نوع</value></data><data name="Prompt_GeneralCategory.Text" xml:space="preserve"><value>فرمان‌های عمومی</value></data><data name="Prompt_HostCategory.Text" xml:space="preserve"><value>فرمانهای میزبان</value></data><data name="Prompt_ModulesCategory.Text" xml:space="preserve"><value>فرمان های ماژول</value></data><data name="Prompt_PortalCategory.Text" xml:space="preserve"><value>فرمانهای پورتال</value></data><data name="Prompt_Help_Command.Text" xml:space="preserve"><value>فرمان</value></data><data name="Prompt_Help_Commands.Text" xml:space="preserve"><value>فرمان‌ها</value></data><data name="Prompt_Help_Description.Text" xml:space="preserve"><value>شرح</value></data><data name="Prompt_Help_Learn.Text" xml:space="preserve"><value>فرمانهای دستورات یادگیری</value></data><data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve"><value>در اینجا لیستی از دستورات موجود برای Prompt وجود دارد.</value></data><data name="Prompt_Help_PromptCommands.Text" xml:space="preserve"><value>دستورات اعلان</value></data><data name="Prompt_Help_SeeAlso.Text" xml:space="preserve"><value>همچنین ببینید</value></data><data name="Prompt_Help_Syntax.Text" xml:space="preserve"><value>نمای کلی/ نحو اساسی</value></data><data name="Prompt_ClearCache_Error.Text" xml:space="preserve"><value>هنگام تلاش برای پاک کردن حافظه پنهان خطایی روی داد.</value></data><data name="Prompt_ClearCache_Success.Text" xml:space="preserve"><value>حافظه پنهان پاک شد.</value></data><data name="Prompt_ClearLog_Error.Text" xml:space="preserve"><value>هنگام تلاش برای پاک کردن گزارش رویداد خطایی روی داد.</value></data><data name="Prompt_ClearLog_Success.Text" xml:space="preserve"><value>گزارش رویداد پاک شد.</value></data><data name="Prompt_Echo_Nothing.Text" xml:space="preserve"><value>چیزی برای بازتاب دادن وجود ندارد</value></data><data name="Prompt_Echo_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;&lt;/h4&gt;</value></data><data name="Prompt_FlagIsRequired.Text" xml:space="preserve"><value>گزینهٔ '[0]' الزامی است.</value></data><data name="Prompt_GetHost_Unauthorized.Text" xml:space="preserve"><value>شما مجوز دسترسی به این عملکرد را ندارید.</value></data><data name="Prompt_GetHost__NoArgs.Text" xml:space="preserve"><value>فرمان get-host هیچ آرگومان یا پرچمی را نمی گیرد.</value></data><data name="Prompt_GetHost_OkMessage.Text" xml:space="preserve"><value>فرمان get-host با موفقیت اجرا شد.</value></data><data name="Prompt_GetPortal_NoArgs.Text" xml:space="preserve"><value>فرمان get-portal هیچ آرگومان یا پرچمی را نمی گیرد.</value></data><data name="Prompt_GetPortal_NotFound.Text" xml:space="preserve"><value>سایتی با شناسهٔ {0} پیدا نشد.</value></data><data name="Prompt_GetPortal_Found.Text" xml:space="preserve"><value>پورتال "{0}" پیدا شد.</value></data><data name="Prompt_ListCommands_Error.Text" xml:space="preserve"><value>هنگام تلاش برای فهرست کردن دستورات خطایی روی داد.</value></data><data name="Prompt_ListCommands_Found.Text" xml:space="preserve"><value>دستورهای {0} پیدا شد.</value></data><data name="Prompt_ListCommands_H_Description.Text" xml:space="preserve"><value>شرح</value></data><data name="Prompt_ListCommands_H_Name.Text" xml:space="preserve"><value>نام</value></data><data name="Prompt_ListCommands_H_Version.Text" xml:space="preserve"><value>نسخه</value></data><data name="Prompt_ListCommands__H_Category.Text" xml:space="preserve"><value>دسته</value></data><data name="Prompt_ListPortals_NoArgs.Text" xml:space="preserve"><value>فرمان list-portal هیچ آرگومان یا پرچمی را نمی گیرد</value></data><data name="Prompt_ListPortals_Results.Text" xml:space="preserve"><value>«{0}» پورتال{1} یافت شد.</value></data><data name="Prompt_SetMode_Description.Text" xml:space="preserve"><value> حالت مشاهده DNN را تنظیم می کند. این کار مانند کلیک روی گزینه‌های مناسب در نوار کنترل DNN است.</value></data><data name="Prompt_SetMode_FlagMode.Text" xml:space="preserve"><value>یکی از سه حالت مشاهده: &lt;code&gt;ویرایش&lt;/code&gt;، &lt;code&gt;layout&lt;/code&gt;، یا &lt;code&gt;نمایش&lt;/code&gt;. لازم نیست مشخص کنید
+  &lt;/table&gt;</value></data><data name="Prompt_ListCommands_Description.Text" xml:space="preserve"><value>همه دستورات را فهرست می‌کند.</value></data><data name="Prompt_ListPortals_Description.Text" xml:space="preserve"><value>لیستی از پورتال‌ها را برای نصب DNN فعلی بازیابی می‌کند</value></data><data name="Prompt_ListSites_Description.Text" xml:space="preserve"><value>لیستی از پورتال‌ها را برای نصب DNN فعلی بازیابی می‌کند</value></data><data name="Prompt_Reload_Description.Text" xml:space="preserve"><value>صفحه فعلی را دوباره بارگیری می‌کند</value></data><data name="Prompt_PagingMessage.Text" xml:space="preserve"><value>صفحه {0} از {1}.</value></data><data name="Prompt_PagingMessageWithLoad.Text" xml:space="preserve"><value>صفحه {0} از {1}. برای بارگیری صفحه بعدی، هر کلیدی را فشار دهید. CTRL + X را برای پایان فشار دهید.</value></data><data name="Help_Default.Text" xml:space="preserve"><value>پیش فرض</value></data><data name="Help_Description.Text" xml:space="preserve"><value>توضیحات</value></data><data name="Help_Flag.Text" xml:space="preserve"><value>پرچم</value></data><data name="Help_Options.Text" xml:space="preserve"><value>گزینه ها</value></data><data name="Help_Required.Text" xml:space="preserve"><value>الزامی</value></data><data name="Help_Type.Text" xml:space="preserve"><value>نوع</value></data><data name="Prompt_GeneralCategory.Text" xml:space="preserve"><value>فرمان‌های عمومی</value></data><data name="Prompt_HostCategory.Text" xml:space="preserve"><value>فرمانهای میزبان</value></data><data name="Prompt_ModulesCategory.Text" xml:space="preserve"><value>فرمان های ماژول</value></data><data name="Prompt_PortalCategory.Text" xml:space="preserve"><value>فرمانهای پورتال</value></data><data name="Prompt_Help_Command.Text" xml:space="preserve"><value>دستور</value></data><data name="Prompt_Help_Commands.Text" xml:space="preserve"><value>دستورها</value></data><data name="Prompt_Help_Description.Text" xml:space="preserve"><value>شرح</value></data><data name="Prompt_Help_Learn.Text" xml:space="preserve"><value>آموزش دستورهای Prompt</value></data><data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve"><value>دستورهایی که می‌توانید در Prompt اجرا کنید:</value></data><data name="Prompt_Help_PromptCommands.Text" xml:space="preserve"><value>دستورهای Prompt</value></data><data name="Prompt_Help_SeeAlso.Text" xml:space="preserve"><value>همچنین ببینید</value></data><data name="Prompt_Help_Syntax.Text" xml:space="preserve"><value>آشنایی و نحوهٔ نوشتن دستور</value></data><data name="Prompt_ClearCache_Error.Text" xml:space="preserve"><value>هنگام تلاش برای پاک کردن حافظه پنهان خطایی روی داد.</value></data><data name="Prompt_ClearCache_Success.Text" xml:space="preserve"><value>حافظه پنهان پاک شد.</value></data><data name="Prompt_ClearLog_Error.Text" xml:space="preserve"><value>هنگام تلاش برای پاک کردن گزارش رویداد خطایی روی داد.</value></data><data name="Prompt_ClearLog_Success.Text" xml:space="preserve"><value>گزارش رویداد پاک شد.</value></data><data name="Prompt_Echo_Nothing.Text" xml:space="preserve"><value>چیزی برای بازتاب دادن وجود ندارد</value></data><data name="Prompt_Echo_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;&lt;/h4&gt;</value></data><data name="Prompt_FlagIsRequired.Text" xml:space="preserve"><value>گزینهٔ '[0]' الزامی است.</value></data><data name="Prompt_GetHost_Unauthorized.Text" xml:space="preserve"><value>شما مجوز دسترسی به این عملکرد را ندارید.</value></data><data name="Prompt_GetHost__NoArgs.Text" xml:space="preserve"><value>فرمان get-host هیچ آرگومان یا پرچمی را نمی گیرد.</value></data><data name="Prompt_GetHost_OkMessage.Text" xml:space="preserve"><value>فرمان get-host با موفقیت اجرا شد.</value></data><data name="Prompt_GetPortal_NoArgs.Text" xml:space="preserve"><value>فرمان get-portal هیچ آرگومان یا پرچمی را نمی گیرد.</value></data><data name="Prompt_GetPortal_NotFound.Text" xml:space="preserve"><value>سایتی با شناسهٔ {0} پیدا نشد.</value></data><data name="Prompt_GetPortal_Found.Text" xml:space="preserve"><value>پورتال "{0}" پیدا شد.</value></data><data name="Prompt_ListCommands_Error.Text" xml:space="preserve"><value>هنگام تلاش برای فهرست کردن دستورات خطایی روی داد.</value></data><data name="Prompt_ListCommands_Found.Text" xml:space="preserve"><value>دستورهای {0} پیدا شد.</value></data><data name="Prompt_ListCommands_H_Description.Text" xml:space="preserve"><value>شرح</value></data><data name="Prompt_ListCommands_H_Name.Text" xml:space="preserve"><value>نام</value></data><data name="Prompt_ListCommands_H_Version.Text" xml:space="preserve"><value>نسخه</value></data><data name="Prompt_ListCommands__H_Category.Text" xml:space="preserve"><value>دسته</value></data><data name="Prompt_ListPortals_NoArgs.Text" xml:space="preserve"><value>فرمان list-portal هیچ آرگومان یا پرچمی را نمی گیرد</value></data><data name="Prompt_ListPortals_Results.Text" xml:space="preserve"><value>«{0}» پورتال{1} یافت شد.</value></data><data name="Prompt_SetMode_Description.Text" xml:space="preserve"><value> حالت مشاهده DNN را تنظیم می کند. این کار مانند کلیک روی گزینه‌های مناسب در نوار کنترل DNN است.</value></data><data name="Prompt_SetMode_FlagMode.Text" xml:space="preserve"><value>یکی از سه حالت مشاهده: &lt;code&gt;ویرایش&lt;/code&gt;، &lt;code&gt;layout&lt;/code&gt;، یا &lt;code&gt;نمایش&lt;/code&gt;. لازم نیست مشخص کنید
           &lt;span class="mono"&gt;--mode&lt;/span&gt; به صراحت پرچم گذاری کنید به سادگی یکی از مقادیر حالت view را بعد از دستور تایپ کنید.</value></data><data name="Prompt_SetMode_ResultHtml.Text" xml:space="preserve"><value>&lt;div&gt;
     &lt;h4&gt;تغییر حالت مشاهده DNN&lt;/h4&gt;
-    &lt;کد class="block"&gt;
+    &lt;code class="block"&gt;
       چیدمان حالت تنظیمی
     &lt;/code&gt; یا
-    &lt;کد class="block"&gt;
+    &lt;code class="block"&gt;
       نمای حالت تنظیم
     &lt;/code&gt; یا
-    &lt;کد class="block"&gt;
+    &lt;code class="block"&gt;
       ویرایش حالت تنظیم
     &lt;/code&gt;
   &lt;/div&gt;</value></data><data name="Prompt_UserRestart_Error.Text" xml:space="preserve"><value>هنگام تلاش برای راه اندازی مجدد برنامه خطایی روی داد.</value></data><data name="Prompt_UserRestart_Success.Text" xml:space="preserve"><value>برنامه راه اندازی مجدد شد</value></data><data name="Prompt_CopyModule_ResultHtml.Text" xml:space="preserve"><value>&lt;h4&gt;کپی یک ماژول از یک صفحه به صفحه دیگر&lt;/h4&gt;
@@ -666,4 +666,18 @@
     &lt;table class="command-result-tbl"&gt;
       &lt;tr&gt;&lt;td&gt;برنامه راه اندازی مجدد شد&lt;/td&gt;&lt;/tr&gt;
       &lt;tr&gt;&lt;td&gt;بارگیری مجدد در 3 ثانیه&lt;/td&gt;&lt;/tr&gt;
-    &lt;/table&gt;</value></data><data name="Prompt_ListServices_ImplementationFactory.Text" xml:space="preserve"><value>&lt;em&gt; { Factory Method } &lt;/em&gt;</value></data><data name="Prompt_ListServices_ImplementationInstance.Text" xml:space="preserve"><value>&lt;em&gt; { نمونه خاص } &lt;/em&gt;</value></data><data name="Prompt_ListServices_None.Text" xml:space="preserve"><value>&lt;em&gt; { هیچ } &lt;/em&gt;</value></data><data name="Prompt_ListServices_Unauthorized.Text" xml:space="preserve"><value>شما مجوز دسترسی به این عملکرد را ندارید.</value></data></root>
+    &lt;/table&gt;</value></data><data name="Prompt_ListServices_ImplementationFactory.Text" xml:space="preserve"><value>&lt;em&gt; { Factory Method } &lt;/em&gt;</value></data><data name="Prompt_ListServices_ImplementationInstance.Text" xml:space="preserve"><value>&lt;em&gt; { نمونه خاص } &lt;/em&gt;</value></data><data name="Prompt_ListServices_None.Text" xml:space="preserve"><value>&lt;em&gt; { هیچ } &lt;/em&gt;</value></data><data name="Prompt_ListServices_Unauthorized.Text" xml:space="preserve"><value>شما مجوز دسترسی به این عملکرد را ندارید.</value></data>
+  <data name="Prompt_DebugCategory.Text" xml:space="preserve">
+    <value>دستورهای اشکال‌زدایی</value>
+  </data>
+  <data name="Prompt_ListServices_Description.Text" xml:space="preserve">
+    <value>سرویس‌های ثبت‌شده در مخزن تزریق وابستگی را فهرست می‌کند. فقط برای مدیر کل.</value>
+  </data>
+  <data name="Prompt_ListServices_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;section class="dnn-prompt-inline-help"&gt;
+  &lt;p class="lead"&gt;همهٔ سرویس‌هایی را که سایت و ماژول‌ها برای تزریق وابستگی ثبت کرده‌اند، همراه با طول عمر و پیاده‌سازی، فهرست می‌کند. فقط مدیر کل می‌تواند آن را اجرا کند.&lt;/p&gt;
+  &lt;h4&gt;نحوهٔ استفاده&lt;/h4&gt;
+  &lt;pre&gt;&lt;code&gt;list-services&lt;/code&gt;&lt;/pre&gt;
+&lt;/section&gt;</value>
+  </data>
+</root>

@@ -24,9 +24,13 @@ select.add("Portals/_default/Skins/Aperture/css/skin.min.css")
 # R5: base English text for the breached-password message (PasswordBreached.Text).
 select.add("App_GlobalResources/SharedResources.resx")
 select.add("DesktopModules/Admin/Dnn.PersonaBar/index.html")
+# Base English texts of the Prompt help.
+select.add("App_GlobalResources/Prompt.resx")
 select={n.casefold() for n in select}
 doc=ET.Element("dotnetnuke",{"type":"Package","version":"5.0"})
-p=ET.SubElement(ET.SubElement(doc,"packages"),"package",{"name":"Eliaweb.MRK.Platform","version":release["platformVersion"],"type":"Library","isSystem":"true"})
+# The package version must be the four-part file version. DNN stores only three parts (10.4.1), and an installer that
+# does not set RepairInstall runs the components only if the package version is higher than the stored one.
+p=ET.SubElement(ET.SubElement(doc,"packages"),"package",{"name":"Eliaweb.MRK.Platform","version":version,"type":"Library","isSystem":"true"})
 ET.SubElement(p,"friendlyName").text="MRK Platform (DNN) · Eliaweb R"+str(release["editionRevision"])
 ET.SubElement(p,"description").text="Maintenance update for an existing MRK Platform (DNN) 10.4.1 site."
 owner=ET.SubElement(p,"owner")
@@ -39,6 +43,10 @@ ET.SubElement(deps,"dependency",{"type":"CoreVersion"}).text=release["platformVe
 components=ET.SubElement(p,"components")
 resources=ET.SubElement(ET.SubElement(components,"component",{"type":"ResourceFile"}),"resourceFiles")
 ET.SubElement(ET.SubElement(resources,"resourceFile"),"name").text="MRK.Platform.Resources.zip"
+# DNN registers assemblies with three-part versions, so the Assembly component skips 10.4.1.x over 10.4.1.y (without
+# RepairInstall). The File component copies the platform's own DLLs on every install route; the Assembly component after
+# it keeps the registration. Microsoft's Web API DLLs stay out of it, so a newer copy on the site is never replaced.
+forced=ET.SubElement(ET.SubElement(components,"component",{"type":"File"}),"files")
 assemblies=ET.SubElement(ET.SubElement(components,"component",{"type":"Assembly"}),"assemblies")
 # DNN registers package versions for CKEditor and three-part file versions for platform libraries.
 registered={"DotNetNuke":version,"DotNetNuke.Web":version,"DotNetNuke.HttpModules":version,"DotNetNuke.Website":version,"Dnn.PersonaBar.Extensions":version,"Dnn.PersonaBar.Library":version,
@@ -55,6 +63,13 @@ with ZipFile(artifacts/(prefix+"Upgrade.zip")) as source, ZipFile(tmp,"w",ZIP_DE
             if key in select or (key.startswith("desktopmodules/admin/dnn.personabar") and (key.endswith((".css","eliaweb-mark.png","mrk-eliaweb.svg","/scripts/mrk-pbt.js")) or key.startswith("desktopmodules/admin/dnn.personabar/modules/mrk.eliaweb/"))) or (key.startswith("licenses/") and key.endswith(".txt")):
                 files.writestr(name,source.read(name))
                 select.discard(key)
+        # The Persona Bar copy of the Prompt texts exists only inside the nested extensions package.
+        nested=[n for n in source.namelist() if n.casefold().startswith("install/") and Path(n).name.startswith("Dnn.PersonaBar.Extensions_")]
+        if len(nested)!=1:raise ValueError("Persona Bar extensions package: "+str(nested))
+        with ZipFile(BytesIO(source.read(nested[0]))) as outer:
+            inner=next(n for n in outer.namelist() if Path(n).name.casefold()=="resources.zip")
+            with ZipFile(BytesIO(outer.read(inner))) as extension:
+                files.writestr("DesktopModules/Admin/Dnn.PersonaBar/Modules/Dnn.Prompt/App_LocalResources/Prompt.resx",extension.read("Dnn.Prompt/App_LocalResources/Prompt.resx"))
     if select:raise ValueError("Missing resources: "+str(sorted(select)))
     package.writestr("MRK.Platform.Resources.zip",payload.getvalue())
     package.writestr("License.txt",source.read("LICENSE"))
@@ -64,6 +79,10 @@ with ZipFile(artifacts/(prefix+"Upgrade.zip")) as source, ZipFile(tmp,"w",ZIP_DE
         node=ET.SubElement(assemblies,"assembly")
         for tag,text in (("name",filename),("path","bin"),("version",v)):
             ET.SubElement(node,tag).text=text
+        if not name.startswith("System."):
+            node=ET.SubElement(forced,"file")
+            for tag,text in (("path","bin"),("name",filename),("version",v)):
+                ET.SubElement(node,tag).text=text
         package.writestr("bin/"+filename,source.read("bin/"+filename))
     # Switch the site to the Argon2id membership provider after the assemblies are in bin.
     # Existing SHA hashes keep working and are upgraded at each user's next sign-in.

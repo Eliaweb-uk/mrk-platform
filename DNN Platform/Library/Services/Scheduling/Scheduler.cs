@@ -45,6 +45,9 @@ namespace DotNetNuke.Services.Scheduling
             private static readonly ReaderWriterLockSlim StatusLock = new ReaderWriterLockSlim();
             private static readonly char[] ServerSeparator = [',',];
 
+            // MRK: set by Halt, so that the waits in Start end at once when the application shuts down.
+            private static readonly ManualResetEvent StopSignal = new ManualResetEvent(false);
+
             // This is the heart of the scheduler mechanism.
             // This class manages running new events according
             // to the schedule.
@@ -63,6 +66,9 @@ namespace DotNetNuke.Services.Scheduling
             // the scheduler stops running.
             private static bool forceReloadSchedule;
             private static bool debug;
+
+            // MRK: the thread that is inside Start now, or null.
+            private static Thread startThread;
 
             private static int numberOfProcessGroups;
 
@@ -408,6 +414,16 @@ namespace DotNetNuke.Services.Scheduling
                 var currentStatus = GetScheduleStatus();
                 if (currentStatus == ScheduleStatus.NOT_SET || currentStatus == ScheduleStatus.STOPPED)
                 {
+                    // MRK: the thread may still be in its start delay, or in the long wait after an error. Without this it kept the
+                    // old application in memory for up to 10 minutes after a restart.
+                    var thread = Volatile.Read(ref startThread);
+                    if (thread != null && thread != Thread.CurrentThread)
+                    {
+                        KeepRunning = false;
+                        StopSignal.Set();
+                        thread.Join(TimeSpan.FromSeconds(10));
+                    }
+
                     return;
                 }
 
@@ -417,17 +433,26 @@ namespace DotNetNuke.Services.Scheduling
                 LogController.Instance.AddLog(log);
 
                 KeepRunning = false;
+                StopSignal.Set();
 
                 // wait for up to 120 seconds for thread
                 // to shut down
                 for (int i = 0; i <= 120; i++)
                 {
-                    if (GetScheduleStatus() == ScheduleStatus.STOPPED)
+                    currentStatus = GetScheduleStatus();
+                    if (currentStatus == ScheduleStatus.STOPPED)
                     {
                         return;
                     }
 
-                    Thread.Sleep(1000);
+                    // MRK: in request mode no scheduler thread is left between two requests, so nobody sets STOPPED. Without this
+                    // every shutdown waited two minutes here. Tasks that still run get the time they need, as before.
+                    if (Volatile.Read(ref startThread) == null && Volatile.Read(ref activeThreadCount) <= 0)
+                    {
+                        break;
+                    }
+
+                    Thread.Sleep(i == 0 ? 100 : 1000);
                 }
 
                 activeThreadCount = 0;
@@ -661,6 +686,9 @@ namespace DotNetNuke.Services.Scheduling
             {
                 try
                 {
+                    StopSignal.Reset();
+                    Volatile.Write(ref startThread, Thread.CurrentThread);
+
                     AppDomain.CurrentDomain.SetPrincipalPolicy(PrincipalPolicy.WindowsPrincipal);
 
                     activeThreadCount = 0;
@@ -685,7 +713,7 @@ namespace DotNetNuke.Services.Scheduling
                                     return;
                                 }
 
-                                Thread.Sleep(1000);
+                                StopSignal.WaitOne(1000);
                                 continue;
                             }
 
@@ -744,7 +772,7 @@ namespace DotNetNuke.Services.Scheduling
                                     // Wait for 10 minutes so we don't fill up the logs
                                     if (KeepRunning)
                                     {
-                                        Thread.Sleep(TimeSpan.FromMinutes(10));
+                                        StopSignal.WaitOne(TimeSpan.FromMinutes(10));
                                     }
                                     else
                                     {
@@ -756,7 +784,7 @@ namespace DotNetNuke.Services.Scheduling
                                     // Wait for 10 seconds to avoid cpu overutilization
                                     if (KeepRunning)
                                     {
-                                        Thread.Sleep(TimeSpan.FromSeconds(10));
+                                        StopSignal.WaitOne(TimeSpan.FromSeconds(10));
                                     }
                                     else
                                     {
@@ -780,7 +808,7 @@ namespace DotNetNuke.Services.Scheduling
                                 if (refreshQueueSchedule == false)
                                 {
                                     SetScheduleStatus(ScheduleStatus.WAITING_FOR_OPEN_THREAD);
-                                    Thread.Sleep(10000); // sleep for 10 seconds
+                                    StopSignal.WaitOne(10000); // sleep for 10 seconds
                                 }
                             }
                             else
@@ -788,12 +816,17 @@ namespace DotNetNuke.Services.Scheduling
                                 return;
                             }
                         }
+                        catch (ThreadAbortException)
+                        {
+                            // MRK: the application is unloading. Let the thread end; the runtime raises the abort again after this block.
+                            return;
+                        }
                         catch (Exception exc)
                         {
                             Exceptions.Exceptions.ProcessSchedulerException(exc);
 
                             // sleep for 10 minutes
-                            Thread.Sleep(600000);
+                            StopSignal.WaitOne(TimeSpan.FromMinutes(10));
                         }
                     }
                 }
@@ -807,6 +840,8 @@ namespace DotNetNuke.Services.Scheduling
                     {
                         SetScheduleStatus(ScheduleStatus.WAITING_FOR_REQUEST);
                     }
+
+                    Interlocked.CompareExchange(ref startThread, null, Thread.CurrentThread);
 
                     if (SchedulingProvider.SchedulerMode != SchedulerMode.REQUEST_METHOD || debug)
                     {

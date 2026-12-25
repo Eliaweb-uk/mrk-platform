@@ -672,4 +672,18 @@
     &lt;table class="command-result-tbl"&gt;
       &lt;tr&gt;&lt;td&gt;Application restarted&lt;/td&gt;&lt;/tr&gt;
       &lt;tr&gt;&lt;td&gt;Reloading in 3 seconds&lt;/td&gt;&lt;/tr&gt;
-    &lt;/table&gt;</value></data><data name="Prompt_ListServices_ImplementationFactory.Text" xml:space="preserve"><value>&lt;em&gt; { Factory Method } &lt;/em&gt;</value></data><data name="Prompt_ListServices_ImplementationInstance.Text" xml:space="preserve"><value>&lt;em&gt; { Specific Instance } &lt;/em&gt;</value></data><data name="Prompt_ListServices_None.Text" xml:space="preserve"><value>&lt;em&gt; { None } &lt;/em&gt;</value></data><data name="Prompt_ListServices_Unauthorized.Text" xml:space="preserve"><value>You do not have authorization to access this functionality.</value></data></root>
+    &lt;/table&gt;</value></data><data name="Prompt_ListServices_ImplementationFactory.Text" xml:space="preserve"><value>&lt;em&gt; { Factory Method } &lt;/em&gt;</value></data><data name="Prompt_ListServices_ImplementationInstance.Text" xml:space="preserve"><value>&lt;em&gt; { Specific Instance } &lt;/em&gt;</value></data><data name="Prompt_ListServices_None.Text" xml:space="preserve"><value>&lt;em&gt; { None } &lt;/em&gt;</value></data><data name="Prompt_ListServices_Unauthorized.Text" xml:space="preserve"><value>You do not have authorization to access this functionality.</value></data>
+  <data name="Prompt_DebugCategory.Text" xml:space="preserve">
+    <value>Debug Commands</value>
+  </data>
+  <data name="Prompt_ListServices_Description.Text" xml:space="preserve">
+    <value>Lists the services registered in the dependency injection container. Super users only.</value>
+  </data>
+  <data name="Prompt_ListServices_ResultHtml.Text" xml:space="preserve">
+    <value>&lt;section class="dnn-prompt-inline-help"&gt;
+  &lt;p class="lead"&gt;Lists every service that the site and its modules registered for dependency injection, with its lifetime and implementation. Only a super user can run it.&lt;/p&gt;
+  &lt;h4&gt;Usage&lt;/h4&gt;
+  &lt;pre&gt;&lt;code&gt;list-services&lt;/code&gt;&lt;/pre&gt;
+&lt;/section&gt;</value>
+  </data>
+</root>

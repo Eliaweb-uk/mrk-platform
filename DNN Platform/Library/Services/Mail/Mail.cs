@@ -27,6 +27,13 @@ namespace DotNetNuke.Services.Mail
     /// <summary>Email utility class.</summary>
     public partial class Mail
     {
+        private static readonly Regex InvisibleHtmlRegex = new Regex(@"<!--.*?-->|<(head|style|script|title)\b[^>]*>.*?</\1\s*>", RegexOptions.Compiled | RegexOptions.IgnoreCase | RegexOptions.Singleline);
+        private static readonly Regex LineEndTagRegex = new Regex(@"<(?:br|hr|/p|/div|/h[1-6]|/li|/ul|/ol|/tr|/table|/blockquote)\b[^>]*>", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+        private static readonly Regex TableCellEndRegex = new Regex(@"</t[dh]\s*>", RegexOptions.Compiled | RegexOptions.IgnoreCase);
+        private static readonly Regex SpacesRegex = new Regex(@"[ \t\u00A0]+", RegexOptions.Compiled);
+        private static readonly Regex SpacesAroundLineEndRegex = new Regex(@" ?\n ?", RegexOptions.Compiled);
+        private static readonly Regex EmptyLinesRegex = new Regex(@"\n{3,}", RegexOptions.Compiled);
+
         public static string ConvertToText(string sHTML)
         {
             var formattedHtml = HtmlUtils.FormatText(sHTML, true);
@@ -732,6 +739,27 @@ namespace DotNetNuke.Services.Mail
             }
 
             return MailProvider.Instance().SendMail(mailInfo, smtpInfo);
+        }
+
+        /// <summary>Creates the plain text version of an HTML message: readable lines, without styles, tags and HTML entities.</summary>
+        /// <param name="html">The HTML body of the message.</param>
+        /// <returns>The text for the <c>text/plain</c> part of the message.</returns>
+        internal static string ConvertHtmlBodyToText(string html)
+        {
+            if (!HtmlUtils.IsHtml(html))
+            {
+                return ConvertToText(html);
+            }
+
+            var text = InvisibleHtmlRegex.Replace(html, string.Empty);
+            text = HtmlUtils.StripWhiteSpace(text, true) ?? string.Empty;
+            text = LineEndTagRegex.Replace(text, "\n");
+            text = TableCellEndRegex.Replace(text, " ");
+            text = HttpUtility.HtmlDecode(HtmlUtils.StripTags(text, false));
+            text = SpacesRegex.Replace(text, " ");
+            text = SpacesAroundLineEndRegex.Replace(text, "\n");
+            text = EmptyLinesRegex.Replace(text, "\n\n");
+            return text.Trim().Replace("\n", Environment.NewLine);
         }
 
         private static List<MailAttachment> ConvertAttachments(List<Attachment> attachments)

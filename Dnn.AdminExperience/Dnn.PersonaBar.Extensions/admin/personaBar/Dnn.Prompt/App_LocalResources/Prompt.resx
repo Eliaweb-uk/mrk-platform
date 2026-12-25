@@ -123,4 +123,37 @@
   <data name="PromptGreeting.Text" xml:space="preserve">
     <value>Welcome to Prompt. Type 'help' to get a list of commands</value>
   </data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]' is required.</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>Command</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>Commands</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>Learning Prompt Commands</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>Here is a list of available commands for Prompt.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>Prompt Commands</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>See Also</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>Overview/Basic Syntax</value>
+  </data>
+  <data name="SessionHistoryCleared.Text" xml:space="preserve">
+    <value>Session command history cleared.</value>
+  </data>
 </root>

@@ -104,7 +104,8 @@ namespace DotNetNuke.Services.Mail
         {
             // added support for multipart HTML messages
             // add text part as alternate view
-            var plainView = AlternateView.CreateAlternateViewFromString(Mail.ConvertToText(body), bodyEncoding, "text/plain");
+            var plainText = mailMessage.IsBodyHtml ? Mail.ConvertHtmlBodyToText(body) : Mail.ConvertToText(body);
+            var plainView = AlternateView.CreateAlternateViewFromString(plainText, bodyEncoding, "text/plain");
             mailMessage.AlternateViews.Add(plainView);
             if (mailMessage.IsBodyHtml)
             {
@@ -237,9 +238,15 @@ namespace DotNetNuke.Services.Mail
             mailMessage.SubjectEncoding = mailInfo.BodyEncoding;
             mailMessage.Subject = HtmlUtils.StripWhiteSpace(mailInfo.Subject, true);
             mailMessage.BodyEncoding = mailInfo.BodyEncoding;
-            mailMessage.Body = mailInfo.Body;
-
-            AddAlternateView(mailMessage, mailInfo.Body, mailInfo.BodyEncoding);
+            if (mailMessage.IsBodyHtml)
+            {
+                // Do not set Body here: next to alternate views, .NET sends it as an extra text/plain part, with all the HTML code in it.
+                AddAlternateView(mailMessage, mailInfo.Body, mailInfo.BodyEncoding);
+            }
+            else
+            {
+                mailMessage.Body = Mail.ConvertToText(mailInfo.Body);
+            }
 
             return mailMessage;
         }

@@ -41,8 +41,8 @@ namespace Dnn.PersonaBar.Extensions.Components.Dto
             this.Description = package.Description;
             this.Version = package.Version.ToString(3);
             this.IsInUse = ExtensionsController.IsPackageInUse(package, portalId);
-            this.UpgradeUrl = ExtensionsController.UpgradeRedirect(package.Version, package.PackageType, package.Name);
-            this.UpgradeIndicator = ExtensionsController.UpgradeIndicator(hostSettings, hostSettingsService, portalController, package.Version, package.PackageType, package.Name);
+            this.UpgradeUrl = ExtensionsController.UpgradeRedirect(package);
+            this.UpgradeIndicator = ExtensionsController.UpgradeIndicator(hostSettings, hostSettingsService, portalController, package);
             this.PackageIcon = ExtensionsController.GetPackageIcon(package);
             this.Url = package.Url;
             this.CanDelete = package.PackageID != Null.NullInteger && !package.IsSystemPackage && PackageController.CanDeletePackage(package, PortalSettings.Current);

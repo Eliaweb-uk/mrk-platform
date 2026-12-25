@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>پو ڑيں</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>پرومنٹ میں خوش آمدید. کمانڈز کی فہرست حاصل کرنے کے لیے 'مدد' ٹائپ کریں</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>پو ڑيں</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>پرومنٹ میں خوش آمدید. کمانڈز کی فہرست حاصل کرنے کے لیے 'مدد' ٹائپ کریں</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>اختیارات</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]' ضروری ہے.</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>کمانڈ</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>کمانڈز</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>بیان</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>کمانڈز سکھنے کے ليے پرائم</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>یہاں پرومٹ کے لیے دستیاب کمانڈوں کی فہرست ہے.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>کمانڈز</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>اس طرح دیکھو</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>نظرثاني/بچھری نحو</value>
+  </data>
+</root>

@@ -36,6 +36,29 @@ public class MailTests
     }
 
     [Test]
+    public void ConvertHtmlBodyToText_returns_readable_lines()
+    {
+        var html = "<!DOCTYPE html><html><head><title>T</title><style type=\"text/css\">\r\np { color: red }\r\n</style></head>"
+            + "<body><!--[if mso]><p>x</p><![endif]--><h1>Your\r\n  day</h1><p>Jobs: <b>2</b>.<br>Staff: 0 &#183; partners:&nbsp;1<BR/>a &lt; b</p>"
+            + "<table><tr><td>A</td><td>1</td></tr></table></body></html>";
+
+        var result = Mail.ConvertHtmlBodyToText(html);
+
+        Assert.That(result.Replace("\r\n", "\n"), Is.EqualTo("Your day\nJobs: 2.\nStaff: 0 \u00b7 partners: 1\na < b\nA 1"));
+    }
+
+    [Test]
+    public void GivenBodyHtmlWhenAddAlternateViewThenPlainViewHasNoHtml()
+    {
+        using var mailMessage = new MailMessage { IsBodyHtml = true, };
+
+        CoreMailProvider.AddAlternateView(mailMessage, "<p>Hello<br>World</p>", Encoding.UTF8);
+
+        using var reader = new System.IO.StreamReader(mailMessage.AlternateViews[0].ContentStream, Encoding.UTF8);
+        Assert.That(reader.ReadToEnd().Replace("\r\n", "\n"), Is.EqualTo("Hello\nWorld"));
+    }
+
+    [Test]
     public void GivenBodyIsNotHtmlWhenAddAlternateViewThenShouldContainsPlainViewOnly()
     {
         // special character

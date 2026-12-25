@@ -27,6 +27,7 @@ try {
                 $name -notmatch '^Install/(UpgradeWizard\.aspx|MrkWizard\.css|fonts/[\w.-]+\.(?:woff2|txt|config)|App_LocalResources/UpgradeWizard\.aspx(?:\.[\w-]+)?\.resx)$' -and
                 $name -notmatch '^Portals/_default/Default Website\.template(\.[\w-]+\.resx)?$' -and
                 $name -notmatch '^DesktopModules/Admin/Dnn\.PersonaBar/(index\.html|images/(?:eliaweb-mark\.png|mrk-eliaweb\.svg)|scripts/mrk-pbt\.js|Modules/Mrk\.Eliaweb/.+|(?:css|Modules)/.+\.css)$' -and
+                $name -notmatch '^(App_GlobalResources/(Prompt(\.[\w-]+)?|SharedResources)|DesktopModules/Admin/Dnn\.PersonaBar/Modules/Dnn\.Prompt/App_LocalResources/Prompt(\.[\w-]+)?)\.resx$' -and
                 $name -notmatch '^(favicon\.ico|images/eliaweb-site\.ico|Portals/_default/Skins/Aperture/(partials/_includes\.ascx|css/skin\.min\.css)|LICENSE|NOTICE\.md|Licenses/.+)$') { continue }
             $target=Join-Path $work $name
             [IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null

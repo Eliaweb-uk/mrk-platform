@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>Prompt</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>Benvenuti a Prompt. Digita 'help' per ottenere un elenco di comandi</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>Prompt</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>Benvenuti a Prompt. Digita 'help' per ottenere un elenco di comandi</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>Opzioni</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]' è obbligatorio.</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>Comando</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>Comandi</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>Descrizione</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>Apprendimento dei comandi Prompt</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>Ecco un elenco dei comandi disponibili per Prompt.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>Prompt dei comandi</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>Vedi anche</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>Panoramica/Sintassi di base</value>
+  </data>
+</root>

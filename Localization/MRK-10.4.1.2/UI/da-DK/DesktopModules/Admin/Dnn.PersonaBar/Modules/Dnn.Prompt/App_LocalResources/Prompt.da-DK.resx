@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>Spørg</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>Velkommen til Prompt. Skriv 'help' for at få en liste over kommandoer</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>Spørg</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>Velkommen til Prompt. Skriv 'help' for at få en liste over kommandoer</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>Valgmuligheder</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]' er påkrævet.</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>Kommando</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>Kommandoer</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>Beskrivelse</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>Læring af promptkommandoer</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>Her er en liste over tilgængelige kommandoer til Prompt.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>Kommandoprompt</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>Se også</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>Oversigt/grundlæggende syntaks</value>
+  </data>
+</root>

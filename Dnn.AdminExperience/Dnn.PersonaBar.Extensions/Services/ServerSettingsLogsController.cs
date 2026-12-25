@@ -109,7 +109,9 @@ namespace Dnn.PersonaBar.Servers.Services
                 return this.Request.CreateResponse(HttpStatusCode.NotFound);
             }
 
-            using var reader = File.OpenText(logFilePath);
+            // The logger keeps today's file open for writing, so writers have to be allowed here.
+            using var stream = new FileStream(logFilePath, FileMode.Open, FileAccess.Read, FileShare.ReadWrite | FileShare.Delete);
+            using var reader = new StreamReader(stream);
             var logText = reader.ReadToEnd();
             return this.Request.CreateResponse(HttpStatusCode.OK, logText);
         }

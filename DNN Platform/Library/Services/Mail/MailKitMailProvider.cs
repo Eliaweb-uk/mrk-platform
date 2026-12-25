@@ -282,11 +282,15 @@ namespace DotNetNuke.Services.Mail
                 }
             }
 
-            var builder = new BodyBuilder { TextBody = Mail.ConvertToText(mailInfo.Body), };
-
+            var builder = new BodyBuilder();
             if (mailInfo.BodyFormat == MailFormat.Html)
             {
+                builder.TextBody = Mail.ConvertHtmlBodyToText(mailInfo.Body);
                 builder.HtmlBody = mailInfo.Body;
+            }
+            else
+            {
+                builder.TextBody = Mail.ConvertToText(mailInfo.Body);
             }
 
             // attachments

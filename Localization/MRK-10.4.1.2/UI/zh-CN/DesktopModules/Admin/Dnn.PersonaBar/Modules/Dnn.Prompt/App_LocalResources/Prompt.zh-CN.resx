@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>提示符</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>欢迎来到Prompt。 输入"help"以获得命令列表</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>提示符</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>欢迎来到Prompt。 输入"help"以获得命令列表</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>备选方案</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]是必需的。</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>指挥官</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>指令</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>说明</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>学习提示符命令</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>下面是 Prompt 可用命令列表。</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>命令提示符</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>另见</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>概述/基本语法</value>
+  </data>
+</root>

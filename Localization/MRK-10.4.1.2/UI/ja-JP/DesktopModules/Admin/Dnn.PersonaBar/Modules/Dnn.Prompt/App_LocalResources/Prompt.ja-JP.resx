@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>プロンプト</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>プロンプトへようこそ コマンドのリストを表示するには、「help」を入力してください。</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>プロンプト</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>プロンプトへようこそ コマンドのリストを表示するには、「help」を入力してください。</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>オプション</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]必要です</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>コマンド</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>説明</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>プロンプトコマンドを学習</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>プロンプトのコマンドの一覧です。</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>コマンドプロンプト</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>その他</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>概要/基本構文</value>
+  </data>
+</root>

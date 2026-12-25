@@ -11,4 +11,35 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="nav_Prompt.Text" xml:space="preserve"><value>سريع</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>مرحباً بكم في (برومبت) اكتب 'help' للحصول على قائمة الأوامر</value></data></root>
+  <data name="nav_Prompt.Text" xml:space="preserve"><value>سريع</value></data><data name="PromptGreeting.Text" xml:space="preserve"><value>مرحباً بكم في (برومبت) اكتب 'help' للحصول على قائمة الأوامر</value></data>
+  <data name="Help_Options.Text" xml:space="preserve">
+    <value>الخيارات</value>
+  </data>
+  <data name="Prompt_FlagIsRequired.Text" xml:space="preserve">
+    <value>'[0]' مطلوب.</value>
+  </data>
+  <data name="Prompt_Help_Command.Text" xml:space="preserve">
+    <value>القيادة</value>
+  </data>
+  <data name="Prompt_Help_Commands.Text" xml:space="preserve">
+    <value>القيادة</value>
+  </data>
+  <data name="Prompt_Help_Description.Text" xml:space="preserve">
+    <value>وصف المشروع</value>
+  </data>
+  <data name="Prompt_Help_Learn.Text" xml:space="preserve">
+    <value>تعليم أوامر التعليمات</value>
+  </data>
+  <data name="Prompt_Help_ListOfAvailableMsg.Text" xml:space="preserve">
+    <value>هذه قائمة بالأوامر المتاحة لـ Prompt.</value>
+  </data>
+  <data name="Prompt_Help_PromptCommands.Text" xml:space="preserve">
+    <value>التعليمات البرمجية</value>
+  </data>
+  <data name="Prompt_Help_SeeAlso.Text" xml:space="preserve">
+    <value>انظر أيضا</value>
+  </data>
+  <data name="Prompt_Help_Syntax.Text" xml:space="preserve">
+    <value>استعراض عام/صياغة أساسية</value>
+  </data>
+</root>

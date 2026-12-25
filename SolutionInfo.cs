@@ -14,5 +14,5 @@ using System.Reflection;
 [assembly: AssemblyCopyright("DNN Platform is copyright 2002-2026 by .NET Foundation. All Rights Reserved.")]
 [assembly: AssemblyTrademark("DNN")]
 [assembly: AssemblyVersion("10.4.1")]
-[assembly: AssemblyFileVersion("10.4.1.6")]
-[assembly: AssemblyInformationalVersion("10.4.1.6 MRK Platform (DNN) by Eliaweb")]
+[assembly: AssemblyFileVersion("10.4.1.8")]
+[assembly: AssemblyInformationalVersion("10.4.1.8 MRK Platform (DNN) by Eliaweb")]

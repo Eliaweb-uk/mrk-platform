@@ -262,6 +262,39 @@ namespace Dnn.PersonaBar.Extensions.Components
             return string.Empty;
         }
 
+        /// <summary>Gets the address with more information about an upgrade of the package.</summary>
+        /// <param name="package">The package.</param>
+        /// <returns>The URL, or <see cref="string.Empty"/> for a package which the update service does not know.</returns>
+        internal static string UpgradeRedirect(PackageInfo package)
+        {
+            return IsEliawebPackage(package) ? string.Empty : UpgradeRedirect(package.Version, package.PackageType, package.Name);
+        }
+
+        /// <summary>Gets the image which shows whether there is an upgrade of the package.</summary>
+        /// <param name="hostSettings">The host settings.</param>
+        /// <param name="hostSettingsService">The host settings service.</param>
+        /// <param name="portalController">The portal controller.</param>
+        /// <param name="package">The package.</param>
+        /// <returns>The URL of the image; an empty image for a package which the update service does not know.</returns>
+        internal static string UpgradeIndicator(IHostSettings hostSettings, IHostSettingsService hostSettingsService, IPortalController portalController, PackageInfo package)
+        {
+            return IsEliawebPackage(package)
+                ? Globals.ApplicationPath + "/images/spacer.gif"
+                : UpgradeIndicator(hostSettings, hostSettingsService, portalController, package.Version, package.PackageType, package.Name);
+        }
+
+        /// <summary>
+        /// Gets a value indicating whether Eliaweb publishes the package. The public DNN update service does not know these packages,
+        /// so its answer would mislead, and their names and versions need not be sent to it.
+        /// </summary>
+        /// <param name="package">The package.</param>
+        /// <returns><see langword="true"/> if Eliaweb publishes the package, otherwise <see langword="false"/>.</returns>
+        internal static bool IsEliawebPackage(PackageInfo package)
+        {
+            return new[] { package.Name, package.Owner, package.Organization }
+                .Any(text => text?.IndexOf("eliaweb", StringComparison.OrdinalIgnoreCase) >= 0);
+        }
+
         internal static string UpgradeRedirect(Version version, string packageType, string packageName)
         {
             return Upgrade.UpgradeRedirect(version, packageType, packageName, string.Empty);

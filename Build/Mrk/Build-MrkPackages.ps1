@@ -122,6 +122,8 @@ function Add-StylesToResourcesPackage(
     $resourcesZip = Join-Path $packageStage 'Resources.zip'
     Expand-Zip $resourcesZip $resourcesStage
     Copy-Item -LiteralPath (Join-Path $Root 'Dnn.AdminExperience\Dnn.PersonaBar.Extensions\bin\Dnn.PersonaBar.Extensions.dll') -Destination (Join-Path $packageStage 'bin\Dnn.PersonaBar.Extensions.dll') -Force
+    # Base English texts of the Prompt help.
+    Copy-Item -LiteralPath (Join-Path $Root 'Dnn.AdminExperience\Dnn.PersonaBar.Extensions\admin\personaBar\Dnn.Prompt\App_LocalResources\Prompt.resx') -Destination (Join-Path $resourcesStage 'Dnn.Prompt\App_LocalResources\Prompt.resx') -Force
     $utf8NoBom = [System.Text.UTF8Encoding]::new($false)
     Get-ChildItem -LiteralPath $resourcesStage -Recurse -File -Filter '*.css' | Where-Object {
         $relative = $_.FullName.Substring($resourcesStage.Length).TrimStart('\').Replace('\', '/')
@@ -153,6 +155,10 @@ function Copy-LatestCoreBinaries([string]$stage) {
     $fontStage = Join-Path $stage 'Install\fonts'
     [System.IO.Directory]::CreateDirectory($fontStage) | Out-Null
     Copy-Item -Path (Join-Path $website 'Install\fonts\*') -Destination $fontStage -Force
+    # Base English texts that MRK added to; the DNN release has the old files.
+    foreach ($file in @('Prompt.resx','SharedResources.resx')) {
+        Copy-Item -LiteralPath (Join-Path $website "App_GlobalResources\$file") -Destination (Join-Path $stage "App_GlobalResources\$file") -Force
+    }
     & python (Join-Path $PSScriptRoot 'localize_home.py') $stage $Root
     if ($LASTEXITCODE) { throw 'Starter template preparation failed.' }
     $localeSource = Join-Path $Root 'Localization\MRK-10.4.1.2'
@@ -396,6 +402,9 @@ select {
             Copy-Item -LiteralPath $sheet.FullName -Destination $target -Force
         }
     }
+    $promptTexts = Join-Path $upgradeStage 'DesktopModules\Admin\Dnn.PersonaBar\Modules\Dnn.Prompt\App_LocalResources\Prompt.resx'
+    [IO.Directory]::CreateDirectory((Split-Path -Parent $promptTexts)) | Out-Null
+    Copy-Item -LiteralPath (Join-Path $deployed 'Dnn.Prompt\App_LocalResources\Prompt.resx') -Destination $promptTexts -Force
     $newUpgrade = Join-Path $work 'MRK-Upgrade.zip'
     Compress-Directory $upgradeStage $newUpgrade
     Move-Item -LiteralPath $newUpgrade -Destination $upgradeOutput -Force
