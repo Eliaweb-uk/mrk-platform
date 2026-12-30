@@ -346,7 +346,7 @@ Log venligst ind ved hjælp af følgende oplysninger:
 Din e-mail adresse: [Portal:URL]
 Brugernavn:   [User:Username]
 
-Link til nulstilling af adgangskode: [Portal:PASSWORDREMINDERURL]PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+Link til nulstilling af adgangskode: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 Med venlig hilsen,
 [Portal:PortalName]
@@ -389,7 +389,7 @@ Brugernavn: [User:UserName]
 
 Du kan bruge følgende link til at fuldføre din verificerede registrering:
 
-[Portal:FULLURL]Log ind med dit brugernavn og adgangskode.[Custom:0]&amp; Verifikationskode=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Tak, fordi du indsendte en redigering.
 

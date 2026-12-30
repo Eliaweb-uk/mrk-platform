@@ -389,7 +389,7 @@ Benutzername: [User:UserName]
 
 Sie können den folgenden Link verwenden, um Ihre verifizierte Registrierung abzuschließen:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;Verificationcode=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Vielen Dank, wir schätzen Ihre Unterstützung...
 

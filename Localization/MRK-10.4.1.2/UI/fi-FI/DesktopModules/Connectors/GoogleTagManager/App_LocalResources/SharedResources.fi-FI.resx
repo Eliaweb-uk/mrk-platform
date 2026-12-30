@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Poista yhteys</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core -liitäntä</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Järjestelmänvalvojien track:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Säiliön tunnus ei voi olla tyhjä</value></data><data name="GtmID.Text" xml:space="preserve"><value>Konttien tunniste:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Poista yhteys</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core -liitäntä</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Järjestelmänvalvojien track:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Säilön tunnus tai Google-tagin tunnus ei voi olla tyhjä</value></data><data name="GtmID.Text" xml:space="preserve"><value>Säilön tunnus tai Google-tagin tunnus:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Anna Google Tag Manager -säilön tunnus (GTM-XXXXXX) tai Google-tagin tunnus (G-XXXXXX, AW-XXXXXX, DC-XXXXXX tai GT-XXXXXX).</value>
+  </data>
+</root>

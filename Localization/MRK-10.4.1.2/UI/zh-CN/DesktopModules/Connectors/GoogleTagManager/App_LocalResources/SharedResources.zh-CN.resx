@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>删除连接</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google 标签管理器核心连接器</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>管理员的轨道:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>容器 ID 不能为空</value></data><data name="GtmID.Text" xml:space="preserve"><value>集装箱ID：</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>删除连接</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google 标签管理器核心连接器</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>管理员的轨道:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>容器 ID 或 Google 代码 ID 不能为空</value></data><data name="GtmID.Text" xml:space="preserve"><value>容器 ID 或 Google 代码 ID：</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>请输入 Google 跟踪代码管理器容器 ID (GTM-XXXXXX) 或 Google 代码 ID（G-XXXXXX、AW-XXXXXX、DC-XXXXXX 或 GT-XXXXXX）。</value>
+  </data>
+</root>

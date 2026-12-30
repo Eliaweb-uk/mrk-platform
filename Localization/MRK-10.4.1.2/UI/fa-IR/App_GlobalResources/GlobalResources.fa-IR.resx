@@ -131,7 +131,7 @@
 آدرس وب سایت: [Portal:URL]
 نام کاربری: [User:Username]
 
-پیوند بازنشانی کلمه عبور: http://[Portal:URL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+پیوند بازنشانی کلمه عبور: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 با تشکر،
 [Host:HostTitle]
@@ -162,7 +162,7 @@
 
 شما می توانید جهت تکمیل فرآیند عضویت در سایت از پیوند زیر استفاده نمایید:
 
-http://[Portal:URL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;verificationcode=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 با تشکر از شما,
 [Portal:PortalName]</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_SUBJECT.Text" xml:space="preserve"><value>ثبت نام کاربر جدید [Portal:PortalName]</value></data><data name="EMAIL_USER_REGISTRATION_PUBLIC_BODY.Text" xml:space="preserve"><value>[User:DisplayName] گرامی،
@@ -174,7 +174,7 @@ http://[Portal:URL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;verificat
 نام کاربری: [User:UserName]
 
 در صورتیکه کلمه عبور خود را نمی دانید یا فراموش کرده اید، لطفا به آدرس زیر مراجعه نمائید:
-http://[Portal:URL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+[Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 با تشکر،
 [Portal:PortalName]  </value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_SUBJECT.Text" xml:space="preserve"><value>[Portal:PortalName] آگاه‌سازی از عضویت</value></data><data name="EMAIL_AFFILIATE_NOTIFICATION_BODY.Text" xml:space="preserve"><value>[Custom:0] گرامی،

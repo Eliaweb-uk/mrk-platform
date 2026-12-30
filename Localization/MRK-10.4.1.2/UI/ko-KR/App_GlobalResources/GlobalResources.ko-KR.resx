@@ -346,7 +346,7 @@
 웹사이트 주소: [Portal:URL]
 사용자 이름:   [User:Username]
 
-비밀번호 재설정하기 [Portal:PASSWORDREMINDERURL]암호를 복원하려면 다음을 수행하십시오.[Membership:PasswordResetToken]
+비밀번호 재설정하기 [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 진심으로,
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 다음 링크를 사용하여 확인된 등록을 완료할 수 있습니다.
 
-[Portal:FULLURL]로그인 / 로그인 로그인[Custom:0]검증코드[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 2017년 1월 2일 10시 30분 10분 10분 10분
 
@@ -402,7 +402,7 @@
 홈페이지 주소: [Portal:URL]
 사용자 이름: [User:UserName]
 
-비밀번호를 모르거나 기억하지 못하는 경우, 이 페이지로 이동하십시오. [Portal:FULLURL]/default.aspx?ctl=비밀번호 복구&amp;resetToken=[Membership:PasswordResetToken] 리셋하기 위해서
+비밀번호를 모르거나 기억하지 못하는 경우, 이 페이지로 이동하십시오. [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] 리셋하기 위해서
 2017년 1월 2일 10시 30분 10분 10분 10분
 
 [Portal:PortalName]

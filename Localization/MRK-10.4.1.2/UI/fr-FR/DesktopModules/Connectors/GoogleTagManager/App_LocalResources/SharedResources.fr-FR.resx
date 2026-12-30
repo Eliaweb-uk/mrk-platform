@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Supprimer la connexion</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager pour les entreprises</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Piste pour les administrateurs:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>L'ID du conteneur ne peut pas être vide</value></data><data name="GtmID.Text" xml:space="preserve"><value>Conteneur ID:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Supprimer la connexion</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager pour les entreprises</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Piste pour les administrateurs:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>L'ID du conteneur ou l'ID de la balise Google ne peut pas être vide</value></data><data name="GtmID.Text" xml:space="preserve"><value>ID du conteneur ou ID de la balise Google :</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Saisissez un ID de conteneur Google Tag Manager (GTM-XXXXXX) ou un ID de balise Google (G-XXXXXX, AW-XXXXXX, DC-XXXXXX ou GT-XXXXXX).</value>
+  </data>
+</root>

@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>कनेक्शन मिटाएँ</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>गूगल टैग प्रबंधक कोर कनेक्टरName</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>प्रशासक के लिए ट्रैक:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>कंटेनर आईडी खाली नहीं हो सकता</value></data><data name="GtmID.Text" xml:space="preserve"><value>कंटेनर आईडी:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>कनेक्शन मिटाएँ</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>गूगल टैग प्रबंधक कोर कनेक्टरName</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>प्रशासक के लिए ट्रैक:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>कंटेनर आईडी या Google टैग आईडी खाली नहीं हो सकती</value></data><data name="GtmID.Text" xml:space="preserve"><value>कंटेनर आईडी या Google टैग आईडी:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Google Tag Manager कंटेनर आईडी (GTM-XXXXXX) या Google टैग आईडी (G-XXXXXX, AW-XXXXXX, DC-XXXXXX या GT-XXXXXX) दर्ज करें।</value>
+  </data>
+</root>

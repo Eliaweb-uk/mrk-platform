@@ -346,7 +346,7 @@ Vennligst logg inn med følgende informasjon:
 Nettsted adresse: [Portal:URL]
 Brukernavn:   [User:Username]
 
-Lenke til tilbakestilling av passord: [Portal:PASSWORDREMINDERURL]? ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
+Lenke til tilbakestilling av passord: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 Med vennlig hilsen,
 [Portal:PortalName]
@@ -389,7 +389,7 @@ Brukernavn: [User:UserName]
 
 Du kan bruke følgende link for å fullføre din verifiserte registrering:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;verificationcode=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Takk, vi setter pris på din støtte...
 

@@ -389,7 +389,7 @@ Nome de usuário: [User:UserName]
 
 Você pode usar o link a seguir para completar seu registro verificado:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]Código de verificação:[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Obrigado, apreciamos o seu apoio...
 

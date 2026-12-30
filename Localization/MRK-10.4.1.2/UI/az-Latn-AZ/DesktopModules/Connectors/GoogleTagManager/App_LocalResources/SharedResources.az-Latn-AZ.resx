@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Bağlantı _Sil</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core Connector</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>İdarəçilər üçün</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Konteyner ID-si boş ola bilməz</value></data><data name="GtmID.Text" xml:space="preserve"><value>Konteyner ID:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Bağlantı _Sil</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core Connector</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>İdarəçilər üçün</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Konteyner ID və ya Google teq ID boş ola bilməz</value></data><data name="GtmID.Text" xml:space="preserve"><value>Konteyner ID və ya Google teq ID:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Google Tag Manager konteyner ID-sini (GTM-XXXXXX) və ya Google teq ID-sini (G-XXXXXX, AW-XXXXXX, DC-XXXXXX və ya GT-XXXXXX) daxil edin.</value>
+  </data>
+</root>

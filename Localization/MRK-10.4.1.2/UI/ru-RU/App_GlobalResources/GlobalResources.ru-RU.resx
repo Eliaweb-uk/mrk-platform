@@ -346,7 +346,7 @@
 Адрес веб-сайта: [Portal:URL]
 Имя пользователя:   [User:Username]
 
-Ссылка на сброс пароля: [Portal:PASSWORDREMINDERURL]?ctl=Сброс пароля&amp;resetToken=[Membership:PasswordResetToken]
+Ссылка на сброс пароля: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 С уважением,
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 Вы можете использовать следующую ссылку, чтобы завершить проверку регистрации:
 
-[Portal:FULLURL]/default.aspx?ctl=Вход&amp;username=[Custom:0]&amp;код проверки=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Спасибо, мы ценим вашу поддержку...
 
@@ -402,7 +402,7 @@
 Адрес веб-сайта портала: [Portal:URL]
 Имя пользователя: [User:UserName]
 
-Если вы не знаете или не можете вспомнить свой пароль, пожалуйста, перейдите на [Portal:FULLURL]/default.aspx?ctl=Сброс пароля&amp;resetToken=[Membership:PasswordResetToken] чтобы сбросить его.
+Если вы не знаете или не можете вспомнить свой пароль, пожалуйста, перейдите на [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] чтобы сбросить его.
 Спасибо, мы ценим вашу поддержку...
 
 [Portal:PortalName]

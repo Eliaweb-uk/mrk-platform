@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>允许您显示当前用户的信息,或按照其用户 ID、用户名或电子邮件地址检索用户。
-    支持部分搜索。 返回第一个用户。</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>用户命令</value></data><data name="Answer.Help" xml:space="preserve"><value>输入密码问题的答案。</value></data><data name="Answer.Required" xml:space="preserve"><value>您必须提供密码答案。</value></data><data name="Answer.Text" xml:space="preserve"><value>密码答案:</value></data><data name="Question.Help" xml:space="preserve"><value>输入一个密码问题,用于检索密码。</value></data><data name="Question.Required" xml:space="preserve"><value>您必须提供密码问题。</value></data><data name="Question.Text" xml:space="preserve"><value>问题: 请输入密码</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>同意条款</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>未同意条款</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>请求移除</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>用户已同意使用条款</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>用户未同意使用条款</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>用户已请求从网站移除</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>用户通过数据同意机制同意本网站的使用条款和隐私声明</value></data><data name="LastConsented.Help" xml:space="preserve"><value>用户上次同意本网站条款的时间。 如果条款自此后发生了变化,用户可能会被标记为未同意。</value></data><data name="LastConsented.Text" xml:space="preserve"><value>上次同意日期</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>删除已删除的用户</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>您是否希望永久删除已删除的用户? 您无法撤销此操作。</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>所有已删除的用户都已移除</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>无法删除所有用户</value></data></root>
+    支持部分搜索。 返回第一个用户。</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>用户命令</value></data><data name="Answer.Help" xml:space="preserve"><value>输入密码问题的答案。</value></data><data name="Answer.Required" xml:space="preserve"><value>您必须提供密码答案。</value></data><data name="Answer.Text" xml:space="preserve"><value>密码答案:</value></data><data name="Question.Help" xml:space="preserve"><value>输入一个密码问题,用于检索密码。</value></data><data name="Question.Required" xml:space="preserve"><value>您必须提供密码问题。</value></data><data name="Question.Text" xml:space="preserve"><value>问题: 请输入密码</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>同意条款</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>未同意条款</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>请求移除</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>用户已同意使用条款</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>用户未同意使用条款</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>用户已请求从网站移除</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>用户通过数据同意机制同意本网站的使用条款和隐私声明</value></data><data name="LastConsented.Help" xml:space="preserve"><value>用户上次同意本网站条款的时间。 如果条款自此后发生了变化,用户可能会被标记为未同意。</value></data><data name="LastConsented.Text" xml:space="preserve"><value>上次同意日期</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>删除已删除的用户</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>您是否希望永久删除已删除的用户? 您无法撤销此操作。</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>所有已删除的用户都已移除</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>无法删除所有用户</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>开始输入以将门户添加到此用户。</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>确定要将“{1}”从门户“{0}”中移除吗？</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>用户的门户</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>未找到门户。</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>门户</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>未找到该门户。</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>门户</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>第 {0} 页，共 {1} 页</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>显示第 {0}-{1} 项，共 {2} 项</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>该用户已是此门户的成员。</value>
+  </data>
+</root>

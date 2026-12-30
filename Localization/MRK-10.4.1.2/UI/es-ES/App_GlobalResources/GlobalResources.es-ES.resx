@@ -346,7 +346,7 @@ Por favor, inicie sesión utilizando la siguiente información:
 Dirección de correo electrónico: [Portal:URL]
 Nombre de usuario:   [User:Username]
 
-Enlace para restablecer contraseña: [Portal:PASSWORDREMINDERURL]¿Cómo se puede hacer?[Membership:PasswordResetToken]
+Enlace para restablecer contraseña: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 Sinceramente,
 [Portal:PortalName]
@@ -389,7 +389,7 @@ Nombre de usuario: [User:UserName]
 
 Puedes usar el siguiente enlace para completar tu registro verificado:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]Código de verificación[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Gracias, apreciamos su apoyo...
 

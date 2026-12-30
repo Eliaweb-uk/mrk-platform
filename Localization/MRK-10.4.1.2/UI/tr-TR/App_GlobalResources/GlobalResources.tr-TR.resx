@@ -346,7 +346,7 @@ Lütfen aşağıdaki bilgileri kullanarak giriş yapın:
 Web Adresi: [Portal:URL]
 Kullanıcı adı:   [User:Username]
 
-Şifreyi yeniden koyma bağlantısı: [Portal:PASSWORDREMINDERURL]- Ne?[Membership:PasswordResetToken]
+Şifreyi yeniden koyma bağlantısı: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 Gerçekten,
 [Portal:PortalName]
@@ -389,7 +389,7 @@ Kullanıcı adı: [User:UserName]
 
 Doğrulanmış kayıtınızı tamamlamak için aşağıdaki bağlantıyı kullanabilirsiniz:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]&amp;Verificationcode=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Teşekkür ederiz, desteklerinize değer veriyoruz...
 

@@ -346,7 +346,7 @@
 عنوان الموقع الشبكي: [Portal:URL]
 اسم المستخدم:   [User:Username]
 
-كلمة المرور: [Portal:PASSWORDREMINDERURL]?ctl=كلمة المرورإعادة&amp;resetToken=[Membership:PasswordResetToken]
+كلمة المرور: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 بكل احترام،
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 ويمكنك استخدام الرابط التالي لاستكمال تسجيلك المتحقق منه:
 
-[Portal:FULLURL]1 - المادة 2[Custom:0]رمز التحقق[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 شكراً لكم، نحن نقدر دعمكم...
 
@@ -402,7 +402,7 @@
 عنوان الموقع الشبكي للبوابة: [Portal:URL]
 اسم المستخدم: [User:UserName]
 
-إذا لم تعرف كلمة السر أو لا تستطيع تذكرها، يرجى الذهاب إلى [Portal:FULLURL]1 - المادة 2[Membership:PasswordResetToken] لإعادة تشغيله
+إذا لم تعرف كلمة السر أو لا تستطيع تذكرها، يرجى الذهاب إلى [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] لإعادة تشغيله
 شكراً لكم، نحن نقدر دعمكم...
 
 [Portal:PortalName]

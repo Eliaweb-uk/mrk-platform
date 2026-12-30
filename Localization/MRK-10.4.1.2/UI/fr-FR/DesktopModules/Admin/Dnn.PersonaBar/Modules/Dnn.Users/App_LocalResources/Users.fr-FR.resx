@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Vous permet d'afficher les informations de l'utilisateur actuel, ou de récupérer un utilisateur par son ID utilisateur, nom d'utilisateur ou adresse e-mail.
-    Prend en charge la recherche partielle. Retourne le premier utilisateur trouvé.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Commandes de l'utilisateur</value></data><data name="Answer.Help" xml:space="preserve"><value>Entrez une réponse à la question de mot de passe.</value></data><data name="Answer.Required" xml:space="preserve"><value>Vous devez fournir une réponse de mot de passe.</value></data><data name="Answer.Text" xml:space="preserve"><value>Mot de passe Réponse:</value></data><data name="Question.Help" xml:space="preserve"><value>Entrez une question de mot de passe à utiliser lors de la récupération du mot de passe.</value></data><data name="Question.Required" xml:space="preserve"><value>Vous devez fournir une question de mot de passe.</value></data><data name="Question.Text" xml:space="preserve"><value>Question de mot de passe:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Consentement aux termes</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>N'a pas consenti aux conditions</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Demande de retrait</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>L'utilisateur a accepté les conditions d'utilisation</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>L'utilisateur n'a pas accepté les conditions d'utilisation</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>L'utilisateur a demandé le retrait du site</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>L'utilisateur a accepté les conditions d'utilisation et la déclaration de confidentialité de ce site par le biais du mécanisme de consentement des données</value></data><data name="LastConsented.Help" xml:space="preserve"><value>La dernière fois que l'utilisateur a accepté les conditions de ce site. Si les conditions ont été modifiées depuis, l'utilisateur peut être marqué comme n'ayant pas consenti</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Dernière autorisation le</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Supprimer les utilisateurs supprimés</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Souhaitez-vous supprimer définitivement les utilisateurs supprimés ? Vous ne pouvez pas annuler cette opération.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Tous les utilisateurs supprimés ont été supprimés</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Impossible de supprimer tous les utilisateurs</value></data></root>
+    Prend en charge la recherche partielle. Retourne le premier utilisateur trouvé.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Commandes de l'utilisateur</value></data><data name="Answer.Help" xml:space="preserve"><value>Entrez une réponse à la question de mot de passe.</value></data><data name="Answer.Required" xml:space="preserve"><value>Vous devez fournir une réponse de mot de passe.</value></data><data name="Answer.Text" xml:space="preserve"><value>Mot de passe Réponse:</value></data><data name="Question.Help" xml:space="preserve"><value>Entrez une question de mot de passe à utiliser lors de la récupération du mot de passe.</value></data><data name="Question.Required" xml:space="preserve"><value>Vous devez fournir une question de mot de passe.</value></data><data name="Question.Text" xml:space="preserve"><value>Question de mot de passe:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Consentement aux termes</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>N'a pas consenti aux conditions</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Demande de retrait</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>L'utilisateur a accepté les conditions d'utilisation</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>L'utilisateur n'a pas accepté les conditions d'utilisation</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>L'utilisateur a demandé le retrait du site</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>L'utilisateur a accepté les conditions d'utilisation et la déclaration de confidentialité de ce site par le biais du mécanisme de consentement des données</value></data><data name="LastConsented.Help" xml:space="preserve"><value>La dernière fois que l'utilisateur a accepté les conditions de ce site. Si les conditions ont été modifiées depuis, l'utilisateur peut être marqué comme n'ayant pas consenti</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Dernière autorisation le</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Supprimer les utilisateurs supprimés</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Souhaitez-vous supprimer définitivement les utilisateurs supprimés ? Vous ne pouvez pas annuler cette opération.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Tous les utilisateurs supprimés ont été supprimés</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Impossible de supprimer tous les utilisateurs</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Commencez à saisir pour ajouter un portail à cet utilisateur.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Voulez-vous vraiment retirer '{1}' du portail '{0}' ?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Portails de l'utilisateur</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Aucun portail trouvé.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portail</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Portail introuvable.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portails</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Page {0} sur {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Affichage de {0}-{1} sur {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>L'utilisateur est déjà membre de ce portail.</value>
+  </data>
+</root>

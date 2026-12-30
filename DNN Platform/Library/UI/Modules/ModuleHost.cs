@@ -257,7 +257,7 @@ namespace DotNetNuke.UI.Modules
                 if (this.DisplayContent())
                 {
                     // if the module supports caching and caching is enabled for the instance and the user does not have Edit rights or is currently in View mode
-                    if (this.SupportsCaching() && IsViewMode(this.moduleConfiguration, this.PortalSettings) && !IsVersionRequest())
+                    if (this.SupportsCaching() && IsViewMode(this.moduleConfiguration, this.PortalSettings) && !Globals.IsAdminControl() && !IsVersionRequest())
                     {
                         // attempt to load the cached content
                         this.isCached = this.TryLoadCached();

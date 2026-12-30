@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Galluoga i chi ddangos gwybodaeth y defnyddiwr cyfredol, neu adfer defnyddiwr gan eu Dynodiad Defnyddiwr, Enw Defnyddiwr neu Gyfeiriad Ebost.
-    Cynhelir chwilio rhannol. Dychwelyd y defnyddiwr cyntaf a ganfuwyd.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Gorchmynion Defnyddiwr</value></data><data name="Answer.Help" xml:space="preserve"><value>Rhowch ateb i' r cwestiwn cyfrinair.</value></data><data name="Answer.Required" xml:space="preserve"><value>Rhaid i chi ddarparu ateb cyfrinair.</value></data><data name="Answer.Text" xml:space="preserve"><value>Ateb Cyfrinair:</value></data><data name="Question.Help" xml:space="preserve"><value>Rhowch gwestiwn cyfrinair i' w ddefnyddio wrth adfer y cyfrinair.</value></data><data name="Question.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cwestiwn cyfrinair.</value></data><data name="Question.Text" xml:space="preserve"><value>Cwestiynau Cyfrinair</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Derbyniwyd y telerau</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Heb gytuno i'r telerau</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Caiswyd am Dileu</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Mae'r defnyddiwr wedi cytuno i delerau defnyddio</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Nid yw'r defnyddiwr wedi cytuno i delerau'r defnydd</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Mae'r defnyddiwr wedi gofyn am ei waredu o'r safle</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Mae' r defnyddiwr wedi cytuno i delerau defnyddio a datganiad preifatrwydd y safle hwn drwy' r mecanwaith caniatâd data</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Y tro diwethaf i' r defnyddiwr gytuno i delerau' r safle hwn. Os newidiwyd y telerau ers hynny, gallai'r defnyddiwr gael ei farcio fel un nad yw wedi cytuno</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Derbyniwyd ddiwethaf ar</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Gwaredu Defnyddwyr Dileuedig</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Ydych chi am ddileu'r defnyddwyr a ddileuwyd yn barhaol? Ni allwch ddiddymu'r weithred hon.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Mae pob defnyddiwr wedi ei ddileu wedi ei dynnu</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Methu gwaredu pob defnyddiwr</value></data></root>
+    Cynhelir chwilio rhannol. Dychwelyd y defnyddiwr cyntaf a ganfuwyd.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Gorchmynion Defnyddiwr</value></data><data name="Answer.Help" xml:space="preserve"><value>Rhowch ateb i' r cwestiwn cyfrinair.</value></data><data name="Answer.Required" xml:space="preserve"><value>Rhaid i chi ddarparu ateb cyfrinair.</value></data><data name="Answer.Text" xml:space="preserve"><value>Ateb Cyfrinair:</value></data><data name="Question.Help" xml:space="preserve"><value>Rhowch gwestiwn cyfrinair i' w ddefnyddio wrth adfer y cyfrinair.</value></data><data name="Question.Required" xml:space="preserve"><value>Rhaid i chi ddarparu cwestiwn cyfrinair.</value></data><data name="Question.Text" xml:space="preserve"><value>Cwestiynau Cyfrinair</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Derbyniwyd y telerau</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Heb gytuno i'r telerau</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Caiswyd am Dileu</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Mae'r defnyddiwr wedi cytuno i delerau defnyddio</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Nid yw'r defnyddiwr wedi cytuno i delerau'r defnydd</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Mae'r defnyddiwr wedi gofyn am ei waredu o'r safle</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Mae' r defnyddiwr wedi cytuno i delerau defnyddio a datganiad preifatrwydd y safle hwn drwy' r mecanwaith caniatâd data</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Y tro diwethaf i' r defnyddiwr gytuno i delerau' r safle hwn. Os newidiwyd y telerau ers hynny, gallai'r defnyddiwr gael ei farcio fel un nad yw wedi cytuno</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Derbyniwyd ddiwethaf ar</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Gwaredu Defnyddwyr Dileuedig</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Ydych chi am ddileu'r defnyddwyr a ddileuwyd yn barhaol? Ni allwch ddiddymu'r weithred hon.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Mae pob defnyddiwr wedi ei ddileu wedi ei dynnu</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Methu gwaredu pob defnyddiwr</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Dechreuwch deipio i ychwanegu porth at y defnyddiwr hwn.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Ydych chi'n siŵr eich bod am dynnu '{1}' o'r porth '{0}'?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Pyrth y defnyddiwr</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Ni chanfuwyd unrhyw byrth.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Porth</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Ni chanfuwyd y porth.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Pyrth</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Tudalen {0} o {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Dangos {0}-{1} o {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>Mae'r defnyddiwr eisoes yn aelod o'r porth hwn.</value>
+  </data>
+</root>

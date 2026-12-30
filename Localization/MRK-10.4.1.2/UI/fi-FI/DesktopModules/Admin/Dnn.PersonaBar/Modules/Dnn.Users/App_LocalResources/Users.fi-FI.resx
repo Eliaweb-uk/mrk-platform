@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Voit näyttää nykyisen käyttäjän tiedot tai hakea käyttäjän käyttäjätunnuksen, käyttäjänimen tai sähköpostiosoitteen perusteella.
-    Tukee osittaista hakua. Palauttaa ensimmäisen löydetyn käyttäjän.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Käyttäjän komennot</value></data><data name="Answer.Help" xml:space="preserve"><value>Anna vastaus salasanakysymykseen.</value></data><data name="Answer.Required" xml:space="preserve"><value>Sinun on annettava salasana vastaus.</value></data><data name="Answer.Text" xml:space="preserve"><value>Salasana Vastaus: *</value></data><data name="Question.Help" xml:space="preserve"><value>Anna salasanakysymys, jota käytetään salasanan noutamiseen.</value></data><data name="Question.Required" xml:space="preserve"><value>Sinun on annettava salasanakysymys.</value></data><data name="Question.Text" xml:space="preserve"><value>Salasana kysymys:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Suostunut ehtoihin</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Ei ole hyväksynyt ehtoja</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Pyydetty poisto -sivu</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Käyttäjä on hyväksynyt käyttöehdot</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Käyttäjä ei ole hyväksynyt käyttöehtoja</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Käyttäjä on pyytänyt poistamista sivustolta</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Käyttäjä on hyväksynyt tämän sivuston käyttöehdot ja tietosuojalausunnon tietojen suostumusmekanismin kautta</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Viimeksi, kun käyttäjä hyväksyi tämän sivuston ehdot. Jos ehdot ovat muuttuneet sen jälkeen, käyttäjä voidaan merkitä siihen, ettei hän ole antanut suostumustaan.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Viimeksi hyväksytty päivämäärä</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Poista poistetut käyttäjät</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Haluatko poistaa pysyvästi poistettuja käyttäjiä? Et voi peruuttaa tätä toimintoa.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Kaikki poistetut käyttäjät on poistettu</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kaikkien käyttäjien poisto ei onnistunut</value></data></root>
+    Tukee osittaista hakua. Palauttaa ensimmäisen löydetyn käyttäjän.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Käyttäjän komennot</value></data><data name="Answer.Help" xml:space="preserve"><value>Anna vastaus salasanakysymykseen.</value></data><data name="Answer.Required" xml:space="preserve"><value>Sinun on annettava salasana vastaus.</value></data><data name="Answer.Text" xml:space="preserve"><value>Salasana Vastaus: *</value></data><data name="Question.Help" xml:space="preserve"><value>Anna salasanakysymys, jota käytetään salasanan noutamiseen.</value></data><data name="Question.Required" xml:space="preserve"><value>Sinun on annettava salasanakysymys.</value></data><data name="Question.Text" xml:space="preserve"><value>Salasana kysymys:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Suostunut ehtoihin</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Ei ole hyväksynyt ehtoja</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Pyydetty poisto -sivu</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Käyttäjä on hyväksynyt käyttöehdot</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Käyttäjä ei ole hyväksynyt käyttöehtoja</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Käyttäjä on pyytänyt poistamista sivustolta</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Käyttäjä on hyväksynyt tämän sivuston käyttöehdot ja tietosuojalausunnon tietojen suostumusmekanismin kautta</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Viimeksi, kun käyttäjä hyväksyi tämän sivuston ehdot. Jos ehdot ovat muuttuneet sen jälkeen, käyttäjä voidaan merkitä siihen, ettei hän ole antanut suostumustaan.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Viimeksi hyväksytty päivämäärä</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Poista poistetut käyttäjät</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Haluatko poistaa pysyvästi poistettuja käyttäjiä? Et voi peruuttaa tätä toimintoa.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Kaikki poistetut käyttäjät on poistettu</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kaikkien käyttäjien poisto ei onnistunut</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Lisää portaali tälle käyttäjälle aloittamalla kirjoittaminen.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Haluatko varmasti poistaa käyttäjän '{1}' portaalista '{0}'?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Käyttäjän portaalit</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Portaaleja ei löytynyt.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portaali</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Portaalia ei löytynyt.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portaalit</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Sivu {0}/{1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Näytetään {0}-{1}, yhteensä {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>Käyttäjä on jo tämän portaalin jäsen.</value>
+  </data>
+</root>

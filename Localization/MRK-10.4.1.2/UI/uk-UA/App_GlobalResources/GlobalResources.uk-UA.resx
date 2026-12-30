@@ -346,7 +346,7 @@
 Адреса веб- сайту: [Portal:URL]
 Ім' я користувача:   [User:Username]
 
-Посилання на скасування пароля: [Portal:PASSWORDREMINDERURL]? ctl=PasswordReset&amp; resetToken=[Membership:PasswordResetToken]
+Посилання на скасування пароля: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 З вірою,
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 Ви можете скористатися наступним посиланням, щоб завершити перевірку вашої реєстрації:
 
-[Portal:FULLURL]/default.aspx?ctl=Вхід&amp;користувач=[Custom:0]&amp;код перевірки=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Дякую, ми цінуємо вашу підтримку...
 
@@ -402,7 +402,7 @@
 Адреса веб- сайту порталу: [Portal:URL]
 Ім' я користувача: [User:UserName]
 
-Якщо ви не знаєте або не можете запам’ ятати свій пароль, будь ласка, перейдіть до [Portal:FULLURL]/ default. aspx? ctl=Скасувати пароль&amp; resetToken=[Membership:PasswordResetToken] щоб скинути його.
+Якщо ви не знаєте або не можете запам’ ятати свій пароль, будь ласка, перейдіть до [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] щоб скинути його.
 Дякую, ми цінуємо вашу підтримку...
 
 [Portal:PortalName]

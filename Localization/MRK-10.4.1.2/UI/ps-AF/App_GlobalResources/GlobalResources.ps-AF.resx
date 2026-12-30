@@ -346,7 +346,7 @@
 : وېبپاڼې پته [Portal:URL]
 کارننوم:   [User:Username]
 
-تېرنويې بياټاکل [Portal:PASSWORDREMINDERURL]:دوتنه_[Membership:PasswordResetToken]
+تېرنويې بياټاکل [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 په درناوي،
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 تاسو کولای شي د لاندې تړون وکاروي چې ستاسو د تایید ثبت بشپړ کړي:
 
-[Portal:FULLURL]ننوتل[Custom:0]= سمون کوډ[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 مننه، موږ ستاسو د ملاتړ قدر...
 
@@ -402,7 +402,7 @@
 د وېبپاڼې پته: [Portal:URL]
 کارننوم: [User:UserName]
 
-که چېرې تاسو خپل تېرنويې نه پېژنئ، يا يې په ياد نه شئ، لورينه وکړﺉ ته لاړ شئ [Portal:FULLURL]:دوتنه_[Membership:PasswordResetToken] چې دا بيا ټاکلې شي.
+که چېرې تاسو خپل تېرنويې نه پېژنئ، يا يې په ياد نه شئ، لورينه وکړﺉ ته لاړ شئ [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] چې دا بيا ټاکلې شي.
 مننه، موږ ستاسو د ملاتړ قدر...
 
 [Portal:PortalName]

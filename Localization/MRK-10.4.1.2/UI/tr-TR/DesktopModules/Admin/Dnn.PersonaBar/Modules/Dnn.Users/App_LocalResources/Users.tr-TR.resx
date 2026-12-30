@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Şu anki kullanıcının bilgisini göstermenize veya Kullanıcı ID, Kullanıcı Adı veya E- posta adresi ile bir kullanıcıyı geri almanıza olanak tanır.
-    Kısmi arama desteği. Bulunan ilk kullanıcıyı geri döndürür.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Kullanıcı Komutları</value></data><data name="Answer.Help" xml:space="preserve"><value>Şifre sorusuna bir cevap giriniz.</value></data><data name="Answer.Required" xml:space="preserve"><value>Şifre cevabını vermeniz gerek.</value></data><data name="Answer.Text" xml:space="preserve"><value>Şifre Cevap:</value></data><data name="Question.Help" xml:space="preserve"><value>Şifre alındığında kullanılacak bir şifre sorusunu giriniz.</value></data><data name="Question.Required" xml:space="preserve"><value>Bir şifre sorusu vermeniz gerekiyor.</value></data><data name="Question.Text" xml:space="preserve"><value>Şifre Sorusu:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Şartları kabul ettim.</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Şartları kabul etmedi.</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Silme İstenildi</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Kullanıcı kullanım şartlarını kabul etti</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Kullanıcı kullanım şartlarını kabul etmemiştir</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Kullanıcı siteden kaldırılmasını istedi</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Kullanıcı, veri kabul mekanizması aracılığıyla bu sitenin kullanım şartları ve gizlilik bildirimini kabul etti</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Kullanıcının bu sitenin koşullarını kabul ettiği son zaman. Eğer sözleşme koşulları o zamandan beri değiştiyse, kullanıcı onaylamamış olarak işaretlenebilir.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Son kabul tarihi</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Sililmiş Kullanıcıları Kaldır</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Sililmiş kullanıcıları kalıcı olarak silmek ister misiniz? Bu işlemi geri alamazsınız.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Tüm silinmiş kullanıcılar kaldırıldı</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Tüm kullanıcılar kaldırılamadı</value></data></root>
+    Kısmi arama desteği. Bulunan ilk kullanıcıyı geri döndürür.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Kullanıcı Komutları</value></data><data name="Answer.Help" xml:space="preserve"><value>Şifre sorusuna bir cevap giriniz.</value></data><data name="Answer.Required" xml:space="preserve"><value>Şifre cevabını vermeniz gerek.</value></data><data name="Answer.Text" xml:space="preserve"><value>Şifre Cevap:</value></data><data name="Question.Help" xml:space="preserve"><value>Şifre alındığında kullanılacak bir şifre sorusunu giriniz.</value></data><data name="Question.Required" xml:space="preserve"><value>Bir şifre sorusu vermeniz gerekiyor.</value></data><data name="Question.Text" xml:space="preserve"><value>Şifre Sorusu:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Şartları kabul ettim.</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Şartları kabul etmedi.</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Silme İstenildi</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Kullanıcı kullanım şartlarını kabul etti</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Kullanıcı kullanım şartlarını kabul etmemiştir</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Kullanıcı siteden kaldırılmasını istedi</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Kullanıcı, veri kabul mekanizması aracılığıyla bu sitenin kullanım şartları ve gizlilik bildirimini kabul etti</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Kullanıcının bu sitenin koşullarını kabul ettiği son zaman. Eğer sözleşme koşulları o zamandan beri değiştiyse, kullanıcı onaylamamış olarak işaretlenebilir.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Son kabul tarihi</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Sililmiş Kullanıcıları Kaldır</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Sililmiş kullanıcıları kalıcı olarak silmek ister misiniz? Bu işlemi geri alamazsınız.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Tüm silinmiş kullanıcılar kaldırıldı</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Tüm kullanıcılar kaldırılamadı</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Bu kullanıcıya portal eklemek için yazmaya başlayın.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>'{1}' kullanıcısını '{0}' portalından kaldırmak istediğinizden emin misiniz?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Kullanıcının portalları</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Portal bulunamadı.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portal</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Portal bulunamadı.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portallar</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Sayfa {0} / {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>{2} kayıttan {0}-{1} gösteriliyor</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>Kullanıcı zaten bu portalın üyesi.</value>
+  </data>
+</root>

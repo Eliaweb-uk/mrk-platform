@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Verbindung löschen</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core Connector für WordPress</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Track für Administratoren:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Container-ID kann nicht leer sein</value></data><data name="GtmID.Text" xml:space="preserve"><value>Container ID:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Verbindung löschen</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core Connector für WordPress</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Track für Administratoren:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Container-ID oder Google-Tag-ID darf nicht leer sein</value></data><data name="GtmID.Text" xml:space="preserve"><value>Container-ID oder Google-Tag-ID:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Geben Sie eine Google Tag Manager-Container-ID (GTM-XXXXXX) oder eine Google-Tag-ID (G-XXXXXX, AW-XXXXXX, DC-XXXXXX oder GT-XXXXXX) ein.</value>
+  </data>
+</root>

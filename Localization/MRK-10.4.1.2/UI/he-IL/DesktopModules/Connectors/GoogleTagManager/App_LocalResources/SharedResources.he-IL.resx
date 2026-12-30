@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>מחק את החיבור</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google כלי ניהול תגיות</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>שיר למנהלים:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>זיהוי המכל לא יכול להיות ריק</value></data><data name="GtmID.Text" xml:space="preserve"><value>זיהוי מיכל:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>מחק את החיבור</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google כלי ניהול תגיות</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>שיר למנהלים:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>מזהה המכל או מזהה התג של Google לא יכול להיות ריק</value></data><data name="GtmID.Text" xml:space="preserve"><value>מזהה מכל או מזהה תג של Google:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>יש להזין מזהה מכל של Google Tag Manager ‏(GTM-XXXXXX) או מזהה תג של Google ‏(G-XXXXXX, ‏AW-XXXXXX, ‏DC-XXXXXX או GT-XXXXXX).</value>
+  </data>
+</root>

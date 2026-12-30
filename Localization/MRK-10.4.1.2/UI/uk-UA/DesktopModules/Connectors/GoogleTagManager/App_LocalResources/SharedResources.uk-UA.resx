@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Вилучити з' єднання</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Додаток ядра Google Tag Manager</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Доріжка для адміністраторів:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>ІД контейнера не може бути порожнім</value></data><data name="GtmID.Text" xml:space="preserve"><value>ІД контейнера:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Вилучити з' єднання</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Додаток ядра Google Tag Manager</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Доріжка для адміністраторів:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Ідентифікатор контейнера або тегу Google не може бути порожнім</value></data><data name="GtmID.Text" xml:space="preserve"><value>Ідентифікатор контейнера або тегу Google:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Введіть ідентифікатор контейнера Google Tag Manager (GTM-XXXXXX) або ідентифікатор тегу Google (G-XXXXXX, AW-XXXXXX, DC-XXXXXX або GT-XXXXXX).</value>
+  </data>
+</root>

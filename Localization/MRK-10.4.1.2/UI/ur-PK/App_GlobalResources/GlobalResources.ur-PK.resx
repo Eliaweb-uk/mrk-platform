@@ -346,7 +346,7 @@
 ویب سائٹ کا پتہ: [Portal:URL]
 صارف کا نام:   [User:Username]
 
-خفیہ لفظ دوبارہ مقرر کرنے کے لیے رابطہ: [Portal:PASSWORDREMINDERURL]?ctl=پاس ورڈ ری سیٹ&amp;resetToken=[Membership:PasswordResetToken]
+خفیہ لفظ دوبارہ مقرر کرنے کے لیے رابطہ: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 شکریہ،
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 آپ اپنے تصدیق شدہ رجسٹریشن کو مکمل کرنے کے لئے نیچے لینک کا استعمال کرسکتے ہیں:
 
-[Portal:FULLURL]/default.aspx؟ctl=لوگ ان&amp;کارو ن نام=[Custom:0]&amp;تحقیق کوڈ=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
 
@@ -402,7 +402,7 @@
 پورٹل ویب سائٹ کا پتہ: [Portal:URL]
 صارف کا نام: [User:UserName]
 
-اگر آپ کو اپنا خفیہ لفظ معلوم نہیں ہے یا یاد نہیں آتا تو ، لطفاً یہاں جائیں [Portal:FULLURL]/default.aspx؟ctl=پاس ورڈ ری سیٹ&amp;resetToken=[Membership:PasswordResetToken] اسے دوبارہ قائم کرنے کے لئے.
+اگر آپ کو اپنا خفیہ لفظ معلوم نہیں ہے یا یاد نہیں آتا تو ، لطفاً یہاں جائیں [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] اسے دوبارہ قائم کرنے کے لئے.
 آپ کا شکریہ، ہم آپ کی حمایت کی قدر کرتے ہیں...
 
 [Portal:PortalName]

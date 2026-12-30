@@ -32,6 +32,7 @@ namespace DotNetNuke.Services.Install
     using DotNetNuke.Services.Installer.Blocker;
     using DotNetNuke.Services.Localization.Internal;
     using DotNetNuke.Services.Upgrade.InternalController.Steps;
+    using DotNetNuke.Services.Upgrade.Internals;
     using DotNetNuke.Services.Upgrade.Internals.Steps;
     using DotNetNuke.Services.UserRequest;
     using DotNetNuke.Website;
@@ -175,7 +176,7 @@ namespace DotNetNuke.Services.Install
                 return string.Empty;
             }
 
-            var logFile = $"InstallerLog{DateTime.Now.Year}{DateTime.Now.Month}{DateTime.Now.Day}.resources";
+            var logFile = InstallController.Instance.InstallerLogName;
             try
             {
                 var lines = File.ReadAllLines(Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "Portals", "_default", "logs", logFile));

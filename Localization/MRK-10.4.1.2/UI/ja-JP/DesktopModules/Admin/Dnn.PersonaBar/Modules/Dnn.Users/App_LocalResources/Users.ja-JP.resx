@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>現在のユーザの情報を表示するか、ユーザ ID、ユーザ名、またはメールアドレスで検索します。
-    部分的な検索をサポートします。 検索結果の最初のユーザを返します。</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>ユーザコマンド</value></data><data name="Answer.Help" xml:space="preserve"><value>パスワードの質問に対する答えを入力してください。</value></data><data name="Answer.Required" xml:space="preserve"><value>パスワードの答えを入力してください。</value></data><data name="Answer.Text" xml:space="preserve"><value>パスワードの返事:</value></data><data name="Question.Help" xml:space="preserve"><value>パスワードを取得するときに使用するパスワードの質問を入力してください。</value></data><data name="Question.Required" xml:space="preserve"><value>パスワードの質問を入力してください。</value></data><data name="Question.Text" xml:space="preserve"><value>パスワードの質問:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>条件に同意</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>条件に同意しなかった</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>削除依頼</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>ユーザが使用条件に同意しました</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>ユーザが使用条件に同意していません</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>ユーザがサイトからの削除を要求しました</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>ユーザはデータ同意機構を通してこのサイトの使用条件とプライバシーポリシーに同意しました</value></data><data name="LastConsented.Help" xml:space="preserve"><value>ユーザがこのサイトの条件に同意した最後の日付です。 条件が変更された場合は、同意していないと表示される。</value></data><data name="LastConsented.Text" xml:space="preserve"><value>最後に同意した日</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>削除されたユーザを削除</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>削除されたユーザを永久に削除しますか？ この操作は元に戻せません。</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>すべての削除されたユーザが削除されました</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>すべてのユーザを削除できませんでした</value></data></root>
+    部分的な検索をサポートします。 検索結果の最初のユーザを返します。</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>ユーザコマンド</value></data><data name="Answer.Help" xml:space="preserve"><value>パスワードの質問に対する答えを入力してください。</value></data><data name="Answer.Required" xml:space="preserve"><value>パスワードの答えを入力してください。</value></data><data name="Answer.Text" xml:space="preserve"><value>パスワードの返事:</value></data><data name="Question.Help" xml:space="preserve"><value>パスワードを取得するときに使用するパスワードの質問を入力してください。</value></data><data name="Question.Required" xml:space="preserve"><value>パスワードの質問を入力してください。</value></data><data name="Question.Text" xml:space="preserve"><value>パスワードの質問:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>条件に同意</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>条件に同意しなかった</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>削除依頼</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>ユーザが使用条件に同意しました</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>ユーザが使用条件に同意していません</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>ユーザがサイトからの削除を要求しました</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>ユーザはデータ同意機構を通してこのサイトの使用条件とプライバシーポリシーに同意しました</value></data><data name="LastConsented.Help" xml:space="preserve"><value>ユーザがこのサイトの条件に同意した最後の日付です。 条件が変更された場合は、同意していないと表示される。</value></data><data name="LastConsented.Text" xml:space="preserve"><value>最後に同意した日</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>削除されたユーザを削除</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>削除されたユーザを永久に削除しますか？ この操作は元に戻せません。</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>すべての削除されたユーザが削除されました</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>すべてのユーザを削除できませんでした</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>このユーザーにポータルを追加するには、入力を開始してください。</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>'{1}' をポータル '{0}' から削除してもよろしいですか?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>ユーザーのポータル</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>ポータルが見つかりません。</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>ポータル</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>ポータルが見つかりません。</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>ポータル</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>{0} / {1} ページ</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>{2} 件中 {0}-{1} 件を表示</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>このユーザーはすでにこのポータルのメンバーです。</value>
+  </data>
+</root>

@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Slet forbindelse</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Hvad er Google Tag Manager?</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Spor for administratorer:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Container-id kan ikke være tomt</value></data><data name="GtmID.Text" xml:space="preserve"><value>Container-id:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Slet forbindelse</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Hvad er Google Tag Manager?</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Spor for administratorer:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Container-id eller Google-tag-id må ikke være tomt</value></data><data name="GtmID.Text" xml:space="preserve"><value>Container-id eller Google-tag-id:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Angiv et Google Tag Manager-container-id (GTM-XXXXXX) eller et Google-tag-id (G-XXXXXX, AW-XXXXXX, DC-XXXXXX eller GT-XXXXXX).</value>
+  </data>
+</root>

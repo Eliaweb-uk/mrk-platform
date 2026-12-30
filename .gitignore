@@ -156,3 +156,7 @@ yarn-error.log
 
 # Localized resources shipped with MRK
 !Localization/MRK-*/**/*.resx
+
+# Official DNN release ZIPs and built packages
+/_upstream/
+/Artifacts-MRK/

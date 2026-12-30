@@ -10,30 +10,29 @@ Add-Type -AssemblyName System.IO.Compression
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 
 $artifacts = Join-Path $Root 'Artifacts-MRK'
-$officialInstall = Join-Path $Root '_persian-build-tools\DNN_Platform_10.4.1_Install.zip'
-# GitHub release asset digest for dnnsoftware/Dnn.Platform v10.4.1.
-$officialDigest = '9fb1f6f54e444add6456df29eabe0cb7758a8abfe59797cb199a7dea6aec500f'
-if ((Get-FileHash -Algorithm SHA256 -LiteralPath $officialInstall).Hash -ne $officialDigest) {
-    throw 'The base Install ZIP differs from the pinned DNN 10.4.1 release.'
+$platform = $release.platformVersion
+# 10.5.0 is written as 10.05.00 in the names of the nested extension packages.
+$padded = '{0:00}.{1:00}.{2:00}' -f ([version]$platform).Major, ([version]$platform).Minor, ([version]$platform).Build
+# The untouched DNN release this edition is built on: the two ZIPs of its GitHub release, checked against upstream.json.
+$upstream = Join-Path $Root '_upstream'
+$officialInstall = Join-Path $upstream "DNN_Platform_${platform}_Install.zip"
+$officialUpgrade = Join-Path $upstream "DNN_Platform_${platform}_Upgrade.zip"
+foreach ($pair in @(@($officialInstall, $release.installSha256), @($officialUpgrade, $release.upgradeSha256))) {
+    if (-not (Test-Path -LiteralPath $pair[0])) { throw "Required package was not found: $($pair[0])" }
+    if ((Get-FileHash -Algorithm SHA256 -LiteralPath $pair[0]).Hash -ne $pair[1]) {
+        throw "The base package differs from the pinned DNN $platform release: $($pair[0])"
+    }
 }
-$installOutput = Join-Path $artifacts 'MRK_Platform_DNN_10.4.1_Eliaweb_Install.zip'
-$upgradeTemplate = Join-Path $artifacts 'MRK_Platform_DNN_10.4.1_Eliaweb_Upgrade.zip'
 $installRelease = Join-Path $artifacts "MRK_Platform_DNN_${ver}_Eliaweb_Install.zip"
 $upgradeOutput = Join-Path $artifacts "MRK_Platform_DNN_${ver}_Eliaweb_CoreUpgrade.zip"
 $website = Join-Path $Root 'DNN Platform\Website'
-
-# A checkout can also use the last published MRK pair as its overlay seed.
-if (!(Test-Path -LiteralPath $installOutput) -and (Test-Path -LiteralPath $installRelease)) { $installOutput = $installRelease }
-if (!(Test-Path -LiteralPath $upgradeTemplate) -and (Test-Path -LiteralPath $upgradeOutput)) { $upgradeTemplate = $upgradeOutput }
-foreach ($required in @($officialInstall, $installOutput, $upgradeTemplate)) {
-    if (-not (Test-Path -LiteralPath $required)) {
-        throw "Required package was not found: $required"
-    }
-}
+# Files of this edition that do not come from the website source (right-to-left styles, fonts, starter templates).
+# Everything else is taken from the official packages, so a new DNN release is never overwritten by an older file.
+$overlay = Join-Path $PSScriptRoot 'Overlay'
+[System.IO.Directory]::CreateDirectory($artifacts) | Out-Null
 
 $work = Join-Path ([System.IO.Path]::GetTempPath()) ('mrk-package-' + [Guid]::NewGuid().ToString('N'))
 $installStage = Join-Path $work 'install'
-$installOverlay = Join-Path $work 'install-overlay'
 $upgradeStage = Join-Path $work 'upgrade'
 
 function Expand-Zip([string]$zip, [string]$destination) {
@@ -53,29 +52,21 @@ function Compress-Directory([string]$source, [string]$destination) {
         $false)
 }
 
-function Copy-TreeWithFilter([string]$source, [string]$destination) {
-    Get-ChildItem -LiteralPath $source -Recurse -File | ForEach-Object {
-        $relative = $_.FullName.Substring($source.Length).TrimStart('\').Replace('\', '/')
-
-        # These packages came from an earlier component build. The final package must retain
-        # the official 10.4.1 (10.04.01) extension packages from the clean DNN baseline.
-        $isOldComponentPackage =
-            $relative -match '^Install/(AuthSystem|JavaScriptLibrary|Module|Provider)/.+_10\.04\.00_(Install|Upgrade)\.(zip|resources)$' -or
-            $relative -eq 'Install/Skin/Aperture_10.4.0_install.zip'
-        if ($isOldComponentPackage) {
-            return
-        }
-
-        # Keep the same source-file policy as the official DNN package.
-        if ($relative.EndsWith('.cs', [StringComparison]::OrdinalIgnoreCase) -and
-            $relative -ne 'Install/InstallWizard.aspx.cs') {
-            return
-        }
-
-        $target = Join-Path $destination ($relative.Replace('/', '\'))
+function Copy-MrkOverlay([string]$stage) {
+    Get-ChildItem -LiteralPath $overlay -Recurse -File | ForEach-Object {
+        $target = Join-Path $stage $_.FullName.Substring($overlay.Length).TrimStart('\')
         [System.IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null
         Copy-Item -LiteralPath $_.FullName -Destination $target -Force
     }
+    # Website files that MRK changed in the source itself.
+    foreach ($file in @('ErrorPage.aspx','apple-touch-icon.png','favicon-32x32.png','images\eliaweb-mark.png','admin\Modules\Modulesettings.ascx','Install\Install.htm','Install\Install.template.htm','Install\UnderConstruction.template.htm','Install\App_LocalResources\Locales.xml','Install\App_LocalResources\Installwizard.aspx.resx','Install\App_LocalResources\UpgradeWizard.aspx.resx')) {
+        $target = Join-Path $stage $file
+        [System.IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null
+        Copy-Item -LiteralPath (Join-Path $website $file) -Destination $target -Force
+    }
+    $languages = Join-Path $stage 'Install\Language'
+    [System.IO.Directory]::CreateDirectory($languages) | Out-Null
+    Copy-Item -Path (Join-Path $website 'Install\Language\Platform.Core.*.resources') -Destination $languages -Force
 }
 
 function Update-ResourcesPackage(
@@ -199,26 +190,9 @@ function Copy-PersonaBarAssetsToWebsiteStage(
     }
 }
 
-function Remove-OldComponentPackages([string]$stage) {
-    foreach ($folder in @('AuthSystem', 'JavaScriptLibrary', 'Module', 'Provider')) {
-        $path = Join-Path $stage "Install\$folder"
-        if (Test-Path -LiteralPath $path) {
-            Get-ChildItem -LiteralPath $path -File | Where-Object {
-                $_.Name -match '_10\.04\.00_(Install|Upgrade)\.(zip|resources)$'
-            } | Remove-Item -Force
-        }
-    }
-
-    $oldSkin = Join-Path $stage 'Install\Skin\Aperture_10.4.0_install.zip'
-    if (Test-Path -LiteralPath $oldSkin) {
-        Remove-Item -LiteralPath $oldSkin -Force
-    }
-}
-
 try {
     Expand-Zip $officialInstall $installStage
-    Expand-Zip $installOutput $installOverlay
-    Copy-TreeWithFilter $installOverlay $installStage
+    Copy-MrkOverlay $installStage
     Copy-LatestCoreBinaries $installStage
     Copy-Item -LiteralPath (Join-Path $website 'Install\DotNetNuke.install.config.resources') -Destination (Join-Path $installStage 'Install\DotNetNuke.install.config.resources') -Force
     Copy-Item -LiteralPath (Join-Path $website 'Install\InstallWizard.aspx.cs') -Destination (Join-Path $installStage 'Install\InstallWizard.aspx.cs') -Force
@@ -236,6 +210,9 @@ try {
     # No persistent anonymous-visitor cookie before consent (PECR); nothing in MRK uses Request.AnonymousID.
     $anon = $config.SelectSingleNode('/configuration/system.web/anonymousIdentification')
     if ($null -ne $anon) { $anon.SetAttribute('enabled','false') }
+    # Uploads up to 200 MB (videos, client packs).
+    $config.SelectSingleNode('/configuration/system.webServer/security/requestFiltering/requestLimits').SetAttribute('maxAllowedContentLength','209715200')
+    $config.SelectSingleNode('/configuration/system.web/httpRuntime').SetAttribute('maxRequestLength','204800')
     $machineKey = $config.SelectSingleNode('/configuration/system.web/machineKey')
     $machineKey.SetAttribute('validation','HMACSHA256')
     $machineKey.SetAttribute('decryption','AES')
@@ -262,7 +239,7 @@ try {
         }
     }
     $config.Save($configPath)
-    $editor = [IO.Compression.ZipFile]::OpenRead((Join-Path $installStage 'Install\Provider\DNNConnect.CKEditorProvider_10.04.01_Install.zip'))
+    $editor = [IO.Compression.ZipFile]::OpenRead((Join-Path $installStage "Install\Provider\DNNConnect.CKEditorProvider_${padded}_Install.zip"))
     try {
         [IO.Compression.ZipFileExtensions]::ExtractToFile($editor.GetEntry('bin/DNNConnect.CKEditorProvider.dll'), (Join-Path $installStage 'bin\DNNConnect.CKEditorProvider.dll'), $true)
     } finally { $editor.Dispose() }
@@ -271,7 +248,7 @@ try {
     $personaRoot = Join-Path $Root 'Dnn.AdminExperience\Library\Dnn.PersonaBar.UI\admin\personaBar'
     $personaFiles = @('index.html', 'css/theme.css', 'css/main.css', 'css/personaBarContainer.css', 'images/eliaweb-mark.png', 'images/mrk-eliaweb.svg', 'scripts/mrk-pbt.js', 'Modules/Mrk.Eliaweb/MrkPages.html', 'Modules/Mrk.Eliaweb/scripts/MrkPages.js', 'Modules/Mrk.Eliaweb/css/MrkPages.css')
     Update-ResourcesPackage `
-        (Join-Path $installStage 'Install\Module\Dnn.PersonaBar.UI_10.04.01_Install.zip') `
+        (Join-Path $installStage "Install\Module\Dnn.PersonaBar.UI_${padded}_Install.zip") `
         $personaRoot `
         $personaFiles
 
@@ -311,18 +288,17 @@ select {
 }
 '@
     Add-StylesToResourcesPackage `
-        (Join-Path $installStage 'Install\Module\Dnn.PersonaBar.Extensions_10.04.01_Install.zip') `
+        (Join-Path $installStage "Install\Module\Dnn.PersonaBar.Extensions_${padded}_Install.zip") `
         $formControlMarker `
         $formControlStyles
 
     $editBarRoot = Join-Path $Root 'Dnn.AdminExperience\EditBar\Dnn.EditBar.UI\editBar'
     Update-ResourcesPackage `
-        (Join-Path $installStage 'Install\Module\Dnn.EditBar.UI_10.04.01_Install.zip') `
+        (Join-Path $installStage "Install\Module\Dnn.EditBar.UI_${padded}_Install.zip") `
         $editBarRoot `
         @('css/theme.css', 'css/main.css')
 
-    Copy-Item -Path (Join-Path $Root '10.4.1\Localization\licenses\*.txt') -Destination (Join-Path $installStage 'Licenses') -Force
-    $skinPackage=Join-Path $installStage 'Install\Skin\Aperture_10.4.1_install.zip'
+    $skinPackage=Join-Path $installStage "Install\Skin\Aperture_${platform}_install.zip"
     $apertureStage=Join-Path $work 'aperture-package'
     $skinStage=Join-Path $work 'aperture-skin'
     Expand-Zip $skinPackage $apertureStage
@@ -341,20 +317,15 @@ select {
     Compress-Directory $installStage $newInstall
     Move-Item -LiteralPath $newInstall -Destination $installRelease -Force
 
-    # Upgrade packages need the additional top-level runtime assemblies already present in
-    # the current MRK upgrade artifact. Replace only the stale component packages with the
-    # audited 10.04.01 packages from the newly rebuilt install stage.
-    Expand-Zip $upgradeTemplate $upgradeStage
-    Remove-OldComponentPackages $upgradeStage
-    foreach ($folder in @('AuthSystem', 'JavaScriptLibrary', 'Module', 'Provider', 'Skin')) {
+    # The upgrade starts from the official upgrade package; the nested packages that MRK changed come from the install stage.
+    Expand-Zip $officialUpgrade $upgradeStage
+    Copy-MrkOverlay $upgradeStage
+    foreach ($folder in @('AuthSystem', 'JavaScriptLibrary', 'Library', 'Module', 'Provider', 'Skin')) {
         $source = Join-Path $installStage "Install\$folder"
-        $target = Join-Path $upgradeStage "Install\$folder"
         if (Test-Path -LiteralPath $source) {
+            $target = Join-Path $upgradeStage "Install\$folder"
             [System.IO.Directory]::CreateDirectory($target) | Out-Null
-            Get-ChildItem -LiteralPath $source -File | Where-Object {
-                $_.Name -match '_10\.04\.01_(Install|Upgrade)\.(zip|resources)$' -or
-                $_.Name -eq 'Aperture_10.4.1_install.zip'
-            } | Copy-Item -Destination $target -Force
+            Get-ChildItem -LiteralPath $source -File | Copy-Item -Destination $target -Force
         }
     }
 
@@ -374,22 +345,17 @@ select {
         Copy-Item -LiteralPath (Join-Path $installStage $doc) -Destination (Join-Path $upgradeStage $doc) -Force
     }
 
-    # DNN 10.2+ validates core upgrades from Settings > Servers > System Info >
-    # Upgrades by reading the DotNetNuke.dll file version. Limit this MRK hotfix
-    # to an existing 10.4.1 installation and let the built 10.4.1.1 file version
-    # make it newer than the installed 10.4.1.0 package.
+    # DNN 10.2+ validates core upgrades from Settings > Servers > System Info > Upgrades by reading the
+    # DotNetNuke.dll file version. The official minimum version and exclusions of the DNN release stay as they are.
     $upgradeSettingsPath = Join-Path $upgradeStage 'App_Data\Upgrade\upgrade.json'
     $upgradeSettings = Get-Content -LiteralPath $upgradeSettingsPath -Raw | ConvertFrom-Json
-    $upgradeSettings.minimumDnnVersion = '10.4.1.0'
-    $upgradeSettings | ConvertTo-Json -Depth 10 | Set-Content -LiteralPath $upgradeSettingsPath -Encoding utf8NoBOM
 
-    # The installed site already has the 10.04.01 Persona Bar package registered, so DNN may
+    # A site may already have the same version of the Persona Bar package registered, so DNN may
     # correctly skip reinstalling a same-version nested extension during a core upgrade.
     # Place the admin-only assets at their final website paths as well. Extracting the MRK
     # upgrade package therefore applies visual fixes without requiring a fresh installation.
     Copy-PersonaBarAssetsToWebsiteStage $upgradeStage $personaRoot $personaFiles
-    Copy-Item -Path (Join-Path $Root '10.4.1\Localization\licenses\*.txt') -Destination (Join-Path $upgradeStage 'Licenses') -Force
-    $adminExtension = Join-Path $installStage 'Install\Module\Dnn.PersonaBar.Extensions_10.04.01_Install.zip'
+    $adminExtension = Join-Path $installStage "Install\Module\Dnn.PersonaBar.Extensions_${padded}_Install.zip"
     $moduleStage = Join-Path $work 'deployed-extension'
     $deployed = Join-Path $work 'deployed-css'
     Expand-Zip $adminExtension $moduleStage
@@ -421,6 +387,8 @@ select {
         [IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null
         [IO.File]::Copy($item.FullName,$target)
     }
+    # The wizard cannot open before the binding redirects of the old web.config match the new DLLs; CoreUpgrade does this itself.
+    Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'Update-WebConfig.ps1') -Destination (Join-Path $manualStage 'Install\Update-WebConfig.ps1')
     Compress-Directory $manualStage (Join-Path $work 'legacy.zip')
     Move-Item -LiteralPath (Join-Path $work 'legacy.zip') -Destination $manualUpgrade -Force
     $installHash = (Get-FileHash -LiteralPath $installRelease -Algorithm SHA256).Hash

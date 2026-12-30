@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>نښلېدنه ړنګول</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>د ګوګل Tag مدیر اصلي نښلونکی</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>د پازوالانو لپاره پلټون</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>د کانال پېژند تش نه شي</value></data><data name="GtmID.Text" xml:space="preserve"><value>:د کانال پېژند</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>نښلېدنه ړنګول</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>د ګوګل Tag مدیر اصلي نښلونکی</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>د پازوالانو لپاره پلټون</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>د کانټینر پېژند یا د Google ټګ پېژند تش نه شي پاتې کېدای</value></data><data name="GtmID.Text" xml:space="preserve"><value>د کانټینر پېژند یا د Google ټګ پېژند:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>د Google Tag Manager د کانټینر پېژند (GTM-XXXXXX) یا د Google ټګ پېژند (G-XXXXXX، AW-XXXXXX، DC-XXXXXX یا GT-XXXXXX) ولیکئ.</value>
+  </data>
+</root>

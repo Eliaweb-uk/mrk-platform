@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Удалить подключение</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Основной коннектор Google Tag Manager</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Путь для администраторов:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Идентификатор контейнера не может быть пустым</value></data><data name="GtmID.Text" xml:space="preserve"><value>Идентификация контейнера:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Удалить подключение</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Основной коннектор Google Tag Manager</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Путь для администраторов:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Идентификатор контейнера или тега Google не может быть пустым</value></data><data name="GtmID.Text" xml:space="preserve"><value>Идентификатор контейнера или тега Google:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Введите идентификатор контейнера Google Tag Manager (GTM-XXXXXX) или идентификатор тега Google (G-XXXXXX, AW-XXXXXX, DC-XXXXXX или GT-XXXXXX).</value>
+  </data>
+</root>

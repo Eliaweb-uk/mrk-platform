@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Bağlantı Sil</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core Bağlantı</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Yönetici için pist:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Konteyner Kimliği Boş Olamaz</value></data><data name="GtmID.Text" xml:space="preserve"><value>Konteyner ID:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Bağlantı Sil</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager Core Bağlantı</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Yönetici için pist:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Kapsayıcı kimliği veya Google etiketi kimliği boş olamaz</value></data><data name="GtmID.Text" xml:space="preserve"><value>Kapsayıcı kimliği veya Google etiketi kimliği:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Bir Google Etiket Yöneticisi kapsayıcı kimliği (GTM-XXXXXX) veya Google etiketi kimliği (G-XXXXXX, AW-XXXXXX, DC-XXXXXX ya da GT-XXXXXX) girin.</value>
+  </data>
+</root>

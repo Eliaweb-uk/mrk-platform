@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Enables you to display the current user's information, or retrieve a user by their User ID, Username or Email address.
-    Supports partial searching. Returns the first user found.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>User Commands</value></data><data name="Answer.Help" xml:space="preserve"><value>Enter an answer to the password question.</value></data><data name="Answer.Required" xml:space="preserve"><value>You must provide a password answer.</value></data><data name="Answer.Text" xml:space="preserve"><value>Password Answer:</value></data><data name="Question.Help" xml:space="preserve"><value>Enter a password question to be used when retrieving the password.</value></data><data name="Question.Required" xml:space="preserve"><value>You must provide a password question.</value></data><data name="Question.Text" xml:space="preserve"><value>Password Question:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Consented to terms</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Has not consented to terms</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Requested Removal</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>User has agreed to terms of use</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>User has not agreed to terms of use</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>User has requested removal from site</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>The user has agreed to the terms of use and privacy statement of this site through the data consent mechanism</value></data><data name="LastConsented.Help" xml:space="preserve"><value>The last time the user consented to the terms of this site. If the terms have been changed since, the user may be marked as not having consented</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Last consented on</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Remove Deleted Users</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Do you wish to permanently remove deleted users? You cannot undo this operation.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>All deleted users have been removed</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Could not remove all users</value></data></root>
+    Supports partial searching. Returns the first user found.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>User Commands</value></data><data name="Answer.Help" xml:space="preserve"><value>Enter an answer to the password question.</value></data><data name="Answer.Required" xml:space="preserve"><value>You must provide a password answer.</value></data><data name="Answer.Text" xml:space="preserve"><value>Password Answer:</value></data><data name="Question.Help" xml:space="preserve"><value>Enter a password question to be used when retrieving the password.</value></data><data name="Question.Required" xml:space="preserve"><value>You must provide a password question.</value></data><data name="Question.Text" xml:space="preserve"><value>Password Question:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Consented to terms</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Has not consented to terms</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Requested Removal</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>User has agreed to terms of use</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>User has not agreed to terms of use</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>User has requested removal from site</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>The user has agreed to the terms of use and privacy statement of this site through the data consent mechanism</value></data><data name="LastConsented.Help" xml:space="preserve"><value>The last time the user consented to the terms of this site. If the terms have been changed since, the user may be marked as not having consented</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Last consented on</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Remove Deleted Users</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Do you wish to permanently remove deleted users? You cannot undo this operation.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>All deleted users have been removed</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Could not remove all users</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Begin typing to add a portal to this user.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Are you sure you want to remove '{1}' from the '{0}' portal?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>User Portals</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>No portals found.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portal</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Portal not found.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portals</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Page {0} of {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Showing {0}-{1} of {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>The user is already a member of this portal.</value>
+  </data>
+</root>

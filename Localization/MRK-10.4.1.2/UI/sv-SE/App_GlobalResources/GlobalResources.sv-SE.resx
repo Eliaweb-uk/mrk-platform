@@ -389,7 +389,7 @@ Användarnamn: [User:UserName]
 
 Du kan använda följande länk för att slutföra din verifierade registrering:
 
-[Portal:FULLURL]Logga in med ditt användarnamn och lösenord.[Custom:0]&amp;Verifieringskod=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Tack för att du skickade in en ändring.
 

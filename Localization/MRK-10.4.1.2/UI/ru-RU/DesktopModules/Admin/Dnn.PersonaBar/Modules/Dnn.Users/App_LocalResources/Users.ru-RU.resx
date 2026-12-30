@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Позволяет вам отобразить информацию о текущем пользователе, или получить пользователя по его User ID, Username или адрес электронной почты.
-    Поддержка частичного поиска. Возвращает первого найденного пользователя.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Команды пользователя</value></data><data name="Answer.Help" xml:space="preserve"><value>Введите ответ на вопрос о пароле.</value></data><data name="Answer.Required" xml:space="preserve"><value>Вы должны указать ответ пароля.</value></data><data name="Answer.Text" xml:space="preserve"><value>Ответ:</value></data><data name="Question.Help" xml:space="preserve"><value>Введите вопрос для пароля, который будет использоваться при восстановлении пароля.</value></data><data name="Question.Required" xml:space="preserve"><value>Вы должны указать вопрос для пароля.</value></data><data name="Question.Text" xml:space="preserve"><value>Вопрос:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Согласие на условия</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Не согласился с условиями</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Запрошенный удаление</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Пользователь согласился с условиями использования</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Пользователь не согласился с условиями использования</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Пользователь запросил удаление с сайта</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Пользователь согласился с условиями использования и заявлением о конфиденциальности этого сайта через механизм согласия на обработку данных</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Последний раз, когда пользователь согласился с условиями этого сайта. Если условия были изменены с тех пор, пользователь может быть помечен как не согласившийся</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Последнее согласие</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Удалить удаленных пользователей</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Хотите ли вы навсегда удалить удаленных пользователей? Эту операцию нельзя отменить.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Все удаленные пользователи удалены</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Не удалось удалить всех пользователей</value></data></root>
+    Поддержка частичного поиска. Возвращает первого найденного пользователя.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Команды пользователя</value></data><data name="Answer.Help" xml:space="preserve"><value>Введите ответ на вопрос о пароле.</value></data><data name="Answer.Required" xml:space="preserve"><value>Вы должны указать ответ пароля.</value></data><data name="Answer.Text" xml:space="preserve"><value>Ответ:</value></data><data name="Question.Help" xml:space="preserve"><value>Введите вопрос для пароля, который будет использоваться при восстановлении пароля.</value></data><data name="Question.Required" xml:space="preserve"><value>Вы должны указать вопрос для пароля.</value></data><data name="Question.Text" xml:space="preserve"><value>Вопрос:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Согласие на условия</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Не согласился с условиями</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Запрошенный удаление</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Пользователь согласился с условиями использования</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Пользователь не согласился с условиями использования</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Пользователь запросил удаление с сайта</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Пользователь согласился с условиями использования и заявлением о конфиденциальности этого сайта через механизм согласия на обработку данных</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Последний раз, когда пользователь согласился с условиями этого сайта. Если условия были изменены с тех пор, пользователь может быть помечен как не согласившийся</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Последнее согласие</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Удалить удаленных пользователей</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Хотите ли вы навсегда удалить удаленных пользователей? Эту операцию нельзя отменить.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Все удаленные пользователи удалены</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Не удалось удалить всех пользователей</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Начните вводить название, чтобы добавить портал этому пользователю.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Вы действительно хотите удалить пользователя '{1}' с портала '{0}'?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Порталы пользователя</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Порталы не найдены.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Портал</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Портал не найден.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Порталы</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Страница {0} из {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Показано {0}-{1} из {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>Пользователь уже состоит в этом портале.</value>
+  </data>
+</root>

@@ -1,4 +1,4 @@
-"""Build a native DNN Library maintenance package for the 10.4.1 platform line."""
+"""Build a native DNN Library maintenance package for the current platform line."""
 from pathlib import Path
 from io import BytesIO
 from xml.etree import ElementTree as ET
@@ -26,13 +26,14 @@ select.add("App_GlobalResources/SharedResources.resx")
 select.add("DesktopModules/Admin/Dnn.PersonaBar/index.html")
 # Base English texts of the Prompt help.
 select.add("App_GlobalResources/Prompt.resx")
+select.add("admin/Modules/Modulesettings.ascx")
 select={n.casefold() for n in select}
 doc=ET.Element("dotnetnuke",{"type":"Package","version":"5.0"})
 # The package version must be the four-part file version. DNN stores only three parts (10.4.1), and an installer that
 # does not set RepairInstall runs the components only if the package version is higher than the stored one.
 p=ET.SubElement(ET.SubElement(doc,"packages"),"package",{"name":"Eliaweb.MRK.Platform","version":version,"type":"Library","isSystem":"true"})
 ET.SubElement(p,"friendlyName").text="MRK Platform (DNN) · Eliaweb R"+str(release["editionRevision"])
-ET.SubElement(p,"description").text="Maintenance update for an existing MRK Platform (DNN) 10.4.1 site."
+ET.SubElement(p,"description").text="Maintenance update for an existing MRK Platform (DNN) "+release["platformVersion"]+" site."
 owner=ET.SubElement(p,"owner")
 ET.SubElement(owner,"name").text="Eliaweb"
 ET.SubElement(owner,"url").text="https://eliaweb.co.uk"

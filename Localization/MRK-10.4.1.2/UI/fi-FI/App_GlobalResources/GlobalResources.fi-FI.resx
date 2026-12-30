@@ -389,7 +389,7 @@ Käyttäjätunnus: * [User:UserName]
 
 Voit käyttää seuraavaa linkkiä vahvistetun rekisteröitymisen viimeistelemiseksi:
 
-[Portal:FULLURL]Kirjaudu sisään tai rekisteröidy.[Custom:0]&amp;varmistuskoodi=[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Kiitos, arvostamme tukeasi...
 

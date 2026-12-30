@@ -346,7 +346,7 @@
 वेब साइट पता: [Portal:URL]
 उपयोक्ता नाम:   [User:Username]
 
-पासवर्ड रीसेट करने के लिए लिंक: [Portal:PASSWORDREMINDERURL]पासवर्ड रीसेट करें[Membership:PasswordResetToken]
+पासवर्ड रीसेट करने के लिए लिंक: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 सच्ची श्रद्धांजलि,
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 आप अपनी सत्यापित पंजीकरण को पूरा करने के लिए निम्न लिंक का उपयोग कर सकते हैं:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]सत्यापन कोड[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 धन्यवाद, हम आपके समर्थन की सराहना करते हैं...
 
@@ -402,7 +402,7 @@
 पोर्टल वेबसाईट पता: [Portal:URL]
 उपयोक्ता नाम: [User:UserName]
 
-यदि आप अपने कूटशब्द को नहीं जानते हैं या याद नहीं रख सकते हैं, कृपया यहाँ जाएँ [Portal:FULLURL]/default.aspx?ctl=पासवर्ड रीसेट&amp;resetToken=[Membership:PasswordResetToken] इसे रीसेट करने के लिए.
+यदि आप अपने कूटशब्द को नहीं जानते हैं या याद नहीं रख सकते हैं, कृपया यहाँ जाएँ [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] इसे रीसेट करने के लिए.
 धन्यवाद, हम आपके समर्थन की सराहना करते हैं...
 
 [Portal:PortalName]

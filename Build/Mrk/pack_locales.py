@@ -70,7 +70,7 @@ def manifest(code):
     d=ET.Element('dotnetnuke',{'type':'Package','version':'5.0'})
     p=ET.SubElement(ET.SubElement(d,'packages'),'package',{'name':'Platform.Core.'+code,'type':'CoreLanguagePack','version':release['platformVersion']})
     ET.SubElement(p,'friendlyName').text='MRK Platform (DNN) · '+code
-    ET.SubElement(p,'description').text='Eliaweb interface and starter content for DNN Platform 10.4.1.'
+    ET.SubElement(p,'description').text='Eliaweb interface and starter content for DNN Platform '+release['platformVersion']+'.'
     o=ET.SubElement(p,'owner')
     ET.SubElement(o,'name').text='Eliaweb'
     ET.SubElement(o,'url').text='https://eliaweb.co.uk'

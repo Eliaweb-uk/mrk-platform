@@ -346,7 +346,7 @@
 ウェブアドレス: [Portal:URL]
 ユーザ名:   [User:Username]
 
-パスワードをリセットするリンク: [Portal:PASSWORDREMINDERURL]ファイルを開くには、次の手順を実行してください。[Membership:PasswordResetToken]
+パスワードをリセットするリンク: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 誠に恐れ入りますが
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 次のリンクを使って、確認された登録を完了できます。
 
-[Portal:FULLURL]ユーザ名[Custom:0]確認コード[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 ありがとう　あなたの支援に感謝します
 
@@ -402,7 +402,7 @@
 ポータルウェブサイトのアドレス: [Portal:URL]
 ユーザ名: [User:UserName]
 
-パスワードを忘れたり覚えられない場合は、こちらへ行ってください。 [Portal:FULLURL]ここにあるファイルは、 あなたが ファイルを開くときに 必要なものです。[Membership:PasswordResetToken] 再起動するのです
+パスワードを忘れたり覚えられない場合は、こちらへ行ってください。 [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] 再起動するのです
 ありがとう　あなたの支援に感謝します
 
 [Portal:PortalName]

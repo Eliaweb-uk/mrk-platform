@@ -28,7 +28,7 @@ try {
                 $name -notmatch '^Portals/_default/Default Website\.template(\.[\w-]+\.resx)?$' -and
                 $name -notmatch '^DesktopModules/Admin/Dnn\.PersonaBar/(index\.html|images/(?:eliaweb-mark\.png|mrk-eliaweb\.svg)|scripts/mrk-pbt\.js|Modules/Mrk\.Eliaweb/.+|(?:css|Modules)/.+\.css)$' -and
                 $name -notmatch '^(App_GlobalResources/(Prompt(\.[\w-]+)?|SharedResources)|DesktopModules/Admin/Dnn\.PersonaBar/Modules/Dnn\.Prompt/App_LocalResources/Prompt(\.[\w-]+)?)\.resx$' -and
-                $name -notmatch '^(favicon\.ico|images/eliaweb-site\.ico|Portals/_default/Skins/Aperture/(partials/_includes\.ascx|css/skin\.min\.css)|LICENSE|NOTICE\.md|Licenses/.+)$') { continue }
+                $name -notmatch '^(favicon\.ico|images/eliaweb-site\.ico|Portals/_default/Skins/Aperture/(partials/_includes\.ascx|css/skin\.min\.css)|admin/Modules/Modulesettings\.ascx|LICENSE|NOTICE\.md|Licenses/.+)$') { continue }
             $target=Join-Path $work $name
             [IO.Directory]::CreateDirectory((Split-Path -Parent $target)) | Out-Null
             [IO.Compression.ZipFileExtensions]::ExtractToFile($entry,$target,$true)
@@ -44,7 +44,7 @@ MRK Platform (DNN) $ver manual hotfix by Eliaweb
 4. Start/recycle the application pool.
 5. Open the canonical domain and hard-refresh the browser.
 
-The hotfix updates the runtime, upgrade wizard, starter template and administration styles for MRK 10.4.1 installations. Existing published content stays in the database.
+The hotfix updates the runtime, upgrade wizard, starter template and administration styles for MRK Platform 10.5.0 installations. Existing published content stays in the database.
 '@).Replace('$ver', $ver) | Set-Content -LiteralPath (Join-Path $work 'README-MRK-Hotfix.txt') -Encoding utf8NoBOM
 
     if (Test-Path -LiteralPath $output) {

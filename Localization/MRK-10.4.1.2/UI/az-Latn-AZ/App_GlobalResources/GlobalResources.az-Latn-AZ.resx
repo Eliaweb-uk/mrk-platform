@@ -346,7 +346,7 @@ Xahiş edirik aşağıdakı məlumatları istifadə edərək giriş edin:
 Veb səhifəsi Ünvanı: [Portal:URL]
 İstifadəçi adı:   [User:Username]
 
-Şifrəni yenidən qurmaq üçün körpünü göstər: [Portal:PASSWORDREMINDERURL]Şifrəni Yenidən Yüklə[Membership:PasswordResetToken]
+Şifrəni yenidən qurmaq üçün körpünü göstər: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 Səmimi qəlbdən,
 [Portal:PortalName]
@@ -389,7 +389,7 @@ Veb səhifəsi ünvanı: [Portal:URL]
 
 Təsdiqlənmiş qeydiyyatınızı tamamlamaq üçün aşağıdakı körpünü istifadə edə bilərsiniz:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]_Təsdiqləmə kodu:[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Sağ olun, biz sizin dəstəyinizə minnətdarıq...
 

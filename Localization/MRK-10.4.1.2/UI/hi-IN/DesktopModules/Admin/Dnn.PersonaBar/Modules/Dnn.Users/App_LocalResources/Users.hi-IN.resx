@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>आपको मौज़ूदा उपयोक्ता की जानकारी दिखाने में सक्षम करता है, या उनके उपयोक्ता आईडी, उपयोक्ता नाम या ईमेल पता के द्वारा उपयोक्ता को प्राप्त करता है.
-    यह अर्ध-विकल्पी खोज का समर्थन करता है। प्रथम उपयोक्ता जो मिला उसे लौटाता है.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>उपयोक्ता कमांड</value></data><data name="Answer.Help" xml:space="preserve"><value>पासवर्ड प्रश्न के लिए उत्तर भरें.</value></data><data name="Answer.Required" xml:space="preserve"><value>आपको पासवर्ड उत्तर देना होगा.</value></data><data name="Answer.Text" xml:space="preserve"><value>पासवर्ड जवाबः</value></data><data name="Question.Help" xml:space="preserve"><value>पासवर्ड पाने के लिए इस्तेमाल में आने वाले पासवर्ड प्रश्न को भरें.</value></data><data name="Question.Required" xml:space="preserve"><value>आपको पासवर्ड प्रश्न अवश्य देना होगा.</value></data><data name="Question.Text" xml:space="preserve"><value>पासवर्ड प्रश्न:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>शर्तों को स्वीकार किया</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>शर्तों को स्वीकार नहीं किया है</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>हटाने के लिए निवेदन</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>उपयोक्ता ने उपयोग की शर्तों को स्वीकार किया है</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>उपयोक्ता ने उपयोग की शर्तों को स्वीकार नहीं किया है</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>उपयोक्ता ने साइट से हटाने के लिए निवेदन किया है</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>उपयोक्ता ने डाटा सहमति तंत्र के माध्यम से इस साइट के उपयोग और गोपनीयता बयान की शर्तों को स्वीकार किया है</value></data><data name="LastConsented.Help" xml:space="preserve"><value>अंतिम बार जब उपयोक्ता ने इस साइट की शर्तों को स्वीकार किया. यदि शर्तों को तब से बदल दिया गया है, उपयोक्ता को स्वीकार नहीं करने के रूप में चिह्नित किया जा सकता है</value></data><data name="LastConsented.Text" xml:space="preserve"><value>अंतिम बार स्वीकृत</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>मिटाए उपयोक्ता हटाएँ</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>क्या आप मिटाए उपयोक्ताओं को स्थायी रूप से हटाना चाहते हैं? आप इस ऑपरेशन को पूर्ववत नहीं कर सकते.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>सभी मिटाए गए उपयोक्ता हटा दिए गए हैं</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>सभी उपयोक्ताओं को हटा नहीं सका</value></data></root>
+    यह अर्ध-विकल्पी खोज का समर्थन करता है। प्रथम उपयोक्ता जो मिला उसे लौटाता है.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>उपयोक्ता कमांड</value></data><data name="Answer.Help" xml:space="preserve"><value>पासवर्ड प्रश्न के लिए उत्तर भरें.</value></data><data name="Answer.Required" xml:space="preserve"><value>आपको पासवर्ड उत्तर देना होगा.</value></data><data name="Answer.Text" xml:space="preserve"><value>पासवर्ड जवाबः</value></data><data name="Question.Help" xml:space="preserve"><value>पासवर्ड पाने के लिए इस्तेमाल में आने वाले पासवर्ड प्रश्न को भरें.</value></data><data name="Question.Required" xml:space="preserve"><value>आपको पासवर्ड प्रश्न अवश्य देना होगा.</value></data><data name="Question.Text" xml:space="preserve"><value>पासवर्ड प्रश्न:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>शर्तों को स्वीकार किया</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>शर्तों को स्वीकार नहीं किया है</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>हटाने के लिए निवेदन</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>उपयोक्ता ने उपयोग की शर्तों को स्वीकार किया है</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>उपयोक्ता ने उपयोग की शर्तों को स्वीकार नहीं किया है</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>उपयोक्ता ने साइट से हटाने के लिए निवेदन किया है</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>उपयोक्ता ने डाटा सहमति तंत्र के माध्यम से इस साइट के उपयोग और गोपनीयता बयान की शर्तों को स्वीकार किया है</value></data><data name="LastConsented.Help" xml:space="preserve"><value>अंतिम बार जब उपयोक्ता ने इस साइट की शर्तों को स्वीकार किया. यदि शर्तों को तब से बदल दिया गया है, उपयोक्ता को स्वीकार नहीं करने के रूप में चिह्नित किया जा सकता है</value></data><data name="LastConsented.Text" xml:space="preserve"><value>अंतिम बार स्वीकृत</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>मिटाए उपयोक्ता हटाएँ</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>क्या आप मिटाए उपयोक्ताओं को स्थायी रूप से हटाना चाहते हैं? आप इस ऑपरेशन को पूर्ववत नहीं कर सकते.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>सभी मिटाए गए उपयोक्ता हटा दिए गए हैं</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>सभी उपयोक्ताओं को हटा नहीं सका</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>इस उपयोगकर्ता में पोर्टल जोड़ने के लिए लिखना शुरू करें।</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>क्या आप वाकई '{1}' को '{0}' पोर्टल से हटाना चाहते हैं?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>उपयोगकर्ता के पोर्टल</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>कोई पोर्टल नहीं मिला।</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>पोर्टल</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>पोर्टल नहीं मिला।</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>पोर्टल</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>पृष्ठ {0} / {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>{2} में से {0}-{1} दिखाए जा रहे हैं</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>उपयोगकर्ता पहले से इस पोर्टल का सदस्य है।</value>
+  </data>
+</root>

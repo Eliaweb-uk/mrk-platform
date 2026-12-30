@@ -43,6 +43,7 @@ namespace DotNetNuke.Modules.Admin.Modules
     public partial class ModuleSettingsPage : PortalModuleBase
     {
         private static readonly ILogger Logger = DnnLoggingController.GetLogger<ModuleSettingsPage>();
+
         private readonly INavigationManager navigationManager;
         private readonly IPortalAliasService portalAliasService;
         private readonly IModuleControlPipeline moduleControlPipeline;
@@ -412,8 +413,8 @@ namespace DotNetNuke.Modules.Admin.Modules
             DateTime end;
             bool hasStart = !string.IsNullOrEmpty(this.startDatePicker.Text);
             bool hasEnd = !string.IsNullOrEmpty(this.endDatePicker.Text);
-            bool validStart = DateTime.TryParseExact(this.startDatePicker.Text, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out start);
-            bool validEnd = DateTime.TryParseExact(this.endDatePicker.Text, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.None, out end);
+            bool validStart = TryParseModuleDate(this.startDatePicker.Text, out start);
+            bool validEnd = TryParseModuleDate(this.endDatePicker.Text, out end);
             args.IsValid = (!hasStart || validStart) && (!hasEnd || validEnd)
                 && (!hasStart || !hasEnd || end > start);
         }
@@ -523,8 +524,8 @@ namespace DotNetNuke.Modules.Admin.Modules
                     this.Module.Header = this.txtHeader.Text;
                     this.Module.Footer = this.txtFooter.Text;
 
-                    this.Module.StartDate = DateTime.TryParseExact(this.startDatePicker.Text, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var startDate) ? startDate : Null.NullDate;
-                    this.Module.EndDate = DateTime.TryParseExact(this.endDatePicker.Text, "yyyy-MM-dd", CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out var endDate) ? endDate : Null.NullDate;
+                    this.Module.StartDate = ParseModuleDate(this.startDatePicker.Text);
+                    this.Module.EndDate = ParseModuleDate(this.endDatePicker.Text);
 
                     this.Module.ContainerSrc = this.moduleContainerCombo.SelectedValue;
                     this.Module.ModulePermissions.Clear();
@@ -676,6 +677,24 @@ namespace DotNetNuke.Modules.Admin.Modules
             this.BindModulePages();
         }
 
+        /// <summary>Reads the value of a date or date-time input. It is always Gregorian, also when the site's culture uses the Persian or Hijri calendar.</summary>
+        private static bool TryParseModuleDate(string value, out DateTime parsedDate)
+        {
+            string[] formats = { "yyyy-MM-dd'T'HH:mm", "yyyy-MM-dd'T'HH:mm:ss", "yyyy-MM-dd" };
+            return DateTime.TryParseExact(value, formats, CultureInfo.InvariantCulture, DateTimeStyles.AssumeLocal, out parsedDate);
+        }
+
+        private static DateTime ParseModuleDate(string value)
+        {
+            if (TryParseModuleDate(value, out var parsedDate)
+                || DateTime.TryParse(value, CultureInfo.CurrentCulture, DateTimeStyles.AssumeLocal, out parsedDate))
+            {
+                return parsedDate;
+            }
+
+            return Null.NullDate;
+        }
+
         private void BindData()
         {
             if (this.Module != null)
@@ -733,12 +752,12 @@ namespace DotNetNuke.Modules.Admin.Modules
 
                 if (!Null.IsNull(this.Module.StartDate))
                 {
-                    this.startDatePicker.Text = this.Module.StartDate.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+                    this.startDatePicker.Text = this.Module.StartDate.ToString("yyyy-MM-dd'T'HH:mm", CultureInfo.InvariantCulture);
                 }
 
                 if (!Null.IsNull(this.Module.EndDate) && this.Module.EndDate <= DateTime.MaxValue)
                 {
-                    this.endDatePicker.Text = this.Module.EndDate.ToString("yyyy-MM-dd", CultureInfo.InvariantCulture);
+                    this.endDatePicker.Text = this.Module.EndDate.ToString("yyyy-MM-dd'T'HH:mm", CultureInfo.InvariantCulture);
                 }
 
                 this.BindContainers();

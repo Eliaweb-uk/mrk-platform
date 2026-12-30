@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Hiermee kunt u de informatie van de huidige gebruiker weergeven of een gebruiker ophalen op basis van zijn gebruikers-ID, gebruikersnaam of e-mailadres.
-    Ondersteunt gedeeltelijk zoeken. Geeft de eerste gevonden gebruiker als resultaat.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Gebruikersopdrachten</value></data><data name="Answer.Help" xml:space="preserve"><value>Voer een antwoord op de wachtwoordvraag in.</value></data><data name="Answer.Required" xml:space="preserve"><value>U moet een wachtwoord opgeven.</value></data><data name="Answer.Text" xml:space="preserve"><value>Antwoord: Wachtwoord vergeten?</value></data><data name="Question.Help" xml:space="preserve"><value>Voer een wachtwoordvraag in die gebruikt moet worden bij het ophalen van het wachtwoord.</value></data><data name="Question.Required" xml:space="preserve"><value>U moet een wachtwoordvraag opgeven.</value></data><data name="Question.Text" xml:space="preserve"><value>Wachtwoord vraag: *</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Instemming met voorwaarden</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Heeft niet ingestemd met de voorwaarden</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Verzoek om verwijdering</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Gebruiker heeft ingestemd met de gebruiksvoorwaarden</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Gebruiker heeft niet ingestemd met de gebruiksvoorwaarden</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Gebruiker heeft verwijdering van site aangevraagd</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>De gebruiker heeft akkoord gegaan met de gebruiksvoorwaarden en privacyverklaring van deze site via het toestemmingsmechanisme voor gegevens</value></data><data name="LastConsented.Help" xml:space="preserve"><value>De laatste keer dat de gebruiker akkoord ging met de voorwaarden van deze site. Als de voorwaarden sindsdien zijn gewijzigd, kan de gebruiker worden gemarkeerd als niet-instemming.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Laatst ingestemd op</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Verwijderde gebruikers verwijderen</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Wil je verwijderde gebruikers permanent verwijderen? U kunt deze bewerking niet ongedaan maken.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alle verwijderde gebruikers zijn verwijderd</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kan niet alle gebruikers verwijderen</value></data></root>
+    Ondersteunt gedeeltelijk zoeken. Geeft de eerste gevonden gebruiker als resultaat.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Gebruikersopdrachten</value></data><data name="Answer.Help" xml:space="preserve"><value>Voer een antwoord op de wachtwoordvraag in.</value></data><data name="Answer.Required" xml:space="preserve"><value>U moet een wachtwoord opgeven.</value></data><data name="Answer.Text" xml:space="preserve"><value>Antwoord: Wachtwoord vergeten?</value></data><data name="Question.Help" xml:space="preserve"><value>Voer een wachtwoordvraag in die gebruikt moet worden bij het ophalen van het wachtwoord.</value></data><data name="Question.Required" xml:space="preserve"><value>U moet een wachtwoordvraag opgeven.</value></data><data name="Question.Text" xml:space="preserve"><value>Wachtwoord vraag: *</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Instemming met voorwaarden</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Heeft niet ingestemd met de voorwaarden</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Verzoek om verwijdering</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Gebruiker heeft ingestemd met de gebruiksvoorwaarden</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Gebruiker heeft niet ingestemd met de gebruiksvoorwaarden</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Gebruiker heeft verwijdering van site aangevraagd</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>De gebruiker heeft akkoord gegaan met de gebruiksvoorwaarden en privacyverklaring van deze site via het toestemmingsmechanisme voor gegevens</value></data><data name="LastConsented.Help" xml:space="preserve"><value>De laatste keer dat de gebruiker akkoord ging met de voorwaarden van deze site. Als de voorwaarden sindsdien zijn gewijzigd, kan de gebruiker worden gemarkeerd als niet-instemming.</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Laatst ingestemd op</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Verwijderde gebruikers verwijderen</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Wil je verwijderde gebruikers permanent verwijderen? U kunt deze bewerking niet ongedaan maken.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alle verwijderde gebruikers zijn verwijderd</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kan niet alle gebruikers verwijderen</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Begin te typen om een portaal aan deze gebruiker toe te voegen.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Weet u zeker dat u '{1}' uit het portaal '{0}' wilt verwijderen?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Portalen van de gebruiker</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Geen portalen gevonden.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portaal</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Portaal niet gevonden.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portalen</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Pagina {0} van {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>{0}-{1} van {2} weergegeven</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>De gebruiker is al lid van dit portaal.</value>
+  </data>
+</root>

@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>Алоқани ўчириш</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager асосий боғловчиси</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Администраторлар учун йўл:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Контейнер ID бўш бўлмаслиги керак</value></data><data name="GtmID.Text" xml:space="preserve"><value>Контейнер ID:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>Алоқани ўчириш</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>Google Tag Manager асосий боғловчиси</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>Администраторлар учун йўл:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>Konteyner ID yoki Google teg ID boʻsh boʻlishi mumkin emas</value></data><data name="GtmID.Text" xml:space="preserve"><value>Konteyner ID yoki Google teg ID:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>Google Tag Manager konteyner ID (GTM-XXXXXX) yoki Google teg ID (G-XXXXXX, AW-XXXXXX, DC-XXXXXX yoki GT-XXXXXX) kiriting.</value>
+  </data>
+</root>

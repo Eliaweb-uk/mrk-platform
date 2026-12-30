@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Lar deg vise gjeldende brukerinformasjon, eller hente en bruker ved deres bruker-ID, brukernavn eller e-postadresse.
-    Støtter delvis søking. Returnerer den første brukeren som ble funnet.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Brukerkommandoer</value></data><data name="Answer.Help" xml:space="preserve"><value>Skriv inn et svar på passordspørsmålet.</value></data><data name="Answer.Required" xml:space="preserve"><value>Du må oppgi et passordsvar.</value></data><data name="Answer.Text" xml:space="preserve"><value>Passord Svar:</value></data><data name="Question.Help" xml:space="preserve"><value>Skriv inn et passordspørsmål som skal brukes når passordet hentes.</value></data><data name="Question.Required" xml:space="preserve"><value>Du må oppgi et passordspørsmål.</value></data><data name="Question.Text" xml:space="preserve"><value>Passordspørsmål:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Samtykket til vilkår</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Har ikke samtykket til vilkår</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Forespurt fjerning</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Brukeren har akseptert vilkårene for bruk</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Brukeren har ikke godtatt vilkårene for bruk</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Brukeren har bedt om fjerning fra nettstedet</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Brukeren har samtykket til vilkårene for bruk og personvernerklæringen til dette nettstedet gjennom datasamtykkemekanismen</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Sist gang brukeren samtykket til vilkårene for dette nettstedet. Hvis vilkårene har blitt endret siden, kan brukeren bli merket som ikke å ha samtykket</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Sist samtykket til</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Fjern slettede brukere</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Ønsker du å fjerne slettede brukere permanent? Du kan ikke angre denne operasjonen.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alle slettede brukere er fjernet</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kunne ikke fjerne alle brukere</value></data></root>
+    Støtter delvis søking. Returnerer den første brukeren som ble funnet.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Brukerkommandoer</value></data><data name="Answer.Help" xml:space="preserve"><value>Skriv inn et svar på passordspørsmålet.</value></data><data name="Answer.Required" xml:space="preserve"><value>Du må oppgi et passordsvar.</value></data><data name="Answer.Text" xml:space="preserve"><value>Passord Svar:</value></data><data name="Question.Help" xml:space="preserve"><value>Skriv inn et passordspørsmål som skal brukes når passordet hentes.</value></data><data name="Question.Required" xml:space="preserve"><value>Du må oppgi et passordspørsmål.</value></data><data name="Question.Text" xml:space="preserve"><value>Passordspørsmål:</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Samtykket til vilkår</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Har ikke samtykket til vilkår</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Forespurt fjerning</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Brukeren har akseptert vilkårene for bruk</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Brukeren har ikke godtatt vilkårene for bruk</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Brukeren har bedt om fjerning fra nettstedet</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Brukeren har samtykket til vilkårene for bruk og personvernerklæringen til dette nettstedet gjennom datasamtykkemekanismen</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Sist gang brukeren samtykket til vilkårene for dette nettstedet. Hvis vilkårene har blitt endret siden, kan brukeren bli merket som ikke å ha samtykket</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Sist samtykket til</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Fjern slettede brukere</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Ønsker du å fjerne slettede brukere permanent? Du kan ikke angre denne operasjonen.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alle slettede brukere er fjernet</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Kunne ikke fjerne alle brukere</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Begynn å skrive for å legge til en portal for denne brukeren.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Er du sikker på at du vil fjerne '{1}' fra portalen '{0}'?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Brukerens portaler</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Ingen portaler funnet.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portal</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Fant ikke portalen.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portaler</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Side {0} av {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Viser {0}-{1} av {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>Brukeren er allerede medlem av denne portalen.</value>
+  </data>
+</root>

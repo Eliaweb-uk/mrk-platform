@@ -389,7 +389,7 @@ Nome utente: [User:UserName]
 
 Puoi utilizzare il seguente link per completare la registrazione verificata:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]Codice di verifica[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 Grazie, apprezziamo il vostro supporto...
 

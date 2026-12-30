@@ -346,7 +346,7 @@
 网站地址: [Portal:URL]
 用户名:   [User:Username]
 
-重置密码: [Portal:PASSWORDREMINDERURL]请输入密码[Membership:PasswordResetToken]
+重置密码: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 诚挚地祝贺，
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 您可以使用以下链接完成验证注册:
 
-[Portal:FULLURL]登录 用户名: 密码:[Custom:0]验证码[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 感谢您发送编修。
 
@@ -402,7 +402,7 @@
 网站地址: [Portal:URL]
 用户名: [User:UserName]
 
-如果您不想收到这些信息,请点击这里 . [Portal:FULLURL]您的位置:首页 &gt; 关于我们 &gt; 联系我们[Membership:PasswordResetToken] 要重置它。
+如果您不知道或忘记了密码，请前往 [Portal:FULLURL]/default.aspx?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken] 要重置它。
 感谢您发送编修。
 
 [Portal:PortalName]

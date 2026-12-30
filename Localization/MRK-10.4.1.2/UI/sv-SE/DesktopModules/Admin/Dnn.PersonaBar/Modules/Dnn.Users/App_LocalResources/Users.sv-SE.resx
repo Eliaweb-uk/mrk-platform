@@ -499,4 +499,35 @@
         &lt;/code&gt;
 
     &lt;/div&gt;</value></data><data name="Prompt_GetUser_Description.Text" xml:space="preserve"><value>Gör att du kan visa den aktuella användarens information eller hämta en användare med deras användar-ID, användarnamn eller e-postadress.
-    Stöder partiell sökning. Returnerar den första användaren som hittas.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Användarkommandon</value></data><data name="Answer.Help" xml:space="preserve"><value>Ange ett svar på lösenordsfrågan.</value></data><data name="Answer.Required" xml:space="preserve"><value>Du måste ange ett lösenordssvar.</value></data><data name="Answer.Text" xml:space="preserve"><value>Lösenord Svar:</value></data><data name="Question.Help" xml:space="preserve"><value>Ange en lösenordsfråga som ska användas när lösenordet hämtas.</value></data><data name="Question.Required" xml:space="preserve"><value>Du måste ange en lösenordsfråga.</value></data><data name="Question.Text" xml:space="preserve"><value>Fråga: Vad är det?</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Samtyckt till villkor</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Har inte samtyckt till villkoren</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Begärd borttagning av meddelande</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Användaren har godkänt användarvillkoren</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Användaren har inte godkänt användarvillkoren</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Användaren har begärt borttagning från webbplatsen</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Användaren har godkänt användarvillkoren och sekretesspolicyn för denna webbplats genom mekanismen för data samtycke</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Den senaste gången användaren samtyckte till villkoren för denna webbplats. Om villkoren har ändrats sedan dess kan användaren markeras som inte samtyckt</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Senast samtyckt den</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Ta bort raderade användare</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Vill du permanent ta bort raderade användare? Du kan inte ångra den här åtgärden.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alla raderade användare har tagits bort</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Det gick inte att ta bort alla användare</value></data></root>
+    Stöder partiell sökning. Returnerar den första användaren som hittas.</value></data><data name="Prompt_UsersCategory.Text" xml:space="preserve"><value>Användarkommandon</value></data><data name="Answer.Help" xml:space="preserve"><value>Ange ett svar på lösenordsfrågan.</value></data><data name="Answer.Required" xml:space="preserve"><value>Du måste ange ett lösenordssvar.</value></data><data name="Answer.Text" xml:space="preserve"><value>Lösenord Svar:</value></data><data name="Question.Help" xml:space="preserve"><value>Ange en lösenordsfråga som ska användas när lösenordet hämtas.</value></data><data name="Question.Required" xml:space="preserve"><value>Du måste ange en lösenordsfråga.</value></data><data name="Question.Text" xml:space="preserve"><value>Fråga: Vad är det?</value></data><data name="HasAgreedToTerms.Text" xml:space="preserve"><value>Samtyckt till villkor</value></data><data name="HasNotAgreedToTerms.Text" xml:space="preserve"><value>Har inte samtyckt till villkoren</value></data><data name="RequestedRemoval.Text" xml:space="preserve"><value>Begärd borttagning av meddelande</value></data><data name="HasAgreedToTerms.title" xml:space="preserve"><value>Användaren har godkänt användarvillkoren</value></data><data name="HasNotAgreedToTerms.title" xml:space="preserve"><value>Användaren har inte godkänt användarvillkoren</value></data><data name="RequestsRemoval.title" xml:space="preserve"><value>Användaren har begärt borttagning från webbplatsen</value></data><data name="HasAgreedToTerms.Help" xml:space="preserve"><value>Användaren har godkänt användarvillkoren och sekretesspolicyn för denna webbplats genom mekanismen för data samtycke</value></data><data name="LastConsented.Help" xml:space="preserve"><value>Den senaste gången användaren samtyckte till villkoren för denna webbplats. Om villkoren har ändrats sedan dess kan användaren markeras som inte samtyckt</value></data><data name="LastConsented.Text" xml:space="preserve"><value>Senast samtyckt den</value></data><data name="RemoveDeleted.Btn" xml:space="preserve"><value>Ta bort raderade användare</value></data><data name="RemoveDeleted.Confirm" xml:space="preserve"><value>Vill du permanent ta bort raderade användare? Du kan inte ångra den här åtgärden.</value></data><data name="RemoveDeleted.Done" xml:space="preserve"><value>Alla raderade användare har tagits bort</value></data><data name="CouldNotRemoveAll.Text" xml:space="preserve"><value>Det gick inte att ta bort alla användare</value></data>
+  <data name="AddPortalPlaceHolder.Text" xml:space="preserve">
+    <value>Börja skriva för att lägga till en portal för den här användaren.</value>
+  </data>
+  <data name="DeletePortal.Confirm" xml:space="preserve">
+    <value>Vill du ta bort '{1}' från portalen '{0}'?</value>
+  </data>
+  <data name="ManagePortals.title" xml:space="preserve">
+    <value>Användarens portaler</value>
+  </data>
+  <data name="NoPortals.Text" xml:space="preserve">
+    <value>Inga portaler hittades.</value>
+  </data>
+  <data name="Portal.Header" xml:space="preserve">
+    <value>Portal</value>
+  </data>
+  <data name="PortalNotFound.Text" xml:space="preserve">
+    <value>Portalen hittades inte.</value>
+  </data>
+  <data name="Portals.Title" xml:space="preserve">
+    <value>Portaler</value>
+  </data>
+  <data name="portalsPageInfoText.Text" xml:space="preserve">
+    <value>Sida {0} av {1}</value>
+  </data>
+  <data name="portalsSummaryText.Text" xml:space="preserve">
+    <value>Visar {0}-{1} av {2}</value>
+  </data>
+  <data name="UserAlreadyInPortal.Text" xml:space="preserve">
+    <value>Användaren är redan medlem i den här portalen.</value>
+  </data>
+</root>

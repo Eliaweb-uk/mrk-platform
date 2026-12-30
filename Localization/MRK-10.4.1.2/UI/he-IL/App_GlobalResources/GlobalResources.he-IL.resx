@@ -346,7 +346,7 @@
 כתובת אתר: [Portal:URL]
 שם משתמש:   [User:Username]
 
-קישור לאפס סיסמה: [Portal:PASSWORDREMINDERURL]? ctl= passwordReset&amp; resetToken=[Membership:PasswordResetToken]
+קישור לאפס סיסמה: [Portal:PASSWORDREMINDERURL]?ctl=PasswordReset&amp;resetToken=[Membership:PasswordResetToken]
 
 בכנות,
 [Portal:PortalName]
@@ -389,7 +389,7 @@
 
 אתה יכול להשתמש בקישורים הבאים כדי להשלים את הרשמה מאושרת:
 
-[Portal:FULLURL]/default.aspx?ctl=Login&amp;username=[Custom:0]קוד אישור[Custom:1]
+[Portal:FULLURL]/default.aspx?username=[Custom:0]&amp;verificationcode=[Custom:1]&amp;ctl=Login
 
 תודה, אנחנו מעריכים את התמיכה שלך...
 

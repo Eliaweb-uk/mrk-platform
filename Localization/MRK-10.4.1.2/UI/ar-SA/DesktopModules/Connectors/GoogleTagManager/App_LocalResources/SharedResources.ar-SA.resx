@@ -11,4 +11,8 @@
   <resheader name="writer">
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
-  <data name="btnDelete.Text" xml:space="preserve"><value>حذف الاتصال</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>مدير علامات غوغل Core Connector</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>مسار المديرين:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>لا يمكن أن يكون هوية الحاوية فارغة</value></data><data name="GtmID.Text" xml:space="preserve"><value>هوية الحاوية:</value></data></root>
+  <data name="btnDelete.Text" xml:space="preserve"><value>حذف الاتصال</value></data><data name="ConnectorName.Text" xml:space="preserve"><value>مدير علامات غوغل Core Connector</value></data><data name="TrackAdministrators.Text" xml:space="preserve"><value>مسار المديرين:</value></data><data name="TrackingCodeFormat.ErrorMessage" xml:space="preserve"><value>لا يمكن أن يكون معرّف الحاوية أو معرّف علامة Google فارغًا</value></data><data name="GtmID.Text" xml:space="preserve"><value>معرّف الحاوية أو معرّف علامة Google:</value></data>
+  <data name="InvalidTagId.ErrorMessage" xml:space="preserve">
+    <value>أدخل معرّف حاوية Google Tag Manager (GTM-XXXXXX) أو معرّف علامة Google (G-XXXXXX أو AW-XXXXXX أو DC-XXXXXX أو GT-XXXXXX).</value>
+  </data>
+</root>
